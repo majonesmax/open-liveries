@@ -3,6 +3,14 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.11.28.2
+
+Compared with 2026.11.28. Totals: 389 schemes (366 drawn) from 206 airlines. 1490 tagged airframes. 83 shapes.
+
+### Airlines and operators
+
+- Adds 3 airlines: `AQ1946` Aloha Airlines, `FL1950` Frontier Airlines, `HP1981` America West Airlines.
+
 ## 2026.11.28
 
 Compared with 2026.11.27. Totals: 389 schemes (366 drawn) from 206 airlines. 1490 tagged airframes. 83 shapes.
