@@ -7,9 +7,27 @@
   "sources": [
     {
       "url": "https://aircraft.airbus.com/en/customer-care/fleet-wide-care/airport-operations-and-aircraft-characteristics/aircraft-characteristics",
-      "title": "Airbus, A350 Aircraft Characteristics: Airport and Maintenance Planning (Jul 01/26), 2-2-0 General Aircraft Dimensions (A350-900, sheets 1-2); 2-7-0 Door Location",
+      "title": "Airbus, A350 Aircraft Characteristics: Airport and Maintenance Planning (Jul 01/26), 2-2-0 General Aircraft Dimensions (A350-900, sheets 1-2); 2-7-0 Door Location; 2-3-0 Ground Clearances, A350-900 (FIGURE-2-3-0-991-001-A01); 7-2-0 Landing Gear Footprint, A350-900",
       "accessed": "2026-11-15",
-      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a359/); the figures are the aircraft's measurements, not a copy of the drawing. The sheets are shaded pictures of about 41 pixels a meter, so the outlines are good to about 3 cm. Door 3, over the wing, is placed from the door-location figure; the windows behind the wing's lines at the drawing's pitch. The plan draws the tailplane about 2% wider than its printed 18.79 m span (the front view agrees with the print); the shape keeps the plan's."
+      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a359/); the figures are the aircraft's measurements, not a copy of the drawing. The sheets are shaded pictures of about 41 pixels a meter, so the outlines are good to about 3 cm. Door 3, over the wing, is placed from the door-location figure; the windows behind the wing's lines at the drawing's pitch. The plan draws the tailplane about 2% wider than its printed 18.79 m span (the front view agrees with the print); the shape keeps the plan's. Gear: sheet 1 prints the nose gear 4.63 m behind the nose, the 28.66 m wheelbase, the 10.60 m track, the main wheels 1.74 m apart across and the nose wheels 0.75 m; 7-2-0 prints the 28.665 m wheelbase, the 10.600 m track, the four-wheel bogie's wheels 1.735 m apart across and 2.040 m apart fore and aft, the nose wheels 0.748 m apart, the 1 050x395R16 nose tires and the 1 400x530R23 main tires. The ground is 5.67 m below the centerline: the mean of 2-3-0's A350-900 table (the middles of the MRW forward and aft CG and the 140 000 kg forward and aft CG columns, jacked left out) less each part's height in the shape: the forward and aft fuselage bottoms F1, F2 and tops F3, F4 (their x read off the figure's arrows), the wingtip's top W1 (not the ULR's), the tailplane HT, the fin VT and the nacelle's low point N1 (without the drain mast). They spread from 5.48 m (F4) to 5.85 m (VT). The wing's depth (wing.depth) and the wing-to-body fairing's section are read off sheet 1's front view (layers.py --mode lines, the recipe's clip and scale 8, line centres at 40.58 px a meter, good to about 3 cm; the stored anchors land on the re-rasterized lines). Inboard of the nacelle the front view draws three lines along the wing: the upper surface, the root's lower edge (a middle line) and the lower outline rising from the fairing; outboard, two. The first tracing put the root between the upper and middle lines, about 0.48 m high; wing.z inboard of the nacelle is now the middle of the upper and lower outlines, from the root (1.76 m deep) out to 8.2 m (1.03 m), where the nacelle hides the lower line. Outboard of the nacelle the new middles land within 0.01 m of the old. The fairing's section is the front view's outline: a flat bottom 0.54 m below the fuselage's own circle (2-3-0 prints the belly fairing BF2, under the wing, 0.44-0.60 m below the forward bottom F1), rounding up to meet the wing's lower outline at the root. Its ends along the body are the side view's outline (19.49 m, ahead of the engine, to 42.81 m); its full-section run is from below (sources)."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Airbus_A350",
+      "title": "Wikipedia, Airbus A350; Flap (aeronautics)",
+      "accessed": "2026-12-01",
+      "note": "The flaps' slots (1): Airbus A350 says the wing has an advanced dropped-hinge flap similar to the A380's; Flap (aeronautics) names the A380 among types without an inboard aileron and says a continuous single-slotted flap needs no thrust gate. Neither says in so many words that the A350's flaps are single-slotted, so this is a reading."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A350-900_B-58501_departing_Taoyuan_February_2026_2.jpg",
+      "title": "4300streetcar, Starlux Airlines Airbus A350-900 B-58501 departing Taoyuan February 2026 2 (Wikimedia Commons, CC BY 4.0), 2026-02-04",
+      "accessed": "2026-12-01",
+      "note": "The flaps' chords, from below with the gear and the flaps up. Turned so the fuselage is level (148.4°), the image's rows run chordwise; rows are placed along the span by the three flap track fairings' tips (47.6 rows a meter, within 1% between the pairs; the trailing edge's kink lands within 0.2 m of the plan's), and each row's flap front gap is read against its trailing edge (flapgap.py; where the engine hides the leading edge, against the plan's chord at the photo's 60.1 px a meter chordwise, which checks within 2% on rows that show both edges). The belly's paint hides the fairing's joins, and the aircraft is banked, so the fairing isn't read here. Only the measurements are taken."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A350-900_XWB_Airbus_Industries_(AIB)_MSN_001_-_F-WXWB_(10223079236).jpg",
+      "title": "Laurent Errera, Airbus A350-900 XWB Airbus Industries (AIB) MSN 001 - F-WXWB (Wikimedia Commons, CC BY-SA 2.0), 2013-10-11",
+      "accessed": "2026-12-01",
+      "note": "The wing-to-body fairing's full-section run, from directly below at close range (the gear down; the wide view's scale changes along the body, so rows are mapped to meters through three marks: the wing root's leading edge 22.08 m and trailing edge 35.96 m, from the plan, and the fairing's aft end 42.81 m, from the side view). From below its front join reaches forward at the fuselage's sides (20.9 m) and meets the centerline at 22.6 m, as on the A320; aft of the wing's trailing edge the fairing narrows to its end, so its full section ends at the trailing edge (35.96 m). The front at the sides reads 1.4 m behind the side view's outline (19.49 m), which is kept for `x`. Only the measurements are taken."
     }
   ],
   "fuselage": {
@@ -221,7 +239,24 @@
       [65.256, 0.115],
       [65.26, 0.296]
     ],
-    "widest": 0.345
+    "widest": 0.345,
+    "wingFairing": {
+      "x": [19.49, 42.81],
+      "full": [22.6, 35.96],
+      "section": [
+        [0, -3.574],
+        [0.838, -3.574],
+        [1.331, -3.537],
+        [1.824, -3.463],
+        [2.317, -3.352],
+        [2.563, -3.266],
+        [2.748, -3.155],
+        [2.883, -3.032],
+        [2.97, -2.908],
+        [3.031, -2.662],
+        [3.105, -2.416]
+      ]
+    }
   },
   "fin": {
     "leading": [
@@ -353,9 +388,18 @@
       [30.695, 44.415]
     ],
     "z": [
-      [3.105, -1.072],
-      [5.274, -0.85],
-      [6.625, -0.698],
+      [3.105, -1.534],
+      [3.302, -1.504],
+      [3.795, -1.393],
+      [4.288, -1.3],
+      [4.781, -1.22],
+      [5.274, -1.116],
+      [5.767, -1.06],
+      [6.26, -0.968],
+      [6.753, -0.888],
+      [7.246, -0.807],
+      [7.739, -0.734],
+      [8.231, -0.653],
       [9.072, -0.443],
       [9.628, -0.374],
       [9.967, -0.351],
@@ -388,10 +432,75 @@
       [30.556, 1.719],
       [30.695, 1.761]
     ],
+    "depth": [
+      [3.105, 1.762],
+      [3.302, 1.75],
+      [3.795, 1.651],
+      [4.288, 1.565],
+      [4.781, 1.479],
+      [5.274, 1.368],
+      [5.767, 1.355],
+      [6.26, 1.294],
+      [6.753, 1.232],
+      [7.246, 1.171],
+      [7.739, 1.097],
+      [8.231, 1.035],
+      [12.668, 0.628],
+      [13.9, 0.579],
+      [15.132, 0.518],
+      [17.597, 0.444],
+      [20.061, 0.382],
+      [22.526, 0.32],
+      [24.99, 0.296],
+      [27.455, 0.259],
+      [29.919, 0.222]
+    ],
     "fairings": [
-     {"y": 7.86, "x": [32.04, 36.92], "depth": 0.42, "width": 0.6},
-     {"y": 12.61, "x": [33.47, 38.2], "depth": 0.46, "width": 0.61},
-     {"y": 17.0, "x": [35.12, 39.53], "depth": 0.47, "width": 0.62}
+      {
+        "y": 7.86,
+        "x": [32.04, 36.92],
+        "depth": 0.42,
+        "width": 0.6
+      },
+      {
+        "y": 12.61,
+        "x": [33.47, 38.2],
+        "depth": 0.46,
+        "width": 0.61
+      },
+      {
+        "y": 17.0,
+        "x": [35.12, 39.53],
+        "depth": 0.47,
+        "width": 0.62
+      }
+    ],
+    "flaps": {
+      "segments": [
+        {
+          "y": [3.0, 10.6],
+          "chord": 0.14,
+          "slots": 1
+        },
+        {
+          "y": [10.6, 20.4],
+          "chord": 0.195,
+          "slots": 1
+        }
+      ],
+      "note": "2-2-0 sheet 2's plan: the inboard flap from the body (3.0 m out) past the trailing edge's kink (8.3 m) to 10.6 m, behind the engine, the outboard flap from there to the aileron (the flap's strip ends at 20.3 m and the aileron's starts at 20.6 m; the ailerons run to 29.3 m). The plan draws lines 0.8 and 1.6 m ahead of the trailing edge, the spoilers' and the shroud's, so the chords are read from below with the flaps up on Starlux B-58501 (sources), row by row from the flap's front gap to the trailing edge. The inboard flap is a near-constant 1.42 m: 0.13 of the chord at 6.0 m (the fuselage hides it further in), 0.14 at the kink, 0.20 at 10.9 m; over its whole span, with that constant width, its share averages 0.14. The outboard flap reads 0.192-0.203 from 11.9 m to 20.45 m (mean 0.195), the aileron beyond 0.20-0.25. The other wing in the same photo agrees within about 0.02 (inboard 0.13-0.17, outboard 0.19-0.20, aileron 0.21-0.23). In the photo the inboard and outboard flaps meet at 11.1-11.4 m (the plan's 10.6 m) and the flap ends at 20.5-20.7 m (the plan's 20.3-20.6 m), with rows placed along the span by the flap track fairings to about 0.5 m. No settings: the AC document prints none and EASA.A.151 (Issue 33) has no VFE table, so the flaps stay up. Single-slotted: Wikipedia's Airbus A350 calls the flap an advanced dropped-hinge flap like the A380's, which Flap (aeronautics) names among types with a continuous single-slotted flap; that's a reading. The leading-edge devices are the plan's strips: inboard (the droop nose, drawn as a slat here) 4.5-9.8 m, 1.1 m narrowing to 0.9 m deep (0.09-0.10 of the chord), and the slats 11.1-29.1 m, 0.75 m narrowing to 0.5 m (0.10 inboard to 0.19 at the tip). No source here prints their travel, so they stay stowed."
+    },
+    "slats": [
+      {
+        "y": [4.5, 9.8],
+        "kind": "slat",
+        "chord": 0.1
+      },
+      {
+        "y": [11.1, 29.1],
+        "kind": "slat",
+        "chord": 0.13
+      }
     ]
   },
   "stabilizer": {
@@ -605,6 +714,28 @@
         [3.574, 0.345],
         [3.278, 0.345]
       ]
+    ]
+  },
+  "gear": {
+    "ground": -5.67,
+    "legs": [
+      {
+        "kind": "nose",
+        "x": 4.63,
+        "y": 0,
+        "wheels": 2,
+        "spacing": 0.748,
+        "tire": [1.05, 0.395]
+      },
+      {
+        "kind": "main",
+        "x": 33.295,
+        "y": 5.3,
+        "wheels": 4,
+        "spacing": 1.735,
+        "tandem": 2.04,
+        "tire": [1.4, 0.53]
+      }
     ]
   },
   "checks": [

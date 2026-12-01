@@ -1,11 +1,11 @@
 // A part's paint through any mapping of its own space, shared by the side view (side.ts), the below view and the
 // textures (texture.ts): areas, the fuselage's paint and glass and doors, and where lettering stays on the paint.
 
-import { COCKPIT_FRAME, COCKPIT_GLASS, UNPAINTED_FUSELAGE, WINDOW_GLASS } from './colors.js';
+import { COCKPIT_FRAME, COCKPIT_GLASS, UNPAINTED_FUSELAGE, WINDOW_GLASS, WINDOW_RIM } from './colors.js';
 import type { EngineGeometry, Geometry, Mapping } from './geometry.js';
 import { doorShape, fromHeight, inside, rect, toHeight, WINDOW_BAND } from './geometry.js';
 import type { Area, Livery, Point, Title } from './scheme.js';
-import { areaPolygon, densify, densifyArea, showsOn } from './svg.js';
+import { areaPolygon, densify, densifyArea, showsOn, svgElement } from './svg.js';
 import type { Attributes, Canvas, Element } from './svg.js';
 
 type Side = 'left' | 'right';
@@ -157,12 +157,17 @@ export function runs(
 }
 
 /**
- * Polished metal's reflections, as photos of it show them from the side: the sky's light along the upper side, a
- * darker line of the horizon just below the middle, the ground's dull light on the belly. White or black over the
- * base by `y` (positive lighter), in bands following the body; paint over it stays solid. The side view only: a
- * texture is lit by its 3D view instead.
+ * How light falls on a body seen from the side: white or black over its paint by `y` (−1 the belly, 1 the crown, as
+ * docs/COORDINATES.md unrolls it; positive lighter), in bands following the body, so the shading tapers with the nose and tail.
  */
-const POLISH: [number, number][] = [
+export type Light = readonly (readonly [number, number])[];
+
+/**
+ * Polished metal's reflections, as photos of it show them from the side: the sky's light along the upper side, a
+ * darker line of the horizon just below the middle, the ground's dull light on the belly. Over the base only; paint
+ * over it stays solid. The side view only: a texture is lit by its 3D view instead.
+ */
+export const POLISH: Light = [
   [-1, 0.16],
   [-0.7, 0.06],
   [-0.45, -0.14],
@@ -174,30 +179,106 @@ const POLISH: [number, number][] = [
   [0.8, 0.08],
   [1, -0.06],
 ];
-/** Bands to a unit of y, so the reflections shade smoothly. */
+
+/**
+ * A painted round body under a high sun (`DrawOptions.shading`): a soft highlight a third of the way down from the
+ * top, the side in full light, then darker round toward the belly, with a little light thrown back up off the ground
+ * at its very bottom. Gentle: it's to read as round, not to change the scheme's colors.
+ */
+export const ROUND: Light = [
+  [-1, -0.36],
+  [-0.93, -0.3],
+  [-0.8, -0.36],
+  [-0.55, -0.24],
+  [-0.25, -0.1],
+  [0.05, 0],
+  [0.35, 0.08],
+  [0.55, 0.22],
+  [0.75, 0.16],
+  [0.9, -0.02],
+  [1, -0.2],
+];
+
+/** Bands to a unit of y: lit, the blur over them hides their steps; unlit polished metal, fine enough to shade. */
+const LIGHT_BANDS = 10;
 const POLISH_BANDS = 20;
 
-export function polish(canvas: Canvas, mapping: Mapping, group: Element): void {
+/**
+ * `light` laid over a part through its mapping, into `group` (clipped to the part), scaled by `strength`. `blur`
+ * (drawing units) softens the bands' steps; the part's clip keeps it inside.
+ */
+export function shade(canvas: Canvas, mapping: Mapping, group: Element, light: Light, blur = 0, strength = 1): void {
   const at = (y: number): number => {
-    const i = POLISH.findIndex(([py]) => py >= y);
-    if (i <= 0) return POLISH[0]?.[1] ?? 0;
-    const [y0, v0] = POLISH[i - 1] ?? [y, 0];
-    const [y1, v1] = POLISH[i] ?? [y, 0];
+    const i = light.findIndex(([py]) => py >= y);
+    if (i <= 0) return light[0]?.[1] ?? 0;
+    const [y0, v0] = light[i - 1] ?? [y, 0];
+    const [y1, v1] = light[i] ?? [y, 0];
     return v0 + ((v1 - v0) * (y - y0)) / (y1 - y0);
   };
-  const n = POLISH_BANDS * 2;
+  // Unlit (no blur), the bands as polished metal has always been drawn; lit, half as many, softened and simplified.
+  const lit = blur > 0;
+  const layer = lit ? svgElement('g', { filter: canvas.blur(blur) }, group) : group;
+  const n = (lit ? LIGHT_BANDS : POLISH_BANDS) * 2;
   for (let k = 0; k < n; k++) {
-    const y0 = -1 + (2 * k) / n;
-    const y1 = y0 + 2 / n;
-    const v = at((y0 + y1) / 2);
+    // Lit, the outermost bands reach past the part, so the blur doesn't fade its edge in from nothing.
+    const top = -1 + (2 * k) / n;
+    const bottom = top + 2 / n;
+    const v = strength * at((top + bottom) / 2);
+    const y0 = lit && k === 0 ? -1.3 : top;
+    const y1 = lit && k === n - 1 ? 1.3 : bottom;
     if (Math.abs(v) < 0.01) continue;
-    canvas.polygon(
-      densify(rect(-0.01, y0, 1.01, y1)).map(([x, y]) => mapping(x, y)),
-      v > 0 ? '#FFFFFF' : '#000000',
-      group,
-      { 'fill-opacity': Math.round(Math.abs(v) * 100) / 100 },
-    );
+    const band = densify(lit ? rect(-0.05, y0, 1.05, y1) : rect(-0.01, y0, 1.01, y1)).map(([x, y]) => mapping(x, y));
+    canvas.polygon(lit ? simplify(band, 0.08) : band, v > 0 ? '#FFFFFF' : '#000000', layer, {
+      'fill-opacity': Math.round(Math.abs(v) * 100) / 100,
+    });
   }
+}
+
+/**
+ * A closed outline with the points it doesn't need dropped (Ramer-Douglas-Peucker): none moves the line more than
+ * `tolerance` drawing units. A light band's long edges are densified to follow the body's taper and are straight
+ * along the cabin; under a blur a tenth of a unit is invisible, and it keeps the drawing small.
+ */
+function simplify(points: readonly Point[], tolerance: number): Point[] {
+  if (points.length < 4) return [...points];
+  // Closed: split at the point farthest from the first, and simplify each half as an open line.
+  const [fx, fy] = points[0] ?? [0, 0];
+  let far = 1;
+  points.forEach(([x, y], i) => {
+    const [gx, gy] = points[far] ?? [0, 0];
+    if (Math.hypot(x - fx, y - fy) > Math.hypot(gx - fx, gy - fy)) far = i;
+  });
+  const closed = [...points, points[0] ?? [0, 0]];
+  const keep = new Uint8Array(closed.length);
+  keep[0] = 1;
+  keep[far] = 1;
+  const stack: [number, number][] = [
+    [0, far],
+    [far, closed.length - 1],
+  ];
+  while (stack.length) {
+    const [from, to] = stack.pop() ?? [0, 0];
+    const [ax, ay] = closed[from] ?? [0, 0];
+    const [bx, by] = closed[to] ?? [0, 0];
+    const length = Math.hypot(bx - ax, by - ay) || 1;
+    let worst = -1;
+    let at = -1;
+    for (let i = from + 1; i < to; i++) {
+      const [px, py] = closed[i] ?? [0, 0];
+      const d = Math.abs((bx - ax) * (ay - py) - (ax - px) * (by - ay)) / length;
+      if (d > worst) [worst, at] = [d, i];
+    }
+    if (worst > tolerance) {
+      keep[at] = 1;
+      stack.push([from, at], [at, to]);
+    }
+  }
+  return points.filter((_, i) => keep[i]);
+}
+
+/** Polished metal's reflections over a fuselage's base (`POLISH`). */
+export function polish(canvas: Canvas, mapping: Mapping, group: Element, blur = 0): void {
+  shade(canvas, mapping, group, POLISH, blur);
 }
 
 /**
@@ -390,6 +471,43 @@ const WINDSHIELD: (readonly [along: number, y: number, afterPost?: true])[][] = 
 const WINDSHIELD_POST = 0.08;
 
 /** The cabin and cockpit windows, through any mapping of fuselage space. */
+/**
+ * A cabin window, from its four corners as drawn (in order round it): a rounded pane, as real cabin windows are,
+ * with a light rim. Any other outline (a door's window) is drawn as it is.
+ */
+export function cabinWindow(canvas: Canvas, corners: readonly Point[], group: Element): void {
+  if (corners.length !== 4) {
+    canvas.polygon(corners, WINDOW_GLASS, group);
+    return;
+  }
+  const side = (a: Point, b: Point): number => Math.hypot(b[0] - a[0], b[1] - a[1]);
+  const [p0, p1, , p3] = corners as [Point, Point, Point, Point];
+  const small = Math.min(side(p0, p1), side(p0, p3));
+  // Corners rounded to about half the narrower side: a cabin window's shape.
+  const r = small * 0.45;
+  const pane: Point[] = [];
+  corners.forEach((c, i) => {
+    const prev = corners.at(i - 1) ?? c;
+    const next = corners.at((i + 1) % 4) ?? c;
+    const toward = (p: Point): Point => {
+      const d = side(c, p) || 1;
+      return [c[0] + ((p[0] - c[0]) * r) / d, c[1] + ((p[1] - c[1]) * r) / d];
+    };
+    const a = toward(prev);
+    const b = toward(next);
+    for (let k = 0; k <= 4; k++) {
+      const t = k / 4;
+      const u = 1 - t;
+      pane.push([u * u * a[0] + 2 * u * t * c[0] + t * t * b[0], u * u * a[1] + 2 * u * t * c[1] + t * t * b[1]]);
+    }
+  });
+  canvas.polygon(pane, WINDOW_GLASS, group, {
+    stroke: WINDOW_RIM,
+    'stroke-width': Math.round(Math.min(Math.max(small * 0.12, 0.35), 1.5) * 100) / 100,
+    'stroke-linejoin': 'round',
+  });
+}
+
 export function paintGlass(livery: Livery, canvas: Canvas, geometry: Geometry, mapping: Mapping, group: Element): void {
   const { cabin, cockpit } = geometry.shape;
   const glass = geometry.measured?.glass;
@@ -397,9 +515,9 @@ export function paintGlass(livery: Livery, canvas: Canvas, geometry: Geometry, m
     // Each window and pane where the drawing has it.
     if (livery.fuselage?.windows !== 'hidden') {
       for (const pane of glass.cabin)
-        canvas.polygon(
+        cabinWindow(
+          canvas,
           pane.map(([x, y]) => mapping(x, y)),
-          WINDOW_GLASS,
           group,
         );
     }
@@ -419,9 +537,9 @@ export function paintGlass(livery: Livery, canvas: Canvas, geometry: Geometry, m
     for (let m = cabin.from; m < cabin.to; m += cabin.pitch) {
       if (cabin.doors.some(([from, to]) => m > from && m < to)) continue;
       const x = geometry.share(m);
-      canvas.polygon(
+      cabinWindow(
+        canvas,
         rect(x, WINDOW_BAND[0], x + pane, WINDOW_BAND[1]).map(([px, py]) => mapping(px, py)),
-        WINDOW_GLASS,
         group,
       );
     }

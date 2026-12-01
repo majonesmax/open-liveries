@@ -9,9 +9,21 @@
  "sources": [
   {
    "url": "https://www.embraercommercialaviation.com/wp-content/uploads/2017/02/APM_E195.pdf",
-   "title": "Embraer, Embraer 195 Airport Planning Manual (APM 1997 Rev 11, Oct 09/15), Section 2, Figure 2.1 General Aircraft Dimensions; 2.5 cabin cross-section",
+   "title": "Embraer, Embraer 195 Airport Planning Manual (APM 1997 Rev 11, Oct 09/15), Section 2, Figure 2.1 General Aircraft Dimensions; 2.5 cabin cross-section; Figure 2.2 Aircraft Ground Clearances, Tables 2.2 to 2.4 Ground Clearance; Section 7, Figure 7.1 Footprint",
    "accessed": "2026-11-15",
-   "note": "Read from the Internet Archive's copy of 2024-10-08 (web.archive.org/web/20241008225517/...): Embraer's link now goes nowhere. Dimensions and outlines read off the side, plan and front views (tools/trace/e195/); the figures are the aircraft's measurements, not a copy of the drawing."
+   "note": "Read from the Internet Archive's copy of 2024-10-08 (web.archive.org/web/20241008225517/...): Embraer's link now goes nowhere. Dimensions and outlines read off the side, plan and front views (tools/trace/e195/); the figures are the aircraft's measurements, not a copy of the drawing. Gear: Figure 2.1 prints the 14.64 m wheelbase and the 5.94 m track but not where the nose gear is; it's the E190's 4.13 m behind the nose (the forward plug is between the gears, and this drawing places the nose gear 4.11 m back). Figure 7.1 prints the same wheelbase and track, the main wheels 0.87 m apart and the nose wheels 0.40 m, the nose tires 24 x 7.7 and the main tires H41 x 16-20. The ground is 3.33 m below the centerline: the mean of Tables 2.2 to 2.4 (the middle of each part's range over every weight and CG listed) less each part's height in the shape: the nose tip A, the forward and aft passenger doors' sills C and K, the overwing exit's sill G, the cargo doors' sills D and H, the nacelle's low point E, the winglet's top F and the fin's tip L. They spread from 2.98 m (the nose) to 3.59 m (the fin and aft cargo door), as on the E190: the aft parts read about 0.45 m lower than the forward ones, the aircraft standing nose down (the tables print no angle; the E190's print 0.8 to 1.1 degrees). The service doors B and J are on the right and not in the shape. The wing's depth (wing.depth) and the wing-to-body fairing's section are read off Figure 2.1's front view (layers.py --mode strokes, the front anchors' clip and scale, line centres at 155.9 px a meter; the stored anchors land on the re-rasterized lines). The first tracing put the root 0.27 m high, missing the lower outline inboard of the nacelle; wing.z there (and at 4.95 m, just outboard) is now the middle of the upper and lower outlines, within 0.02 m of the old line outboard. The root is 0.89 m deep where the lower line leaves the fairing (1.72 m out), 0.68 m beside the nacelle and 0.17 m at the winglet, as on the E190. The fairing's section is the front view's outline under the fuselage (hidden at the centerline by the nose gear, carried level): a flat bottom 0.45 m below the fuselage's circle, rounding up to the wing's lower line 1.71 m out. Its ends along the body (x) are the side view's oval round the wing's root (11.82 to 23.50 m; the E190's plus the 0.81 m forward plug lands within 0.1 m). `full` is the E190's from below (N274JB) plus that plug."
+  },
+  {
+   "url": "https://rgl.faa.gov/Regulatory_and_Guidance_Library/rgMakeModel.nsf/0/7afedf7b999161e98625841100646aa1/$FILE/A57NM_Rev_15.pdf",
+   "title": "FAA, Type Certificate Data Sheet A57NM, Embraer ERJ 190 (Revision 15, April 15, 2019), I. Model ERJ 190-100 STD: VFE and the flap and slat deflections",
+   "accessed": "2026-12-01",
+   "note": "The flap settings (wing.flaps.detents) and slots. The table gives each detent's deflections: the inboard flap's main and aft elements 0/0, 7.07/15.36 (1), 10.11/16.62 (2), 20.20/19.18 (3, 4 and 5), 37.07/22.01 (FULL), the aft element's relative to the main flap; the outboard flap 0, 7.04, 10.06, 19.99 (3, 4 and 5), 36.49; the slats (1 / 2 to 4) 0/0, 12/15 (1 to 3), 20/25 (4, 5, FULL). VFE names the same detents 1 to 4. The shape's detents are the inboard main flap's, rounded to 0.1 degree; the outboard flap's are within 0.6 degree of them. What each is for is the APM's: its takeoff charts use FLAP 1 to 4 (the E195's 1, 3 and 4), its landing charts FLAP 5 and FULL. The ERJ 190-200 (the E195) is the 190-100 here, as its section changes no flap item. Slots: 2 on the inboard flap, whose main and aft elements the table deflects apart; 1 on the outboard flap, for which it prints one deflection under the same Main/Aft heading. From below, N274JB's outboard flap shows one panel behind its gap where its inboard flap (and the E175's outboard flap) shows two, so the outboard's 1 is a reading of the table and the photo together. (A56NM, the ERJ 170's, prints two deflections for each of its flaps.) The slats' angles are printed but not their spans or chords, and from below only their lower edge shows, so they're left out. rgl.faa.gov's link no longer serves it; read from the Internet Archive's copy of 2019-07-18."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:JetBlue_Embraer_190_N274JB_planform_view.jpg",
+   "title": "4300streetcar, JetBlue Embraer 190 N274JB planform view (Wikimedia Commons, CC BY 4.0), 2025-01-04",
+   "accessed": "2026-12-01",
+   "note": "The E190's wing and fairing, carried to the E195 (the same wing; the fairing moved aft by the 0.81 m forward plug): see the E190's shape for the readings. The fairing's centerline ends there are 11.36 and 22.64 m (here 12.17 and 23.45 m), the flaps' chords 0.22 to 0.26 inboard and 0.29 to 0.32 outboard, split at 5.2 m, the aileron from 10.7 m. Only the measurements are taken."
   }
  ],
  "fuselage": {
@@ -197,7 +209,25 @@
    [38.67, 0.068],
    [38.67, 0.167]
   ],
-  "widest": 0.247
+  "widest": 0.247,
+  "wingFairing": {
+   "x": [11.82, 23.5],
+   "full": [12.17, 23.45],
+   "section": [
+    [0.0, -2.109],
+    [0.4, -2.102],
+    [0.6, -2.076],
+    [0.9, -2.032],
+    [1.1, -1.993],
+    [1.2, -1.974],
+    [1.3, -1.958],
+    [1.4, -1.939],
+    [1.5, -1.91],
+    [1.6, -1.836],
+    [1.675, -1.746],
+    [1.707, -1.496]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -266,15 +296,54 @@
    [13.621, 22.357]
   ],
   "z": [
-   [2.181, -0.776],
+   [1.72, -1.05],
+   [1.963, -1.018],
+   [2.316, -0.975],
+   [2.714, -0.922],
+   [3.214, -0.857],
+   [4.953, -0.636],
    [6.378, -0.539],
    [13.621, -0.013]
+  ],
+  "depth": [
+   [1.72, 0.885],
+   [1.963, 0.847],
+   [2.316, 0.799],
+   [2.714, 0.744],
+   [3.214, 0.68],
+   [4.953, 0.443],
+   [6.673, 0.366],
+   [8.399, 0.318],
+   [10.125, 0.269],
+   [11.851, 0.221],
+   [13.577, 0.167]
   ],
   "fairings": [
    {"y": 3.79, "x": [18.81, 20.77], "depth": 0.38, "width": 0.38},
    {"y": 6.35, "x": [18.11, 21.12], "depth": 0.38, "width": 0.38},
    {"y": 9.41, "x": [19.19, 21.89], "depth": 0.38, "width": 0.4}
-  ]
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [1.5, 5.2],
+     "chord": 0.24,
+     "slots": 2
+    },
+    {
+     "y": [5.2, 10.7],
+     "chord": 0.3,
+     "slots": 1
+    }
+   ],
+   "detents": {
+    "takeoff": 7.1,
+    "takeoff-20": 20.2,
+    "landing-20": 20.2,
+    "landing": 37.1
+   },
+   "note": "The E190's wing, carried: measured on E190 N274JB from below (sources), flaps up: the inboard flap from the root to the trailing edge's kink (5.2 m, a joint seen from below), 0.22 to 0.26 of the chord; the outboard flap from there to the aileron (10.7 m), 0.29 to 0.32; the aileron beyond, 0.24 to 0.25. Settings: FAA TCDS A57NM's deflection table, the inboard main flap's (FLAP 1 7.1, FLAP 2 10.1, FLAP 3 to 5 20.2, FULL 37.1; the outboard flap's within 0.6 degree); FLAP 2 is left out, as the E195's APM charts no use for it. Takeoff FLAP 1, 3 and 4 and landing FLAP 5 and FULL are the APM's charts'. Slots: 2 inboard (A57NM deflects its main and aft elements apart), 1 outboard (A57NM prints one deflection, and from below it shows one panel): the outboard's is a reading. The slats aren't drawn: their spans and chords aren't measurable here."
+  }
  },
  "stabilizer": {
   "leading": [
@@ -536,6 +605,27 @@
     [3.205, 0.423],
     [3.186, 0.417]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -3.33,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 4.13,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.4,
+    "tire": [0.61, 0.196]
+   },
+   {
+    "kind": "main",
+    "x": 18.77,
+    "y": 2.97,
+    "wheels": 2,
+    "spacing": 0.87,
+    "tire": [1.041, 0.406]
+   }
   ]
  },
  "checks": [

@@ -121,6 +121,12 @@ Each type's folder has its points (`*.anchors.json`) and `recipe.json`, whose `_
 clips and any quirk. Rebuild as for the A320. Run `layers.py` per view with the clips the anchors' `_about` gives,
 then `snap.py`, `features.py`, `build.py` and `check.py`.
 
+Every document measured from is kept outside the repo by `tools/sources.py` (in open-liveries-sources next to the
+repo's folder, or $OL_SOURCES), because manufacturers' links die: Boeing's 787 sheet went from a PDF to a 404 within weeks. Keep a
+new document as soon as it's used (`sources.py add FILE --url URL --title T`, or `fetch` for every PDF the shapes
+cite), and look for a kept copy before downloading (`sources.py path URL`). The store is never published: the
+documents are their makers'.
+
 Documents: Airbus AC A320 and AC A321 (Jul 01/26), Boeing D6-58325-6 (737, 2006), D6-38A004 Rev K (737 MAX),
 D6-58329-2 Rev G (777-200LR/-300ER/F), D6-58328 Rev K (767), Embraer APM 2259 Rev 22 (E175, read from the Internet
 Archive's copy because Embraer's link now goes nowhere). Round 2: Boeing D6-58329-2 Rev G again (777-300ER),

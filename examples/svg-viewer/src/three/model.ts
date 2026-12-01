@@ -29,7 +29,21 @@ export interface Textures {
   /** A winglet's outer face from each side (`renderTexture(scheme, 'winglet')`), where the shape has winglets. */
   wingletLeft?: THREE.Texture;
   wingletRight?: THREE.Texture;
+  /** A metal scheme's fuselage: where it's metal and where paint, as a metalness-roughness map. */
+  fuselageFinish?: THREE.Texture | undefined;
 }
+
+/** The fuselage's material: its paint, and where a metal scheme shows its metal, a mirror finish. */
+export const fuselageMaterial = (textures: Textures): THREE.MeshStandardMaterial =>
+  textures.fuselageFinish
+    ? paint('#ffffff', {
+        map: textures.fuselage,
+        metalnessMap: textures.fuselageFinish,
+        roughnessMap: textures.fuselageFinish,
+        metalness: 1,
+        roughness: 1,
+      })
+    : paint('#ffffff', { map: textures.fuselage });
 
 export type Grid = (u: number, v: number) => THREE.Vector3;
 
@@ -119,7 +133,7 @@ export function buildAircraft(scheme: Livery, shape: AircraftShape, textures: Te
     [200, 72],
     new THREE.Vector3(0, 0, 1),
   );
-  group.add(new THREE.Mesh(fuselage, paint('#ffffff', { map: textures.fuselage })));
+  group.add(new THREE.Mesh(fuselage, fuselageMaterial(textures)));
   // The tail cone's open end.
   const end = profile(1);
   const cap = new THREE.Mesh(

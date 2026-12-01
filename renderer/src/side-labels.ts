@@ -172,8 +172,36 @@ export function drawLabels(
     });
   };
 
-  for (const title of livery.titles ?? []) {
-    if (!showsOn(title, side) || title.place === 'belly') continue;
+  // An editor's handle (`DrawOptions.handles`): on the fuselage and fin, from the main drawing only.
+  const handle = (
+    label: string,
+    box: readonly number[],
+    anchor: (u: number, v: number) => Point,
+    at: readonly [number, number],
+    per: readonly number[],
+  ): void => {
+    if (!canvas.handles || only) return;
+    const e = 1e-3;
+    const a = anchor(at[0], at[1]);
+    const du = anchor(at[0] + e, at[1]);
+    const dv = anchor(at[0], at[1] + e);
+    const jac = [(du[0] - a[0]) / e, (du[1] - a[1]) / e, (dv[0] - a[0]) / e, (dv[1] - a[1]) / e];
+    const n = (xs: readonly number[]): string => xs.map((x) => Math.round(x * 1000) / 1000).join(' ');
+    svgElement(
+      'g',
+      {
+        class: 'ol-handle',
+        'data-label': label,
+        'data-box': n(box),
+        'data-anchor': n(a),
+        'data-jac': n(jac),
+        'data-per': n(per),
+      },
+      canvas.svg,
+    );
+  };
+  (livery.titles ?? []).forEach((title, i) => {
+    if (!showsOn(title, side) || title.place === 'belly') return;
     each(title.place, (g, parent) => {
       const fitted = g.paintedTo !== undefined ? onThePaint(title, g.paintedTo) : title;
       const placement = {
@@ -183,11 +211,30 @@ export function drawLabels(
         side,
       };
       drawTitle(fitted, placement, parent, canvas);
+      if (title.place === 'fuselage' || title.place === 'fin') {
+        const [ax, ay] = placement.at;
+        const { capHeight, length } = placement;
+        const box = side === 'right' ? [ax - length, ay - capHeight, ax, ay] : [ax, ay - capHeight, ax + length, ay];
+        const per = [capHeight / (title.height || 1), title.length ? length / title.length : 0];
+        handle(`titles/${i}`, box, (u, v) => g.point(u, v), title.at, per);
+      }
     });
-  }
-  for (const logo of livery.logos ?? []) {
-    if (!showsOn(logo, side) || logo.place === 'belly' || logo.place === 'wingUnder') continue;
+  });
+  (livery.logos ?? []).forEach((logo, i) => {
+    if (!showsOn(logo, side) || logo.place === 'belly' || logo.place === 'wingUnder') return;
     const x = logo.place === 'fin' ? faceX(logo.at[0]) : logo.at[0];
+    if (logo.place === 'fuselage' || logo.place === 'fin') {
+      const g = geometries[0]?.[logo.place];
+      if (g) {
+        const face = (u: number): number => (logo.place === 'fin' ? faceX(u) : u);
+        const [cx, cy] = g.point(x, logo.at[1]);
+        const h = g.logoHeight(logo);
+        handle(`logos/${i}`, [cx - h / 2, cy - h / 2, cx + h / 2, cy + h / 2], (u, v) => g.point(face(u), v), logo.at, [
+          h / (logo.height || 1),
+          0,
+        ]);
+      }
+    }
     each(logo.place, (g, parent) => {
       // On paint that ends short of the part's end (an engine's cowl), moved forward to stay on it: about as wide as
       // it's tall (its mark's width isn't known here).
@@ -201,6 +248,6 @@ export function drawLabels(
       }
       drawLogo(logo, g.point(at, logo.at[1]), g.logoHeight(logo), side, parent, canvas);
     });
-  }
+  });
   return deferred;
 }

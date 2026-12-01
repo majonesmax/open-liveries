@@ -11,7 +11,16 @@ export interface Station {
   trailing: number;
   height: number;
   out: number;
+  /** Its thickness ratio here, where measured (a wing's `depth`); else the surface's root-to-tip easing. */
+  thickness?: number;
 }
+
+/**
+ * How deep an airfoil of thickness ratio t is, as a share of t: its top stands the full half thickness above the
+ * middle and its underside 0.55 of it below (`liftingSurface`), so a front view's measured depth d over chord c is a
+ * ratio of d / (AIRFOIL_DEPTH * c).
+ */
+export const AIRFOIL_DEPTH = (1 + 0.55) / 2;
 
 /** Half an airfoil's thickness at chord share u, for thickness ratio t (NACA four-digit, closed trailing edge). */
 export const halfThickness = (u: number, t: number): number =>
@@ -42,7 +51,7 @@ export function liftingSurface(
     const s = station(v);
     const a = along(u);
     const chord = s.trailing - s.leading;
-    const t = thickness.root + (thickness.tip - thickness.root) * v;
+    const t = s.thickness ?? thickness.root + (thickness.tip - thickness.root) * v;
     return new THREE.Vector3(s.leading + chord * a, s.height + share * halfThickness(a, t) * chord, side * s.out);
   };
   for (const [face, color, share] of [

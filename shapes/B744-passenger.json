@@ -9,9 +9,21 @@
  "sources": [
   {
    "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/747-400_Rev_F.pdf",
-   "title": "Boeing, 747-400 Airplane Characteristics for Airport Planning (D6-58326-1 Rev F, December 2024), 2.2.1 General Dimensions: Model 747-400, -400 Combi, -400ER",
+   "title": "Boeing, 747-400 Airplane Characteristics for Airport Planning (D6-58326-1 Rev F, December 2024), 2.2.1 General Dimensions: Model 747-400, -400 Combi, -400ER; 2.3.1 Ground Clearances: Model 747-400, -400 Combi; 3.3.1 and 3.3.21 F.A.R. Takeoff Runway Length Requirements; 3.4.1 and 3.4.2 F.A.R. Landing Runway Length Requirements - Flaps 25 and 30; 7.2.1 Landing Gear Footprint: Model 747-400, -400 Combi, -400 Domestic",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b744-passenger/); the figures are the aircraft's measurements, not a copy of the drawing. Scaled by the printed 68.63 m from the nose to the tail cone; the tailplane's tips reach 1.2 m behind it. The upper deck is fuselage.hump: the crown above the main tube's level (its top 0.87 m above it, from 5.6 m to 29.1 m), 3.65 m wide where it rises from the main tube's crown in the front view; the main tube's crown runs level beneath it, so paint on the fuselage is placed as on any type. The windows and doors are the sheet's (the upper deck's windows lie below the main crown's level, on the main tube's side); the main deck's windows hidden by the wing's, fairing's and engines' lines are placed at the drawing's 0.505 m pitch. Lower cargo doors forward and aft and the bulk door on the right, as the document's door clearances (2.7.6-2.7.8, right side views) draw them. The drawn nacelles sit at the RB211-524H's printed inlets (24.05 m, 32.77 m; 0.9-1.0% behind them): a CF6 or PW4000 747's are 0.4-1.0 m further forward. Engines out from the centerline from the plan's nacelle edges: the outboard within 0.9% of the printed 21 m; the inboard 11.97 m against a printed 11.68 m (+2.5%), which the front view's inlet (12.15 m) puts further out still: kept as drawn. Wingspan 64.74 m against 64.44 m printed at the jig (64.92 m at max weight)."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b744-passenger/); the figures are the aircraft's measurements, not a copy of the drawing. Scaled by the printed 68.63 m from the nose to the tail cone; the tailplane's tips reach 1.2 m behind it. The upper deck is fuselage.hump: the crown above the main tube's level (its top 0.87 m above it, from 5.6 m to 29.1 m), 3.65 m wide where it rises from the main tube's crown in the front view; the main tube's crown runs level beneath it, so paint on the fuselage is placed as on any type. The windows and doors are the sheet's (the upper deck's windows lie below the main crown's level, on the main tube's side); the main deck's windows hidden by the wing's, fairing's and engines' lines are placed at the drawing's 0.505 m pitch. Lower cargo doors forward and aft and the bulk door on the right, as the document's door clearances (2.7.6-2.7.8, right side views) draw them. The drawn nacelles sit at the RB211-524H's printed inlets (24.05 m, 32.77 m; 0.9-1.0% behind them): a CF6 or PW4000 747's are 0.4-1.0 m further forward. Engines out from the centerline from the plan's nacelle edges: the outboard within 0.9% of the printed 21 m; the inboard 11.97 m against a printed 11.68 m (+2.5%), which the front view's inlet (12.15 m) puts further out still: kept as drawn. Wingspan 64.74 m against 64.44 m printed at the jig (64.92 m at max weight). Re-read on 2026-12-01 for the gear, flaps, wing depth, the wing's middle line at the root and the wing-to-body fairing. The cited link now returns a 404; the same Rev F is at boeing.com's current link (https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-400_Rev_F.pdf). Front view (2.2.1): layers.py --mode fills with tools/trace/b744-passenger/'s clip and scale, line centres at 80.87 px a meter. The stored anchors land on the re-rasterized lines (the engine inlets within 10 px). The wing's lower line is drawn all the way in, from where it meets the fairing at the fuselage's side out to the tip, broken only by the two pylons. The first tracing began it at 7 m. wing.z inboard of 7 m is now the middle of the upper and lower lines: -1.915 at the root (3.37 m) against the first tracing's -1.473, 0.44 m lower, and 0.15 m lower at 6 m. From 7 m out the traced middle line lands within 0.01 m of the drawing (0.05 m by the outboard pylon) and is kept. wing.depth is the two lines apart: 2.13 m at the root, 1.34 m at 7.5 m, 0.83 m by the inboard pylon, 0.56 m by the outboard pylon and 0.36 m where the winglet rises. The fairing's section is the front view's outline below the fuselage: a flat bottom 0.25 m below the drawn circle out to 2.1 m, rounding up to meet the wing's lower line at 3.37 m. The side view draws the fairing as an outline on the fuselage's side from 20.4 to 40.9 m, and its bottom is the side view's belly line. Aft, at 39.7 m, the belly steps up 0.22 m onto the main tube, which agrees with the front view. So the section's bottom is eased onto the shape's belly at 31 m (-3.56 m), +0.10 m from the front view's crown-mapped line, held across the flat bottom and eased off around the corner to nothing at the wing's lower line. The belly slopes 0.2 m over the fairing's run (lower forward), so the flat bottom stands up to 0.1 m off it at the ends. Ends: on the JA401J photo from below (sources) the fairing's painted panels start on the centerline at 13.9 m, behind the forward cargo door, with the pack bay's ram-air scoops at 18-19 m. They widen past the fuselage's sides to their full width under the wing root by 20.3 m, where the side view's outline begins. Aft the photo's outline turns in from 39.5 to 40.8 m, but the paint runs on along the belly. So the aft ends are the side view's: x to 40.9 m where its outline ends, full to 39.7 m where its bottom meets the belly. The forward end is good to about 0.5 m. Gear: 2.2.1's nose gear 7.75 m from the nose. 7.2's 24.07 m from it to the wing gear and 3.07 m on to the body gear (2.2.1's 25.60 m to the gear's middle agrees), the wing gear's 11.00 m and the body gear's 3.84 m track, tires 1.12 m apart across, bogies of 1.47 m and the nose tires 0.91 m apart. Tires: 7.2.1's 49x17 nose tires and H49x19.0-22 main tires. The ground is 5.69 m below the centerline: the mean of 2.3.1's upper deck (A), aft crown (H), fin tip (K) and tailplane tip (L) heights (middles of their minimum and maximum) less each part's height in the shape. They spread 0.28 m, from 5.54 m (K) to 5.82 m (L). The wing's parts read much higher: the winglet's top (M) 4.54 m, its root (M') 4.89 m and the nacelles' bottoms (N, P) 5.04 and 5.34 m. The drawing's wing is its jig shape (2.2.1 prints its span so), higher than a fueled wing on the ground, so they're left out. The door sills (C, J) read 5.89 and 6.01 m, as the table's middles stand the aircraft a little nose down against the level drawing; they aren't used either."
+  },
+  {
+   "url": "https://ntrs.nasa.gov/citations/19960052267",
+   "title": "Rudolph, High-Lift Systems on Commercial Subsonic Airliners, NASA Contractor Report 4746 (September 1996), section 2.1.4 Boeing 747, page 51",
+   "accessed": "2026-12-01",
+   "note": "The flaps' slots (wing.flaps): the 747's inboard and outboard flaps are triple-slotted, separated by a high-speed aileron, and neither aileron droops. The leading edge has no device for about 100 in next to the body. Then come three folding bull-nose Krueger flaps inboard of the inboard engine (deployed about 84° to the horizontal), five variable-camber Kruegers between the engines and six outboard of the outboard engine on the -400 (about 68°). Those angles are the panels' to the horizontal, not how far they turn. No source here draws the stowed panels' chords, so no wing.slats are given."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Jalcargo_b747-400_ja401j_arp.jpg",
+   "title": "Adrian Pingstone, JAL Cargo Boeing 747-400F JA401J from below (Wikimedia Commons, public domain), June 2008",
+   "accessed": "2026-12-01",
+   "note": "Nearly straight from below with the fuselage level in the frame (turned 0.6°). Scaled at 20.15 px a meter by the 68.63 m from the nose to the tail cone; the engines land 12.08 and 21.24 m out against the shape's 11.97 and 21.18 m. The flaps are out for approach and the Krueger flaps down, so the flap panels' ends and the lower lip of each flap's cove are read here (wing.flaps.note), not a stowed flap's front edge. The wing-to-body fairing's forward end and its full width are read here too (the first source's note). Only the measurements are taken."
   }
  ],
  "fuselage": {
@@ -241,6 +253,25 @@
     [3.048, 1.21],
     [3.098, 1.012]
    ]
+  },
+  "wingFairing": {
+   "x": [13.9, 40.9],
+   "full": [20.3, 39.7],
+   "section": [
+    [0.0, -3.563],
+    [0.897, -3.563],
+    [1.515, -3.563],
+    [1.886, -3.563],
+    [2.133, -3.551],
+    [2.38, -3.503],
+    [2.628, -3.431],
+    [2.751, -3.367],
+    [2.875, -3.284],
+    [2.999, -3.171],
+    [3.122, -3.082],
+    [3.246, -3.012],
+    [3.37, -2.978]
+   ]
   }
  },
  "fin": {
@@ -352,7 +383,11 @@
    [31.168, 49.525]
   ],
   "z": [
-   [3.37, -1.473],
+   [3.37, -1.915],
+   [4.112, -1.893],
+   [4.854, -1.801],
+   [5.596, -1.72],
+   [6.337, -1.646],
    [7.059, -1.555],
    [7.288, -1.54],
    [8.303, -1.442],
@@ -382,12 +417,84 @@
    [28.935, 0.417],
    [31.168, 0.517]
   ],
+  "depth": [
+   [3.37, 2.127],
+   [4.359, 1.799],
+   [5.348, 1.608],
+   [6.337, 1.478],
+   [7.327, 1.348],
+   [8.316, 1.224],
+   [9.305, 1.107],
+   [10.294, 0.989],
+   [11.284, 0.884],
+   [12.397, 0.841],
+   [13.386, 0.791],
+   [14.375, 0.748],
+   [15.364, 0.711],
+   [16.354, 0.692],
+   [17.343, 0.674],
+   [18.332, 0.655],
+   [19.322, 0.631],
+   [20.311, 0.6],
+   [21.547, 0.507],
+   [22.537, 0.538],
+   [23.526, 0.495],
+   [24.515, 0.476],
+   [25.504, 0.445],
+   [26.494, 0.414],
+   [27.483, 0.39],
+   [28.472, 0.377],
+   [29.461, 0.365],
+   [30.451, 0.359],
+   [31.069, 0.352]
+  ],
   "fairings": [
-   {"y": 6.05, "x": [33.49, 37.59], "depth": 0.51, "width": 0.67},
-   {"y": 8.88, "x": [34.39, 38.49], "depth": 0.65, "width": 0.66},
-   {"y": 14.87, "x": [36.7, 40.8], "depth": 0.57, "width": 0.66},
-   {"y": 18.9, "x": [39.05, 43.15], "depth": 0.58, "width": 0.7}
-  ]
+   {
+    "y": 6.05,
+    "x": [33.49, 37.59],
+    "depth": 0.51,
+    "width": 0.67
+   },
+   {
+    "y": 8.88,
+    "x": [34.39, 38.49],
+    "depth": 0.65,
+    "width": 0.66
+   },
+   {
+    "y": 14.87,
+    "x": [36.7, 40.8],
+    "depth": 0.57,
+    "width": 0.66
+   },
+   {
+    "y": 18.9,
+    "x": [39.05, 43.15],
+    "depth": 0.58,
+    "width": 0.7
+   }
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [3.27, 11.2],
+     "chord": 0.23,
+     "slots": 3
+    },
+    {
+     "y": [12.91, 20.75],
+     "chord": 0.23,
+     "slots": 3
+    }
+   ],
+   "detents": {
+    "takeoff": 10,
+    "takeoff-20": 20,
+    "landing-25": 25,
+    "landing": 30
+   },
+   "note": "D6-58326-1's plan (2.2.1) draws a line just ahead of the trailing edge over each flap's span, from the body to 11.20 m and from 12.91 to 20.75 m, but not the flaps' front edges. So the chords are read on the JA401J photo from below (sources), with the flaps out for approach. Its panels agree with the plan's spans: the inboard flap from the body to 11.0-11.2 m, the inboard (high-speed) aileron behind the inboard engine, the outboard flap from 12.9-13.2 to 20.3-20.7 m and the outboard aileron beyond. With the flaps out the lower lip of each flap's cove shows as the first dark slot. The stowed flap's nose sits under it, so its distance to the trailing edge is taken as the flap's chord. The photo's wing lies 0.5-0.9 m ahead of the shape's against the nose (the clean leading edge inboard and the ailerons' trailing edges agree), so each row is placed on its own wing's edges. Inboard the flap is about 2.7 m deep across its span: 0.21 of the chord at 6.5 m to 0.25 at 10.5 m, both wings within 0.02. Outboard it reads 0.22-0.24. Both are given 0.23, good to about 0.04. D6-58326's 747-100/-200 plan (shapes/B742.json) reads 0.17 inboard and 0.24 outboard off its coarse scan, whose note expects the inboard one to be short. The -400 plan's spoiler panels end 0.12-0.13 of the chord ahead of the trailing edge, over the flap. Settings: 3.3.21's takeoff chart (the 747-400 Domestic, the same wing: flaps 10 and 20; the -400's own charts, 3.3.1-3.3.6, name flaps 20) and 3.4.1 and 3.4.2's landing charts (flaps 25 and 30, 30 the full travel). Three slots: NASA CR-4746. No Krueger flaps are given. The photo shows them out (from about 5.8 m to the inboard engine, between the engines, and outboard to about 29.6 m), but nearly edge on, so their stowed chords can't be read."
+  }
  },
  "stabilizer": {
   "leading": [
@@ -794,6 +901,37 @@
     [6.294, 2.632],
     [5.898, 2.656]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -5.69,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 7.75,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.91,
+    "tire": [1.245, 0.432]
+   },
+   {
+    "kind": "body",
+    "x": 34.89,
+    "y": 1.92,
+    "wheels": 4,
+    "spacing": 1.12,
+    "tandem": 1.47,
+    "tire": [1.245, 0.483]
+   },
+   {
+    "kind": "main",
+    "x": 31.82,
+    "y": 5.5,
+    "wheels": 4,
+    "spacing": 1.12,
+    "tandem": 1.47,
+    "tire": [1.245, 0.483]
+   }
   ]
  },
  "checks": [

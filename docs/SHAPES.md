@@ -384,6 +384,37 @@ down, meets the crown. The fillet ahead of it isn't part of the fin's space.
 Seen from the side, a surface is the band between its edges at their heights. The wing stops where a wingtip
 device rises from it.
 
+A surface's `depth` (left out where not measured) is its thickness top to bottom from the front, as [y, meters] from
+the root out, read where the drawing shows both its upper and lower lines (behind a nacelle it doesn't). Without it a
+surface is 14% of its chord thick at the root and 10% at the tip, which on the 737-800 drew the root about 30% thin
+(0.69 m against the drawing's 0.97 m). With it the airfoil is scaled to the measured depth and eased to 10% outboard
+of the last point. The airfoil's top is fuller than its underside, so a measured wing is lowered to keep `z` the
+middle of its upper and lower lines.
+
+A wing's `bend` (left out where not measured) is how far it rises in level flight over its drawn line, which is the
+aircraft standing on the ground, as [y, meters] from 0 at the root to the tip. Drawings never show it, so it's
+measured from an openly licensed photo head-on in flight: an orthographic camera is fitted to points the shape
+already places (the fin's tip, the engines, a tailplane tip), then each wing's top edge is solved for its height
+along the span. Averaging the two wings cancels a bank. The 787-8's is measured on N787BA on approach (2.1 m at the
+tip, both wings within 0.1 m of one curve). The -9 and -10 carry it by their share of the span, as a stand-in. A
+renderer bends the wing, and the engines, flaps and tip on it, in flight (the 3D model: with the gear up, or
+`bend: 1`).
+
+**Wing-to-body fairing** (`fuselage.wingFairing`, left out where not measured) is the belly fairing where the wing
+meets the body. `section` is its outline from the front as [y, z], from the centerline under the belly out to where
+it meets the wing's underside. `x` is where it leaves the belly fore and aft, `full` the run where it has its whole
+section, both from below. It's part of the fuselage's skin (no seam, the livery runs over it) and eases into the
+round body over each end. Seen from below, each end curves in from the sides to the centerline: its sides grow over `x`
+to `full`, its bottom only from `full`'s ends on. The model holds the full section only under the wing's root (within
+`full`), easing off fore and aft. Held over the whole run, the A320's squared lower corners read as a box slung under
+the body; that's a convention, the maintainer's call, not a measurement. The 737-800's section is Boeing's front view's; its ends are from a Commons photo straight
+from below (N886NN, CC BY 4.0), scaled by the fuselage's length. The 787-9's section is its drawing's front view, its ends the drawing's
+side view (an outline behind the engine), checked on a Commons photo of a 787-8 from below. That photo is banked
+about 15°, which shows the fairing's lower corner as a 0.7 m bulge on one side only. The model rolled the same way
+draws the same bulge. The 787-8's and -10's are their own sheets', with the full-width run placed from the engine as
+on the -9. The 737 MAX 8, A320, A321 and A321neo (batch 1, 2026-12-01) have their own front views' sections and
+ends from their side views or Commons photos from below; their gear and flaps are in the sections below.
+
 **Flap track fairings** (`wing.fairings`, left out where none are drawn) are the canoes hanging under a wing's trailing
 edge. They make a side view read as an airliner. Each is its middle's distance out from the centerline (`y`, from the
 front view's bumps under the wing), its front and aft ends (`x`, from the side view, from ahead of the trailing edge to

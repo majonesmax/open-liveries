@@ -11,7 +11,25 @@
    "url": "https://archive.aoe.vt.edu/mason/Mason_f/B737.pdf",
    "title": "Boeing, 737 Airplane Characteristics for Airport Planning (D6-58325-6), 2.2.14 General Dimensions, Model 737-900, -900ER with Winglets",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b739/); the figures are the aircraft's measurements, not a copy of the drawing. Cabin windows aren't drawn there: see cabin.windows.note. This revision (2006) shows no mid-cabin exit; -900ERs that have one carry it aft of the wing."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b739/); the figures are the aircraft's measurements, not a copy of the drawing. Cabin windows aren't drawn there: see cabin.windows.note. This revision (2006) shows no mid-cabin exit; -900ERs that have one carry it aft of the wing. Re-read for the wing's depth and the wing-to-body fairing (2.2.14's front view, page index 44, layers.py --mode fills at scale 12, the tracing's anchors checked to land on the raster's lines; line centres). The wing's middle line inboard already ran between its upper and lower lines (within 0.01 m of the re-read); points at 1.97 and 2.10 m out carry it to the root. The root is 0.98 m deep at 1.97 m out and 0.71 m at 3.3 m; behind the nacelle (3.4 to 6.2 m) the lower line is hidden; outboard it's 0.52 m deep at 6.3 m and 0.37 m at 12.8 m, within 0.01 m of the 737-800's sheet. The fairing's lower line is 0.11 m below the belly at the centerline, flat to about 0.6 m out, and curves up into the wing's underside at 1.97 m. The side view draws the belly as one line there, so it doesn't show the fairing. Its ends along the body are the 737-800's (N886NN from below) moved 1.57 m aft, the difference between the two shapes' wing leading edges 1.97 m out: the 737-900 keeps the 737-800's wing and wing-body join, and no level photo of a 737-900 from below is on Commons to check them. Flaps: the landing charts for the 737-900 with winglets (3.4.41 to 3.4.43: flaps 40, 30 and 15; 3.4.41's caption says flaps 30 but its chart is labelled flaps 40) and the 737-900ER (3.4.44 to 3.4.46, preliminary: flaps 40, 30 and 15)."
+  },
+  {
+   "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737NG_REV_C.pdf",
+   "title": "Boeing, Next-Generation 737 Airplane Characteristics for Airport Planning (D6-58325-7 Rev C, October 2025), 2.2.8 General Dimensions: Model 737-900W, -900ERW; 2.3.3 Ground Clearances: Model 737-700W, -800W, -900W, -900ERW, BBJ, BBJ2; 3.4.4 and 3.4.5 Landing Runway Length Requirements - Flaps 30; 7.2.1 Landing Gear Footprint",
+   "accessed": "2026-12-01",
+   "note": "Gear: the nose gear 4.09 m from the nose (13 ft 5 in), the 17.17 m wheelbase (56 ft 4 in) and 5.72 m track from 2.2.8; 7.2.1's tire sizes (27 x 7.75-15 nose; H44.5 x 16.5-21 main, 28-ply on the -900 and 30-ply on the -900ER, one size) and spacings (0.41 m nose, 0.86 m main). The ground is 3.27 m below the centerline: the mean of 2.3.3's top of fuselage, engine, wingtip (the winglet's top), stabilizer and vertical tail heights for the 737-900 with winglets (the column the section gives for the -900W and -900ERW; middles of their OEW and MTW figures) less each part's height in the shape. They spread 0.73 m, from 2.80 m (the fin) to 3.53 m (the crown); without the fin the mean is 3.39 m. The shape's fin stands 7.72 m over its crown where the table puts 7.00 m between them, so the fin (traced from the -6 document's 2.2.14) is likely drawn tall, as on the 737-800. The winglet's bottom (printed approximate) and the doors aren't used. Its landing charts print flaps 30 (3.4.4, 3.4.5) and its takeoff charts no setting (they're drawn at an optimum flap setting)."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:American_Boeing_737-800_N886NN_planform.jpg",
+   "title": "4300streetcar, American Boeing 737-800 N886NN planform (Wikimedia Commons, CC BY 4.0), 2025-01-12",
+   "accessed": "2026-12-01",
+   "note": "The 737-800's flaps and wing-to-body fairing ends, measured from below on that type (shapes/B738.json) and carried to the 737-900, which has the same wing (wing.flaps.note, the first source's note). Only the measurements are taken."
+  },
+  {
+   "url": "https://ntrs.nasa.gov/citations/19960052267",
+   "title": "Rudolph, High-Lift Systems on Commercial Subsonic Airliners, NASA Contractor Report 4746 (September 1996), page 125",
+   "accessed": "2026-12-01",
+   "note": "The 737-700/-800/-900's step from triple-slotted to double-slotted trailing-edge flaps (wing.flaps)."
   }
  ],
  "fuselage": {
@@ -122,7 +140,29 @@
    [40.629, 0.056],
    [40.67, 0.018]
   ],
-  "widest": -0.005
+  "widest": -0.005,
+  "wingFairing": {
+   "x": [15.266, 25.066],
+   "full": [16.466, 23.566],
+   "section": [
+    [0.0, -2.08],
+    [0.41, -2.08],
+    [0.547, -2.071],
+    [0.684, -2.061],
+    [0.821, -2.052],
+    [0.958, -2.039],
+    [1.095, -2.025],
+    [1.231, -2.007],
+    [1.332, -1.998],
+    [1.423, -1.988],
+    [1.514, -1.952],
+    [1.605, -1.888],
+    [1.696, -1.801],
+    [1.788, -1.697],
+    [1.879, -1.605],
+    [1.97, -1.537]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -187,6 +227,8 @@
    [16.276, 26.073]
   ],
   "z": [
+   [1.97, -1.046],
+   [2.098, -1.028],
    [2.244, -1.012],
    [3.251, -0.935],
    [4.289, -0.871],
@@ -202,11 +244,68 @@
    [16.204, 0.219],
    [16.276, 0.228]
   ],
+  "depth": [
+   [1.97, 0.98],
+   [2.098, 0.944],
+   [2.298, 0.908],
+   [2.499, 0.862],
+   [2.7, 0.825],
+   [2.9, 0.789],
+   [3.101, 0.743],
+   [3.302, 0.707],
+   [6.303, 0.515],
+   [6.804, 0.497],
+   [7.297, 0.493],
+   [7.798, 0.479],
+   [8.3, 0.465],
+   [8.802, 0.456],
+   [9.796, 0.438],
+   [10.297, 0.424],
+   [10.799, 0.415],
+   [11.301, 0.397],
+   [11.802, 0.392],
+   [12.304, 0.383],
+   [12.797, 0.365]
+  ],
   "fairings": [
-   {"y": 4.7, "x": [20.46, 23.5], "depth": 0.34},
-   {"y": 6.49, "x": [21.39, 23.89], "depth": 0.22, "width": 0.51},
-   {"y": 9.07, "x": [21.61, 24.11], "depth": 0.21, "width": 0.41}
-  ]
+   {
+    "y": 4.7,
+    "x": [20.46, 23.5],
+    "depth": 0.34
+   },
+   {
+    "y": 6.49,
+    "x": [21.39, 23.89],
+    "depth": 0.22,
+    "width": 0.51
+   },
+   {
+    "y": 9.07,
+    "x": [21.61, 24.11],
+    "depth": 0.21,
+    "width": 0.41
+   }
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [1.925, 5.15],
+     "chord": 0.23,
+     "slots": 2
+    },
+    {
+     "y": [5.15, 10.4],
+     "chord": 0.26,
+     "slots": 2
+    }
+   ],
+   "detents": {
+    "landing-15": 15,
+    "landing": 30,
+    "landing-40": 40
+   },
+   "note": "Carried from the 737-800 (shapes/B738.json), which has the same wing and flaps: its panels were read on the Commons photo of N886NN from below. Boeing's plan views of the 737-900 (D6-58325-6 2.2.14, D6-58325-7 2.2.8) draw no flap lines and Commons has no level photo of a 737-900 from below, so nothing here shows a difference. The inboard flap runs from the body to a slanted joint about 5.15 m out, the outboard flap from there to the aileron at 10.4 m; their chords are 0.23 and 0.26 of the wing's, and the ends are good to about 0.2 m. Settings: the -6 document's landing charts for the 737-900 with winglets (3.4.41 to 3.4.43) and the 737-900ER (3.4.44 to 3.4.46): flaps 15, 30 and 40, 40 the full travel; D6-58325-7 Rev C prints flaps 30 (3.4.4, 3.4.5). No takeoff setting is printed. Two slots: NASA CR-4746 (the 737-700/-800/-900 step from triple- to double-slotted flaps). Slats and Krueger flaps aren't measured."
+  }
  },
  "stabilizer": {
   "leading": [
@@ -475,6 +574,27 @@
     [2.28, 0.766],
     [2.417, 0.784]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -3.27,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 4.09,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.41,
+    "tire": [0.686, 0.197]
+   },
+   {
+    "kind": "main",
+    "x": 21.26,
+    "y": 2.86,
+    "wheels": 2,
+    "spacing": 0.86,
+    "tire": [1.13, 0.419]
+   }
   ]
  },
  "checks": [

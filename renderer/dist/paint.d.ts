@@ -34,7 +34,30 @@ export declare function runs(livery: Livery, side: Side, canvas: Canvas, y: numb
     x: number;
     color: string;
 }[];
-export declare function polish(canvas: Canvas, mapping: Mapping, group: Element): void;
+/**
+ * How light falls on a body seen from the side: white or black over its paint by `y` (−1 the belly, 1 the crown, as
+ * docs/COORDINATES.md unrolls it; positive lighter), in bands following the body, so the shading tapers with the nose and tail.
+ */
+export type Light = readonly (readonly [number, number])[];
+/**
+ * Polished metal's reflections, as photos of it show them from the side: the sky's light along the upper side, a
+ * darker line of the horizon just below the middle, the ground's dull light on the belly. Over the base only; paint
+ * over it stays solid. The side view only: a texture is lit by its 3D view instead.
+ */
+export declare const POLISH: Light;
+/**
+ * A painted round body under a high sun (`DrawOptions.shading`): a soft highlight a third of the way down from the
+ * top, the side in full light, then darker round toward the belly, with a little light thrown back up off the ground
+ * at its very bottom. Gentle: it's to read as round, not to change the scheme's colors.
+ */
+export declare const ROUND: Light;
+/**
+ * `light` laid over a part through its mapping, into `group` (clipped to the part), scaled by `strength`. `blur`
+ * (drawing units) softens the bands' steps; the part's clip keeps it inside.
+ */
+export declare function shade(canvas: Canvas, mapping: Mapping, group: Element, light: Light, blur?: number, strength?: number): void;
+/** Polished metal's reflections over a fuselage's base (`POLISH`). */
+export declare function polish(canvas: Canvas, mapping: Mapping, group: Element, blur?: number): void;
 /**
  * The fuselage's paint over its base: areas, radome, and the paint round the glass (a cockpit mask, a dark window
  * band), through any mapping of fuselage space: the side view's, or a texture's.
@@ -60,5 +83,10 @@ export declare function doorSeam(kind: 'door' | 'exit' | 'cargo', perMetre: numb
  */
 export declare function paintDoors(canvas: Canvas, geometry: Geometry, side: Side, mapping: Mapping, group: Element): void;
 /** The cabin and cockpit windows, through any mapping of fuselage space. */
+/**
+ * A cabin window, from its four corners as drawn (in order round it): a rounded pane, as real cabin windows are,
+ * with a light rim. Any other outline (a door's window) is drawn as it is.
+ */
+export declare function cabinWindow(canvas: Canvas, corners: readonly Point[], group: Element): void;
 export declare function paintGlass(livery: Livery, canvas: Canvas, geometry: Geometry, mapping: Mapping, group: Element): void;
 export {};

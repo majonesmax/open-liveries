@@ -9,9 +9,21 @@
  "sources": [
   {
    "url": "https://mediaassets.airbus.com/pm_38_945_945825-4xwkn1oo4y.pdf?fileName=a220-aircraft-characteristics-publication-acp-oct-2026.pdf",
-   "title": "Airbus, A220 Aircraft Characteristics Publication (BD500-3AB48-13800-00, Issue 013-01, 2026-10-29), A220-300 Aircraft description: Figure 1 General aircraft dimensions; Figure 11 Door distance from nose",
+   "title": "Airbus, A220 Aircraft Characteristics Publication (BD500-3AB48-13800-00, Issue 013-01, 2026-10-29), A220-300 Aircraft description: Figure 1 General aircraft dimensions; Figure 11 Door distance from nose; Ground clearances (Table 7, Figure 2); Aircraft dimensions - technical data (Table 3, Figure 1); Landing gear footprint dimensions (Table 5); Landing gear footprint (Table 17)",
    "accessed": "2026-11-15",
-   "note": "The A220-300's general-dimensions sheets are distorted along the body (their doors up to 1 m from where Figure 11 puts them, the engine inlet 1.05 m forward of their own printed 12.17 m), so the outlines are the A220-100's (tools/trace/bcs1/, the same document's A220-100 sheets) with the 2.16 m and 1.55 m fuselage plugs added back; this sheet's printed figures are the checks. Doors and the overwing exit from Figure 11. No cabin windows drawn: they're from the photos below. Confidence medium: built by plugs, not traced on its own sheet."
+   "note": "The A220-300's general-dimensions sheets are distorted along the body (their doors up to 1 m from where Figure 11 puts them, the engine inlet 1.05 m forward of their own printed 12.17 m), so the outlines are the A220-100's (tools/trace/bcs1/, the same document's A220-100 sheets) with the 2.16 m and 1.55 m fuselage plugs added back; this sheet's printed figures are the checks. Doors and the overwing exit from Figure 11. No cabin windows drawn: they're from the photos below. Confidence medium: built by plugs, not traced on its own sheet. Gear: Aircraft dimensions - technical data, Table 3 (A220-300) prints the nose gear 133.92 in (3.402 m) behind the nose, the 599.7 in (15.232 m) wheelbase and the 265.0 in (6.731 m) track. The footprint table (Table 5) prints the same track and wheelbase, the main wheels 35.0 in (0.889 m) apart and the nose wheels 18.571 in (0.472 m); Table 17 the nose tires 27 x 8.5 R12 and the main tires H42 x 15.0 R21. (Figure 13's footprint drawing prints a 14.63 m wheelbase, 0.6 m short of the tables' and of the A220-100's 13.10 m plus the 2.16 m forward plug.) The ground is 3.70 m below the centerline: the mean of Table 7's ground clearances (the middles of their minimum and maximum; the nacelle's maximum reads 665.79 cm, a slip for 65.79) less each part's height in the shape: the fuselage top A, the tail R, the winglet's tip L and the nacelle G. They spread from 3.57 m (A, ahead) to 3.87 m (R, aft): the document stands the aircraft 0.477 degrees nose down (Figure 1's ground static angle), which the level shape doesn't. The doors' sills and the belly's access doors are left out. The wing's depth (wing.depth) and the wing-to-body fairing's section are read off the A220-100's front view (Figure 1 sheet 1, layers.py --mode strokes-in-fill, the recipe's clip and scale, line centres at 89.4 px a meter; the stored anchors land on the re-rasterized lines, all but the fuselage section's last, 0.02 m off). The front view draws three lines along the wing: the upper surface, a middle line and the lower outline. The first tracing took the middle line for the lower one inboard of the nacelle and out to about 11.4 m, so the root sat about 0.16 m high and the wing outboard of the nacelle 0.02-0.06 m high. wing.z is now the middle of the upper and lower outlines from the root to 4.2 m and from 6.8 to 11.4 m; behind the nacelle (4.2-6.8 m) the lower outline is hidden and the first tracing's points there, which followed the nacelle's lines, are left out, so the wing runs straight across. The root is 0.99 m deep where both lines meet the fuselage, 0.63 m at 4.2 m, 0.38 m at 6.8 m and 0.16 m at 15.9 m. The fairing's section is the front view's outline below the fuselage: a shallow V whose bottom (hidden behind the nose gear at the centerline, so carried on from either side, good to about 0.05 m) is 0.42 m below the fuselage's circle, rising to a round corner and up the side to meet the wing's lower outline. The side view agrees: its fairing outline's bottom is 0.43 m below the belly. Its ends along the body are from Commons photos from below (sources below); the side view's outline runs from 8.46 to 21.11 m (A220-100), the fairing's sides bulging out ahead of and behind where they leave the fuselage seen from below. The A220-300 has the A220-100's front view (the plugs don't change it), so the same depth, wing heights and section. Flaps aren't in the shape yet: no source found here prints whether they're single- or double-slotted, which the format needs. What is measured, for when that's settled: the plan (Figure 1 sheet 1) draws the inboard flap from the body to the trailing edge's kink (6.22 m), the outboard flap to 12.25 m and the aileron beyond; from below on N3145J (flaps up) their chords are 0.16-0.24 inboard and 0.29-0.32 outboard on both wings, the aileron 0.22; EASA.IM.A.570 issue 08 (26 April 2017, both models) prints the VFE table Flap 1 0 (slats only), Flap 2 10, Flap 3 15, Flap 4 25, Flap 5 37 degrees, VMCG for Flaps 2-4 (take-off) and VMCL gear down for Flaps 4 and 5 (landing); the FAA's BD-500 FSB report names Flaps 4 or 5 the normal landing settings. The slats (wing.slats) are the plan's leading-edge panels: inboard from the body to the pylon, outboard from just outside it to near the tip, their chords from the plan's line (0.09-0.11 inboard, 0.14-0.20 outboard, growing to the tip). No source prints their travel, so they stay drawn stowed."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:JetBlue_Airbus_A220-300_N3145J_planform.jpg",
+   "title": "4300streetcar, JetBlue Airbus A220-300 N3145J planform (Wikimedia Commons, CC BY 4.0), 2025-01-12",
+   "accessed": "2026-12-01",
+   "note": "From directly below, flaps up, the fuselage level across the frame (47.6 px a meter, scaled by the 38.69 m fuselage and placed from the nose; the fuselage's width lands on 3.53 m against the printed 3.505 m, and the main wheels 18.54 m from the nose against the printed 18.63 m). The wing-to-body fairing (dark blue here, its join with the skin drawn in white): it leaves the fuselage's sides at 10.80 and 23.46 m and meets the centerline in a curve at each end at 11.69 and 22.69 m, which is `full`. With N3196J: at the sides from 10.83 to 23.50 m, on the centerline from 11.70 to 22.75 m. The flaps' chords (see the first source), row by row from the flap's front gap to the trailing edge. Only the measurements are taken."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:JetBlue_Airbus_A220-300_N3196J_planform_view.jpg",
+   "title": "4300streetcar, JetBlue Airbus A220-300 N3196J planform view (Wikimedia Commons, CC BY 4.0), 2025-01-04",
+   "accessed": "2026-12-01",
+   "note": "A second reading of the fairing from below (41.6 px a meter, the same way; the main wheels land 18.62 m from the nose): at the sides from 10.86 to 23.55 m, on the centerline from 11.72 to 22.80 m, within 0.11 m of N3145J. Only the measurements are taken."
   },
   {
    "url": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A220-300_N337DU_on_final_approach_to_Boston_July_2026.jpg",
@@ -143,7 +155,21 @@
    [38.688, 0.055],
    [38.689, 0.117]
   ],
-  "widest": 0.358
+  "widest": 0.358,
+  "wingFairing": {
+   "x": [10.83, 23.5],
+   "full": [11.7, 22.75],
+   "section": [
+    [0, -2.282],
+    [0.621, -2.215],
+    [1.068, -2.131],
+    [1.516, -2.036],
+    [1.683, -1.969],
+    [1.762, -1.857],
+    [1.818, -1.723],
+    [1.829, -1.611]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -225,22 +251,19 @@
    [16.235, 23.64]
   ],
   "z": [
-   [3.395, -0.632],
-   [4.081, -0.558],
-   [4.584, -0.483],
-   [4.712, -0.443],
-   [4.898, -0.338],
-   [4.988, -0.299],
-   [5.102, -0.269],
-   [5.259, -0.246],
-   [5.439, -0.233],
-   [5.578, -0.236],
-   [5.706, -0.252],
-   [5.977, -0.307],
-   [6.065, -0.313],
-   [6.164, -0.308],
-   [7.437, -0.176],
-   [10.707, 0.18],
+   [1.851, -1.11],
+   [2.187, -1.046],
+   [2.522, -0.979],
+   [2.858, -0.915],
+   [3.193, -0.842],
+   [3.641, -0.758],
+   [4.2, -0.663],
+   [6.806, -0.302],
+   [7.444, -0.227],
+   [8.003, -0.157],
+   [9.088, -0.028],
+   [10.24, 0.095],
+   [11.359, 0.221],
    [12.14, 0.32],
    [12.557, 0.369],
    [13.384, 0.445],
@@ -248,10 +271,56 @@
    [16.057, 0.725],
    [16.235, 0.755]
   ],
+  "depth": [
+   [1.851, 0.99],
+   [2.187, 0.94],
+   [2.522, 0.872],
+   [2.858, 0.811],
+   [3.193, 0.789],
+   [3.641, 0.71],
+   [4.2, 0.632],
+   [6.806, 0.38],
+   [7.444, 0.352],
+   [8.003, 0.336],
+   [9.088, 0.302],
+   [10.24, 0.28],
+   [11.359, 0.252],
+   [12.477, 0.213],
+   [13.64, 0.201],
+   [14.77, 0.19],
+   [15.911, 0.157]
+  ],
   "fairings": [
-   {"y": 5.44, "x": [17.65, 20.65], "depth": 0.46, "width": 0.26},
-   {"y": 7.62, "x": [18.15, 21.15], "depth": 0.32, "width": 0.26},
-   {"y": 10.45, "x": [19.35, 22.01], "depth": 0.29, "width": 0.24}
+   {
+    "y": 5.44,
+    "x": [17.65, 20.65],
+    "depth": 0.46,
+    "width": 0.26
+   },
+   {
+    "y": 7.62,
+    "x": [18.15, 21.15],
+    "depth": 0.32,
+    "width": 0.26
+   },
+   {
+    "y": 10.45,
+    "x": [19.35, 22.01],
+    "depth": 0.29,
+    "width": 0.24
+   }
+  ],
+  "slats": [
+   {
+    "y": [1.99, 4.93],
+    "kind": "slat",
+    "chord": 0.1
+   },
+   {
+    "y": [5.82, 15.94],
+    "kind": "slat",
+    "chord": 0.17
+   }
   ]
  },
  "stabilizer": {
@@ -550,6 +619,27 @@
     [2.153, 0.487],
     [2.489, 0.822]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -3.7,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 3.402,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.472,
+    "tire": [0.686, 0.216]
+   },
+   {
+    "kind": "main",
+    "x": 18.634,
+    "y": 3.366,
+    "wheels": 2,
+    "spacing": 0.889,
+    "tire": [1.067, 0.381]
+   }
   ]
  },
  "checks": [

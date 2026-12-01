@@ -2,16 +2,21 @@
 line thinned to the points it needs to stay within 2 cm (1 cm on small parts) and every number in whole centimeters,
 each line a flat list [a0, b0, a1, b1, ...] in the shape's own axes and order. What a 3D model needs (the fuselage,
 an upper deck, fin, wings, tailplane, wingtip devices, engines with their pylons, propellers and tail ducts, the
-cabin's windows and doors, the cockpit's panes); not the sources, checks or notes, which stay in the shapes.
+cabin's windows and doors, the cockpit's panes, the wing-to-body fairing, the wing's depth, bend, flaps and slats,
+the landing gear); not the sources, checks or notes, which stay in the shapes.
 
     {"source", "units": "cm",
      "types": {designator: [shape id, ...]},          the designator's own shape first (docs/SHAPES.md)
      "shapes": {id: {
         "L": length, "crown", "belly": [x, z, ...], "half": [x, y, ...], "widest": z,
         "hump": {"crown": [x, z, ...], "w": width, "section": [y, z, ...]},
+        "wfair": {"x": [front, back], "full": [front, back], "section": [y, z, ...]},   the wing-to-body fairing
         "fin": {"le", "te", "fillet", "rudder": [x, z, ...]},          rudder: its hinge line
         "wing", "stab": {"le", "te": [y, x, ...], "z": [y, z, ...], "fin": 1 on a T-tail,
-                         "fair": [[y, front, back, depth, width], ...] a wing's flap track fairings},
+                         "fair": [[y, front, back, depth, width], ...] a wing's flap track fairings,
+                         "depth", "bend": [y, meters, ...] a wing's depth and its rise in flight,
+                         "flaps": {"seg": [[y0, y1, chord %, slots], ...], "det": {setting: degrees}},
+                         "slats": [[y0, y1, kind s | k, chord %, angle?], ...]},
         "tip": {"kind", "le", "te": [x, z, ...], "front": [y, z, ...]},
         "eng": [{"x": [lip, exhaust], "cowl", "y", "top", "bot": [x, z, ...], "m": "fuselage" | "tail" (else wing),
                  "duct": "s", "half": [x, y, ...], "inlet": [z, width, height], "strut": [x, x],
@@ -20,7 +25,9 @@ cabin's windows and doors, the cockpit's panes); not the sources, checks or note
         "win", "win2": {"z": [bottom, top], "w": width, "x": [...], "wb": [first, last] where a freighter's would be},
                                                                         win2 the upper deck's row
         "doors": [[x0, x1, z0, z1, kind, side?], ...],                 kind d door, e exit, c cargo; side l or r
-        "cockpit": [[x, z, ...], ...]}}}
+        "cockpit": [[x, z, ...], ...],
+        "gear": {"g": ground z, "legs": [{"k": n | m | b | c, "x", "y", "n": wheels, "s": spacing, "t": tandem,
+                                          "tire": [diameter, width], "m": w | f, "top": [x, z]}, ...]}}}}
 
 Usage: .venv/bin/python -I tools/export_shapes.py OUT.json"""
 
@@ -62,6 +69,20 @@ def surface(part: dict[str, Any], fin_mounted: bool = False) -> dict[str, Any]:
         out["fair"] = [
             [cm(f["y"]), cm(f["x"][0]), cm(f["x"][1]), cm(f["depth"]), cm(f.get("width", f["depth"]))]
             for f in part["fairings"]
+        ]
+    if part.get("depth"):
+        out["depth"] = flat(part["depth"], SMALL)
+    if part.get("bend"):
+        out["bend"] = flat(part["bend"], SMALL)
+    if part.get("flaps"):
+        flaps = part["flaps"]
+        out["flaps"] = {"seg": [[cm(f["y"][0]), cm(f["y"][1]), cm(f["chord"]), f["slots"]] for f in flaps["segments"]]}
+        if flaps.get("detents"):
+            out["flaps"]["det"] = flaps["detents"]
+    if part.get("slats"):
+        out["slats"] = [
+            [cm(d["y"][0]), cm(d["y"][1]), d["kind"][0], cm(d["chord"]), *([d["angle"]] if "angle" in d else [])]
+            for d in part["slats"]
         ]
     return out
 
@@ -132,6 +153,13 @@ def compact(shape: dict[str, Any]) -> dict[str, Any]:
         out["hump"] = {"crown": flat(hump["crown"]), "w": cm(hump["width"])}
         if hump.get("section"):
             out["hump"]["section"] = flat(hump["section"], SMALL)
+    if fuselage.get("wingFairing"):
+        fairing = fuselage["wingFairing"]
+        out["wfair"] = {
+            "x": [cm(v) for v in fairing["x"]],
+            "full": [cm(v) for v in fairing["full"]],
+            "section": flat(fairing["section"], SMALL),
+        }
     fin = shape["fin"]
     out["fin"] = {"le": flat(fin["leading"]), "te": flat(fin["trailing"])}
     if fin.get("fillet"):
@@ -163,6 +191,28 @@ def compact(shape: dict[str, Any]) -> dict[str, Any]:
     panes = shape.get("cockpit", {}).get("windows", [])
     if panes:
         out["cockpit"] = [flat([*pane, pane[0]], SMALL)[:-2] for pane in panes]
+    if shape.get("gear"):
+        out["gear"] = {"g": cm(shape["gear"]["ground"]), "legs": [leg(g) for g in shape["gear"]["legs"]]}
+    return out
+
+
+def leg(g: dict[str, Any]) -> dict[str, Any]:
+    """A landing gear leg (docs/SHAPES.md, Gear), in the compact form."""
+    out: dict[str, Any] = {
+        "k": g["kind"][0],
+        "x": cm(g["x"]),
+        "y": cm(g["y"]),
+        "n": g["wheels"],
+        "tire": [cm(v) for v in g["tire"]],
+    }
+    if "spacing" in g:
+        out["s"] = cm(g["spacing"])
+    if "tandem" in g:
+        out["t"] = cm(g["tandem"])
+    if "mount" in g:
+        out["m"] = g["mount"][0]
+    if "top" in g:
+        out["top"] = [cm(v) for v in g["top"]]
     return out
 
 

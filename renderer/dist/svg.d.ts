@@ -67,20 +67,41 @@ export interface Canvas {
     /** Defines a clip path with this outline and returns the value for a `clip-path` attribute. */
     clipTo: (name: string, outline: readonly Point[]) => string;
     /**
-     * Defines a linear gradient from `from` to `to` in the drawing's own units ([offset, hex] stops) and returns the value
-     * for a `fill` attribute.
+     * Defines a linear gradient from `from` to `to` in the drawing's own units ([offset, hex] stops, or [offset, hex,
+     * opacity]) and returns the value for a `fill` attribute.
      */
-    gradient: (stops: readonly (readonly [number, string])[], from: Point, to: Point) => string;
+    gradient: (stops: readonly (readonly [number, string, number?])[], from: Point, to: Point) => string;
+    /** Defines a Gaussian blur of `deviation` drawing units and returns the value for a `filter` attribute. */
+    blur: (deviation: number) => string;
     logoPainter: LogoPainter | undefined;
+    /** Marks where each title and logo landed (`DrawOptions.handles`). */
+    handles: boolean;
+    /** Lights the side view (`DrawOptions.shading`). */
+    shading: boolean;
 }
 /** How a view or texture is drawn: its clip-path ids' prefix, and the caller's logo painter. */
 export interface DrawOptions {
     idPrefix?: string | undefined;
     logo?: LogoPainter | undefined;
+    /**
+     * For an editor: each fuselage and fin title and logo also gets an empty `<g class="ol-handle">` saying which it is
+     * (`data-label`, e.g. "titles/0"), its box in the drawing (`data-box`: x0 y0 x1 y1), its anchor (`data-anchor`: a
+     * title's baseline end, a logo's center), how the anchor moves with its `at` (`data-jac`: dx/du dy/du dx/dv dy/dv)
+     * and the drawing's pixels per unit of its `height` and `length` (`data-per`). Off by default.
+     */
+    handles?: boolean | undefined;
+    /**
+     * Light the side view as profile art does: the fuselage and nacelles shaded as round (lighter along the upper side,
+     * darker toward the belly), a soft shadow where the wing meets the body. Over the paint, so a scheme's colors are
+     * still read off the flat drawing. Off by default.
+     */
+    shading?: boolean | undefined;
 }
 export declare function createCanvas(livery: Livery, label: string, height: number, options: {
     idPrefix?: string | undefined;
     logo?: LogoPainter | undefined;
+    handles?: boolean | undefined;
+    shading?: boolean | undefined;
     width?: number;
     /** Part of the side view only (a winglet's texture): its box, x, y, width and height in the view's pixels. */
     crop?: [number, number, number, number];

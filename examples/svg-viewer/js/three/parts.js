@@ -2,6 +2,12 @@
 // pylons in the side view's outline. Meters; x back from the nose, y up, z out to the aircraft's left.
 import * as THREE from 'three';
 import { lerp, paint, surface } from './model.js';
+/**
+ * How deep an airfoil of thickness ratio t is, as a share of t: its top stands the full half thickness above the
+ * middle and its underside 0.55 of it below (`liftingSurface`), so a front view's measured depth d over chord c is a
+ * ratio of d / (AIRFOIL_DEPTH * c).
+ */
+export const AIRFOIL_DEPTH = (1 + 0.55) / 2;
 /** Half an airfoil's thickness at chord share u, for thickness ratio t (NACA four-digit, closed trailing edge). */
 export const halfThickness = (u, t) => 5 * t * (0.2969 * Math.sqrt(u) - 0.126 * u - 0.3516 * u ** 2 + 0.2843 * u ** 3 - 0.1036 * u ** 4);
 /** Chord share from 0 to 1, bunched at the leading edge, where an airfoil curves most. */
@@ -20,7 +26,7 @@ export function liftingSurface(station, thickness, colors, side, steps = 40, tip
         const s = station(v);
         const a = along(u);
         const chord = s.trailing - s.leading;
-        const t = thickness.root + (thickness.tip - thickness.root) * v;
+        const t = s.thickness ?? thickness.root + (thickness.tip - thickness.root) * v;
         return new THREE.Vector3(s.leading + chord * a, s.height + share * halfThickness(a, t) * chord, side * s.out);
     };
     for (const [face, color, share] of [

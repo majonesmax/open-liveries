@@ -17,13 +17,16 @@ import type { Geometry, Mapping } from './geometry.js';
 import { inside, rect } from './geometry.js';
 import {
   doorSeam,
+  cabinWindow,
   drawAreas,
   maskAround,
   paintDoors,
   paintFuselage,
   paintGlass,
   polish,
+  ROUND,
   runs,
+  shade,
   stubPylonPaint,
 } from './paint.js';
 import { carriedToTheCrown } from './landmarks.js';
@@ -47,6 +50,10 @@ export function drawSide(livery: Livery, side: Side, geometry: Geometry, options
   drawFuselage(livery, side, canvas, parts, outlines.fuselage);
   const engineAndWingletLabels = drawLabels(livery, side, canvas, parts, outlines);
   drawWindows(livery, side, canvas, parts, outlines.fuselage);
+  if (canvas.shading) {
+    shadeFuselage(livery, canvas, parts, outlines.fuselage);
+    castShadows(canvas, parts, outlines);
+  }
   drawHump(livery, side, canvas, parts);
   drawTailEngines(livery, side, canvas, parts);
   drawWingsAndEngines(livery, side, canvas, parts, outlines, engineAndWingletLabels.behind);
@@ -93,7 +100,7 @@ function drawHump(livery: Livery, side: Side, canvas: Canvas, parts: Parts): voi
     canvas.polygon(maskAround(panes.flat(), geometry.scale * 0.15), canvas.color(mask), group);
   }
   if (livery.fuselage?.windows !== 'hidden') {
-    for (const pane of hump.glass.cabin) canvas.polygon(pane.map(mirror), WINDOW_GLASS, group);
+    for (const pane of hump.glass.cabin) cabinWindow(canvas, pane.map(mirror), group);
   }
   for (const pane of panes) canvas.polygon(densify(pane), COCKPIT_GLASS, group, COCKPIT_FRAME);
   for (const door of hump.doors) {
@@ -417,9 +424,77 @@ const FAIRING_SHADE = 0.22;
 function drawFuselage(livery: Livery, side: Side, canvas: Canvas, parts: Parts, outline: Point[]): void {
   const group = svgElement('g', { 'clip-path': canvas.clipTo('fus', outline) }, canvas.svg);
   canvas.polygon(outline, canvas.color(livery.fuselage?.base ?? UNPAINTED_FUSELAGE), group);
-  if (livery.finish === 'metallic' || livery.finish === 'bareMetal') polish(canvas, parts.fuselage, group);
+  if (livery.finish === 'metallic' || livery.finish === 'bareMetal')
+    polish(canvas, parts.fuselage, group, canvas.shading ? LIGHT_BLUR : 0);
   paintFuselage(livery, side, canvas, parts.geometry, parts.fuselage, group);
   canvas.polygon(outline, 'none', canvas.svg, { stroke: OUTLINE_DARK });
+}
+
+/** How soft the side view's light is, in drawing units (a view is 1000 wide). */
+const LIGHT_BLUR = 2.2;
+
+/**
+ * The fuselage lit as round (`DrawOptions.shading`), over its paint, titles and windows, then its outline again. On
+ * polished metal at half strength: its reflections already show the shape, and full shading buries them.
+ */
+function shadeFuselage(livery: Livery, canvas: Canvas, parts: Parts, outline: Point[]): void {
+  const group = svgElement('g', { 'clip-path': canvas.clipTo('fuslight', outline) }, canvas.svg);
+  const metal = livery.finish === 'metallic' || livery.finish === 'bareMetal';
+  shade(canvas, parts.fuselage, group, ROUND, LIGHT_BLUR, metal ? 0.5 : 1);
+  canvas.polygon(outline, 'none', canvas.svg, { stroke: OUTLINE_DARK });
+}
+
+/**
+ * A flat part lit from above (`DrawOptions.shading`): its upper edge catching the sun, its lower edge in the shade,
+ * over its paint. For the wing, tailplane and pylons, seen edge-on from the side.
+ */
+function shadeFlat(canvas: Canvas, outline: readonly Point[], parent: Element): void {
+  if (outline.length < 3) return;
+  const ys = outline.map(([, y]) => y);
+  const top = Math.min(...ys);
+  const bottom = Math.max(...ys);
+  if (bottom - top < 0.5) return;
+  const x = outline[0]?.[0] ?? 0;
+  const fill = canvas.gradient(
+    [
+      [0, '#FFFFFF', 0.28],
+      [0.35, '#FFFFFF', 0.05],
+      [0.7, '#000000', 0.1],
+      [1, '#000000', 0.26],
+    ],
+    [x, top],
+    [x, bottom],
+  );
+  canvas.polygon(outline, fill, parent);
+}
+
+/** How dark the wing's and a fuselage-mounted engine's shadows on the body are. */
+const SHADOW = 0.3;
+
+/**
+ * Under a high sun the wing, and an engine on the fuselage, shadow the body just below them: each one's outline
+ * moved down, softened and clipped to the fuselage, under the part itself. Sized by the fuselage's height, so a
+ * widebody's shadow is as soft for its size as a regional jet's.
+ */
+function castShadows(canvas: Canvas, parts: Parts, outlines: Outlines): void {
+  const ys = outlines.fuselage.map(([, y]) => y);
+  const height = Math.max(...ys) - Math.min(...ys);
+  const drop = height * 0.07;
+  const casters = [
+    parts.geometry.wingSide.map(parts.mirror),
+    ...parts.engines.flatMap(({ engine }, i) => (engine.underWing ? [] : [outlines.engines[i] ?? []])),
+  ];
+  const clip = svgElement('g', { 'clip-path': canvas.clipTo('shadow', outlines.fuselage) }, canvas.svg);
+  const soft = svgElement('g', { filter: canvas.blur(Math.round(height * 0.045 * 10) / 10) }, clip);
+  for (const outline of casters) {
+    if (outline.length < 3) continue;
+    canvas.polygon(
+      outline.map(([x, y]) => [x, y + drop] as Point),
+      '#000000',
+      soft,
+      { 'fill-opacity': SHADOW },
+    );
+  }
 }
 
 /**
@@ -452,6 +527,7 @@ function drawWingsAndEngines(
   const stabilizer = livery.stabilizer ?? {};
   const stabilizerColor = stabilizer.top ?? stabilizer.under ?? livery.wings?.top;
   polygon(geometry.stabilizerSide.map(mirror), color(stabilizerColor, NEUTRAL.wings), svg, { stroke: OUTLINE });
+  if (canvas.shading) shadeFlat(canvas, geometry.stabilizerSide.map(mirror), svg);
 
   const wingColor = color(livery.wings?.under ?? livery.wings?.top, NEUTRAL.wings);
   // The flap track fairings hang under the near wing: drawn first, the wing's edge over their tops.
@@ -461,6 +537,7 @@ function drawWingsAndEngines(
     polygon(fairing.map(mirror), '#000000', svg, { 'fill-opacity': FAIRING_SHADE, stroke: OUTLINE });
   }
   polygon(geometry.wingSide.map(mirror), wingColor, svg, { stroke: OUTLINE });
+  if (canvas.shading) shadeFlat(canvas, geometry.wingSide.map(mirror), svg);
 
   drawWinglet(livery, side, canvas, parts, outlines);
 
@@ -478,6 +555,7 @@ function drawWingsAndEngines(
         mirror([engine.x0 + 0.78 * length, engine.wingY]),
       ];
       polygon(pylon, color(engines.pylon, cowling), svg, { stroke: OUTLINE });
+      if (canvas.shading) shadeFlat(canvas, pylon, svg);
     }
     if (engine.stubPylon) {
       // A stub pylon on the fuselage: the body's paint where it meets it, unless the scheme names it (COORDINATES.md).
@@ -497,6 +575,7 @@ function drawWingsAndEngines(
       const core = densify(rect(engine.cowlEnd, -1.05, 1.05, 1.05)).map(([x, y]) => point(x, y));
       polygon(core, NOZZLE, engineGroup, { stroke: OUTLINE_DARK });
     }
+    if (canvas.shading) shade(canvas, point, engineGroup, ROUND, LIGHT_BLUR / 2);
     polygon(outline, 'none', svg, { stroke: OUTLINE_DARK });
     if (engine.propeller) {
       polygon(engine.propeller.disc.map(mirror), PROPELLER.blades, svg, { 'fill-opacity': PROPELLER.discOpacity });

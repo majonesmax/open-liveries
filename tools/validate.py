@@ -393,6 +393,25 @@ def check_shape(path: Path, validator: Draft202012Validator) -> list[str]:
             )
         if depth <= 0:
             problems.append(f"{where}: wing.fairings[{k}] should hang below the wing (depth > 0)")
+    # The wing-to-body fairing (docs/SHAPES.md): along the body, its full section within its ends, its section running
+    # out from the centerline to where it meets the wing's underside. A wing's depth runs root to tip, positive.
+    wf = fuselage.get("wingFairing")
+    if wf:
+        (a, b), (c, d) = wf["x"], wf["full"]
+        if not 0 <= a <= c <= d <= b <= fuselage["length"]:
+            problems.append(
+                f"{where}: fuselage.wingFairing should run x[0] <= full[0] <= full[1] <= x[1] along the body"
+            )
+        ys = [p[0] for p in wf["section"]]
+        if ys[0] != 0 or any(q < p for p, q in pairwise(ys)):
+            problems.append(f"{where}: fuselage.wingFairing.section should run out from the centerline (y 0, rising)")
+    for part in ("wing", "stabilizer"):
+        depth = shape[part].get("depth", [])
+        if any(q[0] < p[0] for p, q in pairwise(depth)) or any(p[1] <= 0 for p in depth):
+            problems.append(f"{where}: {part}.depth should run root to tip, each depth positive")
+    bend = shape["wing"].get("bend", [])
+    if bend and (bend[0][1] != 0 or any(q[0] <= p[0] or q[1] < p[1] for p, q in pairwise(bend))):
+        problems.append(f"{where}: wing.bend should run root to tip from 0 at its root, rising")
     problems += gear_problems(shape, where)
     # Several engines a side: inboard first (the side view draws them in that order, the nearer over the farther).
     if any(b["y"] < a["y"] for a, b in pairwise(shape["engines"])):

@@ -7,9 +7,33 @@
   "sources": [
     {
       "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/777-200LR-300ER-F_Rev_G.pdf",
-      "title": "Boeing, 777-200LR/-300ER/-Freighter Airplane Characteristics for Airport Planning (D6-58329-2 Rev G, December 2024), 2.2.2 General Dimensions: Model 777-300ER",
-      "accessed": "2026-11-15",
-      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b77w/); the figures are the aircraft's measurements, not a copy of the drawing. The sheet draws the cabin windows; the 16 behind the wing's lines in the drawing are placed at the drawing's own window pitch."
+      "title": "Boeing, 777-200LR/-300ER/-Freighter Airplane Characteristics for Airport Planning (D6-58329-2 Rev G, December 2024), 2.2.2 General Dimensions: Model 777-300ER; 2.3.2 Ground Clearances: Model 777-300ER; 3.3.9 F.A.R. Takeoff Runway Length Requirements - Standard Day: Model 777-300ER; 3.4.5 and 3.4.6 F.A.R. Landing Runway Length Requirements - Flaps 25 and 30: Model 777-300ER; 7.2 Landing Gear Footprint",
+      "accessed": "2026-12-01",
+      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b77w/); the figures are the aircraft's measurements, not a copy of the drawing. The sheet draws the cabin windows; the 16 behind the wing's lines in the drawing are placed at the drawing's own window pitch. Re-read on 2026-12-01 from the same Rev G (boeing.com's link still works) for the wing's depth, its middle line at the root, the wing-to-body fairing and the gear. The front view (layers.py --mode fills, the recipe's clip and scale, line centres at 83.82 px a meter; the stored anchors land on the re-rasterized lines within 3 px) shows the wing's upper and lower lines from the fuselage's side out to the nacelle and again from 10.7 m out. The lower line is hidden only behind the nacelle (8.3 to 10.7 m). The root was first placed from the upper line less half the depth 5.5 m out, which missed the lower line's steeper run inboard: wing.z at the root is now the middle of the two lines, 0.19 m lower (-1.711). Further out the traced middle line lands within 0.02 m of the drawing. The root is 1.95 m deep where both lines meet the fuselage, 1.25 m by the nacelle and 0.19 m at the raked tip's start. The fairing's section is the front view's outline below the fuselage: a flat bottom 0.33 m below the drawn circle, rounding up at the fuselage's side to meet the wing's lower line. The side view draws the fairing's lower line 0.32 m below the belly behind the nacelle, which agrees. The front view draws the circle 6.37 m tall by line centres against the shape's 6.20 m, so the section is eased to put the circle's bottom on the shape's belly, the top end left on the wing's lower line. Its ends are from the HL8007 photo below; the side view's lower line rises into the belly between 41.5 and 44.1 m, which agrees, and the nacelle hides its front. Gear: the nose gear 5.89 m from the nose (19 ft 4 in), the 31.22 m wheelbase (to the bogie's middle axle) and 10.97 m track from 2.2.2; 7.2's tire sizes (43x17.5R17 nose, 52x21.0R22 main) and spacings (0.78 m nose, 1.40 m main across, 1.45 m between axles and 2.93 m first to last on the six-wheel bogie). The drawing's middle wheel lands at 36.98 m against the printed 37.11 m. The ground is 5.71 m below the centerline: the mean of 2.3.2's crown (A), nacelle bottom (E), fin tip (K), wingtip (L) and tailplane tip (M) heights (middles of their minimum and maximum) less each part's height in the shape. They spread 0.56 m, from 5.52 m (A) to 6.08 m (M); the fin and wingtip read 5.71 and 5.65 m. The door sills and cargo door bottoms (B to J) read 5.53 m forward to 6.18 m aft, the same trend: the table's middles stand the aircraft about 0.6° nose down against the level drawing. They aren't used. The front view's tires stand 5.85 m below the centerline crown-mapped, about 5.70 m with its tall circle allowed for."
+    },
+    {
+      "url": "https://ntrs.nasa.gov/citations/19960052267",
+      "title": "Rudolph, High-Lift Systems on Commercial Subsonic Airliners, NASA Contractor Report 4746 (September 1996), section 2.1.7 Boeing 777, page 59",
+      "accessed": "2026-12-01",
+      "note": "The flaps' slots (wing.flaps): the 777's inboard flap is double-slotted (a main and an aft flap) and its outboard flap single-slotted; the inboard high-speed aileron between them is drooped and slotted at low speed as a flaperon. The slats: a tapered inboard slat from the body to the strut and constant-chord outboard slats in 6 panels, 9% of the trapezoidal chord at the body and 33% at the tip (the plan's lines give 0.08 and 0.34), turning at most 35° inboard and 31.6° outboard."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Korean_Air_Boeing_777-300ER_HL8007_planform_departing_Boston_February_2025.jpg",
+      "title": "4300streetcar, Korean Air Boeing 777-300ER HL8007 planform departing Boston February 2025 (Wikimedia Commons, CC BY 4.0), 2025-02-22",
+      "accessed": "2026-12-01",
+      "note": "The wing-to-body fairing's ends from below (21.7 px a meter, scaled by the 73.08 m fuselage and placed from the nose; the fuselage's width lands on 6.18 m against the printed 6.20 m, and the two wings are alike). Its join with the skin meets the fuselage's sides at 23.4 m and the centerline at 24.1 m forward; aft it ends in two lobes either side of the centerline, reaching 43.45 m at the lobes and 42.0 m at the centerline cusp between them. The flaps and slats are out for takeoff, so the flap panels' ends are read here (wing.flaps.note) but not their chords. Only the measurements are taken."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Air_France_Boeing_777-300ER_planform_view.jpg",
+      "title": "Sergey Kustov, Air France Boeing 777-300ER planform view (F-GSQY; Wikimedia Commons, CC BY-SA 3.0), 2011-10-09",
+      "accessed": "2026-12-01",
+      "note": "The flaps' chords from below, flaps up (wing.flaps.note), on rows across both wings. The picture is 960 px wide (about 12.5 px a meter), so each line is good to a pixel, about 0.01 of the chord. Only the measurements are taken."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Air_France_Boeing_777-228ER_F-GSPE_Kustov_planform.jpg",
+      "title": "Sergey Kustov, Air France Boeing 777-228ER F-GSPE planform (Wikimedia Commons, CC BY-SA 3.0), 2011-10-08",
+      "accessed": "2026-12-01",
+      "note": "A 777-200ER (the same wing but for the raked tips): a second reading of the flaps' chords from below, flaps up, the same way (about 15 px a meter). Only the measurements are taken."
     }
   ],
   "fuselage": {
@@ -154,7 +178,25 @@
       [73.009, 0.004],
       [73.08, 0.0]
     ],
-    "widest": 0.024
+    "widest": 0.024,
+    "wingFairing": {
+      "x": [23.4, 43.45],
+      "full": [24.1, 42.0],
+      "section": [
+        [0, -3.43],
+        [0.728, -3.406],
+        [1.324, -3.376],
+        [1.921, -3.347],
+        [2.159, -3.323],
+        [2.398, -3.251],
+        [2.637, -3.126],
+        [2.756, -3.055],
+        [2.875, -2.961],
+        [2.995, -2.845],
+        [3.036, -2.798],
+        [3.293, -2.687]
+      ]
+    }
   },
   "fin": {
     "leading": [
@@ -238,7 +280,7 @@
       [32.463, 49.094]
     ],
     "z": [
-      [3.293, -1.521],
+      [3.293, -1.711],
       [5.5, -1.318],
       [6.94, -1.076],
       [8.602, -0.834],
@@ -255,9 +297,110 @@
       [23.026, 0.841],
       [32.463, 1.861]
     ],
+    "depth": [
+      [3.293, 1.951],
+      [3.83, 1.867],
+      [4.367, 1.784],
+      [4.903, 1.694],
+      [5.44, 1.611],
+      [5.977, 1.515],
+      [6.514, 1.42],
+      [7.051, 1.36],
+      [7.588, 1.294],
+      [8.125, 1.247],
+      [10.749, 1.002],
+      [11.704, 0.919],
+      [12.658, 0.841],
+      [14.09, 0.77],
+      [15.522, 0.722],
+      [17.43, 0.662],
+      [19.339, 0.602],
+      [21.248, 0.549],
+      [23.157, 0.501],
+      [25.066, 0.435],
+      [26.975, 0.376],
+      [28.884, 0.322],
+      [30.793, 0.245],
+      [32.224, 0.191]
+    ],
     "fairings": [
-     {"y": 14.0, "x": [37.76, 41.98], "depth": 0.46, "width": 0.43},
-     {"y": 19.58, "x": [39.53, 43.84], "depth": 0.45, "width": 0.43}
+      {
+        "y": 14.0,
+        "x": [37.76, 41.98],
+        "depth": 0.46,
+        "width": 0.43
+      },
+      {
+        "y": 19.58,
+        "x": [39.53, 43.84],
+        "depth": 0.45,
+        "width": 0.43
+      }
+    ],
+    "flaps": {
+      "segments": [
+        {
+          "y": [3.162, 8.75],
+          "chord": 0.21,
+          "slots": 2
+        },
+        {
+          "y": [11.05, 23.0],
+          "chord": 0.22,
+          "slots": 1
+        }
+      ],
+      "detents": {
+        "takeoff": 15,
+        "takeoff-20": 20,
+        "landing-25": 25,
+        "landing": 30
+      },
+      "note": "2.2.2's plan draws the spoilers and canoes but no flap lines, so the panels are read on Commons photos from below. Ends: on HL8007 (777-300ER, flaps out for takeoff, scaled by the shape's two canoes at 14.0 and 19.58 m), the inboard flap runs from the body to 8.75 m, the flaperon behind the engine from about 9.0 to 11.05 m, the outboard flap from 11.05 to 23.0 m and the aileron beyond; on the flaps-up photos the outboard flap's line gives way to the aileron's at about 23 m too. The ends are good to about 0.3 m. The flaperon is left out: it's the inboard aileron, drooped and slotted at low speed (NASA CR-4746), and the model turns only flaps. Chords: on F-GSQY (777-300ER) and F-GSPE (777-200ER, the same wing), flaps up, rows across both wings. Each row shows two dark lines ahead of the trailing edge, at about 0.28 and 0.22 of the chord. The 0.22 line is the flap's: on HL8007 the extended outboard flap's own lower surface reads 1.31 m at 16 m out, about 1.36 m allowing for its deflection, 0.21 of the wing's 6.38 m chord there. Outboard the 0.22 line reads 0.23 at 12-13 m and 0.21 at 21-22 m (four wings within 0.02); inboard 0.18 at 4.5 m to 0.23 at 8 m (0.21 its middle), with the aft flap's joint at 0.10. The aileron reads 0.16-0.19, a separate line. Settings: 3.3.9's takeoff chart (777-300ER, flaps 15 and 20) and 3.4.5 and 3.4.6's landing charts (flaps 25 and 30, 30 the full travel). Slots: NASA CR-4746 (double-slotted inboard, single-slotted outboard). Slats: the plan's lines along the leading edge, panel by panel (the inboard slat from the body to the strut, six outboard panels to the raked tip). The outboard slats are a constant 0.7 m, so each share is its middle's; the long panel from 23.64 to 29.7 m (no joint drawn) is 0.18-0.32 along its span. Their angles are CR-4746's largest (35° inboard, 31.6° outboard)."
+    },
+    "slats": [
+      {
+        "y": [3.6, 8.15],
+        "kind": "slat",
+        "chord": 0.078,
+        "angle": 35
+      },
+      {
+        "y": [10.07, 13.77],
+        "kind": "slat",
+        "chord": 0.089,
+        "angle": 31.6
+      },
+      {
+        "y": [13.77, 17.12],
+        "kind": "slat",
+        "chord": 0.105,
+        "angle": 31.6
+      },
+      {
+        "y": [17.12, 20.37],
+        "kind": "slat",
+        "chord": 0.124,
+        "angle": 31.6
+      },
+      {
+        "y": [20.37, 23.64],
+        "kind": "slat",
+        "chord": 0.154,
+        "angle": 31.6
+      },
+      {
+        "y": [23.64, 29.7],
+        "kind": "slat",
+        "chord": 0.22,
+        "angle": 31.6
+      },
+      {
+        "y": [29.7, 31.2],
+        "kind": "slat",
+        "chord": 0.34,
+        "angle": 31.6
+      }
     ]
   },
   "stabilizer": {
@@ -473,6 +616,28 @@
         [2.47, 0.382],
         [2.446, 0.406]
       ]
+    ]
+  },
+  "gear": {
+    "ground": -5.71,
+    "legs": [
+      {
+        "kind": "nose",
+        "x": 5.89,
+        "y": 0,
+        "wheels": 2,
+        "spacing": 0.78,
+        "tire": [1.092, 0.445]
+      },
+      {
+        "kind": "main",
+        "x": 37.11,
+        "y": 5.485,
+        "wheels": 6,
+        "spacing": 1.4,
+        "tandem": 2.93,
+        "tire": [1.321, 0.533]
+      }
     ]
   },
   "checks": [

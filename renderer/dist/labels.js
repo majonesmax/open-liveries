@@ -65,7 +65,9 @@ export function drawTitle(title, placement, parent, canvas) {
     // Spread to its measured length, a stand-in typeface's letters are stretched and their upright strokes stay thin:
     // a wide display face (easyJet's Cooper Black, Lufthansa's own) came out thin and spaced. Thicken them to match.
     const spread = length ? length / (title.text.length * ADVANCE_PER_EM * setSize) : 1;
-    const strokePerEm = spread > 1.1 ? Math.min((spread - 1) * STROKE_PER_SPREAD, 0.06) : 0;
+    // Not for a letter or two: an average advance says nothing about one round letter's width (La Compagnie's big C,
+    // lettered apart, came out outlined thick).
+    const strokePerEm = spread > 1.1 && Array.from(title.text.trim()).length >= 3 ? Math.min((spread - 1) * STROKE_PER_SPREAD, 0.06) : 0;
     // A stroke thickens a letter all round, so it also stands taller (half the stroke over the cap line, half under
     // the baseline): the letters are set that much smaller and lifted by half the stroke, so the ink stays between the
     // measured baseline and cap height. Otherwise two lines set close (FedEx's FEDERAL over EXPRESS) run together.

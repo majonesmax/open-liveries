@@ -29,8 +29,10 @@ function shapeFrom(nameOrPath) {
     }
     throw new Error(`No shape ${nameOrPath}: use ${Object.keys(SHAPES).join(', ')} or a .json file`);
 }
-function render(scheme, shape, view) {
-    return view === 'below' ? renderBelow(scheme, { shape }) : renderSide(scheme, { shape, side: view });
+function render(scheme, shape, view, handles = false, shading = false) {
+    return view === 'below'
+        ? renderBelow(scheme, { shape })
+        : renderSide(scheme, { shape, side: view, handles, shading });
 }
 /** Every drawn scheme under liveries/, on every shape from every view; fails on a NaN in the output. */
 const USAGE = `usage: cli.js SCHEME.json [--shape NAME|FILE.json] [--view left|right|below]
@@ -40,6 +42,8 @@ const USAGE = `usage: cli.js SCHEME.json [--shape NAME|FILE.json] [--view left|r
   SCHEME.json      a scheme from liveries/
   --shape          narrowbody, widebody or regional, or a shape file: your own or a measured type (shapes/A320.json)
   --view           left (default), right or below
+  --shade          light the side view as profile art: the fuselage and nacelles shaded round
+  --handles        mark where each fuselage and fin title and logo landed, for an editor (side views)
   --all OUT_DIR    every drawn scheme on every shape (and shapes/*.json) in every view, as files under OUT_DIR
   --root DIR       the dataset's root for --all (default: .)
   --print-shape    a built-in shape as JSON, to start your own from`;
@@ -87,6 +91,8 @@ function main() {
             all: { type: 'string' },
             'print-shape': { type: 'string' },
             root: { type: 'string', default: '.' },
+            handles: { type: 'boolean', default: false },
+            shade: { type: 'boolean', default: false },
             help: { type: 'boolean', short: 'h' },
         },
     });
@@ -106,7 +112,7 @@ function main() {
         console.error(USAGE);
         return 2;
     }
-    process.stdout.write(render(readJson(path), shapeFrom(values.shape), view) + '\n');
+    process.stdout.write(render(readJson(path), shapeFrom(values.shape), view, values.handles, values.shade) + '\n');
     return 0;
 }
 try {

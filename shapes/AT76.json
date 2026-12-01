@@ -12,13 +12,19 @@
    "url": "https://www.atr-aircraft.com/wp-content/uploads/2020/07/72-500.pdf",
    "title": "ATR, ATR 72-500 (ATR family brochure, 2019, page 20): side, plan and front views with their dimensions",
    "accessed": "2026-11-16",
-   "note": "Outlines read off the sheet's three views (tools/trace/at76/); the figures are the aircraft's measurements, not a copy of the drawing. ATR's Airport Planning Manuals aren't published on its public site; this is ATR's own dimensioned drawing, drawn as an illustration, so its confidence is medium. The 72-600 is the same airframe as the 72-500 (ATR's 72-600 fact sheet prints the same dimensions over the same views, as a picture). The plan view is drawn turned and was turned level; it draws the nacelles 4.4% further out than the front view and the printed propeller spacing, which the shape keeps. Doors from the side view; their sides from photos (below)."
+   "note": "Outlines read off the sheet's three views (tools/trace/at76/); the figures are the aircraft's measurements, not a copy of the drawing. ATR's Airport Planning Manuals aren't published on its public site; this is ATR's own dimensioned drawing, drawn as an illustration, so its confidence is medium. The 72-600 is the same airframe as the 72-500 (ATR's 72-600 fact sheet prints the same dimensions over the same views, as a picture). The plan view is drawn turned and was turned level; it draws the nacelles 4.4% further out than the front view and the printed propeller spacing, which the shape keeps. Doors from the side view; their sides from photos (below). Gear (`gear`): the sheet prints the 10.77 m wheelbase and 4.10 m track, and the 7.65 m height. Its side view draws the wheelbase's extension lines 11.07 m apart, so the main axle is where it draws it (12.767 m from the nose; the left-side photo EC-MJG below puts it at about 12.76 m) and the nose gear the printed 10.77 m ahead (1.997 m; the sheet draws it at 1.72 m and the photo at about 1.78 m, so the printed wheelbase and the drawings disagree by about 0.3 m). The main legs are in the fuselage's sponsons (`mount: \"fuselage\"`, half the printed track out): the side view draws the wheels' tops inside the sponson, whose bottom is 1.67 m below the centerline there (`top`), and the front view draws each pair of wheels right under its sponson with no strut showing. The wheels' spacing across (0.41 m main, 0.32 m nose) is the front view's, not a printed figure; the tires are EASA's (below). The ground is 2.15 m below the centerline: the sheet's own ground line, from which it draws its printed 7.65 m height (the extension lines are 7.65 m apart, at the sheet's scale). The only printed height is that one, and it lands 0.25 m above the drawn fin tip: taken from the shape's fin tip (5.25 m) it would put the ground at 2.40 m. EC-MJG (below) has the belly about 0.96 m over the ground at the nose wheel, which gives 2.15 m, so the fin tip, not the gear, is the likelier error; the shape's fin isn't changed here. The sheet prints no ground clearances, and 0.835 m is the propellers' clearance from the fuselage, not a height. The wing's depth (wing.depth) is the front view's (the recipe's raster, line centres at 207.6 px a meter): two lines, 0.48 m apart from the root to the nacelle, 0.44 m outboard of it, 0.34 m at 9.7 m out and 0.27 m at 12.6 m (a flap track fairing's bump at 7.3 m is skipped); their middle lands within 0.01 m of the traced wing.z, so z stands. Below the wing's root the front view draws the root fairing's side dropping to about 0.45 m above the centerline at 1.33 m out, and the gear sponsons bulging from the fuselage's lower sides: neither is a belly fairing under the wing, and the format has no part for a sponson, so neither is in the shape. Flaps: not added, as no source here prints their settings (EASA.A.084 refers its speeds and dimensions to the flight manual, which isn't public) or their slots. The plan draws a line ahead of the trailing edge at 0.14-0.15 of the chord from the root to the aileron (9.9 m out, the aileron to 12.6 m), with a break at 5.0 m (inboard and outboard flaps). No Commons photo from below with the flaps up was found to check it."
   },
   {
    "url": "https://www.atr-aircraft.com/wp-content/uploads/2020/07/Factsheets_-_ATR_72-600.pdf",
    "title": "ATR, ATR 72-600 fact sheet",
    "accessed": "2026-11-16",
    "note": "The 72-600's dimensions: the same as the 72-500's."
+  },
+  {
+   "url": "https://web.archive.org/web/20261015020645/https://www.easa.europa.eu/en/downloads/7358/en",
+   "title": "EASA, Type-Certificate Data Sheet No. EASA.A.084, ATR 42 / ATR 72 (Issue 14, 23 February 2026), Section 2 (ATR 72), 22. Wheels and Tyres",
+   "accessed": "2026-12-01",
+   "note": "The tire sizes (gear): main H 34 x 10.0 R16, nose 450x190-5 (or 453X190R5) for all ATR 72 models. Its dimensions, airspeed limits and flap settings are referred to the approved flight manual, so it gives no detents. EASA's own link (easa.europa.eu/en/downloads/7358/en) is behind a browser check; this is the Internet Archive's copy of 2026-10-15."
   },
   {
    "url": "https://commons.wikimedia.org/wiki/File:Binter_Canarias_ATR_72-600_(EC-MXQ)_@_TFS,_Jan_2019.jpg",
@@ -30,7 +36,7 @@
    "url": "https://commons.wikimedia.org/wiki/File:EC-MJG_-_Binter_Canarias_-_ATR72-600_(36575659514).jpg",
    "title": "Binter Canarias ATR 72-600 EC-MJG, left side (CC BY-SA 2.0)",
    "accessed": "2026-11-16",
-   "note": "Door sides only: the forward cargo door, forward exit and aft passenger door on the left, as the sheet draws them."
+   "note": "Door sides only: the forward cargo door, forward exit and aft passenger door on the left, as the sheet draws them. The gear's check: scaled by the fuselage's length (the photo is a little from ahead, so about 0.1 m), the nose axle is about 1.78 m from the nose and the main axles' middle about 12.76 m; the belly is about 0.96 m above the ground at the nose wheel (the fuselage's height at 63 px a meter). Only the measurements are taken."
   }
  ],
  "fuselage": {
@@ -188,6 +194,19 @@
    [4.828, 1.449],
    [7.276, 1.541],
    [13.485, 1.815]
+  ],
+  "depth": [
+   [1.397, 0.482],
+   [2.505, 0.482],
+   [3.468, 0.482],
+   [4.672, 0.441],
+   [5.395, 0.45],
+   [6.358, 0.438],
+   [8.285, 0.383],
+   [9.73, 0.337],
+   [10.694, 0.313],
+   [11.657, 0.287],
+   [12.62, 0.267]
   ]
  },
  "stabilizer": {
@@ -340,6 +359,29 @@
     [2.74, 0.461],
     [2.324, 0.385]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -2.15,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 1.997,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.32,
+    "tire": [0.45, 0.19]
+   },
+   {
+    "kind": "main",
+    "x": 12.767,
+    "y": 2.05,
+    "mount": "fuselage",
+    "top": [12.767, -1.67],
+    "wheels": 2,
+    "spacing": 0.41,
+    "tire": [0.864, 0.254]
+   }
   ]
  },
  "checks": [

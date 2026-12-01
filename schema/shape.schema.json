@@ -113,6 +113,30 @@
           "description": "Front view: z of the cross-section's widest line (default 0).",
           "type": "number"
         },
+        "wingFairing": {
+          "description": "The wing-to-body fairing (docs/SHAPES.md, Wing-to-body fairing): the belly fairing round the wing's root, filling the corner between the fuselage's lower side and the wing's underside. Left out: not measured (the wing meets a round fuselage).",
+          "type": "object",
+          "required": [
+            "x",
+            "full",
+            "section"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "x": {
+              "description": "Its front and aft ends along the body, meters from the nose, where it leaves and rejoins the fuselage (from below).",
+              "$ref": "#/$defs/range"
+            },
+            "full": {
+              "description": "Where it reaches and leaves its full section, meters from the nose (from below: where its sides run with the fuselage's).",
+              "$ref": "#/$defs/range"
+            },
+            "section": {
+              "description": "Front view: [y, z] of its lower outline at its full section, from the centerline out to where it meets the wing's underside.",
+              "$ref": "#/$defs/line"
+            }
+          }
+        },
         "hump": {
           "description": "An upper deck standing above the main tube (a 747's): `crown` is the main tube's own top beneath it, and paint on the fuselage stays on the main tube; the hump wears the crown's paint carried up.",
           "type": "object",
@@ -714,6 +738,14 @@
         },
         "z": {
           "description": "Front view: [y, z] of the surface's middle, root to tip. A high wing (the Dash 8's, ATR's) has its root on the crown: z there at or above the crown.",
+          "$ref": "#/$defs/line"
+        },
+        "depth": {
+          "description": "Front view: [y, meters] its top to its bottom along the span, where the drawing shows both lines clearly (from the root out). Left out: not measured (a renderer gives it a usual airfoil's thickness).",
+          "$ref": "#/$defs/line"
+        },
+        "bend": {
+          "description": "A wing's rise in level flight over the drawing's line (`z`, the aircraft on the ground), as [y, meters] from the root (0) to the tip, measured from openly licensed photos head-on in flight (docs/SHAPES.md). Left out: not measured (the wing is drawn as on the ground).",
           "$ref": "#/$defs/line"
         },
         "fairings": {

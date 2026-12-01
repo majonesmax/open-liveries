@@ -9,9 +9,21 @@
  "sources": [
   {
    "url": "https://customer.aero.bombardier.com/webd/BAG/CustSite/BRAD/RACSDocument.nsf/51aae8b2b3bfdf6685256c300045ff31/ec63f8639ff3ab9d85257c1500635bd8/$FILE/ATTE8Q23.pdf/CRJ700APMR15.pdf",
-   "title": "Bombardier, CRJ700 Airport Planning Manual (CSP B-020, Revision 15), 00-02-02 Dimensions: Table 1, Table 3, Figure 1 Aircraft Dimensions (sheets 1-2), Figure 4 Door Dimensions and Clearances",
+   "title": "Bombardier, CRJ700 Airport Planning Manual (CSP B-020, Revision 15), 00-02-02 Dimensions: Table 1, Table 3, Figure 1 Aircraft Dimensions (sheets 1-2), Figure 4 Door Dimensions and Clearances; 00-03-02 and 00-03-03 field length charts; 00-07-01 Figure 3 Footprint, Tire Size and Inflation Pressure",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off Figure 1's side, plan and front views (tools/trace/crj7/); the figures are the aircraft's measurements, not a copy of the drawing. The side view is drawn at the 1.8 degree static ground angle and was turned level. A T-tail (the tailplane on the fin's top fairing) with winglets and two CF34-8C nacelles on stub pylons on the rear fuselage. The side view draws the 20 cabin windows a side, the passenger door, the overwing exit (0.52 by 1.02 m drawn, Table 3's 0.51 by 0.97 m opening) and the forward and aft cargo doors, both on the left (Figure 4). The right side's service door is placed from Figure 4's dashed outline, relative to the passenger door. The aft cargo door's top is behind the nacelle in the drawing: its height is Table 3's 0.84 m. The engine's position is Detail A's: 59.6 in from the centerline to the nacelle's inner side and 61.1 in across, its middle 2.29 m out. All checks within 0.6%."
+   "note": "Dimensions and outlines read off Figure 1's side, plan and front views (tools/trace/crj7/); the figures are the aircraft's measurements, not a copy of the drawing. The side view is drawn at the 1.8 degree static ground angle and was turned level. A T-tail (the tailplane on the fin's top fairing) with winglets and two CF34-8C nacelles on stub pylons on the rear fuselage. The side view draws the 20 cabin windows a side, the passenger door, the overwing exit (0.52 by 1.02 m drawn, Table 3's 0.51 by 0.97 m opening) and the forward and aft cargo doors, both on the left (Figure 4). The right side's service door is placed from Figure 4's dashed outline, relative to the passenger door. The aft cargo door's top is behind the nacelle in the drawing: its height is Table 3's 0.84 m. The engine's position is Detail A's: 59.6 in from the centerline to the nacelle's inner side and 61.1 in across, its middle 2.29 m out. All checks within 0.6%. Gear: Table 2 prints the 15.01 m (590.9 in) wheelbase, the 4.12 m (162.2 in) track and the tires (main H36 x 12.0-18, nose H20.5 x 6.75-10); 00-07-01 Figure 3 prints the same (590.98 in, 162.0 in), the main wheels 0.62 m apart and the nose wheels 0.31 m. The main axle is the side view's wheel centre (17.07 m; the drawing's nose wheel lands 14.94 m ahead of it) and the nose gear is that less the printed wheelbase. The ground is 2.89 m below the centerline: the mean of Figure 1's average clearances less each part's height in the shape: the passenger door's sill (1.73 m, giving 2.42 m), the aft cargo door's sill (2.31 m, 2.93 m), the fin's top (7.46 m, 3.20 m; Table 1 prints 7.51 m), the tailplane's tip (6.67 m, 3.27 m), the nacelle's top (4.18 m, 2.69 m) and the winglet's tip (3.25 m, 2.85 m). They spread 0.86 m because the aircraft stands nose down (Table 1's 1.8-degree static ground angle, at which the sheet draws it; the shape was turned level), so parts further aft read deeper. The sheet's ground line runs 2.32 m under the nose tire in the shape's level frame and 2.80 m under the main one, and 2.83 m below the centerline on the front view. The wing's depth (wing.depth) and the wing-to-body fairing's section are read off sheet 1's front view (layers.py --mode strokes --color 0,0,0, the recipe's clip and scale, line centres at 230.9 px a meter; the stored anchors land on the re-rasterized lines). The front view draws the wing's lower outline all the way in to the fairing: the root is 0.64 m deep, 0.46 m at 3.5 m out and 0.14 m at the tip. The middles of the upper and lower lines land within 0.02 m of wing.z, which is kept. The fairing is a flat-bottomed box under the belly, 1.75 m below the centerline (0.40 m under the fuselage's circle), turning up at about 1.15 m out to meet the wing's lower line at 1.25 m (1.52 m below the centerline), carried along it to the root. Its ends along the body (x) are the side view's outline of it on the fuselage's side: from 11.43 m, 1.8 m ahead of the wing's root, to 21.77 m, 3.6 m behind it. Its full run is where the side view's lower outline reaches the section's depth (within 0.05 m): from 15.9 to 19.3 m, around the main gear's bay. Both land 2.3 m ahead of the CRJ900's, its forward plug's length. Slats: the plan draws three, from 2.36 m out (the body's first 1 m bare, as the paper says) with breaks at 5.51 and 8.96 m to 10.97 m, at 0.13-0.15 of the chord inboard and 0.15-0.17 outboard (the paper: 15% at the break, 17% at the tip). Their angle (25 degrees for approach and landing, 20 for take-off) is the paper's."
+  },
+  {
+   "url": "https://icas.org/ICAS_ARCHIVE/ICAS2002/PAPERS/3101.PDF",
+   "title": "Kafyeke, Pépin and Kho (Bombardier Aerospace), Development of High-Lift Systems for the Bombardier CRJ-700, ICAS 2002 Congress, paper 3101",
+   "accessed": "2026-12-01",
+   "note": "The flaps' slots, chords and approach setting, and the slats' extent, chord and angle: double-slotted hinged flaps, the inboard one a constant 33 in chord with a spring-loaded vane, the outboard one 24% of the wing's chord with a fixed vane, geared 8/9 to the inboard; inboard settings 10 and 20 for take-off, 30 for approach and 45 for landing; three slats, 15% of the chord at the break and 17% at the tip, leaving an inboard segment bare, at 20 degrees for take-off and 25 for approach and landing."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_Express_Bombardier_CRJ900_C-FKJZ_departing_Boston_March_2025.jpg",
+   "title": "4300streetcar, Air Canada Express Bombardier CRJ900 C-FKJZ departing Boston March 2025 (Wikimedia Commons, CC BY 4.0), 2025-03-11",
+   "accessed": "2026-12-01",
+   "note": "The flaps' chords, read on this CRJ900 from below with the flaps up and carried to the CRJ700, whose flaps are the same (CRJ9's flaps note). Only the measurements are taken."
   }
  ],
  "fuselage": {
@@ -110,7 +122,22 @@
    [28.362, 0.333],
    [29.68, 0.152]
   ],
-  "widest": 0.071
+  "widest": 0.071,
+  "wingFairing": {
+   "x": [11.43, 21.77],
+   "full": [15.9, 19.3],
+   "section": [
+    [0.0, -1.748],
+    [0.446, -1.735],
+    [0.879, -1.718],
+    [1.096, -1.713],
+    [1.139, -1.7],
+    [1.182, -1.657],
+    [1.226, -1.575],
+    [1.247, -1.518],
+    [1.343, -1.506]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -199,11 +226,66 @@
    [8.24, -0.949],
    [11.096, -0.856]
   ],
+  "depth": [
+   [1.343, 0.64],
+   [1.745, 0.637],
+   [2.612, 0.55],
+   [3.478, 0.463],
+   [4.344, 0.377],
+   [5.21, 0.325],
+   [6.076, 0.295],
+   [6.943, 0.264],
+   [7.809, 0.234],
+   [8.675, 0.204],
+   [9.541, 0.173],
+   [10.407, 0.152],
+   [11.057, 0.139]
+  ],
   "fairings": [
    {"y": 4.14, "x": [16.71, 18.78], "depth": 0.3, "width": 0.16},
    {"y": 5.43, "x": [17.38, 18.94], "depth": 0.22, "width": 0.14},
    {"y": 6.49, "x": [17.73, 19.25], "depth": 0.22, "width": 0.14},
    {"y": 7.61, "x": [18.14, 19.56], "depth": 0.2, "width": 0.14}
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [1.343, 4.66],
+     "chord": 0.22,
+     "slots": 2
+    },
+    {
+     "y": [4.66, 8.06],
+     "chord": 0.26,
+     "slots": 2
+    }
+   ],
+   "detents": {
+    "takeoff": 10,
+    "takeoff-20": 20,
+    "landing": 45
+   },
+   "note": "Figure 1 sheet 2's plan: the inboard flap from the body to 4.66 m out, the outboard flap from there to the aileron (8.06 m; the aileron to 9.86 m). The plan's line ahead of the trailing edge is the spoilers' (0.14-0.18 of the chord inboard, 0.20 outboard), so the chords are the CRJ900's, read from below on C-FKJZ (CRJ9's flaps note): the two types have the same flaps at the same stations, and ICAS 2002 paper 3101, written on the CRJ700, prints the inboard flap's chord as a constant 33 in and the outboard flap's as 24% of the wing's, which the photo agrees with. Settings: 00-03-02's take-off charts (Figure 1: Flaps 10 degrees/slats mid, Flaps 20 degrees/slats extended) and landing chart (00-03-03 Figure 1: flaps 45 degrees, slats extended). The paper gives 30 for approach; no planning manual or type certificate read here prints it, so it's left out. Double-slotted (2): the paper."
+  },
+  "slats": [
+   {
+    "y": [2.36, 5.51],
+    "kind": "slat",
+    "chord": 0.14,
+    "angle": 25
+   },
+   {
+    "y": [5.51, 8.96],
+    "kind": "slat",
+    "chord": 0.16,
+    "angle": 25
+   },
+   {
+    "y": [8.96, 10.97],
+    "kind": "slat",
+    "chord": 0.16,
+    "angle": 25
+   }
   ]
  },
  "stabilizer": {
@@ -412,6 +494,27 @@
     [3.352, 0.444],
     [3.309, 0.4]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -2.894,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 2.06,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.31,
+    "tire": [0.521, 0.171]
+   },
+   {
+    "kind": "main",
+    "x": 17.07,
+    "y": 2.06,
+    "wheels": 2,
+    "spacing": 0.62,
+    "tire": [0.914, 0.305]
+   }
   ]
  },
  "checks": [

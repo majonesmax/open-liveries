@@ -65,17 +65,17 @@ goes. Then it draws the plane.
 ## What's in it
 
 <!-- stats:start -->
-*Counted by `tools/stats.py` on 2026-11-27.*
+*Counted by `tools/stats.py` on 2026-11-30.*
 
-- **389 schemes** from **198 airlines**: 279 standard, 81 special, 24 retro, 5 alliance.
-- **332 drawn** with colored areas you can reproduce. The other 57 are described in words only so far. 365 have their titles set out, 332 their logos placed.
-- **198 airlines' everyday schemes** (279 with freighter and older variants), plus **93 operators** that fly in another airline's paint (regionals in their mainline's).
+- **393 schemes** from **202 airlines**: 283 standard, 81 special, 24 retro, 5 alliance.
+- **335 drawn** with colored areas you can reproduce. The other 58 are described in words only so far. 369 have their titles set out, 336 their logos placed.
+- **202 airlines' everyday schemes** (283 with freighter and older variants), plus **93 operators** that fly in another airline's paint (regionals in their mainline's).
 - **1500 airframes tagged** (registration, usually its ICAO address, and the scheme it wears): 1490 current and 10 past. 193 have their own tail art.
 - **86 leads**: special schemes seen on public lists, not yet researched.
 
 | Scheme confidence | Schemes |
 |---|--:|
-| medium | 276 |
+| medium | 280 |
 | high | 83 |
 | low | 30 |
 
@@ -103,10 +103,10 @@ Sources cited by the schemes:
 
 | Source | Citations |
 |---|--:|
-| dated photo (Wikimedia Commons) | 1829 |
+| dated photo (Wikimedia Commons) | 1871 |
 | aviation press and other | 231 |
 | Wikipedia | 165 |
-| the airline or its press release | 57 |
+| the airline or its press release | 62 |
 | aircraft database (hexdb) | 1 |
 
 | Most airframes tagged (airline) | Airframes |

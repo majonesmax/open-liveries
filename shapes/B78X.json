@@ -7,9 +7,33 @@
   "sources": [
     {
       "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/787.pdf",
-      "title": "Boeing, 787 Airplane Characteristics for Airport Planning (D6-58333 Rev Q, October 2025), 2.2.3 General Dimensions: Model 787-10; 2.7.1 Door Locations",
+      "title": "Boeing, 787 Airplane Characteristics for Airport Planning (D6-58333 Rev Q, October 2025), 2.2.3 General Dimensions: Model 787-10; 2.3.3 Ground Clearances; 2.7.1 Door Locations; 3.3 and 3.4 Runway Length Requirements; 7.2 Landing Gear Footprint",
       "accessed": "2026-11-15",
-      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b78x/), starting from the 787-9's points moved by the two fuselage plugs; the figures are the aircraft's measurements, not a copy of the drawing. Door 3 and the forward and aft cargo doors are placed from the door-location table; the cockpit panes are the 787-9's (the same nose). The sheet prints the engine 9.71 m out; its own drawing has it at 9.92 m, where the 787-9's sheet prints 9.91 m for the same wing, so the shape keeps the drawing's."
+      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b78x/), starting from the 787-9's points moved by the two fuselage plugs; the figures are the aircraft's measurements, not a copy of the drawing. Door 3 and the forward and aft cargo doors are placed from the door-location table; the cockpit panes are the 787-9's (the same nose). The sheet prints the engine 9.71 m out; its own drawing has it at 9.92 m, where the 787-9's sheet prints 9.91 m for the same wing, so the shape keeps the drawing's. Re-read on Rev O (February 2023, the same sheet, 2.2.3 General Dimensions: Model 787-10, page index 21 in Rev O; Boeing's link now 404s, the Internet Archive keeps it): the wing's depth and its middle line inboard of the engine (the first tracing couldn't see its lower line there, so the root sat about 0.5 m high), and the wing-to-body fairing's section from the front view. Its ends are the side view's outline behind the engine; they sit the same on the 787-8, -9 and -10 sheets measured from the engine's inlet, within 0.15 m. The sheet is coarser than the 787-9's (lines in steps of about 0.12 m), so these are good to about 0.1 m. Gear (Rev O, the Internet Archive's capture of 13 October 2025: https://web.archive.org/web/20251013221113id_/https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/787.pdf): the nose gear 5.41 m from the nose (17 ft 9 in), the 28.88 m wheelbase and 9.80 m track (32 ft 2 in) from 2.2.3, which 7.2 prints the same; 7.2's tire sizes (40 x 16.0 R16 nose, 54 x 21.0 R23 main) and spacings: the nose wheels 0.72 m apart, the main bogie's wheels 60 in (152 cm) across an axle and its axles 59.5 in (151 cm) apart (its outer tires' printed width over the gear checks within 0.05 m). The ground is 5.19 m below the centerline: the mean of 2.3.3's fuselage top A, fuselage bottom D (at its arrow, 15.2 m from the nose on the figure's scale, set by its nose and main gear), engine F, wingtip J, horizontal stabilizer M and fin N heights (middles of their minimum and maximum) less each part's height in the shape. They spread 0.37 m, from 5.02 m (F) to 5.39 m (M); the passenger door sills B, E and L give 4.86-5.40 m (mean 5.08 m). The tail's parts read a lower ground than the nose's on all three types: the sheets draw the aircraft standing slightly nose down (2.2 and 2.3 slope the ground line about 0.7 degrees), while the shape is level, so the mean is taken. Flaps: the landing charts (3.4.5 and 3.4.6: flaps 30 and 25; 30 the largest printed). The takeoff charts (3.3.17 to 3.3.24) name no flap setting; the plan view draws no flap lines, so the panels are measured on a Commons photo from below (wing.flaps.note)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_planform.jpg",
+      "title": "Compdude123, Boeing 787-8 planform (Wikimedia Commons, CC BY-SA 3.0), 2011-08-05",
+      "accessed": "2026-12-01",
+      "note": "The wing-to-body fairing's full-width run, measured from below on N787BA and placed from the engine's inlet as on the 787-9 (shapes/B789.json). Only the measurements are taken."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Front_view_of_B787_Approaching_at_Oshkosh_2011_(5998069021).jpg",
+      "title": "H. Michael Miley, Front view of B787 Approaching at Oshkosh 2011 (Wikimedia Commons, CC BY-SA 2.0), 2011-07-29",
+      "accessed": "2026-12-01",
+      "note": "The wing's rise in flight (wing.bend), measured on N787BA (the first 787-8) head-on on approach with a 400 mm lens: an orthographic camera fitted to the fin's tip, both engines and a tailplane tip (within 0.15 m; 2.6 degrees below, yawed 3.2, banked 4.4), then each wing's top edge solved for its height along the span against the plan's edges. The two wings agree within 0.1 m of one smooth curve (2.1 m up at the tip over the drawing's ground line). Only the measurements are taken. Measured on a 787-8 and carried to this wing by its share of the span: the -9's and -10's wing has the -8's planform, but its load in flight differs (heavier), so it's a close stand-in, not this type's own."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N1015X_Air_Tahiti_Nui_Boeing_787-9_Dreamliner_34.jpg",
+      "title": "New York-air, N1015X Air Tahiti Nui Boeing 787-9 Dreamliner 34 (Wikimedia Commons, CC BY-SA 4.0), 2019-06-17",
+      "accessed": "2026-12-01",
+      "note": "The flaps' ends and chords (wing.flaps.note), measured on the Air Tahiti Nui 787-9 (F-OVAA on its wing) from below with the flaps up at the 2019 Paris Air Show, at the full 6720 px, rotated 5.3 degrees to put the fuselage level. Each row across a wing is at one span; the flap's front edge shows as a dark gap line along the span. The aircraft is rolled about 26 degrees to the camera, so a row's distance out is solved with the wing's height in flight (wing.z with wing.bend): the roll and scale are fitted to the two wingtips, and the engines then land at 9.34 and 10.58 m (their mean 9.96 m against the shape's 9.964 m) and the two outboard flap track fairings at 14.72 and 19.06 m (the shape's 14.62 and 18.93 m). Carried to this type's wing by y. Only the measurements are taken."
+    },
+    {
+      "url": "https://www.flightglobal.com/787-design-highlights-systems-and-materials/102094.article",
+      "title": "Jon Ostrower, 787 design highlights: systems and materials (Flightglobal, 17 October 2011)",
+      "accessed": "2026-12-01",
+      "note": "The trailing edge's devices: fourteen drooped spoilers bridge the gap between the wing and the extended flaps and \"eliminate the need for fore flaps\" (so each flap is one element, single-slotted), and the flaperons droop with the high-lift system, act as ailerons and rise as spoilers on landing. It prints no droop angle."
     }
   ],
   "fuselage": {
@@ -261,7 +285,20 @@
       [67.399, 0.002],
       [67.46, 0.0]
     ],
-    "widest": 0.637
+    "widest": 0.637,
+    "wingFairing": {
+      "x": [22.27, 41.05],
+      "full": [26.76, 37.16],
+      "section": [
+        [0, -2.969],
+        [1.9, -2.969],
+        [2.332, -2.926],
+        [2.591, -2.796],
+        [2.764, -2.537],
+        [2.98, -2.3],
+        [3.261, -1.997]
+      ]
+    }
   },
   "fin": {
     "leading": [
@@ -571,7 +608,11 @@
       [30.015, 46.361]
     ],
     "z": [
-      [3.153, -0.68],
+      [3.153, -1.225],
+      [5.398, -0.869],
+      [6.435, -0.745],
+      [7.471, -0.599],
+      [7.99, -0.567],
       [11.682, -0.032],
       [11.852, -0.032],
       [11.94, -0.023],
@@ -627,10 +668,60 @@
       [29.743, 2.468],
       [30.015, 2.559]
     ],
+    "depth": [
+      [3.261, 1.56],
+      [5.398, 1.33],
+      [6.435, 1.08],
+      [7.471, 1.03],
+      [7.99, 0.96],
+      [12.96, 0.54],
+      [13.82, 0.48],
+      [15.55, 0.48],
+      [17.27, 0.49]
+    ],
+    "bend": [
+      [2.894, 0],
+      [7.795, 0.05],
+      [11.832, 0.19],
+      [15.869, 0.42],
+      [19.906, 0.75],
+      [23.943, 1.2],
+      [26.971, 1.61],
+      [30.015, 2.11]
+    ],
     "fairings": [
-     {"y": 14.69, "x": [35.65, 39.54], "depth": 0.25, "width": 0.4},
-     {"y": 19.0, "x": [37.85, 41.7], "depth": 0.22, "width": 0.38}
-    ]
+      {
+        "y": 14.69,
+        "x": [35.65, 39.54],
+        "depth": 0.25,
+        "width": 0.4
+      },
+      {
+        "y": 19.0,
+        "x": [37.85, 41.7],
+        "depth": 0.22,
+        "width": 0.38
+      }
+    ],
+    "flaps": {
+      "segments": [
+        {
+          "y": [2.894, 10.35],
+          "chord": 0.12,
+          "slots": 1
+        },
+        {
+          "y": [12.14, 21.37],
+          "chord": 0.18,
+          "slots": 1
+        }
+      ],
+      "detents": {
+        "landing-25": 25,
+        "landing": 30
+      },
+      "note": "The sheet's plan view draws no flap lines, so the panels are read on a Commons photo of a 787-9 from below with the flaps up (F-OVAA, the 2019 Paris Air Show), each row's distance out solved for the aircraft's roll (the source's note). Its trailing edge has four surfaces a side: the inboard flap from the body to a slanted joint about 10.35 m out, just behind the engine's pylon; the flaperon from there to 12.14 m; the outboard flap from there to 21.37 m; and the aileron to about 25.1 m. The two wings read the joints within 0.13 m (12.09 and 12.19 m, 21.36 and 21.37 m; the inboard joint shows on one wing only), so the ends are good to about 0.3 m. Each chord is from the flap's front gap line to the trailing edge over the wing's chord, row by row: the inboard flap's is about 1.2 m along its span, 0.11 of the chord at the root to 0.14 at 8 m (0.12 the median on both wings); the outboard flap's 0.17-0.19 on one wing and 0.15-0.17 on the other (0.18 and 0.17 the medians, 0.18 taken); the flaperon's 0.15 and the aileron's 0.20-0.26 beyond. Those shares are read across the photo's rows, which are foreshortened about 0.84 along the body; that cancels in a share. The flaperon droops with the flaps (Flightglobal, 2011) but is a hinged surface with no slot and no printed droop, which the format doesn't hold, so it's left out: the wing between 10.35 and 12.14 m stays up. Settings: the landing charts (3.4.5 and 3.4.6: flaps 30 and 25; 30 the largest printed). The takeoff charts (3.3.17 to 3.3.24) name no flap setting. Single-slotted: Flightglobal (2011) on the drooped spoilers doing away with fore flaps; the photo shows one gap line on each flap. Slats aren't measured: from below only their lower edge shows, about 0.3 m behind the leading edge, far short of their chord, and no source here prints their travel. Measured on a 787-9 (F-OVAA, Commons, from below) and carried to this wing by y: the -10 keeps the -9's wing."
+    }
   },
   "stabilizer": {
     "leading": [
@@ -970,6 +1061,28 @@
         [2.289, 0.572],
         [2.44, 0.745]
       ]
+    ]
+  },
+  "gear": {
+    "ground": -5.19,
+    "legs": [
+      {
+        "kind": "nose",
+        "x": 5.41,
+        "y": 0,
+        "wheels": 2,
+        "spacing": 0.72,
+        "tire": [1.016, 0.406]
+      },
+      {
+        "kind": "main",
+        "x": 34.29,
+        "y": 4.9,
+        "wheels": 4,
+        "spacing": 1.52,
+        "tandem": 1.51,
+        "tire": [1.372, 0.533]
+      }
     ]
   },
   "checks": [

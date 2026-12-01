@@ -21,6 +21,11 @@ export const MISSING_COLOR = '#ff00ff';
 export const WINDOW_GLASS = '#2b3442';
 export const COCKPIT_GLASS = '#1f2733';
 /**
+ * A cabin window's rim, as a real one's light reveal: it keeps the windows reading through dark lettering laid across
+ * them (Volaris's navy "volaris"), where dark glass alone vanished into it. Faint on white paint.
+ */
+export const WINDOW_RIM = '#d3dae3';
+/**
  * A light rim round each cockpit pane, as real glass catches the sky at its edges: it keeps the panes visible on a
  * dark cockpit mask (Air Canada's black), where dark glass alone would leave the nose looking windowless.
  */

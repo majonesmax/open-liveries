@@ -9,9 +9,21 @@
  "sources": [
   {
    "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/757_Rev_H.pdf",
-   "title": "Boeing, 757 Airplane Characteristics for Airport Planning (D6-58327 Rev H, December 2024), 2.2.1 General Dimensions: Model 757-200, -200PF; 2.7.1 Door Clearances; 2.3.1 Ground Clearances: Model 757-200, -200PF; 7.2 Landing Gear Footprint: Model 757-200, -200PF, -300",
+   "title": "Boeing, 757 Airplane Characteristics for Airport Planning (D6-58327 Rev H, December 2024), 2.2.1 General Dimensions: Model 757-200, -200PF; 2.7.1 Door Clearances; 2.3.1 Ground Clearances: Model 757-200, -200PF; 7.2 Landing Gear Footprint: Model 757-200, -200PF, -300; 3.3.1-3.3.10 F.A.R. Takeoff Runway Length Requirements: Model 757-200; 3.4.1, 3.4.2 F.A.R. Landing Runway Length Requirements: Model 757-200",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b752/); the figures are the aircraft's measurements, not a copy of the drawing. Plain wingtips (the document has no winglet sheet; many US 757-200s now fly with blended winglets, which this shape doesn't have) and the PW2000's nacelle (a short fan cowl, the core's nozzle behind; the RB211's is longer). The sheet draws the cabin windows; the seven behind the wing's lines in the drawing are placed at its own window pitch. Doors 1, 2 and 4 and the cargo doors sit within 1 cm of the door table (2.7.1). Checks over 1.5%: the side view draws the fuselage 4.19 m tall between its own dimension arrows, labelled 4.01 m (+4.5%), and its belly 0.12 m lower aft of the wing, so over the middle third it reads +6.0%; the plan's width is as printed and the front view's section is 3.93 m tall, so it's the side view's drawing: the tube is fit to the printed height (fit_height.py; the check's +1.6% is the wing-body fairing). The front view draws the nacelle 2.34 m across where the sheet prints 2.46 m (RR) and 2.69 m (PW); kept the drawing's. Gear: the nose gear 5.89 m from the nose, the 18.29 m wheelbase and 7.32 m track from 2.2.1; 7.2's tire sizes (H31 x 13.0-12 nose, H40 x 14.5-19 main), spacings (0.61 m, 0.86 m) and bogie (1.14 m). The ground is 4.22 m below the centerline: the mean of 2.3.1's A (the crown at the nose), K (the fin) and L (the nacelle) less each part's height in the shape (4.13-4.30 m); its M and O are left out, as the figure doesn't make clear which wingtip or tailplane point they reach."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b752/); the figures are the aircraft's measurements, not a copy of the drawing. Plain wingtips (the document has no winglet sheet; many US 757-200s now fly with blended winglets, which this shape doesn't have) and the PW2000's nacelle (a short fan cowl, the core's nozzle behind; the RB211's is longer). The sheet draws the cabin windows; the seven behind the wing's lines in the drawing are placed at its own window pitch. Doors 1, 2 and 4 and the cargo doors sit within 1 cm of the door table (2.7.1). Checks over 1.5%: the side view draws the fuselage 4.19 m tall between its own dimension arrows, labelled 4.01 m (+4.5%), and its belly 0.12 m lower aft of the wing, so over the middle third it reads +6.0%; the plan's width is as printed and the front view's section is 3.93 m tall, so it's the side view's drawing: the tube is fit to the printed height (fit_height.py; the check's +1.6% is the wing-body fairing). The front view draws the nacelle 2.34 m across where the sheet prints 2.46 m (RR) and 2.69 m (PW); kept the drawing's. Gear: the nose gear 5.89 m from the nose, the 18.29 m wheelbase and 7.32 m track from 2.2.1; 7.2's tire sizes (H31 x 13.0-12 nose, H40 x 14.5-19 main), spacings (0.61 m, 0.86 m) and bogie (1.14 m). The ground is 4.22 m below the centerline: the mean of 2.3.1's A (the crown at the nose), K (the fin) and L (the nacelle) less each part's height in the shape (4.13-4.30 m); its M and O are left out, as the figure doesn't make clear which wingtip or tailplane point they reach. Re-read on 2026-12-01 from the same Rev H (boeing.com's link) for the wing's depth, its middle line inboard, the wing-to-body fairing and the flap settings; the gear is as before. The front view (layers.py --mode fills, the recipe's clip and scale, line centres at 108.0 px a meter; the stored anchors land on the re-rasterized lines, within 0.07 m) draws the wing's upper and lower lines from the root out, the lower hidden only behind the nacelle (5.9-6.9 m). The root was placed from the upper line alone (the anchors trace the lower line only from 6.9 m): wing.z at the root is now the middle of the two lines, 0.36 m lower (-1.023), with measured middles out to 5.85 m. From 6.76 m out the traced line is within 0.01 m of the drawing's middle and is kept. The wing is 1.09 m deep at the root, 0.66 m just inboard of the nacelle, 0.56 m just outboard of it and 0.21 m near the tip. The fairing's section is the front view's outline under the fuselage: a flat bottom 0.51 m below the fuselage circle's out to 0.96 m, then rounding up to the wing's lower line at the fuselage's side (its last point is the wing's lower line at the root). It's tied to the shape by the circle's top and bottom (the front view draws the circle 3.96 m tall, the shape's tube is 4.01 m), which puts the flat bottom at -2.48 m. The side view draws the fairing's bottom 0.24 m below its tube's belly, but that tube is drawn 4.5% tall, so the front view's depth is taken. The shape's belly line through the fairing (to -2.09 m at 30 m) is the side view's scaled with the tube by fit_height.py and sits about 0.38 m above the section's bottom. The side view draws the fairing as an oval over the wing's root: it leaves the fuselage's sides at its fore and aft tips (14.89 and 30.28 m), and its lower line crosses the belly line at 15.9 m and 28.6 m, taken as the full run (good to about 0.2 m). The Commons photo of N19136 from below (wing.flaps) agrees on the ends: the fairing's outline leaves the fuselage's sides at about 15.1 and 30.3 m."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:United_Boeing_757-200_N19136_planform_view.jpg",
+   "title": "4300streetcar, United Boeing 757-200 N19136 planform view (Wikimedia Commons, CC BY 4.0), 2025-01-04",
+   "accessed": "2026-12-01",
+   "note": "From directly below with the flaps up, nearly level, nose left. The copy used is 1920 px wide, about 35.3 px a meter along the body (the shape's 46.97 m, nose tip to tail cone) and 35.0 across it. It gives the flaps' panels and chords (wing.flaps.note) and a check on the wing-to-body fairing's ends. The aircraft has blended winglets, which this shape doesn't; the span positions are read inboard of them. Only the measurements are taken."
+  },
+  {
+   "url": "https://ntrs.nasa.gov/citations/19960052267",
+   "title": "Rudolph, High-Lift Systems on Commercial Subsonic Airliners, NASA Contractor Report 4746 (September 1996), section 2.1.5 Boeing 757 (page 54) and Table 2.2 (page 83)",
+   "accessed": "2026-12-01",
+   "note": "The flaps' slots (wing.flaps): the 757's trailing-edge flap is double-slotted both inboard and outboard (a main and an aft flap), with no inboard aileron, and single-slotted thrust gates behind the engines."
   }
  ],
  "fuselage": {
@@ -150,7 +162,25 @@
    [46.969, 0.068],
    [46.97, 0.13]
   ],
-  "widest": 0.265
+  "widest": 0.265,
+  "wingFairing": {
+   "x": [14.89, 30.28],
+   "full": [15.9, 28.6],
+   "section": [
+    [0.0, -2.476],
+    [0.963, -2.476],
+    [1.055, -2.466],
+    [1.148, -2.452],
+    [1.24, -2.424],
+    [1.333, -2.391],
+    [1.426, -2.344],
+    [1.518, -2.279],
+    [1.611, -2.199],
+    [1.703, -2.11],
+    [1.796, -1.933],
+    [1.935, -1.569]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -255,7 +285,15 @@
    [18.958, 29.039]
   ],
   "z": [
-   [1.935, -0.659],
+   [1.935, -1.023],
+   [2.5, -0.968],
+   [3.0, -0.908],
+   [3.5, -0.843],
+   [4.0, -0.778],
+   [4.5, -0.723],
+   [5.0, -0.661],
+   [5.5, -0.604],
+   [5.85, -0.575],
    [6.758, -0.457],
    [6.908, -0.459],
    [7.087, -0.448],
@@ -271,11 +309,76 @@
    [18.897, 0.609],
    [19.069, 0.608]
   ],
+  "depth": [
+   [1.935, 1.092],
+   [2.5, 1.046],
+   [3.0, 0.981],
+   [3.5, 0.916],
+   [4.0, 0.852],
+   [4.5, 0.796],
+   [5.0, 0.734],
+   [5.5, 0.68],
+   [5.85, 0.657],
+   [7.0, 0.555],
+   [8.0, 0.509],
+   [9.0, 0.477],
+   [10.0, 0.452],
+   [11.0, 0.426],
+   [12.0, 0.403],
+   [13.0, 0.37],
+   [14.0, 0.352],
+   [15.0, 0.315],
+   [16.0, 0.296],
+   [17.0, 0.268],
+   [18.0, 0.245],
+   [18.9, 0.206]
+  ],
   "fairings": [
-   {"y": 6.39, "x": [22.53, 27.02], "depth": 0.68, "width": 0.29},
-   {"y": 9.15, "x": [22.67, 27.21], "depth": 0.54, "width": 0.31},
-   {"y": 12.46, "x": [24.54, 28.24], "depth": 0.42, "width": 0.28}
-  ]
+   {
+    "y": 6.39,
+    "x": [22.53, 27.02],
+    "depth": 0.68,
+    "width": 0.29
+   },
+   {
+    "y": 9.15,
+    "x": [22.67, 27.21],
+    "depth": 0.54,
+    "width": 0.31
+   },
+   {
+    "y": 12.46,
+    "x": [24.54, 28.24],
+    "depth": 0.42,
+    "width": 0.28
+   }
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [1.925, 5.73],
+     "chord": 0.24,
+     "slots": 2
+    },
+    {
+     "y": [5.73, 7.61],
+     "chord": 0.26,
+     "slots": 1
+    },
+    {
+     "y": [7.61, 14.33],
+     "chord": 0.3,
+     "slots": 2
+    }
+   ],
+   "detents": {
+    "takeoff-5": 5,
+    "takeoff": 15,
+    "takeoff-20": 20,
+    "landing": 30
+   },
+   "note": "Read on a Commons photo of a 757-200 from below with the flaps up (N19136, 4300streetcar), as the sheet's plan view draws no flap lines. The photo is close to level. Each span position is the mean of the two wings' readings over 35.0 px a meter, the mean of the scales the tailplane's printed span (34.9) and the wing's tips at the winglets' roots (35.1, against the shape's 19.07 m) give. Its trailing edge has four surfaces a side: the inboard flap from the body to 5.73 m, the thrust gate behind the engine from there to 7.61 m (where the trailing edge's sweep starts, 7.27-7.84 m in the shape), the outboard flap from there to 14.33 m and the aileron to the tip. The two wings' ends agree within 0.2 m. Each chord is from the flap's front gap line to the trailing edge over the wing's chord, row by row along the body, with the leading edge a straight line fitted where the nacelle doesn't hide it. The inboard flap's front line runs straight across the body's axis, so its share grows from about 0.21 at the root to 0.27 at its outer end (medians 0.23 and 0.24 on the two wings, 0.24 taken). The thrust gate's reads 0.22-0.29 (0.26) and the outboard flap's 0.27-0.32 (0.30 and 0.31, 0.30 taken). Readings on the main and aft flaps' gap line or on the canoes' shadows (about 0.13) are left out. Settings: the takeoff charts' flaps 5, 15 and 20 (3.3.1-3.3.10, the 757-200's) and the landing charts' flaps 30 (3.4.1 and 3.4.2, the largest printed). Slots: NASA CR-4746 (both flaps double-slotted, a main and an aft flap; the thrust gates single-slotted). The aileron isn't modeled. Slats aren't measured: CR-4746 gives their travel (28 degrees inboard, 32 outboard), but the plan view draws none of their ends."
+  }
  },
  "stabilizer": {
   "leading": [
@@ -521,8 +624,23 @@
  "gear": {
   "ground": -4.22,
   "legs": [
-   {"kind": "nose", "x": 5.89, "y": 0, "wheels": 2, "spacing": 0.61, "tire": [0.787, 0.33]},
-   {"kind": "main", "x": 24.18, "y": 3.66, "wheels": 4, "spacing": 0.86, "tandem": 1.14, "tire": [1.016, 0.368]}
+   {
+    "kind": "nose",
+    "x": 5.89,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.61,
+    "tire": [0.787, 0.33]
+   },
+   {
+    "kind": "main",
+    "x": 24.18,
+    "y": 3.66,
+    "wheels": 4,
+    "spacing": 0.86,
+    "tandem": 1.14,
+    "tire": [1.016, 0.368]
+   }
   ]
  },
  "checks": [

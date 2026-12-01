@@ -9,9 +9,15 @@
  "sources": [
   {
    "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/MD11.pdf",
-   "title": "Boeing, MD-11 Airplane Characteristics for Airport Planning (Rev E), 2.2 General Airplane Dimensions, 2.3 Ground Clearances, 2.7.2 Cargo Loading Doors - Main Deck (MD-11F/CF), 2.7.3 Cargo Loading Doors, Lower Deck",
+   "title": "Boeing, MD-11 Airplane Characteristics for Airport Planning (Rev E), 2.2 General Airplane Dimensions, 2.3 Ground Clearances, 2.7.2 Cargo Loading Doors - Main Deck (MD-11F/CF), 2.7.3 Cargo Loading Doors, Lower Deck, 3.4 FAR Landing Runway Length Requirements (3.4.1 flaps 35, 3.4.2 flaps 50), 7.2 Footprint",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views of 2.2 (tools/trace/md11/); the figures are the aircraft's measurements, not a copy of the drawing. The freighter: no cabin windows; its main-deck cargo door (left) placed from 2.7.2 (11.6 m to its middle, 3.56 m wide, 2.59 m tall, its sill with the main doors'); doors 1 and 2 as drawn (2.7.2's elevation draws both on the freighter; doors 3 and 4 left out); the lower-deck cargo doors (right) from 2.7.3's figures (the sheet draws them 0.7 m and 0.3 m aft of those), the bulk cargo door (left) as drawn. The sheet is a picture of about 26 px a meter and not quite to one scale: scaled by its printed 58.6 m to the tail cone, its overall length, span, engine position and inlet are within 0.8% of their printed figures, but its plan draws the tailplane 4% short of the printed 18.03 m and the wing's root and the wingtip dimension point 0.35 m and 0.9 m ahead of their printed distances (the shape keeps the drawing's), its side view the tube 1.7% taller than the printed 6.02 m (fit to it: fit_height.py) and its front view the fuselage's circle 5% large (tied to the side by the circle's centre). The tail engine (engines[0], mount tail, a straight duct) runs through the fin's base on a strut from the crown, the fin's leading edge standing on its top, a fairing over its nozzle; the fin's tip is 6.24 m above its inlet's top in 2.3's ground clearances (the middles of L and U), as here. The nacelles are the CF6-80C2's the sheet draws."
+   "note": "Dimensions and outlines read off the side, plan and front views of 2.2 (tools/trace/md11/); the figures are the aircraft's measurements, not a copy of the drawing. The freighter: no cabin windows; its main-deck cargo door (left) placed from 2.7.2 (11.6 m to its middle, 3.56 m wide, 2.59 m tall, its sill with the main doors'); doors 1 and 2 as drawn (2.7.2's elevation draws both on the freighter; doors 3 and 4 left out); the lower-deck cargo doors (right) from 2.7.3's figures (the sheet draws them 0.7 m and 0.3 m aft of those), the bulk cargo door (left) as drawn. The sheet is a picture of about 26 px a meter and not quite to one scale: scaled by its printed 58.6 m to the tail cone, its overall length, span, engine position and inlet are within 0.8% of their printed figures, but its plan draws the tailplane 4% short of the printed 18.03 m and the wing's root and the wingtip dimension point 0.35 m and 0.9 m ahead of their printed distances (the shape keeps the drawing's), its side view the tube 1.7% taller than the printed 6.02 m (fit to it: fit_height.py) and its front view the fuselage's circle 5% large (tied to the side by the circle's centre). The tail engine (engines[0], mount tail, a straight duct) runs through the fin's base on a strut from the crown, the fin's leading edge standing on its top, a fairing over its nozzle; the fin's tip is 6.24 m above its inlet's top in 2.3's ground clearances (the middles of L and U), as here. The nacelles are the CF6-80C2's the sheet draws. Re-read on 2026-12-01 from the same Rev E (boeing.com's link) for the gear, the flap settings, the wing's depth, its middle line inboard and the wing-to-body fairing. Gear (`gear`): 2.2 prints the nose gear 8.48 m (27 ft 10 in) behind the nose, the wheelbase 24.61 m (80 ft 9 in) to the main bogies' middles and the track 10.67 m (35 ft); 7.2 prints the bogies' wheels 54 in (1.37 m) apart across and 64 in (1.63 m) along, the center gear's two wheels 37.5 in (0.95 m) apart and its axle 30 in (0.76 m) behind the bogies' middles, the nose wheels 25 in (0.64 m) apart, the wing and center gear tires H54 x 21.0-24 and the nose tires 40 x 15.5-16. The ground is -5.35 m, the mean of the crown less A (8.80 m: -5.75), the fin's tip less L (17.73 m: -5.10), the wing nacelle's bottom less N (1.16 m: -5.52), the tailplane's tip less S (7.46 m: -5.15), the tail engine's middle less T (10.07 m: -5.32) and its inlet's top less U (11.49 m: -5.25), each the middle of 2.3's minimum and maximum. They spread 0.65 m: the crown and the wing nacelle read low against the tail's parts. 2.3's wingtip R (3.92 m) would put it at -3.94: this shape's wingtip is about 1.4 m higher than 2.3 has it, as on the DC-10, so it isn't used; nor are B, K, M, O and P (no point the shape places) or the door sills. The overall height check is the fin's tip above that ground against L. Wing depth (`wing.depth`), the wing's middle line inboard and the fairing (`fuselage.wingFairing`) are read off 2.2's front view (layers.py --mode image --unrotate --rotate 180, the recipe's clip and scale, line centres at 26.3 px a meter). The stored anchors land on the re-rasterized lines except the tailplane's, which sit 0.15-0.4 m above its drawn lines (snap.py moves them onto the lines). Heights are tied as build.py ties them; the traced wing.z from 7.4 m out lies within 0.03 m of the measured middles (0.008 m above them on average, an offset the inboard points carry). The front view draws the wing's upper and lower lines from the root out, the lower hidden only behind the main gear's strut (6.1-7.4 m). The root was placed from the upper line alone: wing.z is now the middle of the two lines inboard, 0.41 m lower at the root (-1.446 against -1.035), with measured middles out to 5.9 m. The wing is 1.98 m deep at the root (read 0.15 m outboard of it and held), 1.35 m at 5.9 m, 1.18 m just outboard of the gear and 0.68 m by the winglet. Inboard of about 7 m the drawing's lower line curves down to the root without a seam, so the root's depth may include a fillet (it's 17% of the root's chord, the 767's is 17% too). The fairing's section is the front view's lower line under the body: the circle's bottom out to about 0.9 m, a flat bottom 0.15-0.2 m above the belly's lowest line out to 2.7 m, a crease and a short curve up to the wing's lower line at the fuselage's side. The circle is drawn 5% large, so the section is scaled by the circle's own size to the shape's tube; its last point is the wing's lower line at the root. The side view draws the fairing as an oval over the wing's root: it leaves the fuselage's sides at its fore and aft tips (21.86 and 41.69 m), and its lower line runs along the belly from about 23.6 m (hidden behind the nacelle and extrapolated: good to about 0.5 m) to 40.3 m, taken as the full run. No level Commons photo from below was found to check them."
+  },
+  {
+   "url": "https://ntrs.nasa.gov/citations/19960052267",
+   "title": "Rudolph, High-Lift Systems on Commercial Subsonic Airliners, NASA Contractor Report 4746 (September 1996), Table 2.2 Application of trailing-edge flaps (page 83)",
+   "accessed": "2026-12-01",
+   "note": "The flaps' slots (wing.flaps): the MD-11's trailing-edge flaps are an articulating vane and main flap (double-slotted), with a drooped inboard aileron."
   }
  ],
  "fuselage": {
@@ -226,7 +232,27 @@
    [53.794, 1.565],
    [58.65, 0.864]
   ],
-  "widest": 0.066
+  "widest": 0.066,
+  "wingFairing": {
+   "x": [21.86, 41.69],
+   "full": [23.6, 40.32],
+   "section": [
+    [0.0, -3.01],
+    [0.418, -2.974],
+    [0.71, -2.938],
+    [0.928, -2.865],
+    [1.51, -2.865],
+    [1.874, -2.829],
+    [2.238, -2.81],
+    [2.529, -2.792],
+    [2.675, -2.756],
+    [2.747, -2.701],
+    [2.82, -2.61],
+    [2.893, -2.537],
+    [2.966, -2.465],
+    [3.134, -2.433]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -374,7 +400,14 @@
    [24.833, 43.817]
   ],
   "z": [
-   [3.134, -1.035],
+   [3.134, -1.446],
+   [3.5, -1.375],
+   [3.9, -1.313],
+   [4.3, -1.232],
+   [4.7, -1.189],
+   [5.1, -1.142],
+   [5.5, -1.094],
+   [5.9, -1.056],
    [7.392, -0.919],
    [7.881, -0.889],
    [8.269, -0.852],
@@ -410,10 +443,67 @@
    [24.281, -0.052],
    [24.862, -0.028]
   ],
+  "depth": [
+   [3.134, 1.975],
+   [3.5, 1.833],
+   [3.9, 1.709],
+   [4.3, 1.624],
+   [4.7, 1.538],
+   [5.1, 1.481],
+   [5.5, 1.424],
+   [5.9, 1.348],
+   [7.55, 1.178],
+   [8.3, 1.14],
+   [9.0, 1.102],
+   [10.0, 1.064],
+   [11.0, 1.045],
+   [12.0, 1.026],
+   [13.0, 0.988],
+   [14.0, 0.959],
+   [15.0, 0.931],
+   [16.0, 0.912],
+   [17.0, 0.893],
+   [18.0, 0.864],
+   [19.0, 0.836],
+   [20.0, 0.798],
+   [21.0, 0.779],
+   [22.0, 0.75],
+   [24.0, 0.684],
+   [24.75, 0.684]
+  ],
   "fairings": [
-   {"y": 12.36, "x": [35.56, 38.14], "depth": 0.97, "width": 0.4},
-   {"y": 16.25, "x": [37.84, 39.97], "depth": 0.8, "width": 0.4}
-  ]
+   {
+    "y": 12.36,
+    "x": [35.56, 38.14],
+    "depth": 0.97,
+    "width": 0.4
+   },
+   {
+    "y": 16.25,
+    "x": [37.84, 39.97],
+    "depth": 0.8,
+    "width": 0.4
+   }
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [3.029, 7.2],
+     "chord": 0.19,
+     "slots": 2
+    },
+    {
+     "y": [9.2, 17.4],
+     "chord": 0.22,
+     "slots": 2
+    }
+   ],
+   "detents": {
+    "landing": 35,
+    "landing-50": 50
+   },
+   "note": "Carried from the DC-10 (shapes/DC10.json): the MD-11's wing is the DC-10-30's with changes, and no openly licensed Commons photo of an MD-11 from directly below with the flaps up was found (searched 2026-12-01: those found are side-on, or on approach with the flaps down). The DC-10's panels were read off its own plan view (DAC-67803A 2.2): the inboard flap from the body to the inboard aileron behind the engine (7.2-9.2 m), the outboard flap to the outboard aileron (17.4 m out), chords 0.19 and 0.22 of the wing's. The inboard one starts here at this shape's root (3.03 m). The MD-11's own 2.2 plan draws flap lines; they weren't re-read. Settings: 3.4.1's landing chart is for flaps 35 and 3.4.2's for flaps 50 (the largest printed). The takeoff charts (3.3.1-3.3.6) name no setting, so none is set: the FAA type certificate (A22WE) couldn't be fetched here, and the DC-10's takeoff 10 (an NTSB report on a DC-10-10) isn't carried. Two slots: NASA CR-4746, Table 2.2, gives the MD-11 an articulating vane ahead of the main flap (double-slotted) and a drooped inboard aileron, which the format doesn't hold (the wing between the flaps stays up). Slats aren't carried."
+  }
  },
  "stabilizer": {
   "leading": [
@@ -920,6 +1010,37 @@
    ]
   ]
  },
+ "gear": {
+  "ground": -5.349,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 8.484,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.635,
+    "tire": [1.016, 0.394]
+   },
+   {
+    "kind": "main",
+    "x": 33.097,
+    "y": 5.334,
+    "wheels": 4,
+    "spacing": 1.372,
+    "tandem": 1.626,
+    "tire": [1.372, 0.533]
+   },
+   {
+    "kind": "center",
+    "x": 33.859,
+    "y": 0,
+    "mount": "fuselage",
+    "wheels": 2,
+    "spacing": 0.953,
+    "tire": [1.372, 0.533]
+   }
+  ]
+ },
  "checks": [
   {
    "dimension": "fuselage width",
@@ -986,6 +1107,12 @@
    "printed": 6.24,
    "shape": 6.239,
    "off": "-0.0%"
+  },
+  {
+   "dimension": "overall height",
+   "printed": 17.73,
+   "shape": 17.977,
+   "off": "+1.4%"
   }
  ]
 }

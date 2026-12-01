@@ -9,9 +9,39 @@
  "sources": [
   {
    "url": "https://aircraft.airbus.com/en/customer-care/fleet-wide-care/airport-operations-and-aircraft-characteristics/aircraft-characteristics",
-   "title": "Airbus, A320 Aircraft Characteristics: Airport and Maintenance Planning (Jul 01/26), 2-2-0 General Aircraft Dimensions, Sharklet sheets 3 and 4",
+   "title": "Airbus, A320 Aircraft Characteristics: Airport and Maintenance Planning (Jul 01/26), 2-2-0 General Aircraft Dimensions, Sharklet sheets 3 and 4; 2-3-0 Ground Clearances; 7-2-0 Landing Gear Footprint",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a320/); the figures are the aircraft's measurements, not a copy of the drawing."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a320/); the figures are the aircraft's measurements, not a copy of the drawing. Gear: 2-2-0 sheet 3 prints the nose gear 5.07 m behind the nose, the 12.64 m wheelbase and the 7.59 m track; 7-2-0 sheet 1 prints the same (12.640 m, 7.590 m), the main wheels 0.927 m apart and the nose wheels 0.500 m, the nose tires 30x8.8R15 and the main tires 46x17R20 (the first of four main tire sizes listed; 49x17-20, 1270x455R22 and 49x19-20 are options). The ground is 3.89 m below the centerline: the mean of 2-3-0's sharklet tables (sheets 2 and 3, the middles of the MRW and maintenance-weight columns, jacked left out) less each part's height in the shape: the forward and aft fuselage bottoms F1, F2 and tops F3, F4 (their x read off the figure's arrows), the fin VT, the tailplane HT, the sharklet's top W1 and the CFM56-5B nacelle's low point N1. They spread from 3.73 m (W1) to 4.04 m (VT): the fuselage's tops and bottoms read 0.07-0.08 m lower aft than forward, as if the aircraft stands slightly nose down, which the level drawing doesn't show. The sharklet's bottom (W2) is left out, as the shape has no line at its lowest point. The drawing's own ground line sits 3.87 m below the centerline on the side view and 3.84 m on the front view. The wing's depth (wing.depth) and the wing-to-body fairing's section are read off sheet 3's front view (layers.py --mode strokes-in-fill, the recipe's clip and scale, line centres at 160.7 px a meter; the stored anchors land on the re-rasterized lines). The front view draws three lines along the wing: the upper surface, a middle line (dashed in places) and the lower outline. The first tracing took the middle line for the lower one inboard of the nacelle and the lower outline outboard of it, so the root sat about 0.35 m high; wing.z inboard of the nacelle (and at 7.08 m, just outboard of it) is now the middle of the upper and lower outlines. The root is 0.92 m deep where both lines meet the fuselage, 0.57 m at the nacelle and 0.41 m just outboard of it. The fairing's section is the front view's outline below the fuselage: a flat bottom 0.12 m below the fuselage's own circle (2-3-0 prints the belly fairing BF1 0.115 m lower than the forward bottom F1), rising round to meet the wing's lower outline at the fuselage's side. Its ends along the body are the side view's outline (from 10.63 m, ahead of the wing's root, to 21.92 m, behind the nacelle)."
+  },
+  {
+   "url": "https://www.easa.europa.eu/en/downloads/16507/en",
+   "title": "EASA, Type-Certificate Data Sheet EASA.A.064, Airbus A318, A319, A320, A321 (Issue 60, 01 October 2025), Section 1: A320 Series, 10. Airspeed Limits",
+   "accessed": "2026-12-01",
+   "note": "The flap and slat settings (wing.flaps.detents, the slats' angle), from the VFE table: CONF 1+F 18/10 (take-off), 2 22/15 (take-off and approach), 3 22/20 (take-off, approach, landing), FULL 27/35 (landing; 27/40 on A320s with IAE or CFM LEAP-1A engines). The shape's nacelle is the CFM56's, so FULL is 35. EASA's link is behind a browser check; the Internet Archive keeps it (web.archive.org, 2026-03-09)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Flap_(aeronautics)",
+   "title": "Wikipedia, Flap (aeronautics); Airbus A321",
+   "accessed": "2026-12-01",
+   "note": "The flaps' slots (1): Flap (aeronautics) names the A320 among types without an inboard aileron, whose flap runs continuous and single-slotted with no thrust gate; Airbus A321 says the A321 was given double-slotted flaps to keep the A320's performance. Neither says in so many words that the A320's own flaps are single-slotted, so this is a reading of the two together."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:American_Airbus_A320_N653AW_planform.jpg",
+   "title": "4300streetcar, American Airbus A320 N653AW planform (Wikimedia Commons, CC BY 4.0), 2025-01-12",
+   "accessed": "2026-12-01",
+   "note": "The wing-to-body fairing's full-section run, measured from below (48.3 px a meter, scaled by the 37.57 m fuselage and placed from the nose; the fuselage's width lands on 3.93 m against the printed 3.95 m, and the wings are level). From below the fairing's join with the skin runs forward and aft along the fuselage's sides and meets the centerline in a curve at each end: at the sides from 10.67 to 22.14 m (the side view's 10.63 and 21.92 m), on the centerline from 12.37 to 20.88 m, which is `full`. The flaps and slats are partly out (the wing's root chord reads 0.6 m longer than the plan's), so the wing's edges weren't used to place it. Only the measurements are taken."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:JetBlue_Airbus_A320_N615JB_planform.jpg",
+   "title": "4300streetcar, JetBlue Airbus A320 N615JB planform (Wikimedia Commons, CC BY 4.0), 2025-01-12",
+   "accessed": "2026-12-01",
+   "note": "A second reading of the fairing from below (49.1 px a meter, the same way): at the sides from 10.67 to 22.09 m, on the centerline from 12.35 to 20.85 m, within 0.05 m of N653AW. Only the measurements are taken."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Spirit_Airbus_A320_N613NK_planform_view.jpg",
+   "title": "4300streetcar, Spirit Airbus A320 N613NK planform view (Wikimedia Commons, CC BY 4.0), 2025-01-04",
+   "accessed": "2026-12-01",
+   "note": "The flaps' chords, from below with the flaps up. Only the measurements are taken."
   }
  ],
  "fuselage": {
@@ -134,7 +164,21 @@
    [37.56, 0.145],
    [37.57, 0.106]
   ],
-  "widest": 0.355
+  "widest": 0.355,
+  "wingFairing": {
+   "x": [10.63, 21.92],
+   "full": [12.36, 20.87],
+   "section": [
+    [0, -2.19],
+    [1.232, -2.19],
+    [1.481, -2.165],
+    [1.73, -2.05],
+    [1.839, -1.941],
+    [1.91, -1.817],
+    [1.954, -1.63],
+    [1.979, -1.487]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -212,18 +256,87 @@
    [16.769, 22.047]
   ],
   "z": [
-   [2.414, -0.678],
-   [3.281, -0.601],
+   [1.979, -1.028],
+   [2.228, -0.969],
+   [2.725, -0.895],
+   [3.348, -0.806],
+   [3.97, -0.727],
+   [4.592, -0.647],
+   [7.081, -0.364],
    [9.075, -0.182],
    [16.055, 0.471],
    [16.402, 0.513],
    [16.589, 0.544],
    [16.769, 0.59]
   ],
+  "depth": [
+   [1.979, 0.918],
+   [2.228, 0.837],
+   [2.725, 0.762],
+   [3.348, 0.684],
+   [3.97, 0.625],
+   [4.592, 0.566],
+   [7.081, 0.411],
+   [8.948, 0.345],
+   [10.814, 0.314],
+   [12.059, 0.28],
+   [14.548, 0.224],
+   [15.792, 0.187]
+  ],
   "fairings": [
-   {"y": 4.84, "x": [16.6, 19.36], "depth": 0.36, "width": 0.37},
-   {"y": 8.38, "x": [17.21, 19.98], "depth": 0.39, "width": 0.4},
-   {"y": 12.1, "x": [18.63, 21.2], "depth": 0.44, "width": 0.36}
+   {
+    "y": 4.84,
+    "x": [16.6, 19.36],
+    "depth": 0.36,
+    "width": 0.37
+   },
+   {
+    "y": 8.38,
+    "x": [17.21, 19.98],
+    "depth": 0.39,
+    "width": 0.4
+   },
+   {
+    "y": 12.1,
+    "x": [18.63, 21.2],
+    "depth": 0.44,
+    "width": 0.36
+   }
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [1.97, 6.45],
+     "chord": 0.2,
+     "slots": 1
+    },
+    {
+     "y": [6.45, 13.55],
+     "chord": 0.31,
+     "slots": 1
+    }
+   ],
+   "detents": {
+    "takeoff": 10,
+    "takeoff-15": 15,
+    "approach": 20,
+    "landing": 35
+   },
+   "note": "2-2-0 sheet 4's plan: the inboard flap from the body to the trailing edge's kink (6.45 m), the outboard flap from there to the aileron (13.55 m), each chord from the line the plan draws ahead of the trailing edge (0.53 m inboard, 0.09-0.12 of the chord; outboard it narrows from 0.45 to 0.12 m, 0.13-0.05). That line is the spoilers' and the shroud's trailing edge, which hide the flap's front, so the chords are likely short: the spoilers' forward line is at about 0.34 of the chord. 2-3-0's Trailing Edge Flaps - Extended figure (a rear view, not to one scale) puts the flaps' ends at the body, either side of the pylon and about 13.7 m out, within 0.4 m of the plan's. Settings: EASA.A.064's VFE table (CONF 1+F flaps 10 for take-off, 2 15 for take-off and approach, 3 20 for take-off, approach and landing, FULL 35 for landing). Single-slotted: Wikipedia. Chords re-read from below with the flaps up, from the flap's front gap (a dark line along the span on the underside) to the trailing edge, row by row (inboard 0.17-0.23 (a constant 0.75 m or so while the wing's chord grows to the root), outboard 0.29-0.33 on both wings, the aileron beyond 0.21): the plan's line had given 0.11 and 0.1, the spoilers' edge, not the flap's."
+  },
+  "slats": [
+   {
+    "y": [2.3, 5.35],
+    "kind": "slat",
+    "chord": 0.1,
+    "angle": 27
+   },
+   {
+    "y": [6.2, 16.4],
+    "kind": "slat",
+    "chord": 0.17,
+    "angle": 27
+   }
   ]
  },
  "stabilizer": {
@@ -445,6 +558,27 @@
     [1.902, 0.431],
     [2.198, 0.829]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -3.89,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 5.07,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.5,
+    "tire": [0.762, 0.224]
+   },
+   {
+    "kind": "main",
+    "x": 17.71,
+    "y": 3.795,
+    "wheels": 2,
+    "spacing": 0.927,
+    "tire": [1.168, 0.432]
+   }
   ]
  },
  "checks": [

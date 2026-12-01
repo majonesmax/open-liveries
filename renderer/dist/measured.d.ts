@@ -8,6 +8,10 @@ interface Surface {
     trailing: Line;
     /** Front view: [y, z] root to tip. */
     z: Line;
+    /** Front view: [y, meters] top to bottom, from the root out where the drawing shows it clearly. */
+    depth?: Line;
+    /** A wing's rise in level flight over `z` (on the ground): [y, meters], root (0) to tip. */
+    bend?: Line;
     /** A wing's flap track fairings: out from the centerline, front and aft ends, depth below the wing (meters). */
     fairings?: {
         y: number;
@@ -53,6 +57,15 @@ export interface MeasuredShape {
             crown: Line;
             width: number;
             section?: Line;
+        };
+        /**
+         * The wing-to-body fairing: its ends and full-section run along the body (from below) and its lower outline at
+         * full section, [y, z] from the centerline to the wing's underside (front view).
+         */
+        wingFairing?: {
+            x: [number, number];
+            full: [number, number];
+            section: Line;
         };
     };
     fin: {

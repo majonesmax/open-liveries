@@ -42,8 +42,13 @@ function paintedOn(scheme, shape, drawnOn) {
  * shape the scheme's paint for that type (its `types`) is laid over its own, here and in every view and texture.
  */
 export function renderSide(scheme, options = {}) {
-    const { shape = NARROWBODY, side = 'left', logo, idPrefix, drawnOn } = options;
-    return drawSide(paintedOn(scheme, shape, drawnOn), side, geometryFor(shape), { logo, idPrefix }).toString();
+    const { shape = NARROWBODY, side = 'left', logo, idPrefix, drawnOn, handles, shading } = options;
+    return drawSide(paintedOn(scheme, shape, drawnOn), side, geometryFor(shape), {
+        logo,
+        idPrefix,
+        handles,
+        shading,
+    }).toString();
 }
 /** The scheme from below, nose left: the aircraft's left side is the top half. */
 export function renderBelow(scheme, options = {}) {

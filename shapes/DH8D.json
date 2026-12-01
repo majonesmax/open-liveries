@@ -9,15 +9,21 @@
  "sources": [
   {
    "url": "https://customer.aero.bombardier.com/webd/BAG/CustSite/BRAD/RACSDocument.nsf/51aae8b2b3bfdf6685256c300045ff31/ec63f8639ff3ab9d85257c1500635bd8/$FILE/ATTNBEOB.pdf/D8400-APM.pdf",
-   "title": "Bombardier, Dash 8 Series 400 Airport Planning Manual (Dec 05/2014): Figure 2-2 Aircraft Dimensions, Figure 2-4 Ground Clearances, Figure 2-11 Passenger Compartment Cross Section, Figures 2-18 to 2-22 Door Clearances, Figure 2-26 Emergency Exit Locations",
+   "title": "Bombardier, Dash 8 Series 400 Airport Planning Manual (Dec 05/2014): Figure 2-2 Aircraft Dimensions, Figures 2-3 to 2-5 Ground Clearances, Figure 2-11 Passenger Compartment Cross Section, Figures 2-18 to 2-22 Door Clearances, Figure 2-26 Emergency Exit Locations; Chapter 3 Figures 3-5 to 3-10 runway length; Figure 7-1 Landing Gear Footprint",
    "accessed": "2026-11-16",
-   "note": "Dimensions and outlines read off Figure 2-2's side, plan and front views (tools/trace/dh8d/); the figures are the aircraft's measurements, not a copy of the drawing. The side view is drawn at the ground attitude and was turned level (1.26 degrees); the plan view is drawn turned and 0.896 times the side view's size and was rendered to its scale. The side view draws the fuselage 2.55 m tall, as the ground clearances put the crown 2.57 m over the belly (Figure 2-4) and the front view 2.59 m; the cross section prints its width (2.69 m), which the plan and front view draw. The nacelle hides 15 cabin windows in the side view: they're placed on the drawn windows' pitch. Doors' sides from each door's own clearance figure: the forward passenger (airstair) door, aft passenger door and aft baggage door on the left; the forward baggage door/Type I exit and the aft service door on the right (the service door at the passenger door's place, as its figure prints it, its opening 0.16 m shorter). Six-bladed propellers, 4.11 m across (Figure 2-26 sheet 3, Scope)."
+   "note": "Dimensions and outlines read off Figure 2-2's side, plan and front views (tools/trace/dh8d/); the figures are the aircraft's measurements, not a copy of the drawing. The side view is drawn at the ground attitude and was turned level (1.26 degrees); the plan view is drawn turned and 0.896 times the side view's size and was rendered to its scale. The side view draws the fuselage 2.55 m tall, as the ground clearances put the crown 2.57 m over the belly (Figure 2-4) and the front view 2.59 m; the cross section prints its width (2.69 m), which the plan and front view draw. The nacelle hides 15 cabin windows in the side view: they're placed on the drawn windows' pitch. Doors' sides from each door's own clearance figure: the forward passenger (airstair) door, aft passenger door and aft baggage door on the left; the forward baggage door/Type I exit and the aft service door on the right (the service door at the passenger door's place, as its figure prints it, its opening 0.16 m shorter). Six-bladed propellers, 4.11 m across (Figure 2-26 sheet 3, Scope). Gear (`gear`): Figure 7-1 prints the 45 ft 9 in wheelbase (13.94 m; Figure 2-2 prints the same feet and inches as 13.99 m, a conversion slip) and the 28 ft 10 in (8.8 m) track, the main wheels 21.0 in (0.533 m) apart with the standard tires and the nose wheels 15.0 in (0.381 m), the nose tires 22 x 6.50-10 and the main tires 32 x 8.8-16 (34 x 10.75-16 optional). The main axle is where Figure 2-2's side view draws it (15.755 m from the nose; its nose wheel is drawn 13.93 m ahead, on the printed wheelbase), the nose gear 13.94 m ahead of it (1.815 m). The main legs hang from the nacelles, not the wing: the side view draws each from the nacelle's underside straight down to the axle, with a drag brace forward. So the leg keeps `mount: \"wing\"` (it stands under the nacelle, on the wing) with its `top` at the axle's x and 0.05 m inside the nacelle's lower line there (-0.11 m), as the renderer seats a strut; the schema has nothing for a nacelle mount. The renderer's side brace still runs up to the wing's underside inboard of the nacelle, which the aircraft doesn't have. The ground is 2.27 m below the centerline: the mean of Figures 2-4 and 2-5 (standard tires; the middle of the four columns, light and heavy at both CGs) less each part's height in the shape: the top of the fuselage A, the airstair door's sill D, the fuselage's ground clearance E, the aft baggage door's sill G, the nacelle's lower surface H, the fin J, the tailplane K (its middle line), the wing tip L (its middle line), the propeller's lowest and highest points M and N, and the sills P, Q and R. They spread from 2.11 m (forward: A, D, E, P) to 2.53 m (the fin J): the aircraft stands about 0.7 degrees nose down (a line fitted through them leaves each within 0.07 m), as the side view is drawn (it was turned level by 1.26 degrees). That line gives 2.27 m at the main gear, where the drawing's own ground line is 2.28 m down. The flight deck B and cabin floor C aren't lines the shape has. The wing's depth (wing.depth) is Figure 2-2's front view (the recipe's raster, line centres at 241.2 px a meter): two lines, upper and lower, 0.50 m apart at the root, 0.47 m beside the nacelle, 0.36 m at 7.2 m out and 0.12 m at the tip; their middle lands within 0.01 m of the traced wing.z everywhere, so z stands. The front view draws no belly fairing: below the wing's root it draws a short line down the fuselage's side (from the wing's lower line, about 1.0 m above the centerline, to about 0.55 m, 1.2 m out), the root fairing's edge, which the format doesn't model. Flaps: not added, as no citable source found says how many slots they have (a copy of a Q400 systems manual on Scribd says single-slotted; it isn't citable). What was read, for when one is found: the settings Chapter 3 prints are flaps 5, 10 and 15 for takeoff (Figures 3-5 to 3-7) and 10, 15 and 35 for landing (Figures 3-8 to 3-10, with approach flaps 5, 10 and 15). Figure 2-2's plan draws a line ahead of the trailing edge: inboard of the nacelle (the fuselage to 3.9 m) at 0.24-0.26 of the chord, outboard of it (4.9 to 10.8 m, where the aileron starts) at 0.16, with a box ahead of it from 6.9 to 10.8 m (the spoilers, from above). On the Commons photo from below (G-JECL, below) the flaps are out, so their chord up can't be read; it puts the aileron's inboard end 10.8 m out on both wings, as the plan does."
   },
   {
    "url": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_(Dash8-400)_12.jpg",
    "title": "Porter Airlines Dash 8-400 C-GLQE, right side (Fabian Roudra Baroi, CC BY-SA 4.0)",
    "accessed": "2026-11-16",
    "note": "Checked only: the cabin window row runs unbroken behind the propeller and nacelle, at about the drawn windows' pitch (0.50 m between the forward baggage door and the aft service door), as the windows placed behind the nacelle assume. No measurement taken from it."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Dash_8_in_planform_arp.jpg",
+   "title": "Flybe Dash 8 Q400 G-JECL from below, taking off from Birmingham, February 2008 (Adrian Pingstone, public domain)",
+   "accessed": "2026-12-01",
+   "note": "Checked only: straight from below, the gear up and the flaps out (they stand aft of the aileron's trailing edge with a gap ahead of them), so the flaps' chord up isn't read off it. The aileron's inboard end is 10.8 m out on both wings (scaled by the span), as Figure 2-2's plan draws it. No measurement in the shape is taken from it."
   }
  ],
  "fuselage": {
@@ -191,6 +197,17 @@
    [3.534, 1.295],
    [4.904, 1.324],
    [14.213, 1.666]
+  ],
+  "depth": [
+   [1.414, 0.502],
+   [3.031, 0.481],
+   [3.445, 0.473],
+   [5.518, 0.423],
+   [7.177, 0.361],
+   [9.25, 0.29],
+   [11.32, 0.216],
+   [12.98, 0.162],
+   [14.1, 0.12]
   ]
  },
  "stabilizer": {
@@ -372,6 +389,29 @@
     [3.717, 0.391],
     [3.509, 0.324]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -2.27,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 1.815,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.381,
+    "tire": [0.559, 0.165]
+   },
+   {
+    "kind": "main",
+    "x": 15.755,
+    "y": 4.4,
+    "mount": "wing",
+    "top": [15.755, -0.06],
+    "wheels": 2,
+    "spacing": 0.533,
+    "tire": [0.813, 0.224]
+   }
   ]
  },
  "checks": [

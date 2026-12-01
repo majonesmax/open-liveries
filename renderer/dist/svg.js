@@ -283,6 +283,8 @@ export function createCanvas(livery, label, height, options) {
         role: 'img',
         'aria-label': label,
         class: 'ol-plane',
+        // Lit, it's drawn as profile art is: fine lines, joined round (every outline inherits these).
+        ...(options.shading ? { 'stroke-width': 0.55, 'stroke-linejoin': 'round' } : {}),
     }, options.idPrefix ?? 'ol');
     const defs = svgElement('defs', {}, svg);
     const color = (name, fallback = MISSING_COLOR) => colorOf(livery, name, fallback);
@@ -303,9 +305,34 @@ export function createCanvas(livery, label, height, options) {
             x2: round1(to[0]),
             y2: round1(to[1]),
         }, defs);
-        for (const [offset, hex] of stops)
-            svgElement('stop', { offset: Math.round(offset * 1000) / 1000, 'stop-color': hex }, element);
+        for (const [offset, hex, opacity] of stops)
+            svgElement('stop', {
+                offset: Math.round(offset * 1000) / 1000,
+                'stop-color': hex,
+                ...(opacity === undefined ? {} : { 'stop-opacity': Math.round(opacity * 100) / 100 }),
+            }, element);
         return `url(#${id})`;
     };
-    return { svg, color, polygon, clipTo, gradient, logoPainter: options.logo };
+    const blurs = new Map();
+    const blur = (deviation) => {
+        const known = blurs.get(deviation);
+        if (known)
+            return known;
+        const id = `${ID_MARK}blur${blurs.size}`;
+        const filter = svgElement('filter', { id, x: '-5%', y: '-20%', width: '110%', height: '140%' }, defs);
+        svgElement('feGaussianBlur', { stdDeviation: deviation }, filter);
+        blurs.set(deviation, `url(#${id})`);
+        return `url(#${id})`;
+    };
+    return {
+        svg,
+        color,
+        polygon,
+        clipTo,
+        gradient,
+        blur,
+        logoPainter: options.logo,
+        handles: !!options.handles,
+        shading: !!options.shading,
+    };
 }

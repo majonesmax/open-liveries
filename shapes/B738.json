@@ -11,7 +11,25 @@
    "url": "https://archive.aoe.vt.edu/mason/Mason_f/B737.pdf",
    "title": "Boeing, 737 Airplane Characteristics for Airport Planning (D6-58325-6), 2.2.12 General Dimensions, Model 737-800 with Winglets",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b738/); the figures are the aircraft's measurements, not a copy of the drawing. Cabin windows aren't drawn there: see cabin.windows.note."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b738/); the figures are the aircraft's measurements, not a copy of the drawing. Cabin windows aren't drawn there: see cabin.windows.note. The wing's depth (wing.depth) and the wing-to-body fairing's section are read off the front view: the root's depth where both of the wing's lines meet the fuselage, the rest outboard of the nacelle, where the lower line shows again. Flaps: the -6 document's landing charts for the 737-800 with winglets (3.4.33 to 3.4.35, flaps 40, 30 and 15) give the settings; the plan view draws no flap lines, so the panels are measured on the N886NN photo (below)."
+  },
+  {
+   "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737NG_REV_C.pdf",
+   "title": "Boeing, Next-Generation 737 Airplane Characteristics for Airport Planning (D6-58325-7 Rev C, October 2025), 2.2.6 General Dimensions: Model 737-800W, BBJ2, -800BCF; 2.3.3 Ground Clearances: Model 737-700W, -800W, -900W, -900ERW, BBJ, BBJ2; 3.4.3 Landing Runway Length Requirements - Flaps 30; 7.2.1 Landing Gear Footprint",
+   "accessed": "2026-12-01",
+   "note": "Gear: the nose gear 4.09 m from the nose (13 ft 5 in), the 15.60 m wheelbase and 5.72 m track from 2.2.6; 7.2.1's tire sizes (27 x 7.75-15 nose, H44.5 x 16.5-21 main) and spacings (0.41 m nose, 0.86 m main). The ground is 3.25 m below the centerline: the mean of 2.3.3's top of fuselage, engine, wingtip (the winglet's top), stabilizer and vertical tail heights for the 737-800 with winglets (middles of their OEW and MTW figures) less each part's height in the shape. They spread 0.68 m, from 2.85 m (the fin) to 3.53 m (the crown); without the fin the mean is 3.35 m. The shape's fin stands 7.69 m over its crown where the table puts 7.01 m between them, so the fin (traced from the -6 document's 2.2.12) is likely drawn tall. The winglet's bottom (printed approximate) and the doors aren't used. Its landing charts print flaps 30 only (3.4.3) and its takeoff charts no setting (they're drawn at an optimum flap setting)."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:American_Boeing_737-800_N886NN_planform.jpg",
+   "title": "4300streetcar, American Boeing 737-800 N886NN planform (Wikimedia Commons, CC BY 4.0), 2025-01-12",
+   "accessed": "2026-11-30",
+   "note": "The wing-to-body fairing's ends along the body and where it runs at the fuselage's full width, measured from below (116 px a meter, scaled by the 38.02 m fuselage; the wing's root leading edge lands within 0.3 m of the plan's). The flaps from the same photo (wing.flaps.note): rows across both wings, each from the wing's leading edge to its trailing edge and the flap's forward line between. Only the measurements are taken."
+  },
+  {
+   "url": "https://ntrs.nasa.gov/citations/19960052267",
+   "title": "Rudolph, High-Lift Systems on Commercial Subsonic Airliners, NASA Contractor Report 4746 (September 1996), page 125",
+   "accessed": "2026-12-01",
+   "note": "The 737-700/-800/-900's step from triple-slotted to double-slotted trailing-edge flaps (wing.flaps)."
   }
  ],
  "fuselage": {
@@ -125,7 +143,21 @@
    [37.984, 0.009],
    [38.02, 0.0]
   ],
-  "widest": -0.005
+  "widest": -0.005,
+  "wingFairing": {
+   "x": [13.7, 23.5],
+   "full": [14.9, 22.0],
+   "section": [
+    [0, -2.042],
+    [0.734, -2.047],
+    [1.101, -2.015],
+    [1.285, -1.997],
+    [1.468, -1.973],
+    [1.652, -1.836],
+    [1.835, -1.638],
+    [1.973, -1.528]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -195,11 +227,53 @@
    [14.577, 0.058],
    [16.257, 0.225]
   ],
+  "depth": [
+   [1.973, 0.973],
+   [6.4, 0.509],
+   [7, 0.495],
+   [8, 0.47],
+   [9, 0.448],
+   [10, 0.425]
+  ],
   "fairings": [
-   {"y": 4.7, "x": [18.86, 21.9], "depth": 0.34},
-   {"y": 6.49, "x": [19.8, 22.3], "depth": 0.22, "width": 0.51},
-   {"y": 9.07, "x": [20.02, 22.52], "depth": 0.21, "width": 0.41}
-  ]
+   {
+    "y": 4.7,
+    "x": [18.86, 21.9],
+    "depth": 0.34
+   },
+   {
+    "y": 6.49,
+    "x": [19.8, 22.3],
+    "depth": 0.22,
+    "width": 0.51
+   },
+   {
+    "y": 9.07,
+    "x": [20.02, 22.52],
+    "depth": 0.21,
+    "width": 0.41
+   }
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [1.973, 5.15],
+     "chord": 0.23,
+     "slots": 2
+    },
+    {
+     "y": [5.15, 10.4],
+     "chord": 0.26,
+     "slots": 2
+    }
+   ],
+   "detents": {
+    "landing-15": 15,
+    "landing": 30,
+    "landing-40": 40
+   },
+   "note": "Boeing's plan views (D6-58325-6 2.2.12, D6-58325-7 2.2.6) draw no flap lines, so the panels are read on the Commons photo of N886NN from below (scaled by the 38.02 m fuselage): the inboard flap from the body to a slanted joint at 5.0-5.3 m out (5.15 m, near the trailing edge's kink), the outboard flap from there to the aileron at 10.4 m. Each chord is from the flap's forward line to the trailing edge over the wing's chord, read on rows across both wings. The inboard flap's chord is about 1.36 m along its span, so its share runs from 0.20 at the root to 0.24 at 3.8 m (0.23 is its middle); the outboard's is 0.25-0.27 at every row from 7 to 10.2 m, the two wings within 0.01. The ends are good to about 0.2 m (the photo's lateral scale checks within 2% on the engines and tailplane). Settings: the -6 document's landing charts for the 737-800 with winglets (3.4.33 to 3.4.35: flaps 15, 30 and 40, 40 the full travel); D6-58325-7 Rev C prints flaps 30 (3.4.3). No takeoff setting is printed. Two slots: NASA CR-4746 (the 737-700/-800/-900 step from triple- to double-slotted flaps); the photo shows each flap's two elements. Slats and Krueger flaps aren't measured: no drawing here shows their chord."
+  }
  },
  "stabilizer": {
   "leading": [
@@ -452,6 +526,27 @@
     [2.277, 0.759],
     [2.652, 0.814]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -3.25,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 4.09,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.41,
+    "tire": [0.686, 0.197]
+   },
+   {
+    "kind": "main",
+    "x": 19.69,
+    "y": 2.86,
+    "wheels": 2,
+    "spacing": 0.86,
+    "tire": [1.13, 0.419]
+   }
   ]
  },
  "checks": [

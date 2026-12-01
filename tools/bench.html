@@ -1,0 +1,1697 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The bench</title>
+<link rel="stylesheet" href="/fonts.css">
+<style>
+  :root { --bg: #16181c; --panel: #1f2228; --card: #262a31; --line: #343843; --text: #e6e8ec; --dim: #9aa1ad;
+          --accent: #f5a524; --ok: #3fb86b; --bad: #ff6b6b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 13px/1.45 -apple-system, system-ui, sans-serif;
+         display: grid; grid-template-columns: 340px 1fr; height: 100vh; overflow: hidden; }
+  aside { background: var(--panel); border-right: 1px solid var(--line); padding: 14px; overflow-y: auto;
+          display: flex; flex-direction: column; gap: 12px; }
+  .steps { display: flex; gap: 4px; min-height: 4px; }
+  .steps div { flex: 1; height: 4px; border-radius: 2px; background: var(--line); }
+  .steps div.done { background: var(--ok); } .steps div.now { background: var(--accent); }
+  .steps div[data-step] { box-sizing: content-box; padding: 6px 0; margin: -6px 0; background-clip: content-box; } .steps div[data-step]:hover { filter: brightness(1.5); }
+  .kicker { color: var(--dim); font-size: 11px; text-transform: uppercase; letter-spacing: .07em; }
+  h1 { font-size: 18px; margin: 2px 0 0; }
+  .prompt { font-size: 16px; line-height: 1.35; }
+  .prompt b { color: var(--accent); font-weight: 600; }
+  .hint { color: var(--dim); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px; display: flex;
+          flex-direction: column; gap: 10px; }
+  select, input, button { font: inherit; color: var(--text); background: #2f343d; border: 1px solid var(--line);
+          border-radius: 6px; padding: 6px 8px; }
+  select, input { width: 100%; }
+  button { cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  button.primary { background: var(--accent); color: #111; border-color: var(--accent); font-weight: 600; }
+  button.choice { flex: 1; padding: 10px; text-align: left; }
+  button.choice.on { border-color: var(--accent); background: #3a3220; }
+  button.big { width: 100%; padding: 14px; text-align: left; font-size: 15px; }
+  button.big span { display: block; font-size: 12px; color: var(--dim); margin-top: 3px; }
+  .row { display: flex; gap: 6px; align-items: center; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .nav { display: flex; gap: 6px; margin-top: auto; }
+  .nav .primary { margin-left: auto; }
+  .list { display: flex; flex-direction: column; gap: 3px; }
+  .item { display: flex; gap: 8px; align-items: center; padding: 4px 6px; border-radius: 5px; cursor: pointer; }
+  .item.now { background: #3a3220; }
+  .item .tick { width: 16px; text-align: center; color: var(--dim); flex: none; }
+  .item.done .tick { color: var(--ok); }
+  .item .x { margin-left: auto; color: var(--dim); padding: 0 4px; }
+  .chips { display: flex; gap: 4px; margin: 0 0 6px 30px; flex-wrap: wrap; }
+  .chip { display: flex; gap: 6px; align-items: center; padding: 3px 7px; font-size: 11px; text-align: left; line-height: 1.2; }
+  .chip.on { border-color: var(--accent); background: #3a3220; }
+  .swatch { display: inline-block; width: 16px; height: 16px; border-radius: 4px; border: 1px solid #0008; flex: none; }
+  .bad { color: var(--bad); } .ok { color: var(--ok); }
+  canvas#sketch { width: 100%; height: 110px; background: #1b1e23; border-radius: 6px; }
+  pre { background: #111318; border: 1px solid var(--line); border-radius: 6px; padding: 6px; max-height: 180px;
+        overflow: auto; white-space: pre-wrap; word-break: break-all; font-size: 11px; margin: 0; }
+  .score { display: grid; grid-template-columns: auto 1fr auto auto; gap: 3px 10px; font-variant-numeric: tabular-nums; align-items: center; }
+  .credit { font-size: 12px; color: var(--dim); word-break: break-word; }
+  main { position: relative; overflow: hidden; }
+  canvas#c { display: block; width: 100%; height: 100%; cursor: crosshair; }
+  #status { position: absolute; left: 10px; bottom: 10px; background: #000b; padding: 4px 8px; border-radius: 5px;
+            font-variant-numeric: tabular-nums; pointer-events: none; }
+  #keys { position: absolute; right: 10px; bottom: 10px; background: #000b; padding: 4px 8px; border-radius: 5px;
+          color: var(--dim); pointer-events: none; font-size: 12px; }
+  .thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; max-height: 260px; overflow-y: auto; margin-top: 4px; }
+  .thumb { position: relative; padding: 0; border: 2px solid transparent; border-radius: 6px; overflow: hidden; background: #111; aspect-ratio: 3 / 2; }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .thumb.on { border-color: var(--accent); }
+  .badge { position: absolute; left: 4px; bottom: 4px; background: #000c; color: var(--dim); font-size: 10px; padding: 1px 5px; border-radius: 4px; }
+  .badge.done { color: var(--ok); }
+  body.dropping main::after { content: "Drop to add to the inbox"; position: absolute; inset: 12px; border: 2px dashed var(--accent); border-radius: 12px;
+    display: grid; place-items: center; font-size: 18px; color: var(--accent); background: #0008; }
+  #compare { position: absolute; inset: 0; background: var(--bg); overflow-y: auto; padding: 14px 24px 70px; display: none; }
+  #compare .row-label { color: var(--dim); margin: 14px 0 4px; display: flex; gap: 8px; align-items: center; }
+  #compare .row-label b { color: var(--text); font-weight: 600; }
+  #compare .plate { background: #cfd8e3; border-radius: 8px; padding: 10px; }
+  #compare .plate svg, #compare .plate canvas { display: block; width: 100%; height: auto; }
+  #zoombar { position: absolute; right: 10px; bottom: 40px; display: flex; gap: 4px; }
+  #zoombar button { min-width: 34px; background: #000b; }
+  #empty { position: absolute; inset: 0; display: grid; place-items: center; color: var(--dim); font-size: 15px; pointer-events: none; }
+</style>
+</head>
+<body>
+<aside>
+  <div class="steps" id="steps"></div>
+  <div><div class="kicker" id="kicker"></div><h1 id="title"></h1></div>
+  <div class="card" id="card"></div>
+  <div class="nav">
+    <button id="back">Back</button>
+    <button id="clear" title="Start this step again">Clear step</button>
+    <button id="skip">Skip</button>
+    <button id="next" class="primary">Next</button>
+  </div>
+</aside>
+<main>
+  <canvas id="c"></canvas>
+  <div id="compare"></div>
+  <div id="empty">Pick a photo from the inbox, or drop one here.</div>
+  <div id="status"></div>
+  <div id="zoombar"><button id="zout" title="Zoom out (−)">−</button><button id="zfit" title="Fit the photo (f)">Fit</button><button id="zin" title="Zoom in (+)">+</button></div>
+  <div id="keys">two fingers or arrows: move · pinch, ⌘-scroll or +/−: zoom · f: fit · z: undo · ⏎: next</div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const cv = $("c"), g = cv.getContext("2d");
+const FLOWS = {
+  new: { label: "New livery", steps: ["Photo", "Line it up", "Colours", "Paint", "Check"] },
+  fix: { label: "Fix an existing one", steps: ["Photo", "Line it up", "Colours", "Edges", "Check"] },
+};
+const FIT_MARKS = ["nose", "fin-tip", "door-fwd", "door-aft", "tail", "fin-root"];
+// Optional and rough: they place the engine and the winglet for reading their colours (not for the fit).
+const PART_MARKS = ["engine-front", "engine-back", "winglet-root", "winglet-tip"];
+const MARKS = [...FIT_MARKS, ...PART_MARKS];
+const markText = (m) => (m === "fin-root" && S.sketch && S.sketch.fillet ? "where the fin's straight front edge begins, at the top of the fuselage" : MARK_TEXT[m]);
+const MARK_TEXT = { "nose": "the tip of the nose", "fin-tip": "the fin's top back corner", "door-fwd": "the middle of the front passenger door",
+  "door-aft": "the middle of the rear passenger door", "tail": "the end of the tail cone, halfway up", "fin-root": "where the fin's front edge meets the top of the fuselage",
+  "engine-front": "the middle of the engine's front, its intake", "engine-back": "the middle of the engine's back end",
+  "winglet-root": "the near winglet's bottom, where it turns up out of the wing", "winglet-tip": "the same winglet's top end" };
+const KINDS = {
+  belly: { label: "Belly", hint: "paint below a line", lines: [["below", "the top edge of the {n}, nose to tail"]] },
+  top: { label: "Top", hint: "paint above a line", lines: [["above", "the bottom edge of the {n}, nose to tail"]] },
+  stripe: { label: "Stripe", hint: "a band between two lines", lines: [["below", "the top edge of the {n}, nose to tail"], ["above", "the bottom edge of the {n}, nose to tail"]] },
+  shape: { label: "Shape", hint: "an outline", lines: [["points", "round the {n}, back to where you started"]] },
+};
+// A type from a photo's name ("Airbus A320-232", "Boeing 737-838", "737 MAX 8"): a guess, changed with the select.
+const TYPE_HINTS = [[/737.?max.?8|7m8|b38m/i, "B38M"], [/737.?max.?9|b39m/i, "B39M"], [/737-?8[0-9A-Z]{2}(?![0-9])|737-800|b738/i, "B738"], [/737-?7\d\d|737-700|b737/i, "B737"],
+  [/737-?9\d\d|737-900|b739/i, "B739"], [/a320.?2[57]\dn|a320neo|a20n/i, "A20N"], [/a321.?2[57]\dn[xy]?|a321neo|a21n/i, "A21N"], [/a320/i, "A320"], [/a321/i, "A321"],
+  [/a319/i, "A319"], [/777-?3\w\w.?er|77w/i, "B77W"], [/777-?2|b772/i, "B772"], [/787-?9|b789/i, "B789"], [/787-?8|b788/i, "B788"], [/787-?10|b78x/i, "B78X"],
+  [/a350-?9|a359/i, "A359"], [/a350-?10|a35k/i, "A35K"], [/a330-?3|a333/i, "A333"], [/a330-?2|a332/i, "A332"], [/a330-?9|a339/i, "A339"], [/a380|a388/i, "A388"],
+  [/e175|erj.?175|e75/i, "E75L"], [/e190/i, "E190"], [/e195/i, "E195"], [/crj.?9/i, "CRJ9"], [/crj.?7/i, "CRJ7"], [/a220-?3|bcs3/i, "BCS3"], [/a220-?1|bcs1/i, "BCS1"]];
+let L = null;
+const S = { flow: null, step: 0, photo: "", side: "left", camera: "below", shape: "", credit: null, source: { url: "", title: "" },
+  airline: "", scheme: "", info: null, sketch: null, landmarks: {}, skipped: {}, mi: 0, fit: null, outlines: [], off: {}, cameraDeg: 0,
+  colours: {}, ci: 0, colName: "", edges: {}, ei: 0, guide: {}, check: null, show: { old: true, new: true },
+  parts: { fuselage: { base: "", areas: [] }, fin: { base: "", areas: [] } }, ai: -1, li: 0, finLines: [],
+  name: "Standard", id: "", kind: "standard", draft: null, compare: "", compareLines: [], baseChosen: { fuselage: false, fin: false }, partsState: null, marks: { logos: [], titles: [] }, pend: null, markOffers: null, sideBySide: null, written: null, found: null };
+S.partsState = PARTS0();
+let img = new Image(), view = { k: 1, x: 0, y: 0 }, drag = null, space = false;
+
+async function api(name, body) {
+  const r = await fetch("/api/" + name, { method: "POST", body: JSON.stringify(body) });
+  const j = await r.json();
+  if (j.error) { $("status").textContent = "⚠ " + j.error; throw new Error(j.error); }
+  return j;
+}
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const sessionKey = () => (S.flow === "new" ? `new/${S.airline || "unknown"}` : S.scheme);
+
+// ---------------------------------------------------------------- the photo canvas
+const D = () => devicePixelRatio;
+function resize() { cv.width = cv.clientWidth * D(); cv.height = cv.clientHeight * D(); draw(); }
+function toScreen(p) { return [(p[0] * view.k + view.x) * D(), (p[1] * view.k + view.y) * D()]; }
+function toPhoto(e) { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left - view.x) / view.k, (e.clientY - r.top - view.y) / view.k]; }
+function poly(pts, color, width, close, dash) {
+  if (!pts || pts.length < 2) return;
+  g.beginPath(); pts.forEach((p, i) => { const s = toScreen(p); i ? g.lineTo(...s) : g.moveTo(...s); });
+  if (close) g.closePath();
+  g.setLineDash(dash ? dash.map((d) => d * D()) : []); g.strokeStyle = color; g.lineWidth = width * D(); g.stroke(); g.setLineDash([]);
+}
+function dot(p, color, r, label) {
+  const s = toScreen(p); g.beginPath(); g.arc(s[0], s[1], r * D(), 0, 7);
+  g.fillStyle = color; g.fill(); g.strokeStyle = "#000"; g.lineWidth = D(); g.stroke();
+  if (label) { g.font = `${11 * D()}px system-ui`; g.fillStyle = "#fff"; g.strokeStyle = "#000a"; g.lineWidth = 3 * D();
+    g.strokeText(label, s[0] + 8 * D(), s[1] - 7 * D()); g.fillText(label, s[0] + 8 * D(), s[1] - 7 * D()); }
+}
+function draw() {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height);
+  $("empty").style.display = img.naturalWidth ? "none" : "";
+  $("compare").style.display = S.step === 4 && S.sideBySide && (S.flow === "new" ? S.draft : S.check) ? "block" : "none";
+  $("zoombar").style.display = $("compare").style.display === "block" || !img.naturalWidth ? "none" : "flex";
+  if (!img.complete || !img.naturalWidth) return;
+  const [x0, y0] = toScreen([0, 0]);
+  g.drawImage(img, x0, y0, img.naturalWidth * view.k * D(), img.naturalHeight * view.k * D());
+  if (S.step >= 1) S.outlines.forEach((o) => poly(o, S.step === 1 ? "#ff4040" : "#ff404055", 1.5, true));
+  if (S.step === 1) for (const [n, p] of Object.entries(S.landmarks)) dot(p, n === MARKS[S.mi] ? "#f5a524" : "#3fb86b", 5, n);
+  if (S.step === 2) for (const [n, c] of Object.entries(S.colours)) dot(c.at, c.hex, 7, n);
+  if (S.step === 3 && S.flow === "fix") drawFixEdges();
+  if (S.step === 3 && S.flow === "new") { drawPaint(); if (QUESTIONS[P.q] && QUESTIONS[P.q].parts) drawParts(); if (QUESTIONS[P.q] && QUESTIONS[P.q].marks) drawMarks(); }
+  if (S.step === 4) {
+    if (S.flow === "fix" && S.check) {
+      if (S.show.old && S.overlayOld) S.overlayOld.forEach((a) => poly(a.outline, "#ff3fc8", 1.5, true));
+      if (S.show.new) S.check.newOutlines.forEach((a) => poly(a.outline, "#36e0ff", 2, true));
+    }
+    if (S.flow === "new" && S.draft) {
+      if (S.show.old) S.compareLines.forEach((a) => poly(a.outline, "#ff3fc8", 1.5, true));
+      if (S.show.new) S.draft.outlines.forEach((a) => poly(a.outline, "#36e0ff", 2, true));
+    }
+  }
+}
+function fitView() {
+  if (!img.naturalWidth) return;
+  const r = cv.getBoundingClientRect();
+  view.k = Math.min(r.width / img.naturalWidth, r.height / img.naturalHeight) * 0.96;
+  view.x = (r.width - img.naturalWidth * view.k) / 2; view.y = (r.height - img.naturalHeight * view.k) / 2;
+}
+function drawSketch() {
+  const c = $("sketch"); if (!c || !S.sketch) return;
+  c.width = c.clientWidth * D(); c.height = c.clientHeight * D();
+  const k2 = c.getContext("2d"), pts = S.sketch.outlines.flat();
+  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  const minx = Math.min(...xs), maxx = Math.max(...xs), miny = Math.min(...ys), maxy = Math.max(...ys);
+  const k = Math.min((c.width - 20 * D()) / (maxx - minx), (c.height - 20 * D()) / (maxy - miny));
+  const tx = (p) => [(p[0] - minx) * k + 10 * D(), (p[1] - miny) * k + 10 * D()];
+  k2.strokeStyle = "#8a93a3"; k2.lineWidth = 1.2 * D();
+  S.sketch.outlines.forEach((o) => { k2.beginPath(); o.forEach((p, i) => (i ? k2.lineTo(...tx(p)) : k2.moveTo(...tx(p)))); k2.closePath(); k2.stroke(); });
+  for (const [n, p] of Object.entries(S.sketch.landmarks)) {
+    const s = tx(p), now = n === MARKS[S.mi], done = n in S.landmarks;
+    k2.beginPath(); k2.arc(s[0], s[1], (now ? 6 : 3.5) * D(), 0, 7);
+    k2.fillStyle = now ? "#f5a524" : done ? "#3fb86b" : "#5b6270"; k2.fill();
+  }
+}
+
+// ---------------------------------------------------------------- shared pieces
+function stepBar() {
+  if (!S.flow) { $("steps").innerHTML = ""; $("kicker").textContent = "The bench"; $("title").textContent = "What are you doing?"; return; }
+  const steps = FLOWS[S.flow].steps;
+  // A step can be gone back to, or, once the photo is lined up (a saved run picked up again), any step: no stepping
+  // through them all after a restart (the owner, 2026-12-01: "seems like I have to start over").
+  const can = (i) => i !== S.step && (i < S.step || (S.fit && i >= 1));
+  $("steps").innerHTML = steps.map((name, i) => `<div class="${i < S.step ? "done" : i === S.step ? "now" : ""}" ${can(i) ? `data-step="${i}" title="Go to ${esc(name)}" style="cursor:pointer"` : ""}></div>`).join("");
+  $("steps").querySelectorAll("[data-step]").forEach((d) => (d.onclick = () => enter(+d.dataset.step)));
+  $("kicker").textContent = `${FLOWS[S.flow].label} · step ${S.step + 1} of ${steps.length}`;
+  $("title").textContent = steps[S.step];
+}
+// The inbox (build/bench/inbox): photos waiting to be measured, as a grid, each marked new, started or done.
+function photoPicker() {
+  const items = L.inbox || [];
+  const badge = { new: "", started: `<span class="badge">started</span>`, done: `<span class="badge done">added</span>` };
+  return `<div><div class="hint">The inbox · ${items.length} photo${items.length === 1 ? "" : "s"}</div>
+      <div class="thumbs">${items.map((p) => `<button class="thumb ${p.path === S.photo ? "on" : ""}" data-photo="${esc(p.path)}" title="${esc(p.folder + "/" + p.name)}">
+        <img src="/thumb?path=${encodeURIComponent(p.path)}" alt="">${badge[p.state]}</button>`).join("") || `<div class="hint">Empty. Drop photos on the page, or fetch some below.</div>`}</div></div>
+    <div class="row"><input id="fetchq" placeholder="Commons: a registration, e.g. EI-IGK"><button id="fetchgo">Fetch</button></div>
+    <div class="hint" id="fetchmsg">Or drop photos anywhere on this page.</div>
+    <div id="creditbox"></div>
+    <div><div class="hint">Which side of the plane does it show?</div><div class="row">
+      <button class="choice ${S.side === "left" ? "on" : ""}" data-side="left">Left side<br><span class="hint">nose to the left</span></button>
+      <button class="choice ${S.side === "right" ? "on" : ""}" data-side="right">Right side<br><span class="hint">nose to the right</span></button></div></div>`;
+}
+function wirePhotoPicker() {
+  document.querySelectorAll("[data-photo]").forEach((b) => (b.onclick = async () => { S.photo = b.dataset.photo; S.shape = S.flow === "new" ? "" : S.shape; S.airline = S.flow === "new" ? "" : S.airline; await loadPhoto(); render(); }));
+  document.querySelectorAll("[data-side]").forEach((b) => (b.onclick = async () => { S.side = b.dataset.side; await loadPhoto(); render(); }));
+  const go = async () => {
+    const q = $("fetchq").value.trim(); if (!q) return;
+    $("fetchmsg").textContent = "Fetching from Commons…"; $("fetchgo").disabled = true;
+    try { const r = await api("fetch", { query: q, count: 6 }); await reloadList(); render(); $("fetchmsg").textContent = `${r.message || ""} · ${r.added} added to the inbox.`; }
+    finally { if ($("fetchgo")) $("fetchgo").disabled = false; }
+  };
+  $("fetchgo").onclick = go; $("fetchq").onkeydown = (e) => { if (e.key === "Enter") go(); };
+  renderCredit();
+}
+async function reloadList() { L = await (await fetch("/api/list")).json(); }
+// Photos dropped anywhere on the page go to the inbox.
+window.addEventListener("dragover", (e) => { e.preventDefault(); document.body.classList.add("dropping"); });
+window.addEventListener("dragleave", (e) => { if (!e.relatedTarget) document.body.classList.remove("dropping"); });
+window.addEventListener("drop", async (e) => {
+  e.preventDefault(); document.body.classList.remove("dropping");
+  const files = [...e.dataTransfer.files].filter((f) => /^image\//.test(f.type));
+  let last = null;
+  for (const f of files) {
+    const r = await fetch("/api/upload", { method: "POST", headers: { "X-Filename": encodeURIComponent(f.name) }, body: f });
+    const j = await r.json(); if (j.error) { $("status").textContent = "⚠ " + j.error; continue; } last = j.saved;
+  }
+  await reloadList();
+  if (!S.flow) S.flow = "new";
+  if (last && S.step === 0) { S.photo = last; S.shape = ""; S.airline = ""; await loadPhoto(); }
+  $("status").textContent = `${files.length} photo${files.length === 1 ? "" : "s"} added to the inbox.`;
+  render();
+});
+function renderCredit() {
+  const box = $("creditbox"); if (!box) return;
+  if (!S.photo) { box.innerHTML = ""; return; }
+  if (S.credit) { box.innerHTML = `<div class="credit">✓ ${esc(S.credit.license)} · ${esc(S.credit.title.replace(/^File:/, ""))}</div>`; return; }
+  box.innerHTML = `<div class="hint">Where's this photo from? It must be openly licensed, the airline's own, or yours (CONTRIBUTING.md).</div>
+    <input id="srcurl" placeholder="link to the photo" value="${esc(S.source.url)}"><input id="srctitle" placeholder="title and license, e.g. My photo, CC0" value="${esc(S.source.title)}">`;
+  $("srcurl").oninput = (e) => { S.source.url = e.target.value; navState(); };
+  $("srctitle").oninput = (e) => { S.source.title = e.target.value; };
+}
+
+// ---------------------------------------------------------------- the steps
+let navState = () => {};
+function render() {
+  stepBar(); scheduleSave();
+  const card = $("card");
+  let next = true, skip = false, nextText = "Next", showNext = true;
+  if (!S.flow) {
+    card.innerHTML = `
+      <button class="big" data-flow="new">New livery<span>Measure a scheme from a photo, from nothing: line it up, name its colours, click along where its paint runs. At the end, compare it with what the dataset has.</span></button>
+      <button class="big" data-flow="fix">Fix an existing one<span>Re-measure a scheme that's in the dataset, line by line, against a better photo.</span></button>`;
+    card.querySelectorAll("[data-flow]").forEach((b) => (b.onclick = () => { S.flow = b.dataset.flow; S.step = 0; render(); }));
+    showNext = false;
+  } else if (S.step === 0 && S.flow === "new") {
+    card.innerHTML = `
+      <div class="prompt">Which photo, and what's in it?</div>
+      ${photoPicker()}
+      <div class="grid2">
+        <div><div class="hint">Airline (ICAO code)</div><input id="airline" list="airlines" placeholder="e.g. RYR" value="${esc(S.airline)}"><datalist id="airlines"></datalist></div>
+        <div><div class="hint">Aircraft type</div><select id="type"><option value="">—</option>${L.shapes.map((s) => `<option ${s === S.shape ? "selected" : ""}>${s}</option>`).join("")}</select></div>
+      </div>
+      <div class="hint" id="airlinename">${esc(L.airlines[S.airline] || "")}</div>`;
+    $("airlines").innerHTML = Object.entries(L.airlines).map(([c, n]) => `<option value="${c}">${esc(n)}</option>`).join("");
+    $("airline").oninput = (e) => { S.airline = e.target.value.trim().toUpperCase(); $("airlinename").textContent = L.airlines[S.airline] || (S.airline.length === 3 ? "Not in airlines.json yet" : ""); navState(); };
+    $("type").onchange = (e) => { S.shape = e.target.value; S.sketch = null; navState(); };
+    wirePhotoPicker();
+    navState = () => { $("next").disabled = !(S.photo && S.shape && L.airlines[S.airline] && (S.credit || S.source.url)); };
+  } else if (S.step === 0 && S.flow === "fix") {
+    card.innerHTML = `
+      <div class="prompt">Which scheme, on which photo?</div>
+      <div><div class="hint">Scheme</div><input id="sfilter" placeholder="airline code or name, e.g. RYR" value="${esc(S.scheme ? S.scheme.split("/")[1] : "")}"><select id="schemes" size="5"></select></div>
+      ${photoPicker()}`;
+    const fillS = () => { const f = $("sfilter").value.toLowerCase();
+      $("schemes").innerHTML = L.schemes.filter((s) => s.toLowerCase().includes(f)).slice(0, 300).map((s) => `<option ${s === S.scheme ? "selected" : ""} value="${esc(s)}">${esc(s.replace(/^liveries\//, ""))}</option>`).join(""); };
+    fillS(); $("sfilter").oninput = fillS;
+    $("schemes").onchange = async () => { S.scheme = $("schemes").value; S.info = null; navState(); };
+    wirePhotoPicker();
+    navState = () => { $("next").disabled = !(S.scheme && S.photo); };
+  } else if (S.step === 1) {
+    const m = MARKS[S.mi], worst = Math.max(0, ...Object.values(S.off));
+    card.innerHTML = `
+      <div class="prompt">${m ? `Click <b>${markText(m)}</b>.` : "All placed. Drag any that are off."}</div>
+      ${PART_MARKS.includes(m) ? `<div class="hint">Optional, and rough is fine: it shows the bench where the ${m.startsWith("engine") ? "engine" : "winglet"} is, to read its colours. ${m.startsWith("winglet") ? "Use the near wing's winglet (the bigger one in front), not the far one behind the fuselage. " : "Use the near engine. "}Skip it if the photo doesn't show it.</div>` : ""}
+      ${m === "fin-root" && S.sketch && S.sketch.fillet ? `<div class="hint">This type has a dorsal fillet: a long, low curved fairing ahead of the fin. Click where it bends up into the fin's straight front edge, not where the fairing starts. Optional: skip it if it's hard to see.</div>` : ""}
+      <canvas id="sketch"></canvas>
+      <div class="list">${MARKS.map((n, i) => `<div class="item ${i === S.mi ? "now" : ""} ${n in S.landmarks ? "done" : ""}" data-i="${i}">
+        <span class="tick">${n in S.landmarks ? "✓" : S.skipped[n] ? "–" : "○"}</span>${n}<span class="hint" style="margin-left:auto">${S.off[n] != null ? S.off[n] + " px" : ""}</span>${n in S.landmarks || S.skipped[n] ? `<span class="x" data-ldel="${n}" title="remove">×</span>` : ""}</div>`).join("")}</div>
+      <div class="hint">One in the wrong place? Drag it, or click its name and click the photo again. × removes it.</div>
+      <div><div class="hint">Where was the camera?</div><div class="row">
+        <button class="choice ${S.camera === "below" ? "on" : ""}" data-cam="below">Looking up<br><span class="hint">from the ground</span></button>
+        <button class="choice ${S.camera === "above" ? "on" : ""}" data-cam="above">Looking down<br><span class="hint">from a terminal or roof</span></button></div></div>
+      <div class="hint">${S.fit ? `Fit: worst landmark <span class="${worst > 8 ? "bad" : "ok"}">${worst} px</span> · camera ${Math.abs(S.cameraDeg)}° ${S.cameraDeg >= 0 ? "below" : "above"}` : `Four landmarks line the shape up (${Object.keys(S.landmarks).length} so far). Skip any the photo doesn't show.`}</div>`;
+    card.querySelectorAll("[data-i]").forEach((d) => (d.onclick = (ev) => { if (ev.target.dataset.ldel) return; S.mi = +d.dataset.i; render(); draw(); }));
+    card.querySelectorAll("[data-ldel]").forEach((x) => (x.onclick = () => { const n = x.dataset.ldel; delete S.landmarks[n]; delete S.skipped[n]; S.mi = MARKS.indexOf(n); refit(); render(); draw(); }));
+    card.querySelectorAll("[data-cam]").forEach((b) => (b.onclick = () => { S.camera = b.dataset.cam; refit(); render(); }));
+    requestAnimationFrame(drawSketch);
+    next = !!S.fit; skip = !!m; if (S.fit && worst > 8) nextText = "Next anyway";
+    navState = () => { $("next").disabled = !S.fit; };
+  } else if (S.step === 2 && S.flow === "new") {
+    const names = Object.keys(S.colours);
+    card.innerHTML = `
+      <div class="prompt">Name a <b>paint colour</b>, then click a clean spot of it. Do each colour you see.</div>
+      <div class="row"><input id="colname" placeholder="e.g. navy, gold, white" value="${esc(S.colName)}"></div>
+      <div class="list">${names.map((n) => { const c = S.colours[n], uses = usesOf(n);
+        // One plain line per colour (the owner: "colors all over the place mislabeled"): the paint the drawing will
+        // use, its name, what it's used for; the other readings behind "change".
+        return `<div class="item done" style="flex-wrap:wrap"><span class="swatch" style="background:${c.paint || c.hex};width:22px;height:22px"></span>
+          <b>${esc(n)}</b><span class="hint">${uses.length ? esc(uses.join(", ")) : `<span style="color:var(--accent)">not used: remove?</span>`}</span>
+          <span style="margin-left:auto;display:flex;gap:6px"><a href="#" data-open="${esc(n)}" style="color:var(--dim)">${S.openColour === n ? "done" : "change"}</a><span class="x" data-del="${esc(n)}" title="remove">×</span></span></div>
+          ${S.openColour === n ? `<div class="hint" style="margin-left:30px">The paint for ${esc(n)}: the clicked spot as photographed, corrected for the light, the airline's own colour, or one you choose.</div>${paintChoices(n)}` : ""}`; }).join("") || `<div class="hint">None yet.</div>`}</div>
+      ${names.length >= 2 && S.paintBusy ? `<div class="hint">Working out the paint colours…</div>` : ""}
+      ${names.length ? `<div class="grid2">
+        <div><div class="hint">Most of the fuselage is</div><select id="fbase">${baseOptions("fuselage", names)}</select></div>
+        <div><div class="hint">Most of the fin is</div><select id="tbase">${baseOptions("fin", names)}</select></div></div>
+        <div class="hint">${names.length >= 2 ? "Read off the photo; change it if it's wrong." : ""}</div>` : ""}
+      <div class="hint">Away from edges and shadow: the check uses these to tell the paint apart in this photo.</div>`;
+    $("colname").oninput = (e) => { S.colName = e.target.value; };
+    $("colname").onkeydown = (e) => { if (e.key === "Enter") { e.preventDefault(); e.target.blur(); } };
+    card.querySelectorAll("[data-hand]").forEach((i) => (i.onchange = () => {
+      const c = S.colours[i.dataset.hand]; Object.assign(c, { paint: i.value.toUpperCase(), paintFrom: "hand", paintByHand: true, official: false, brandName: "" }); render(); }));
+    card.querySelectorAll("[data-open]").forEach((a) => (a.onclick = (e) => { e.preventDefault(); S.openColour = S.openColour === a.dataset.open ? null : a.dataset.open; render(); }));
+    card.querySelectorAll("[data-pick]").forEach((b) => (b.onclick = () => {
+      const [n, which] = b.dataset.pick.split("|"); pickPaint(n, which, true); render(); }));
+    card.querySelectorAll("[data-del]").forEach((x) => (x.onclick = () => {
+      const n = x.dataset.del; delete S.colours[n];
+      for (const part of ["fuselage", "fin"]) if (S.parts[part].base === n) { S.parts[part].base = ""; S.baseChosen[part] = false; }
+      render(); draw(); suggestBases(); suggestPaint(); }));
+    if ($("fbase")) {
+      $("fbase").onchange = (e) => { S.parts.fuselage.base = e.target.value; S.baseChosen.fuselage = true; };
+      $("tbase").onchange = (e) => { S.parts.fin.base = e.target.value; S.baseChosen.fin = true; }; }
+    next = names.length >= 2 && !!S.parts.fuselage.base && !!S.parts.fin.base;
+    navState = () => { $("next").disabled = Object.keys(S.colours).length < 2 || !S.parts.fuselage.base || !S.parts.fin.base; };
+  } else if (S.step === 2 && S.flow === "fix") {
+    const pal = S.info.palette, c = pal[S.ci];
+    card.innerHTML = `
+      <div class="prompt">${c ? `Click a clean spot of <b>${esc(c.name)}</b>, away from its edges and out of shadow.` : "All sampled."}</div>
+      <div class="list">${pal.map((p, i) => `<div class="item ${i === S.ci ? "now" : ""} ${S.colours[p.name] ? "done" : ""}" data-i="${i}">
+        <span class="tick">${S.colours[p.name] ? "✓" : "○"}</span><span class="swatch" style="background:${p.hex}"></span>${esc(p.name)}
+        ${S.colours[p.name] ? `<span class="swatch" style="margin-left:auto;background:${S.colours[p.name].hex}" title="in this photo"></span>` : ""}</div>`).join("")}</div>
+      <div class="hint">The scheme's colour, then the photo's own shade of it.</div>`;
+    card.querySelectorAll("[data-i]").forEach((d) => (d.onclick = () => { S.ci = +d.dataset.i; render(); }));
+    skip = !!c;
+  } else if (S.step === 3 && S.flow === "new") {
+    renderPaint(card); nextText = "Check";
+  } else if (S.step === 3 && S.flow === "fix") {
+    renderFixEdges(card); nextText = S.ei < S.info.edges.length - 1 ? "Next" : "Check";
+  } else if (S.step === 4 && S.flow === "new") {
+    renderNewCheck(card); showNext = false;
+  } else if (S.step === 4 && S.flow === "fix") {
+    renderFixCheck(card); showNext = false;
+  }
+  $("back").style.display = S.flow ? "" : "none";
+  $("skip").style.display = skip ? "" : "none";
+  $("clear").style.display = S.flow && S.step >= 1 && S.step <= 3 ? "" : "none";
+  $("clear").textContent = "Clear step"; $("clear").classList.remove("primary"); clearArmed = false;
+  $("next").disabled = !next; $("next").textContent = nextText;
+  $("next").style.display = showNext ? "" : "none";
+  if (S.step === 0 && S.flow) navState();
+  if (S.step === 1) navState();
+}
+
+// Which colour covers most of each part, read off the photo once two colours are sampled, unless picked by hand
+// (a default of the first colour named painted a whole fuselage navy, 2026-11-30).
+function baseOptions(part, names) {
+  const cur = S.parts[part].base;
+  return (cur ? "" : `<option value="">…</option>`) + names.map((n) => `<option ${n === cur ? "selected" : ""}>${esc(n)}</option>`).join("");
+}
+// The paint colour of each: as photographed, corrected (white balanced), or the airline's own where it matches.
+// What a colour is used for, in plain words: what it paints, and the lettering and logos in it.
+function usesOf(n) {
+  const out = [], P2 = S.partsState || {}, e = P2.eng || {}, w = P2.wing || {};
+  if (S.parts.fuselage.base === n) out.push("the body");
+  if (S.parts.fin.base === n) out.push("the tail");
+  const fus = S.parts.fuselage.areas.filter((a) => a.color === n && !a.underFin).length, fin = S.parts.fin.areas.filter((a) => a.color === n).length;
+  if (fus) out.push(`${fus} area${fus === 1 ? "" : "s"} on the body`);
+  if (fin) out.push(`${fin} piece${fin === 1 ? "" : "s"} on the tail`);
+  if ((S.marks.titles || []).some((t) => t.color === n)) out.push("lettering");
+  if ((S.marks.logos || []).some((l) => l.color === n)) out.push("a logo");
+  if ([e.cowling, e.band, e.line].includes(n)) out.push("engines");
+  if ([w.outer, w.root].includes(n)) out.push("winglets");
+  return out;
+}
+function paintChoices(n) {
+  const g = (S.paintInfo || {})[n], c = S.colours[n];
+  if (!g) return "";
+  const chip = (which, hex, label) => `<button class="chip ${c.paintFrom === which ? "on" : ""}" data-pick="${esc(n)}|${which}">
+    <span class="swatch" style="background:${hex}"></span><span>${esc(label)}<br><span class="hint">${hex}</span></span></button>`;
+  // By hand: a photo can't show a dark paint as it is (it reads nearly black); the person knows it's a dark blue.
+  const own = c.paintFrom === "hand" ? c.paint : (g.paint || "#000000");
+  return `<div class="chips">${chip("photo", g.photo, "as photographed")}${chip("paint", g.paint, "corrected")}${g.brand ? chip("brand", g.brand.hex, g.brand.name.split(" (")[0]) : ""}
+    <label class="chip ${c.paintFrom === "hand" ? "on" : ""}" title="Choose the colour yourself"><input type="color" data-hand="${esc(n)}" value="${own.toLowerCase()}" style="width:22px;height:18px;padding:0;border:0;background:none"><span>by hand<br><span class="hint">${c.paintFrom === "hand" ? esc(c.paint) : "pick"}</span></span></label></div>`;
+}
+function pickPaint(n, which, byHand) {
+  const g = (S.paintInfo || {})[n], c = S.colours[n];
+  if (!g || !c || (!byHand && c.paintByHand)) return;
+  c.paintFrom = which; c.paintByHand = byHand || c.paintByHand;
+  c.paint = which === "brand" ? g.brand.hex : which === "photo" ? g.photo : g.paint;
+  c.official = which === "brand" ? g.brand.official : false;
+  c.brandName = which === "brand" ? g.brand.name : "";
+}
+async function suggestPaint() {
+  if (Object.keys(S.colours).length < 2 || !S.fit) return;
+  S.paintBusy = true; if (S.step === 2) render();
+  try {
+    const r = await api("paint", { photo: S.photo, side: S.side, fit: S.fit, airline: S.airline, colours: S.colours });
+    S.paintInfo = r.colours;
+    for (const [n, g] of Object.entries(r.colours)) pickPaint(n, g.brand ? "brand" : "paint", false);
+  } finally { S.paintBusy = false; if (S.step === 2) render(); }
+}
+async function suggestBases() {
+  if (Object.keys(S.colours).length < 2 || !S.fit) return;
+  for (const part of ["fuselage", "fin"]) {
+    if (S.baseChosen[part]) continue;
+    const r = await api("fields", { photo: S.photo, side: S.side, shape: S.shape, fit: S.fit, part, colours: S.colours });
+    S.parts[part].base = r.base;
+    S.baseLooks = { ...(S.baseLooks || {}), [part]: r.baseHex };
+  }
+  if (S.step === 2) render();
+}
+
+// ---------------------------------------------------------------- new: paint
+const curArea = () => S.allAreas()[S.ai];
+S.allAreas = () => [...S.parts.fuselage.areas.map((a) => ({ ...a, part: "fuselage", ref: a })), ...S.parts.fin.areas.map((a) => ({ ...a, part: "fin", ref: a }))];
+function lineOf(a) { return KINDS[a.kind].lines[Math.min(S.li, KINDS[a.kind].lines.length - 1)]; }
+function areaDone(a) { return KINDS[a.kind].lines.every(([k]) => a[k] && a[k].length >= 2); }
+// The paint, as a walkthrough of questions in the order you'd look at the plane (the owner, 2026-11-30: a toolbox of
+// kinds was confusing, and "trace" read as dragging a line).
+const QUESTIONS = [
+  { id: "belly", ask: "Seen from the side, is the <b>lower part of the fuselage</b> a different colour from the rest?", eg: "Like a dark lower half under a white top. Pick its colour and the bench finds the split in the photo.", part: "fuselage", kind: "belly", name: (c) => `${c} lower side` },
+  { id: "top", ask: "Is the <b>upper part of the fuselage</b> a different colour?", eg: "Like a coloured roof above the windows.", part: "fuselage", kind: "top", name: (c) => `${c} upper side` },
+  { id: "stripe", ask: "Are there <b>stripes running along the side</b>?", eg: "A cheatline: a band nose to tail, often along the windows or the split. Pick its colour and the bench finds it in the photo.", again: "Another stripe?", part: "fuselage", kind: "stripe", name: (c) => `${c} stripe` },
+  { id: "marks", marks: true },
+  { id: "fin", fin: true },
+  { id: "parts", parts: true },
+  { id: "other", ask: "Anything <b>else painted</b>?", eg: "A different-coloured nose, a big panel, a separate shape on the fin. Not titles or logos: they had their own question.", again: "Anything else?", kind: "shape", choosePart: true, name: (c) => `${c} shape` },
+];
+const LINE_TEXT = {
+  below: "along the <b>top edge of the {n}</b>, the line where it meets the colour above, from nose to tail",
+  above: "along the <b>bottom edge of the {n}</b>, where it meets the colour below, from nose to tail",
+  points: "all the way <b>round the {n}</b>, back to where you started",
+};
+// Clicking is for fixing what the photo couldn't be read for.
+const CLICK_HINT = "Each click adds a point and the line snaps to the paint edge near them; 5–8 points is plenty. Dragging works too. Shift-click for a sharp corner. Where the wing, an engine or a door hides the paint, put a point each side: the line follows the curve between them (dashed), or ⌥-click to make it.";
+const P = { q: 0, mode: "ask", part: "fuselage" };
+// The question's area on a small side view of the shape: the fuselage outline with the area shaded.
+function drawPaintSketch() {
+  const c = $("paintsketch"); if (!c || !S.sketch) return;
+  c.style.width = "100%"; c.style.height = "90px"; c.style.background = "#1b1e23"; c.style.borderRadius = "6px";
+  c.width = c.clientWidth * D(); c.height = c.clientHeight * D();
+  const k2 = c.getContext("2d"), pts = S.sketch.outlines.flat();
+  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  const minx = Math.min(...xs), maxx = Math.max(...xs), miny = Math.min(...ys), maxy = Math.max(...ys);
+  const k = Math.min((c.width - 16 * D()) / (maxx - minx), (c.height - 16 * D()) / (maxy - miny));
+  const tx = (p) => [(p[0] - minx) * k + 8 * D(), (p[1] - miny) * k + 8 * D()];
+  const path = (o) => { const pa = new Path2D(); o.forEach((p, i) => (i ? pa.lineTo(...tx(p)) : pa.moveTo(...tx(p)))); pa.closePath(); return pa; };
+  const [body, fin] = S.sketch.outlines.map(path);
+  const kind = c.dataset.kind, fy = S.sketch.outlines[0].map((p) => tx(p)[1]), top = Math.min(...fy), bot = Math.max(...fy), h = bot - top;
+  k2.fillStyle = "#e9ebef"; k2.fill(body); k2.fill(fin);
+  k2.save(); k2.clip(body); k2.fillStyle = "#f5a524";
+  if (kind === "belly") k2.fillRect(0, top + h * 0.55, c.width, h);
+  if (kind === "top") k2.fillRect(0, top - 2, c.width, h * 0.35);
+  if (kind === "stripe") k2.fillRect(0, top + h * 0.48, c.width, h * 0.1);
+  if (kind === "shape") k2.fillRect(0, top, c.width * 0.12, h);
+  k2.restore();
+  if (kind === "shape") { k2.save(); k2.clip(fin); k2.fillStyle = "#f5a524"; k2.beginPath(); k2.arc(c.width * 0.9, top - h * 0.6, h * 0.45, 0, 7); k2.fill(); k2.restore(); }
+  k2.strokeStyle = "#8a93a3"; k2.lineWidth = D(); k2.stroke(body); k2.stroke(fin);
+}
+async function loadMarkOffers() {
+  if (S.markOffers && S.markOffers.airline === S.airline) return;
+  S.markOffers = { ...(await api("marks", { airline: S.airline })), airline: S.airline };
+}
+function nextQuestion() {
+  P.q++; P.mode = P.q < QUESTIONS.length ? "ask" : "end"; S.ai = -1; S.li = 0;
+  if (QUESTIONS[P.q] && QUESTIONS[P.q].marks && !S.found) findMarks();
+  if (QUESTIONS[P.q] && QUESTIONS[P.q].fin && (!S.parts.fin.read || !S.finJoin)) readFin().then(() => { render(); draw(); });
+  if (QUESTIONS[P.q] && QUESTIONS[P.q].parts && !S.partsState.read && (hasMarks("engine-front", "engine-back") || hasMarks("winglet-root", "winglet-tip")))
+    readParts().then(() => { render(); draw(); });
+}
+function linesOf(a) { return KINDS[a.kind].lines; }
+function renderPaint(card) {
+  const all = S.allAreas(), q = QUESTIONS[P.q], a = all[S.ai];
+  const bases = new Set([S.parts.fuselage.base, S.parts.fin.base]);
+  const swatches = (filter) => Object.keys(S.colours).filter(filter).map((n) => `<button class="choice" data-color="${esc(n)}"><span class="swatch" style="background:${S.colours[n].hex};vertical-align:middle"></span> ${esc(n)}</button>`).join("");
+  let body = "";
+  if (P.mode === "reading") {
+    body = `<div class="prompt">Reading it off the photo…</div>`;
+  } else if (P.mode === "found" && a) {
+    const ok = linesOf(a.ref).every(([k]) => a.ref[k] && a.ref[k].length >= 2);
+    body = ok
+      ? `<div class="prompt">Here's the <b>${esc(a.name)}</b>, read off the photo (${a.ref.read ?? "?"}% of the side could be read; the rest, behind the wing and the engine, follows the curve).</div>
+         <div class="hint">Look along it on the photo: zoom in where you're not sure.</div>
+         <div class="row"><button id="fixit">Fix it by clicking</button><button id="looksright" class="primary" style="margin-left:auto">Looks right</button></div>`
+      : `<div class="prompt">Couldn't find the <b>${esc(a.name)}</b> in the photo.</div>
+         <div class="hint">Check the colour you sampled for it, or click along it yourself.</div>
+         <div class="row"><button id="fixit" class="primary">Click it myself</button></div>`;
+  } else if (P.mode === "end") {
+    body = `<div class="prompt">That's the paint. Press <b>Check</b> to see it against the photo.</div>`;
+  } else if (P.mode === "line" && a) {
+    const [key] = lineOf(a.ref), n = linesOf(a.ref).length, t = a.ref.traces[key];
+    const pts = t ? t.anchors.length : 0;
+    const belly = S.parts.fuselage.areas.find((x) => x.kind === "belly" && x.below);
+    const last = S.li >= n - 1;
+    body = `${n > 1 ? `<div class="kicker" style="color:var(--accent)">A stripe has two edges · ${S.li === 0 ? "first the top" : "now the bottom"} (${S.li + 1} of ${n})</div>` : ""}
+      <div class="prompt">Click points ${LINE_TEXT[key].replace("{n}", esc(a.name))}.</div>
+      ${key === "above" && a.kind === "stripe" && belly ? `<button id="samebelly" class="primary">Same line as the ${esc(belly.name)}'s top edge</button>
+        <div class="hint">If the stripe sits right on the split, its bottom edge is the line you already clicked. Otherwise click along it.</div>` : ""}
+      <div class="hint">${CLICK_HINT}</div>
+      <div class="row"><button id="undo" ${pts ? "" : "disabled"}>Undo point</button><button id="redo" ${pts ? "" : "disabled"}>Start over</button>
+        <button id="linedone" class="primary" style="margin-left:auto" ${a.ref[key] && a.ref[key].length >= 2 ? "" : "disabled"}>${last ? "Done" : "Next: the bottom edge"}</button></div>`;
+  } else if (P.mode === "colour") {
+    body = `<div class="prompt">Which colour is it?</div>
+      ${q.choosePart ? `<div class="row"><button class="choice ${P.part === "fuselage" ? "on" : ""}" data-part="fuselage">On the fuselage</button><button class="choice ${P.part === "fin" ? "on" : ""}" data-part="fin">On the fin</button></div>` : ""}
+      <div class="grid2">${swatches((n) => !(q.part === "fuselage" && n === S.parts.fuselage.base))}</div>
+      <button id="cancel">Not after all</button>`;
+  } else if (q.parts) {
+    body = partsCard();
+  } else if (q.marks) {
+    body = marksCard();
+  } else if (q.fin) {
+    // Read as soon as the question comes up (the owner: "i never know what to do with this 'read the fin' choice"):
+    // the bench says what it found, the person says whether it's right.
+    if ((!S.parts.fin.read || !S.finJoin) && !S.finBusy) {
+      // However the question was reached (back a question, a reload): look at the fin, then show it.
+      S.finBusy = true; S.parts.fin.read = false;
+      readFin().finally(() => { S.finBusy = false; render(); draw(); });
+    }
+    const auto = S.parts.fin.areas.filter((x) => x.auto);
+    const logo = S.marks.logos.some((l) => l.place === "fin") ? ", apart from the logo you kept" : "";
+    const colours = [...new Set(auto.map((x) => x.color))];
+    body = !S.parts.fin.read
+      ? `<div class="prompt">Looking at the <b>fin</b>…</div>`
+      : auto.length
+      ? `<div class="prompt">The fin is <b>${esc(S.parts.fin.base)}</b>${logo}, with ${auto.length} more piece${auto.length === 1 ? "" : "s"} of ${colours.map(esc).join(" and ")} outlined on the photo.</div>
+         <div class="hint">If one isn't paint (a reflection, a shadow, sky at the edge, part of a logo), remove it with its × under "So far".</div>
+         <div class="row"><button id="finagain">Look again</button><button id="finok" class="primary" style="margin-left:auto">Looks right</button></div>`
+      : `<div class="prompt">The fin is <b>${esc(S.parts.fin.base)}</b> all over${logo}.</div>
+         <div class="hint">If something else is painted on it, choose "Anything else painted?" next and click round it.</div>
+         <div class="row"><button id="finagain">Look again</button><button id="finok" class="primary" style="margin-left:auto">Looks right</button></div>`;
+    if (S.parts.fin.read) {
+      const j = S.finJoin || {}, base = esc(S.parts.fin.base);
+      const fil = j.fillet ? (j.fillet.fin ? `<label class="row"><input type="checkbox" id="fjfillet" ${S.parts.fin.fillet ? "checked" : ""} style="width:auto"> Its ${base} carries forward over the fairing in front of it (read off the photo).</label>`
+        : `<div class="hint">The fairing in front of it is ${esc(j.fillet.color || "the fuselage's colour")}.</div>`) : "";
+      const under = j.under && j.under.fin ? `<label class="row"><input type="checkbox" id="fjunder" ${S.parts.fin.underFin ? "checked" : ""} style="width:auto"> And down to the body under the back of it (read off the photo).</label>`
+        : `<div>Under the back of the fin, where it meets the body, the photo can't show well from this angle. ${base} there too?</div>
+           <div class="row"><button class="choice ${S.parts.fin.underFin ? "on" : ""}" id="fjyes">Yes</button><button class="choice ${S.parts.fin.underFin ? "" : "on"}" id="fjno">No</button></div>`;
+      body = body.replace('<div class="row"><button id="finagain">', `<div class="card" style="padding:8px;gap:6px"><div class="hint">Where the fin meets the body</div>${fil}${under}</div><div class="row"><button id="finagain">`);
+    }
+  } else {
+    body = `<div class="prompt">${P.mode === "again" ? q.again : q.ask}</div>
+      ${P.mode === "again" ? "" : `<canvas id="paintsketch" data-kind="${q.kind}"></canvas><div class="hint">${q.eg}</div>`}
+      <div class="row"><button id="yes" class="choice">Yes</button><button id="no" class="choice">No</button></div>`;
+  }
+  card.innerHTML = `
+    ${P.q === 0 && P.mode === "ask" ? `<div class="hint">Now the paint, as you see it from the side: where each colour sits on the fuselage and the fin. A few questions, in order.</div>` : ""}
+    <div class="hint">Question ${Math.min(P.q + 1, QUESTIONS.length)} of ${QUESTIONS.length}${P.q > 0 && P.mode !== "line" ? ` · <a href="#" id="prevq" style="color:var(--dim)">back a question</a>` : ""}</div>
+    ${body}
+    ${all.length ? `<div class="hint" style="margin-top:4px">So far</div><div class="list">${all.map((x, i) => `<div class="item ${i === S.ai ? "now" : ""} ${areaDone(x.ref) ? "done" : ""}" data-i="${i}">
+      <span class="tick">${areaDone(x.ref) ? "✓" : "○"}</span><span class="swatch" style="background:${(S.colours[x.color] || {}).hex}"></span>${esc(x.name)}
+      <span class="hint">· ${x.part}</span><span class="x" data-del="${i}" title="remove">×</span></div>`).join("")}</div>` : ""}`;
+  const on = (id, f) => { if ($(id)) $(id).onclick = f; };
+  const redraw = () => { render(); draw(); };
+  requestAnimationFrame(drawPaintSketch);
+  on("yes", () => { P.mode = "colour"; P.part = q.part || "fuselage"; redraw(); });
+  on("no", () => { nextQuestion(); redraw(); });
+  on("cancel", () => { P.mode = "ask"; redraw(); });
+  on("prevq", (ev) => { ev.preventDefault(); P.q = Math.max(0, P.q - 1); P.mode = "ask"; S.ai = -1; redraw(); });
+  card.querySelectorAll("[data-part]").forEach((b) => (b.onclick = () => { P.part = b.dataset.part; redraw(); }));
+  card.querySelectorAll("[data-color]").forEach((b) => (b.onclick = async () => {
+    const part = q.part || P.part, color = b.dataset.color;
+    S.parts[part].areas.push({ name: q.name(color), color, kind: q.kind, traces: {} });
+    S.ai = S.allAreas().findIndex((x) => x.ref === S.parts[part].areas.at(-1)); S.li = 0;
+    if (part === "fuselage" && q.kind !== "shape") {
+      // The photo says where: read off it, then shown to be checked (the owner: "I don't want to do the things the
+      // computer is already good at").
+      P.mode = "reading"; redraw();
+      await autoRead(); P.mode = "found";
+    } else P.mode = "line";
+    redraw(); }));
+  on("undo", undo);
+  on("redo", () => { const k = lineOf(a.ref)[0]; delete a.ref.traces[k]; delete a.ref[k]; redraw(); });
+  on("samebelly", () => {
+    const belly = S.parts.fuselage.areas.find((x) => x.kind === "belly" && x.below);
+    a.ref.above = JSON.parse(JSON.stringify(belly.below)); a.ref.traces.above = JSON.parse(JSON.stringify(belly.traces.below || {}));
+    $("status").textContent = `The ${a.ref.name}'s bottom edge is the ${belly.name}'s top edge.`;
+    if (q.again) { P.mode = "again"; S.ai = -1; S.li = 0; } else nextQuestion();
+    redraw(); });
+  on("looksright", () => { if (q.again) { P.mode = "again"; S.ai = -1; } else nextQuestion(); redraw(); });
+  on("fixit", () => { a.ref.fixed = true; delete a.ref.autoPx; for (const [k] of linesOf(a.ref)) delete a.ref[k]; S.li = 0; P.mode = "line"; redraw(); });
+  on("linedone", () => {
+    if (S.li < linesOf(a.ref).length - 1) { S.li++; }
+    else if (q.again) { P.mode = "again"; S.ai = -1; S.li = 0; }
+    else nextQuestion();
+    redraw(); });
+  if ($("fjfillet")) $("fjfillet").onchange = (e) => { S.parts.fin.fillet = e.target.checked ? S.parts.fin.base : ""; scheduleSave(); };
+  if ($("fjunder")) $("fjunder").onchange = (e) => { setUnderFin(e.target.checked); scheduleSave(); redraw(); };
+  on("fjyes", () => { setUnderFin(true); scheduleSave(); redraw(); });
+  on("fjno", () => { setUnderFin(false); scheduleSave(); redraw(); });
+  on("finagain", async () => { $("finagain").textContent = "Looking…"; await readFin(); redraw(); });
+  on("finok", () => { nextQuestion(); redraw(); });
+  wireParts(card, redraw);
+  wireMarks(card, redraw);
+  card.querySelectorAll("[data-i]").forEach((d) => (d.onclick = (ev) => {
+    if (ev.target.dataset.del != null) return;
+    S.ai = +d.dataset.i; S.li = 0; const x = all[S.ai]; P.mode = x.ref.auto ? P.mode : "line"; redraw(); }));
+  card.querySelectorAll("[data-del]").forEach((x) => (x.onclick = () => {
+    const tg = all[+x.dataset.del]; const arr = S.parts[tg.part].areas; arr.splice(arr.indexOf(tg.ref), 1);
+    if (S.ai === +x.dataset.del) { S.ai = -1; if (P.mode === "line") P.mode = "ask"; } redraw(); }));
+}
+// A stretch joined straight (hidden behind a wing or a door): a dashed white line over it, so it's plain where.
+function drawBridges(t) {
+  (t.straight || []).forEach((s, i) => { if (s && t.anchors[i + 1]) poly([t.anchors[i], t.anchors[i + 1]], "#ffffffcc", 2, false, [4, 4]); });
+}
+function drawPaint() {
+  const all = S.allAreas();
+  all.forEach((x, i) => {
+    const col = i === S.ai ? "#ffe14d" : "#7fd8ff";
+    if (x.ref.auto && x.ref.line) poly(x.ref.line, col, i === S.ai ? 2 : 1.3, true);
+    for (const pts of Object.values(x.ref.autoPx || {})) poly(pts, i === S.ai ? "#ffe14d" : "#36e0ff", 2);
+    for (const [k, t] of Object.entries(x.ref.traces || {})) if (t.path) { poly(t.path, col, 2); drawBridges(t); }
+  });
+  const a = all[S.ai];
+  if (a && !a.ref.auto) { const t = a.ref.traces[lineOf(a.ref)[0]]; if (t) t.anchors.forEach((p) => dot(p, p[2] ? "#ff8c1a" : "#ffe14d", p[2] ? 5 : 3.5)); }
+}
+// After a reload: each traced line's path again, and each read-off field's outline in the photo.
+async function redrawAreas() {
+  // A line clicked by hand stays the person's; the rest are read off the photo.
+  for (const x of S.parts.fuselage.areas) if (Object.values(x.traces || {}).some((tr) => tr.anchors && tr.anchors.length > 1)) x.fixed = true;
+  if (S.parts.fuselage.areas.some((x) => x.kind !== "shape" && !x.fixed)) await autoRead();
+  for (const a of S.allAreas()) {
+    if (a.ref.auto && a.ref.points && !a.ref.line) a.ref.line = (await api("project", { shape: S.shape, fit: S.fit, part: a.part, lines: [a.ref.points], closed: true })).lines[0];
+    for (const [k, tr] of Object.entries(a.ref.traces || {})) {
+      // Every line again from its clicks: the tracing improves (bridging, smoothing) and old saves pick it up.
+      if (tr.anchors && tr.anchors.length > 1) {
+        const r = await api("trace", { photo: S.photo, side: S.side, shape: S.shape, fit: S.fit, part: a.part, anchors: tr.anchors, line: k !== "points" });
+        tr.path = r.path; tr.straight = r.straight; a.ref[k] = r.points;
+      }
+    }
+  }
+}
+// ---------------------------------------------------------------- new: titles and logos
+// The person says what it is (the words, which mark, its colour) and boxes it with two rough clicks; the bench trims
+// the box to the paint and puts it in the part's space. The artwork is never drawn here (docs/LOGOS.md).
+function marksCard() {
+  const M = S.marks, pd = S.pend, off = S.markOffers || { logos: [], titles: [] };
+  const sw = (sel) => `<div class="chips" style="margin-left:0">${Object.keys(S.colours).map((n) => `<button class="chip ${sel === n ? "on" : ""}" data-mcol="${esc(n)}"><span class="swatch" style="background:${S.colours[n].paint || S.colours[n].hex}"></span><span>${esc(n)}</span></button>`).join("")}</div>`;
+  if (pd && pd.ready) {
+    return `<div class="prompt">Click two <b>opposite corners</b> of the ${pd.kind === "title" ? `lettering <b>${esc(pd.text)}</b>` : `<b>${esc(pd.mark)}</b> logo`} on the photo.</div>
+      <div class="hint">Snug round it, not taking in other paint of that colour: the box is trimmed to the ${esc(pd.color || "")} paint inside it and shown in cyan. ${pd.clicks.length ? "Now the other corner." : ""}</div>
+      <div class="row"><button id="mcancel">Not after all</button></div>`;
+  }
+  if (pd && pd.kind === "title") {
+    return `<div class="prompt">Lettering the bench missed: what does it say, and in which colour?</div>
+      <input id="mtext" value="${esc(pd.text || "")}" placeholder="as it's lettered">
+      ${sw(pd.color)}
+      <div class="row"><button id="mcancel">Not after all</button><button id="mgo" class="primary" style="margin-left:auto" ${pd.text && pd.color ? "" : "disabled"}>Box it on the photo</button></div>`;
+  }
+  if (pd && pd.kind === "logo") {
+    return `<div class="prompt">A logo the bench missed: name it, and its main colour.</div>
+      <div class="row"><span class="hint">${esc(S.airline)}/</span><input id="mid" value="${esc((pd.mark || "").split("/")[1] || "")}" placeholder="a short id, e.g. logo"></div>
+      ${sw(pd.color)}
+      <div class="row"><button id="mcancel">Not after all</button><button id="mgo" class="primary" style="margin-left:auto" ${pd.mark && pd.color ? "" : "disabled"}>Box it on the photo</button></div>`;
+  }
+  const F = S.found;
+  if (!F) return `<div class="prompt">Looking for <b>lettering and logos</b> on the photo…</div>`;
+  const items = foundItems();
+  const swatch = (c, nc) => (c && S.colours[c] ? `<span class="swatch" style="background:${S.colours[c].paint || S.colours[c].hex}"></span>` : nc ? `<span class="swatch" style="background:${(nc.brand || {}).hex || nc.paint}"></span>` : "");
+  return `<div class="prompt"><b>Lettering and logos</b> the bench found on the photo, numbered on it.</div>
+    <div class="hint">They're kept apart from the paint: an app letters the words itself and draws the airline's real logo in the place marked here, so all that's needed is what each is, where, and how big. Untick anything that isn't one; fix any words it misread.</div>
+    ${items.length ? `<div class="list">${items.map((x) => x.kind === "text" ? `
+      <div class="item ${x.on ? "done" : ""}" style="flex-wrap:wrap"><input type="checkbox" data-on="${x.key}" ${x.on ? "checked" : ""} style="width:auto"><b>${x.n}</b>
+        ${swatch(x.color, x.newColour)}<input data-text="${x.key}" value="${esc(x.text)}" style="flex:1;min-width:90px;padding:3px 6px">
+        ${x.fonts && x.fonts.length && x.on ? `<div style="width:100%;margin:4px 0 2px 26px;display:flex;flex-direction:column;gap:4px">
+          <div class="hint">Which looks most like it? The photo's letters, then the closest fonts on this Mac:</div>
+          <canvas data-crop="${x.key}" style="height:34px;max-width:100%;background:#fff;border-radius:4px;align-self:flex-start"></canvas>
+          <div class="chips" style="margin-left:0">${x.fonts.map((f) => `<button class="chip ${(x.type && x.type.similar && x.type.similar[0]) === f.family ? "on" : ""}" data-font="${x.key}|${esc(f.family)}|${f.weight}" title="${esc(f.family + " " + f.style)}"><span style="font-family:'${esc(f.family)}';font-weight:${f.weight};font-size:17px;color:#fff">${esc(x.text)}</span></button>`).join("")}</div>
+          <div class="hint">Or, if it's handwritten:</div>
+          <div class="chips" style="margin-left:0">${HANDWRITING.map(([fam, w]) => `<button class="chip ${(x.type && x.type.similar && x.type.similar[0]) === fam ? "on" : ""}" data-font="${x.key}|${esc(fam)}|${w}" title="${esc(fam)}"><span style="font-family:'${esc(fam)}';font-weight:${w};font-size:17px;color:#fff">${esc(x.text)}</span></button>`).join("")}</div></div>` : ""}
+        <span class="hint" style="width:100%;margin-left:26px">${x.registration ? "the registration: an app letters each plane's own here" : `lettering on the ${esc(x.place)}`}${x.newColour ? ` · in ${esc(x.newColour.brand ? x.newColour.brand.name : "a colour of its own")}, added to your colours` : ""}${x.style ? " · lettered as the family's" : ""}${x.check ? ` · read as “${esc(x.read)}”: check the words and its box` : ""}</span>
+        ${x.on && x.box ? (S.splitting === x.key ? `<div style="width:100%;margin:4px 0 2px 26px;display:flex;flex-direction:column;gap:4px">
+          <div class="hint">Put a <b>|</b> where it splits, e.g. <b>LA |C| OMPAGNIE</b>. Each piece becomes lettering of its own, to size on your drawing in Check.</div>
+          <div class="row"><input data-splitat="${x.key}" value="${esc(x.text)}" style="flex:1;padding:3px 6px"><button data-dosplit="${x.key}" class="primary">Split</button><button data-nosplit="1">Cancel</button></div></div>`
+          : `<div class="row" style="width:100%;margin-left:26px;gap:6px"><button data-split="${x.key}" title="A letter bigger than the rest (La Compagnie's C): split it off">Split it</button><button data-art="${x.key}" title="Handwriting or a drawn wordmark: kept as a logo placeholder, as the app draws the real artwork">It's artwork, not lettering</button></div>`) : ""}</div>` : `
+      <div class="item ${x.on ? "done" : ""}" style="flex-wrap:wrap"><input type="checkbox" data-on="${x.key}" ${x.on ? "checked" : ""} style="width:auto"><b>${x.n}</b>
+        ${(x.colors || []).slice(0, 3).map(swatch).join("")}<input data-mark="${x.key}" list="marklist" value="${esc(x.mark || "")}" placeholder="name it, e.g. ${esc(S.airline)}/logo" style="flex:1;min-width:80px;padding:3px 6px">
+        <span class="hint" style="width:100%;margin-left:26px">${x.beside ? "a mark beside the lettering (a flag or a small logo?)" : `a logo on the ${esc(x.place)}`}</span></div>`).join("")}</div>
+      <datalist id="marklist">${off.logos.map((l) => `<option value="${esc(l.mark)}">${esc((l.description || "").slice(0, 60))}</option>`).join("")}</datalist>`
+    : `<div class="hint">None found.</div>`}
+    ${(F.unexplained || []).length ? `<div class="hint" style="margin-top:4px">Not logos: ${F.unexplained.map((u) => `${u.colors && u.colors[0] ? `<b>${esc(u.colors[0])}</b> paint` : "paint"} over ${Math.round(u.share * 100)}% of the fuselage`).join(", ")}, which your drawing doesn't have yet. If it's part of the livery, add it in <a href="#" id="topaint" style="color:var(--accent)">Fuselage paint</a>.</div>` : ""}
+    ${(F.missing || []).length ? `<div class="hint" style="margin-top:4px">Not found on this photo, though the airline's other schemes have it (a wing or an engine may hide it):</div>
+      <div class="list">${F.missing.map((m, i) => `<div class="item"><span class="tick">○</span><b>${esc(m.text)}</b><span class="hint">${m.colour ? `in ${esc(m.colour.name)}` : ""}</span>
+        <button data-boxmissing="${i}" style="margin-left:auto">Box it</button></div>`).join("")}</div>
+      <div class="hint">Box the whole word, the hidden part too: its ends are taken as you click them.</div>` : ""}
+    <div class="row"><button id="addtitle">Add lettering it missed</button><button id="addlogo">Add a logo it missed</button></div>
+    <div class="row"><button id="refind">Look again</button><button id="mdone" class="primary" style="margin-left:auto">These are right</button></div>`;
+}
+// The found items in one list, numbered as on the photo; each one's key is "texts|i" or "marks|i".
+function foundItems() {
+  const F = S.found || { texts: [], marks: [] };
+  return [...F.texts.map((t, i) => ({ ...t, kind: "text", key: `texts|${i}` })), ...F.marks.map((m, i) => ({ ...m, kind: "mark", key: `marks|${i}` }))].map((x, i) => ({ ...x, n: i + 1 }));
+}
+// What's ticked becomes the scheme's titles and logos.
+function syncMarks() {
+  const F = S.found || { texts: [], marks: [] };
+  const titles = F.texts.filter((t) => t.on && t.text).map(({ on, read, check, newColour, group, byHand, ...t }) => ({ ...t, kind: "title" }));
+  // Lettering in a colour not named yet (Volaris's navy, when only the fin's near-black was): it joins the colours,
+  // as the brand's paint where the family has it, sampled at a spot of the letters.
+  for (const t of F.texts.filter((x) => x.on && x.newColour && !S.colours[x.newColour.name])) {
+    const nc = t.newColour;
+    S.colours[nc.name] = { at: nc.at, hex: nc.hex, paint: (nc.brand ? nc.brand.hex : nc.paint).toUpperCase(),
+      paintFrom: nc.brand ? "brand" : "paint", official: false, brandName: nc.brand ? nc.brand.name : "", fromLettering: true,
+      // Kept as chosen: the photo reads small lettering washed out, and the family's title says which paint it is.
+      paintByHand: !!nc.brand };
+  }
+  // A name the person didn't give: "logo", or "mark" for one beside the lettering; numbered after the first.
+  const used = {};
+  const named = (base) => { used[base] = (used[base] || 0) + 1; return used[base] === 1 ? base : `${base}-${used[base]}`; };
+  const logos = F.marks.filter((m) => m.on).map(({ on, beside, share, colors, byHand, ...m }) => {
+    // A mark's id may be another airline's in the family (VOI/pixel-v on a Volaris Costa Rica fin: the same artwork).
+    const typed = (m.mark || "").trim();
+    if (/^[A-Z0-9]{3}\/[a-z0-9-]+$/.test(typed)) return { ...m, kind: "logo", mark: typed, color: (colors || [])[0] };
+    const id = slug(typed.split("/").pop() || "") || named(beside ? "mark" : "logo");
+    return { ...m, kind: "logo", mark: `${S.airline}/${id}`, color: (colors || [])[0] };
+  });
+  S.marks = { titles, logos };
+}
+async function findMarks() {
+  const old = S.found || { texts: [], marks: [] };
+  S.found = null; if (S.step === 3) render();
+  const parts = {};
+  for (const p of ["fuselage", "fin"]) parts[p] = { base: S.parts[p].base, areas: S.parts[p].areas.filter((a) => !a.auto).map((a) => ({ name: a.name, color: a.color, kind: a.kind, below: a.below, above: a.above, points: a.points })) };
+  const r = await api("find", { photo: S.photo, side: S.side, shape: S.shape, fit: S.fit, colours: S.colours, airline: S.airline, parts });
+  S.markOffers = { ...r.offers, airline: S.airline };
+  // (A named colour the family's lettering says is a brand paint is given it when the drawing is made, in its own
+  // colour if the fin shares the name: setting it here turned a fin named the same navy too.)
+  // What the person made stays (pieces split off, artwork, anything boxed by hand: the owner's slogan went back to
+  // lettering on a second look); what's found again where one of those is, is left out.
+  // (Lettering the bench read has what it read; pieces split off and lettering boxed by hand don't.)
+  const mine = { texts: old.texts.filter((t) => t.group || t.byHand || !t.read), marks: old.marks.filter((m) => m.byHand || /^Lettered artwork/.test(m.description || "")) };
+  const boxes = [...mine.texts, ...mine.marks].filter((x) => x.box).map((x) => { const xs = x.box.map((q) => q[0]), ys = x.box.map((q) => q[1]); return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]; });
+  const taken = (x) => { if (!x.box) return false; const cx = x.box.reduce((a, q) => a + q[0], 0) / x.box.length, cy = x.box.reduce((a, q) => a + q[1], 0) / x.box.length;
+    return boxes.some(([l, t, r2, b]) => cx >= l && cx <= r2 && cy >= t && cy <= b); };
+  S.found = { texts: [...r.texts.filter((t) => !taken(t)).map((t) => ({ ...t, on: true })), ...mine.texts],
+    marks: [...r.marks.filter((m) => !taken(m)).map((m) => ({ ...m, on: (m.share >= 0.01 && (m.colors || []).length > 0) || m.beside })), ...mine.marks],
+    missing: r.missing || [], unexplained: r.unexplained || [] };
+  syncMarks(); scheduleSave(); render(); draw();
+}
+function wireMarks(card, redraw) {
+  const on = (id, f) => { if ($(id)) $(id).onclick = f; };
+  const item = (key) => { const [k, i] = key.split("|"); return S.found[k][+i]; };
+  on("addtitle", () => { S.pend = { kind: "title", text: "", clicks: [] }; redraw(); });
+  card.querySelectorAll("[data-boxmissing]").forEach((b) => (b.onclick = () => {
+    const m = S.found.missing[+b.dataset.boxmissing];
+    S.pend = { kind: "title", text: m.text, style: m.style, type: m.type, color: colourFor(m.colour), missing: +b.dataset.boxmissing, clicks: [], ready: true };
+    redraw(); }));
+  on("addlogo", () => { S.pend = { kind: "logo", mark: "", clicks: [] }; redraw(); });
+  on("mdone", () => { syncMarks(); S.pend = null; S.parts.fin.read = false; nextQuestion(); redraw(); });
+  on("refind", () => findMarks());
+  on("mcancel", () => { S.pend = null; redraw(); });
+  on("mgo", () => { S.pend.ready = true; S.pend.clicks = []; redraw(); });
+  if ($("mtext")) $("mtext").oninput = (e) => { S.pend.text = e.target.value; $("mgo").disabled = !(S.pend.text && S.pend.color); };
+  if ($("mid")) $("mid").oninput = (e) => { const v = slug(e.target.value); S.pend.mark = v ? `${S.airline}/${v}` : ""; $("mgo").disabled = !(S.pend.mark && S.pend.color); };
+  card.querySelectorAll("[data-mcol]").forEach((b) => (b.onclick = () => { S.pend.color = b.dataset.mcol; redraw(); }));
+  card.querySelectorAll("[data-on]").forEach((c) => (c.onchange = () => { item(c.dataset.on).on = c.checked; syncMarks(); scheduleSave(); redraw(); }));
+  card.querySelectorAll("[data-font]").forEach((b) => (b.onclick = () => {
+    const [key, family, weight] = b.dataset.font.split("|"), t = item(key);
+    t.type = { ...(t.type || {}), similar: [family, ...((t.type || {}).similar || []).filter((f) => f !== family)], weight: +weight };
+    syncMarks(); scheduleSave(); redraw(); }));
+  // The photo's letters beside the choices, the right way round.
+  card.querySelectorAll("[data-crop]").forEach((c) => {
+    const t = item(c.dataset.crop); if (!t || !t.box || !img.naturalWidth) return;
+    const xs = t.box.map((p) => p[0]), ys = t.box.map((p) => p[1]);
+    const x0 = Math.min(...xs), y0 = Math.min(...ys), w = Math.max(...xs) - x0, h = Math.max(...ys) - y0;
+    c.height = 34 * D(); c.width = Math.round(c.height * w / Math.max(1, h)); c.style.width = c.width / D() + "px";
+    const k = c.getContext("2d");
+    if (S.side === "right") { k.translate(c.width, 0); k.scale(-1, 1); }
+    k.drawImage(img, x0, y0, w, h, 0, 0, c.width, c.height);
+  });
+  card.querySelectorAll("[data-text]").forEach((t) => (t.oninput = () => { item(t.dataset.text).text = t.value; syncMarks(); scheduleSave(); }));
+  on("topaint", (e) => { e.preventDefault(); jumpTo(3, "belly"); });
+  card.querySelectorAll("[data-split]").forEach((b) => (b.onclick = () => { S.splitting = b.dataset.split; redraw(); }));
+  card.querySelectorAll("[data-nosplit]").forEach((b) => (b.onclick = () => { S.splitting = null; redraw(); }));
+  card.querySelectorAll("[data-dosplit]").forEach((b) => (b.onclick = async () => {
+    const key = b.dataset.dosplit, v = card.querySelector(`[data-splitat="${key}"]`).value;
+    S.splitting = null; await splitTitle(key, v); redraw(); }));
+  card.querySelectorAll("[data-art]").forEach((b) => (b.onclick = async () => { await asArtwork(b.dataset.art); redraw(); }));
+  card.querySelectorAll("[data-mark]").forEach((t) => (t.oninput = () => { item(t.dataset.mark).mark = t.value.trim(); syncMarks(); scheduleSave(); }));
+}
+// A corner clicked: with both, the bench measures it.
+// The colour already named that's the family's colour for a title (by its paint), else the nearest by eye.
+function colourFor(c) {
+  if (!c) return "";
+  const hex = (c.hex || "").toUpperCase(), rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const same = Object.keys(S.colours).find((n) => (S.colours[n].paint || "").toUpperCase() === hex);
+  if (same) return same;
+  const want = rgb(hex);
+  let best = "", d = 1e9;
+  for (const [n, v] of Object.entries(S.colours)) { const q = rgb((v.paint || v.hex).toUpperCase()); const e = q.reduce((a, x, i) => a + (x - want[i]) ** 2, 0); if (e < d) { d = e; best = n; } }
+  return best;
+}
+// The fin's colour fields off the photo, the base and anything else painted on it; what's under a logo kept is the
+// logo, left out (no blobs of a logo's colours).
+async function readFin() {
+  const r = await api("fields", { photo: S.photo, side: S.side, shape: S.shape, fit: S.fit, part: "fin", colours: S.colours });
+  S.parts.fin.areas = S.parts.fin.areas.filter((x) => !x.auto);
+  if (!S.baseChosen.fin) S.parts.fin.base = r.base;
+  const logos = S.marks.logos.filter((l) => l.place === "fin" && l.bounds);
+  const under = (pts) => { const cx = pts.reduce((a, q) => a + q[0], 0) / pts.length, cy = pts.reduce((a, q) => a + q[1], 0) / pts.length;
+    return logos.some((l) => cx >= l.bounds[0] && cx <= l.bounds[2] && cy >= l.bounds[1] && cy <= l.bounds[3]); };
+  const keep = r.areas.map((ar) => !under(ar.points));
+  r.areas.forEach((ar, i) => { if (keep[i]) S.parts.fin.areas.push({ name: ar.color + " on the fin", color: ar.color, kind: "shape", auto: true, points: ar.points, line: r.lines[i], traces: {} }); });
+  S.finLines = r.lines.filter((_, i) => keep[i]);
+  // Where the fin meets the body: its colour over the fairing in front (read off the photo), and under its foot
+  // at the back (often hidden from a low angle: then asked).
+  S.finJoin = await api("finjoin", { photo: S.photo, side: S.side, shape: S.shape, fit: S.fit, colours: S.colours, base: S.parts.fin.base });
+  const j = S.finJoin || {};
+  S.parts.fin.fillet = j.fillet && j.fillet.fin ? S.parts.fin.base : "";
+  setUnderFin((j.under && j.under.fin) || S.parts.fin.underFin);  // a Yes the person gave stays
+  S.parts.fin.read = true; scheduleSave();
+}
+// The strip along the crown under the fin's foot, in the fin's colour (the renderer paints the gap under the fin with
+// the crown's paint, docs/COORDINATES.md), on or off.
+function setUnderFin(on) {
+  S.parts.fuselage.areas = S.parts.fuselage.areas.filter((a) => !a.underFin);
+  const j = S.finJoin || {};
+  if (on && j.under && j.under.points) S.parts.fuselage.areas.push({ name: "fin colour under the fin", color: S.parts.fin.base, kind: "shape", auto: true, underFin: true, points: j.under.points, traces: {} });
+  S.parts.fin.underFin = !!on;
+}
+// Handwriting faces offered for any lettering (open fonts, in build/fonts): La Compagnie's "A321neo The plane to be".
+const HANDWRITING = [["Caveat", 600], ["Permanent Marker", 400], ["Dancing Script", 700]];
+// Where a box is on the part, as the person has it (nothing trimmed).
+async function placed(kind, box) {
+  const xs = box.map((q) => q[0]), ys = box.map((q) => q[1]);
+  const l = Math.min(...xs), t = Math.min(...ys), r = Math.max(...xs), b = Math.max(...ys);
+  return api("mark", { photo: S.photo, side: S.side, shape: S.shape, fit: S.fit, colours: S.colours, kind, exact: true, clicks: [[l, t], [r - 1, b - 1]] });
+}
+// Lettering split where the person put a "|" (La Compagnie's big C in LA COMPAGNIE: a title is one size): its box cut
+// by each piece's share of the letters, each piece lettering of its own, sized on the drawing after.
+async function splitTitle(key, spec) {
+  const pieces = spec.split("|").filter((x) => x.trim());
+  if (pieces.length < 2) return;
+  const [k, i] = key.split("|"), t = S.found[k][+i];
+  const xs = t.box.map((q) => q[0]), ys = t.box.map((q) => q[1]);
+  const l = Math.min(...xs), r = Math.max(...xs), top = Math.min(...ys), bot = Math.max(...ys);
+  const total = pieces.reduce((a, x) => a + x.length, 0);
+  // Read left to right as lettered: on a right side's photo (mirrored) that's right to left in its pixels.
+  let at = 0;
+  const out = [];
+  for (const piece of pieces) {
+    const f0 = at / total, f1 = (at + piece.length) / total; at += piece.length;
+    const [x0, x1] = S.side === "right" ? [r - f1 * (r - l), r - f0 * (r - l)] : [l + f0 * (r - l), l + f1 * (r - l)];
+    const box = [[Math.round(x0), top], [Math.round(x1), top], [Math.round(x1), bot], [Math.round(x0), bot]];
+    const m = await placed("title", box);
+    const { check, read, ...keep } = t;
+    // On the title's own baseline and at its size: only where each piece starts and how far it runs are its own (the
+    // photo's perspective would step each piece's baseline).
+    out.push({ ...keep, text: piece.trim(), box, place: t.place, at: [m.at[0], t.at[1]], height: t.height, length: m.length, bounds: m.bounds, on: true, group: t.group || t.text });
+  }
+  S.found.texts.splice(+i, 1, ...out);
+  syncMarks(); scheduleSave(); draw();
+}
+// Lettering that's artwork (handwriting, a drawn wordmark): a logo placeholder where it is, its words kept as its
+// description; the app draws the real artwork there.
+async function asArtwork(key) {
+  const [k, i] = key.split("|"), t = S.found[k][+i];
+  const m = await placed("logo", t.box);
+  const id = slug(t.text).slice(0, 40) || "artwork";
+  S.found.texts.splice(+i, 1);
+  S.found.marks.push({ place: m.place, at: m.at, height: m.height, box: t.box, bounds: m.bounds, colors: t.color ? [t.color] : [], on: true, share: 0.02,
+    mark: `${S.airline}/${id}`, description: `Lettered artwork: “${t.text}”`, byHand: true });
+  syncMarks(); scheduleSave(); draw();
+}
+async function markClick(p) {
+  const pd = S.pend; pd.clicks.push([Math.round(p[0]), Math.round(p[1])]); draw();
+  if (pd.clicks.length < 2) { render(); return; }
+  const r = await api("mark", { photo: S.photo, side: S.side, shape: S.shape, fit: S.fit, colours: S.colours, color: pd.color, kind: pd.kind, clicks: pd.clicks });
+  const { ready, clicks, ...keep } = pd;
+  const item = { ...keep, place: r.place, at: r.at, height: r.height, box: r.box, bounds: r.bounds, on: true, byHand: true };
+  if (pd.kind === "title") item.length = r.length; else item.colors = [pd.color];
+  S.found ||= { texts: [], marks: [] };
+  delete item.missing;
+  S.found[pd.kind === "title" ? "texts" : "marks"].push(item);
+  if (pd.missing != null && S.found.missing) S.found.missing.splice(pd.missing, 1);
+  if (pd.kind === "title") {
+    // "Logos" found inside lettering just boxed were pieces of its letters: unticked.
+    const xs = item.box.map((q) => q[0]), ys = item.box.map((q) => q[1]);
+    for (const m of S.found.marks) {
+      if (!m.box) continue;
+      const cx = m.box.reduce((a, q) => a + q[0], 0) / m.box.length, cy = m.box.reduce((a, q) => a + q[1], 0) / m.box.length;
+      if (cx >= Math.min(...xs) && cx <= Math.max(...xs) && cy >= Math.min(...ys) && cy <= Math.max(...ys)) m.on = false;
+    }
+  }
+  syncMarks();
+  $("status").textContent = r.found < 1 ? `Hardly any ${pd.color} in that box: kept as clicked. Remove it and box it again if it's off.` : `Measured on the ${r.place}: the cyan box. Remove it and box it again if it's off.`;
+  S.pend = null; scheduleSave(); render(); draw();
+}
+function drawMarks() {
+  for (const x of foundItems()) {
+    if (!x.box) continue;
+    const col = x.kind === "text" ? "#36e0ff" : "#ff3fc8";
+    poly(x.box, x.on ? col : col + "55", x.on ? 2 : 1, true, x.on ? null : [4, 4]);
+    dot(x.box[0], x.on ? col : "#666", 4, String(x.n));
+  }
+  if (S.pend && S.pend.ready) S.pend.clicks.forEach((c) => dot(c, "#ffe14d", 5));
+}
+// ---------------------------------------------------------------- new: engines and winglets
+// Placed by four rough clicks; the main colours read and shown chosen; the bands the person names found and shown as
+// lines the person moves with a slider (the owner: "as long as it's a fuzzy part match").
+function PARTS0() { return { eng: { cowling: "", band: "", line: "", lip: "same", bandAt: null, lineAt: null, moved: {} }, wing: { outer: "", root: "", rootAt: null, moved: {} }, read: null }; }
+function hasMarks(a, b) { return a in S.landmarks && b in S.landmarks; }
+function partChips(group, key, value, options) {
+  return `<div class="chips" style="margin-left:0">${options.map(([v, label, hex]) => `<button class="chip ${value === v ? "on" : ""}" data-part="${group}|${key}|${esc(v)}">${hex ? `<span class="swatch" style="background:${hex}"></span>` : ""}<span>${esc(label)}</span></button>`).join("")}</div>`;
+}
+function colourOptions(none) {
+  const o = Object.keys(S.colours).map((n) => [n, n, (S.colours[n].paint || S.colours[n].hex)]);
+  return none ? [["", "none", ""], ...o] : o;
+}
+function slider(group, key, value, lo, hi, note) {
+  return `<div class="row"><input type="range" min="${lo}" max="${hi}" step="0.01" value="${value}" data-slide="${group}|${key}" style="flex:1"><span class="hint">${note}</span></div>`;
+}
+function partsCard() {
+  const P2 = S.partsState, e = P2.eng, w = P2.wing, rd = P2.read || {};
+  const haveEng = hasMarks("engine-front", "engine-back"), haveWing = hasMarks("winglet-root", "winglet-tip");
+  if (!haveEng && !haveWing) {
+    return `<div class="prompt">The <b>engines and winglets</b>.</div>
+      <div class="hint">To read them, show the bench where they are: four rough clicks at the end of Line it up (the engine's front and back, the winglet's root and tip).</div>
+      <div class="row"><button id="placeparts">Place them</button><button id="partsskip" class="primary" style="margin-left:auto">Leave them out</button></div>`;
+  }
+  const found = (v, read) => (read == null ? "not found in the photo: set by eye" : "read off the photo; move it if it's off");
+  let html = `<div class="prompt">The <b>engines and winglets</b>: their colours are read off the photo. Say what else is painted on them.</div>`;
+  // What the bench saw on them, offered (never filled in on its own): the person says yes or picks otherwise.
+  const se = (rd.engine || {}).seen, sw = (rd.winglet || {}).seen;
+  const cowl = (rd.engine || {}).cowling, outer = (rd.winglet || {}).outer;
+  const offerCowl = cowl && cowl !== e.cowling, offerOuter = outer && outer !== w.outer;
+  const offerEng = se && (se.band !== e.band || (se.line || "") !== e.line), offerRoot = sw && sw.root !== w.root;
+  if (offerCowl || offerOuter || offerEng || offerRoot) {
+    const said = [offerCowl && `a ${cowl} engine cowling`, offerEng && `a ${se.band} band along the engine's bottom${se.line ? ` with a ${se.line} line over it` : ""}`,
+      offerOuter && `a ${outer} winglet`, offerRoot && `a ${sw.root} root on the winglet`].filter(Boolean);
+    html += `<div class="card" style="padding:8px;gap:6px;border-color:var(--accent)"><div>Seen in the photo: ${said.map(esc).join("; ")}.</div>
+      <div class="row"><button id="useseen" class="primary">Use what's seen</button></div></div>`;
+  }
+  if ((rd.winglet || {}).swapped) html += `<div class="hint">The winglet's root and tip clicks were the other way round (the root is the lower one): read as if swapped.</div>`;
+  if (haveEng) {
+    html += `<div class="hint" style="margin-top:4px"><b>Engine</b> cowling</div>${partChips("eng", "cowling", e.cowling, colourOptions(false))}
+      <div class="hint">A band along the bottom of the cowl?</div>${partChips("eng", "band", e.band, colourOptions(true))}
+      ${e.band ? slider("eng", "bandAt", e.bandAt ?? -0.4, -1, 0.5, found(e.bandAt, (rd.engine || {}).levels?.[0])) + `<div class="hint">A line over it?</div>${partChips("eng", "line", e.line, colourOptions(true))}` : ""}
+      ${e.band && e.line ? slider("eng", "lineAt", e.lineAt ?? -0.3, -1, 0.6, found(e.lineAt, (rd.engine || {}).levels?.[1])) : ""}
+      <div class="hint">The front lip?</div>${partChips("eng", "lip", e.lip, [["same", "same as the cowling", ""], ["bare metal", "bare metal", "#C3C7CC"], ...colourOptions(false)])}`;
+  }
+  if (haveWing) {
+    html += `<div class="hint" style="margin-top:8px"><b>Winglet</b></div>${partChips("wing", "outer", w.outer, colourOptions(false))}
+      <div class="hint">A different colour at its root?</div>${partChips("wing", "root", w.root, colourOptions(true))}
+      ${w.root ? slider("wing", "rootAt", w.rootAt ?? 0.15, 0.02, 0.6, found(w.rootAt, (rd.winglet || {}).levels?.[0])) : ""}`;
+  }
+  html += `<div class="row" style="margin-top:6px"><button id="partsskip">Leave them out</button><button id="partsok" class="primary" style="margin-left:auto">Looks right</button></div>`;
+  return html;
+}
+function wireParts(card, redraw) {
+  const on = (id, f) => { if ($(id)) $(id).onclick = f; };
+  on("placeparts", () => { enter(1).then(() => { S.mi = MARKS.indexOf("engine-front"); render(); draw(); }); });
+  on("partsskip", () => { S.partsState.skip = true; nextQuestion(); redraw(); });
+  on("useseen", async () => {
+    const rd = S.partsState.read || {}, se = (rd.engine || {}).seen, sw = (rd.winglet || {}).seen;
+    if (rd.engine && rd.engine.cowling) S.partsState.eng.cowling = rd.engine.cowling;
+    if (rd.winglet && rd.winglet.outer) S.partsState.wing.outer = rd.winglet.outer;
+    if (se) Object.assign(S.partsState.eng, { band: se.band, line: se.line || "" });
+    if (sw) S.partsState.wing.root = sw.root;
+    await readParts(); redraw(); });
+  on("partsok", () => { S.partsState.skip = false; nextQuestion(); redraw(); });
+  card.querySelectorAll("[data-part]").forEach((b) => (b.onclick = async () => {
+    const [g, k, v] = b.dataset.part.split("|"), st = S.partsState[g];
+    st[k] = v;
+    if (k === "band" && !v) st.line = "";
+    if (["band", "line", "root"].includes(k)) await readParts();
+    redraw(); }));
+  card.querySelectorAll("[data-slide]").forEach((s) => (s.oninput = () => {
+    const [g, k] = s.dataset.slide.split("|"); S.partsState[g][k] = +s.value; S.partsState[g].moved[k] = true; draw(); scheduleSave(); }));
+}
+async function readParts() {
+  const st = S.partsState;
+  const ask = { engine: { band: st.eng.band || null, line: st.eng.line || null }, winglet: { root: st.wing.root || null }, behind: S.parts.fuselage.base || null };
+  const r = await api("parts", { photo: S.photo, side: S.side, fit: S.fit, colours: S.colours, landmarks: S.landmarks, ask });
+  st.read = r.parts;
+  const e = r.parts.engine, w = r.parts.winglet;
+  if (e) {
+    if (!st.eng.cowling && e.cowling) st.eng.cowling = e.cowling;
+    if (e.levels) { if (!st.eng.moved.bandAt) st.eng.bandAt = e.levels[0]; if (st.eng.line && !st.eng.moved.lineAt) st.eng.lineAt = e.levels[1]; }
+  }
+  if (w) {
+    if (!st.wing.outer && w.outer) st.wing.outer = w.outer;
+    if (w.levels && !st.wing.moved.rootAt) st.wing.rootAt = w.levels[0];
+  }
+}
+// A level across a part, from its mesh (rows every `dy` from `y0`), interpolated between rows.
+function levelLine(mesh, y, y0, dy) {
+  const f = (y - y0) / dy, i = Math.max(0, Math.min(mesh.length - 2, Math.floor(f))), u = Math.max(0, Math.min(1, f - i));
+  return mesh[i].map((p, x) => [p[0] * (1 - u) + mesh[i + 1][x][0] * u, p[1] * (1 - u) + mesh[i + 1][x][1] * u]);
+}
+function drawParts() {
+  const st = S.partsState, rd = st && st.read; if (!rd) return;
+  if (rd.engine) {
+    poly(rd.engine.ring, "#36e0ff", 1.5, true);
+    if (st.eng.band) poly(levelLine(rd.engine.mesh, st.eng.bandAt ?? -0.4, -1, 0.05), "#ffe14d", 2);
+    if (st.eng.band && st.eng.line) poly(levelLine(rd.engine.mesh, st.eng.lineAt ?? -0.3, -1, 0.05), "#ff8c1a", 2);
+  }
+  if (rd.winglet) {
+    poly(rd.winglet.ring, "#36e0ff", 1.5, true);
+    if (st.wing.root) poly(levelLine(rd.winglet.mesh, st.wing.rootAt ?? 0.15, 0, 0.025), "#ffe14d", 2);
+  }
+}
+function partsForDraft() {
+  const st = S.partsState; if (!st || st.skip || !st.read) return {};
+  const out = {}, e = st.eng, w = st.wing;
+  if (st.read.engine && e.cowling) {
+    const eng = { cowling: e.cowling, areas: [] };
+    if (e.lip === "bare metal") eng.inletLip = "bare metal"; else if (e.lip && e.lip !== "same") eng.inletLip = e.lip;
+    const b = +(e.bandAt ?? -0.4), l = +(e.lineAt ?? -0.3);
+    if (e.band) eng.areas.push({ name: `${e.band} lower cowl`, color: e.band, below: [[0, b], [1, b]] });
+    if (e.band && e.line) eng.areas.push({ name: `${e.line} line`, color: e.line, below: [[0, l], [1, l]], above: [[0, b], [1, b]] });
+    if (!eng.areas.length) delete eng.areas;
+    out.engines = eng;
+  }
+  if (st.read.winglet && w.outer) {
+    const win = { outer: w.outer };
+    const rt = +(w.rootAt ?? 0.15);
+    if (w.root) win.areas = [{ name: `${w.root} root`, color: w.root, points: [[0, 0], [1, 0], [1, rt], [0, rt]] }];
+    out.winglets = win;
+  }
+  return out;
+}
+
+// Every fuselage area that isn't clicked by hand, read off the photo together (a stripe reads from the lower side).
+async function autoRead() {
+  const areas = S.parts.fuselage.areas.filter((x) => x.kind !== "shape" && !x.fixed);
+  if (!areas.length) return;
+  const r = await api("autoread", { photo: S.photo, side: S.side, shape: S.shape, fit: S.fit, colours: S.colours, areas: areas.map((x) => ({ kind: x.kind, color: x.color })) });
+  r.areas.forEach((g, i) => { const a = areas[i]; a.below = g.below; a.above = g.above; a.read = g.read; a.autoPx = g.px; });
+}
+async function traceArea(a) {
+  const k = lineOf(a.ref)[0], t = a.ref.traces[k];
+  if (!t || t.anchors.length < 2) { if (t) t.path = null; delete a.ref[k]; return; }
+  const r = await api("trace", { photo: S.photo, side: S.side, shape: S.shape, fit: S.fit, part: a.part, anchors: t.anchors, line: k !== "points" });
+  t.path = r.path; t.straight = r.straight; a.ref[k] = r.points;
+}
+
+// ---------------------------------------------------------------- new: check
+function renderNewCheck(card) {
+  // The end (the owner, 2026-11-30: "there's no 'hey you're done. This is what it looks like. Does that work?'"):
+  // the drawing next to the photo, what's worth a second look in plain words, then yes (add it) or no (where to fix).
+  const d = S.draft, w = S.written;
+  const nameRow = `<div class="grid2"><div><div class="hint">What spotters call it</div><input id="lname" value="${esc(S.name)}"></div>
+      <div><div class="hint">Kind</div><select id="lkind">${["standard", "special", "retro", "alliance"].map((k) => `<option ${k === S.kind ? "selected" : ""}>${k}</option>`).join("")}</select></div></div>`;
+  if (w) {
+    card.innerHTML = `<div class="prompt">${w.ok ? "✓ <b>Added to the dataset.</b>" : "⚠ Added, but <b>validate.py found a problem</b>."}</div>
+      <div>It's in <b>${esc(w.written)}</b>, in your working copy: not committed yet. Ask Claude to commit it (and, when you want, to publish it to the public dataset).</div>
+      ${w.ok ? "" : `<pre>${esc(w.validate.split("\n").slice(-6).join("\n"))}</pre>`}
+      <div class="row"><button id="another" class="primary">Measure another photo</button></div>`;
+    $("another").onclick = () => { location.href = "/"; };
+    return;
+  }
+  if (!d) {
+    card.innerHTML = `<div class="prompt">Drawing it…</div>`;
+    return;
+  }
+  const notes = worthALook(d);
+  card.innerHTML = `
+    <div class="prompt"><b>You're done.</b> On the right: the photo, and your drawing of it under it.</div>
+    <div class="hint">Look them over as a spotter would: are the colours right, is everything that's painted on the photo there, and in the right place?</div>
+    ${S.sideBySide ? `<div><b>Lettering or a logo a little off?</b> Fix it on your drawing: drag its box (blue for lettering, pink for logos) to move it, or a corner square to resize it, until it matches the photo.</div>`
+      : `<div><b>Lettering or a logo a little off?</b> Open Details and choose <b>Side by side</b>: there you can drag its box on your drawing.</div>`}
+    ${pickedLettering()}
+    ${d.problems.length ? `<div class="bad"><b>Can't be added yet:</b><br>${d.problems.map(esc).join("<br>")}</div>` : ""}
+    ${notes.length ? `<div class="hint" style="margin-top:2px">Worth a look</div><div class="list">${notes.map((n, i) => `<div class="item"><span class="tick">•</span><span>${n.text}${n.go ? ` <a href="#" data-go="${i}" style="color:var(--accent)">${esc(n.goText)}</a>` : ""}</span></div>`).join("")}</div>` : ""}
+    <div class="row" style="margin-top:4px"><button id="yes" class="primary" style="flex:1" ${d.problems.length ? "disabled" : ""}>Looks right: add it</button><button id="no" style="flex:1">Something's off</button></div>
+    <div id="fixes" style="display:${S.showFixes ? "flex" : "none"};flex-direction:column;gap:6px">
+      <div class="hint">Go back to:</div>
+      <div class="grid2">${FIXES.map((f, i) => `<button data-fix="${i}">${esc(f.label)}</button>`).join("")}</div>
+      <div class="hint">Your answers stay; change what's wrong, then come back to Check.</div></div>
+    ${nameRow}
+    <div class="hint">It'll be saved as liveries/${esc(S.airline)}/<b>${esc(S.id || slug(S.name))}</b>.json${S.idChanged ? " (press Check again after renaming)" : ""}.</div>
+    <details ${S.openDetails ? "open" : ""} id="details"><summary class="hint" style="cursor:pointer">Details: scores, the other view, the file</summary>
+      <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+        <div class="row"><button class="choice ${S.sideBySide ? "" : "on"}" id="vphoto">Lines on the photo</button><button class="choice ${S.sideBySide ? "on" : ""}" id="vside">Side by side</button></div>
+        <div class="hint">How much of each part, in the photo, has the colour your drawing says (a rough guide: 80–90% is typical, as reflections and shade don't match):</div>
+        <div class="score"><span></span><b>scheme</b>${Object.keys(d.score).map((p) => `<b>${p}</b>`).join("")}${Object.keys(d.score).length < 2 ? "<span></span>" : ""}
+          <span class="swatch" style="background:#36e0ff"></span><span>yours</span>${Object.keys(d.score).map((p) => `<span>${d.score[p]}%</span>`).join("")}${Object.keys(d.score).length < 2 ? "<span></span>" : ""}
+          ${d.existing.map((e) => `<input type="radio" name="cmp" value="${esc(e.scheme)}" ${e.scheme === S.compare ? "checked" : ""} style="width:auto">
+            <span>${esc(e.name)} <span class="hint">${esc(e.kind)}</span></span>${Object.keys(d.score).map((p) => { const v = e.score[p], m = d.score[p];
+              return `<span class="${v == null ? "hint" : v > m ? "bad" : "ok"}">${v == null ? "—" : v + "%"}</span>`; }).join("")}${Object.keys(d.score).length < 2 ? "<span></span>" : ""}`).join("")}
+        </div>
+        ${d.existing.length ? `<div class="hint">The airline's schemes in the dataset, scored on this photo (red: one agrees better there). The one picked is drawn under yours.</div>` : `<div class="hint">${esc(S.airline)} has no schemes in the dataset yet, so there's nothing to compare with.</div>`}
+        <div class="row"><label class="row"><input type="checkbox" id="snew" ${S.show.new ? "checked" : ""} style="width:auto"> yours</label>
+          <label class="row"><input type="checkbox" id="sold" ${S.show.old ? "checked" : ""} style="width:auto"> the one picked</label> <span class="hint">(lines on the photo)</span></div>
+        <div class="row"><button id="recheck">Check again</button><button id="save">Save session</button><button id="copy">Copy JSON</button></div>
+        <div class="hint" id="saved"></div>
+        <pre>${esc(JSON.stringify(d.livery, null, 1))}</pre></div></details>`;
+  $("lname").oninput = (e) => { S.name = e.target.value; S.id = slug(S.name); S.idChanged = true; };
+  card.querySelectorAll("[data-pickfont]").forEach((b) => (b.onclick = () => { const [fam, w] = b.dataset.pickfont.split("|"); setLettering(fam || null, w ? +w : null); }));
+  $("lkind").onchange = (e) => { S.kind = e.target.value; };
+  $("details").ontoggle = (e) => { S.openDetails = e.target.open; };
+  $("recheck").onclick = () => { S.idChanged = false; runDraft(); };
+  $("no").onclick = () => { S.showFixes = !S.showFixes; render(); };
+  card.querySelectorAll("[data-fix]").forEach((b) => (b.onclick = () => { const f = FIXES[+b.dataset.fix]; jumpTo(f.step, f.q); }));
+  card.querySelectorAll("[data-go]").forEach((b) => (b.onclick = (ev) => { ev.preventDefault(); const n = notes[+b.dataset.go]; jumpTo(n.go.step, n.go.q); }));
+  card.querySelectorAll("[name=cmp]").forEach((r) => (r.onchange = async () => { S.compare = r.value; await loadCompare(); draw(); if (S.sideBySide) await loadSideBySide(); }));
+  $("snew").onchange = (e) => { S.show.new = e.target.checked; draw(); };
+  $("sold").onchange = (e) => { S.show.old = e.target.checked; draw(); };
+  $("vphoto").onclick = () => { S.sideBySide = false; render(); draw(); };
+  $("vside").onclick = async () => { S.sideBySide = true; render(); draw(); await loadSideBySide(); };
+  $("save").onclick = save;
+  $("copy").onclick = async () => { await navigator.clipboard.writeText(JSON.stringify(d.livery, null, 2)); $("saved").textContent = "Copied."; };
+  $("yes").onclick = async () => {
+    if (S.idChanged) await runDraft();
+    await save();
+    const r = await api("write", { livery: S.draft.livery, photo: S.photo, scheme: sessionKey() });
+    S.written = r; render(); draw();
+  };
+}
+// The lettering picked on the drawing: its typeface and weight, for it and the pieces split from the same name, the
+// drawing redrawn (the owner, on La Compagnie: "the main thing throwing it off is the font: it's too thick").
+const WEIGHTS = [[400, "Regular"], [500, "Medium"], [600, "Semibold"], [700, "Bold"], [800, "Heavy"]];
+function pickedGroup() {
+  if (!S.sel || !S.sel.startsWith("titles")) return [];
+  const t = itemOf(S.sel); if (!t) return [];
+  if (t.group) return S.found.texts.filter((x) => x.on && x.group === t.group);
+  // Pieces split before they were tagged: the same typeface, colour and part, on the same line.
+  const fam = (x) => ((x.type || {}).similar || [])[0], span = (x) => { const ys = (x.box || []).map((q) => q[1]); return [Math.min(...ys), Math.max(...ys)]; };
+  const [a0, a1] = span(t);
+  return S.found.texts.filter((x) => x.on && x.text && x.box && x.place === t.place && x.color === t.color && fam(x) === fam(t) && !x.registration
+    && Math.min(a1, span(x)[1]) - Math.max(a0, span(x)[0]) > 0.3 * (a1 - a0));
+}
+function pickedLettering() {
+  const g = pickedGroup(); if (!g.length) return `<div class="hint">Click lettering on your drawing to change its typeface or weight.</div>`;
+  const t = g[0], ty = t.type || {}, fam = (ty.similar || [])[0] || "", w = ty.weight || 600;
+  const fams = [...new Set([fam, ...(t.fonts || []).map((f) => f.family), ...HANDWRITING.map((h) => h[0])].filter(Boolean))].slice(0, 7);
+  const label = g.map((x) => x.text).join(" · ");
+  return `<div style="border:1px solid var(--line);border-radius:8px;padding:8px;display:flex;flex-direction:column;gap:6px">
+    <div><b>${esc(label)}</b> <span class="hint">${g.length > 1 ? "(its pieces together)" : ""}</span></div>
+    <div class="hint">Weight</div>
+    <div class="chips" style="margin-left:0">${WEIGHTS.map(([v, n]) => `<button class="chip ${v === w ? "on" : ""}" data-pickfont="|${v}"><span style="font-family:'${esc(fam)}';font-weight:${v};color:#fff">${n}</span></button>`).join("")}</div>
+    <div class="hint">Typeface</div>
+    <div class="chips" style="margin-left:0">${fams.map((f) => `<button class="chip ${f === fam ? "on" : ""}" data-pickfont="${esc(f)}|"><span style="font-family:'${esc(f)}';font-weight:${w};font-size:15px;color:#fff">${esc(t.text.slice(0, 14))}</span></button>`).join("")}</div></div>`;
+}
+function setLettering(fam, weight) {
+  for (const t of pickedGroup()) {
+    const ty = { ...(t.type || {}) };
+    if (fam) ty.similar = [fam, ...(ty.similar || []).filter((f) => f !== fam)];
+    if (weight) ty.weight = weight;
+    t.type = ty;
+  }
+  scheduleSave(); render(); redrawSoon();
+}
+// Where "Something's off" can send the person back to.
+const FIXES = [
+  { label: "Colours", step: 2 },
+  { label: "Fuselage paint", step: 3, q: "belly" },
+  { label: "The fin", step: 3, q: "fin" },
+  { label: "Lettering and logos", step: 3, q: "marks" },
+  { label: "Engines and winglets", step: 3, q: "parts" },
+  { label: "Line it up", step: 1 },
+];
+function jumpTo(step, q) {
+  S.showFixes = false;
+  if (q) S.jumpQ = QUESTIONS.findIndex((x) => x.id === q);
+  enter(step);
+}
+// What the bench can tell is worth a second look, in plain words, each with where to fix it.
+function worthALook(d) {
+  const out = [], lv = d.livery;
+  if (!(lv.titles || []).length && !(lv.logos || []).length)
+    out.push({ text: "No lettering or logo. If the photo shows the airline's name or a logo, add them.", go: { step: 3, q: "marks" }, goText: "Lettering and logos" });
+  const finPieces = S.parts.fin.areas.filter((a) => a.auto).length;
+  if (finPieces && !(lv.logos || []).some((l) => l.place === "fin"))
+    out.push({ text: `The fin's shapes are drawn as paint (${finPieces} piece${finPieces === 1 ? "" : "s"}). If they're the airline's logo, remove them there and add the logo instead.`, go: { step: 3, q: "fin" }, goText: "The fin" });
+  for (const [n, c] of Object.entries(lv.palette || {})) {
+    const h = c.hex || "", rgb = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+    if (rgb.some(isNaN)) continue;
+    const lum = (0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2]) / 255;
+    if (lum < 0.07 && !c.name) out.push({ text: `<b>${esc(n)}</b> came out almost black (${esc(h)}). Photos darken dark paint: if it's a dark blue or green, it may need choosing by hand.`, go: { step: 2 }, goText: "Colours" });
+  }
+  if (!lv.engines && !lv.winglets && !S.partsState.skip)
+    out.push({ text: "The engines and winglets weren't read: they're drawn plain.", go: { step: 3, q: "parts" }, goText: "Engines and winglets" });
+  return out;
+}
+// What the drawing is made from: Check's draft and its live redraws.
+function draftBody() {
+  const parts = {};
+  for (const p of ["fuselage", "fin"]) parts[p] = { base: S.parts[p].base, fillet: S.parts[p].fillet || undefined, areas: S.parts[p].areas.map((a) => ({ name: a.name, color: a.color, kind: a.kind, below: a.below, above: a.above, points: a.points })) };
+  const source = S.credit ? { url: S.credit.url, title: `${S.credit.title.replace(/^File:/, "")} (${S.credit.license})`, note: `${S.side === "left" ? "Left" : "Right"} side, ${S.credit.taken || "undated"}: measured on the bench.` }
+    : { url: S.source.url, title: S.source.title, note: "Measured on the bench." };
+  return { photo: S.photo, side: S.side, shape: S.shape, fit: S.fit, airline: S.airline, id: S.id, name: S.name, kind: S.kind, colours: S.colours, parts, source, ...partsForDraft(),
+    logos: S.marks.logos.map(({ box, clicks, ...l }) => l), titles: S.marks.titles.map(({ box, clicks, ...t }) => t) };
+}
+async function runDraft() {
+  S.id = S.id || slug(S.name);
+  if (!S.paintInfo) await suggestPaint();
+  if (!S.partsState.read && !S.partsState.skip && (hasMarks("engine-front", "engine-back") || hasMarks("winglet-root", "winglet-tip"))) await readParts();
+  S.draft = await api("draft", draftBody());
+  if (S.sideBySide == null) S.sideBySide = true;
+  if (!S.compare && S.draft.existing.length) S.compare = (S.draft.existing.find((e) => e.kind === "standard") || S.draft.existing[0]).scheme;
+  await loadCompare(); render(); draw();
+  if (S.sideBySide) await loadSideBySide();
+}
+// Side by side: the photo cropped to the plane, the draft and the picked scheme, each drawn by the renderer on the
+// photo's shape from its side, all at the same width (the owner: no way to compare the end result in the tool).
+async function loadSideBySide() {
+  const box = $("compare"), fix = S.flow === "fix";
+  box.innerHTML = `<div class="hint">Drawing…</div>`;
+  // The Fix flow compares its version with the scheme as it is; the New flow its draft with the scheme picked.
+  const d = fix ? { livery: { name: "with your lines" }, score: S.check.score.new, existing: [{ scheme: S.scheme, name: "as it is", score: S.check.score.old }] } : S.draft;
+  const r = fix ? await api("compare", { fix: S.scheme, shape: S.shape, side: S.side })
+    : await api("compare", { airline: d.livery.airline, id: d.livery.id, shape: S.shape, side: S.side, scheme: S.compare || null });
+  const picked = fix ? d.existing[0] : d.existing.find((e) => e.scheme === S.compare);
+  const pct = (sc) => Object.entries(sc || {}).map(([p, v]) => `${p} ${v}%`).join(" · ");
+  box.innerHTML = `
+    <div class="row-label"><b>The photo</b> ${esc(S.side)} side${S.credit ? ` · ${esc(S.credit.title.replace(/^File:/, ""))}` : ""}</div>
+    <div class="plate"><canvas id="cmpPhoto"></canvas></div>
+    <div class="row-label"><span class="swatch" style="background:#36e0ff"></span><b>Yours</b> ${esc(d.livery.name)} · ${pct(d.score)}</div>
+    ${fix ? "" : `<div class="row-label">Lettering has blue boxes, logos pink. Drag one to move it, or a corner to resize it, to match the photo. Delete drops the one picked.</div>`}
+    <div class="plate" id="cmpDraft">${r.draft}</div>
+    ${r.existing ? `<div class="row-label"><span class="swatch" style="background:#ff3fc8"></span><b>${fix ? "As it is" : "In the dataset"}</b> ${esc(fix ? S.scheme : picked ? picked.name : S.compare)} · ${pct(picked && picked.score)}</div>
+    <div class="plate" id="cmpOld">${r.existing}</div>` : `<div class="row-label">${esc(S.airline)} has no scheme in the dataset to compare with.</div>`}
+    <div class="row-label">Both drawn on ${esc(r.shape)}, ${esc(r.side)} side. The photo is cropped to the plane as lined up; its perspective won't match the flat drawings exactly.</div>`;
+  for (const id of ["cmpDraft", "cmpOld"]) tightSvg($(id));
+  S.draftView = $("cmpDraft").querySelector("svg") ? $("cmpDraft").querySelector("svg").getAttribute("viewBox") : null;
+  cropPhoto($("cmpPhoto"));
+  if (!fix) wireDrawing(); else $("cmpDraft").querySelectorAll(".ol-handle").forEach((h) => h.remove());
+}
+function tightSvg(plate) {
+  const svg = plate && plate.querySelector("svg"); if (!svg) return;
+  const b = svg.getBBox(), m = b.width * 0.01;
+  svg.setAttribute("viewBox", `${b.x - m} ${b.y - m} ${b.width + 2 * m} ${b.height + 2 * m}`);
+}
+function cropPhoto(c) {
+  // The plane's box from the lined-up outlines, in the photo as shown (mirrored for a right side), drawn the right way round.
+  const pts = S.outlines.flat(); if (!pts.length || !img.naturalWidth) return;
+  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  let x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const m = (x1 - x0) * 0.01;
+  x0 = Math.max(0, x0 - m); x1 = Math.min(img.naturalWidth, x1 + m); y0 = Math.max(0, y0 - m); y1 = Math.min(img.naturalHeight, y1 + m);
+  c.width = Math.round(x1 - x0); c.height = Math.round(y1 - y0);
+  S.crop = { x0, x1, y0, y1, flip: S.side === "right" };
+  paintCrop(c);
+}
+function paintCrop(c) {
+  const { x0, x1, y0, y1, flip } = S.crop, k = c.getContext("2d");
+  k.setTransform(1, 0, 0, 1, 0, 0);
+  if (flip) { k.translate(c.width, 0); k.scale(-1, 1); }
+  k.drawImage(img, x0, y0, x1 - x0, y1 - y0, 0, 0, c.width, c.height);
+}
+
+// ---------------------------------------------------------------- check: move and resize lettering and logos
+// On the drawing in Side by side (the owner, 2026-12-01: "I'd want to do it on the result, because that's where I'm
+// trying to match the source"): each title (cyan) and logo (pink) on the fuselage and fin has a box; drag it to move
+// it, a corner to resize it, Delete drops the one picked. The renderer marks where each landed (`--handles`): its box,
+// its anchor, how the anchor moves with its `at` and its pixels per unit of height and length, so a drag in the
+// drawing turns into the scheme's own numbers; the drawing is redrawn as it goes.
+// The found item a drawn label is: the drawing's titles and logos are the ticked ones, in order (see syncMarks).
+function itemOf(label) {
+  const [k, i] = label.split("/"), F = S.found || { texts: [], marks: [] };
+  const list = k === "titles" ? F.texts.filter((t) => t.on && t.text) : F.marks.filter((m) => m.on);
+  return list[+i];
+}
+function svgPoint(svg, e) { const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse()); return [p.x, p.y]; }
+const NS = "http://www.w3.org/2000/svg";
+function svgEl(name, attrs, parent) { const el = document.createElementNS(NS, name); for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v); parent.appendChild(el); return el; }
+// The handles' boxes over the drawing; a box being dragged is drawn where the pointer has it.
+function drawHandles(svg) {
+  svg.querySelector(".bench-boxes")?.remove();
+  const g = svgEl("g", { class: "bench-boxes" }, svg);
+  const vb = svg.viewBox.baseVal, px = vb.width / Math.max(1, svg.getBoundingClientRect().width);
+  for (const h of svg.querySelectorAll(".ol-handle")) {
+    const label = h.dataset.label, title = label.startsWith("titles");
+    const [x0, y0, x1, y1] = boxDrag && boxDrag.label === label ? boxDrag.box : h.dataset.box.split(" ").map(Number);
+    const col = title ? "#0aa5c4" : "#e0249b", sel = S.sel === label;
+    svgEl("rect", { x: x0, y: y0, width: Math.max(1, x1 - x0), height: Math.max(1, y1 - y0), fill: sel ? col + "22" : "transparent", stroke: col, "stroke-width": (sel ? 2.5 : 1.5) * px,
+      "data-label": label, "data-corner": -1, style: "cursor:move" }, g);
+    [[x0, y0], [x1, y0], [x1, y1], [x0, y1]].forEach(([cx, cy], i) => svgEl("rect", { x: cx - 5 * px, y: cy - 5 * px, width: 10 * px, height: 10 * px, fill: col,
+      "data-label": label, "data-corner": i, style: `cursor:${i % 2 ? "nesw" : "nwse"}-resize` }, g));
+  }
+}
+function wireDrawing() {
+  const plate = $("cmpDraft"), svg = plate && plate.querySelector("svg"); if (!svg) return;
+  if (S.draftView) svg.setAttribute("viewBox", S.draftView);
+  drawHandles(svg);
+  svg.onmousedown = (e) => {
+    const t = e.target.closest("[data-label]");
+    const was = S.sel;
+    S.sel = t ? t.dataset.label : null;
+    if (S.sel !== was) render();
+    if (!t) { drawHandles(svg); return; }
+    e.preventDefault();
+    const h = svg.querySelector(`.ol-handle[data-label="${t.dataset.label}"]`), item = itemOf(t.dataset.label);
+    if (!h || !item) return;
+    const nums = (k) => h.dataset[k].split(" ").map(Number);
+    boxDrag = { label: t.dataset.label, item, title: t.dataset.label.startsWith("titles"), corner: +t.dataset.corner, start: svgPoint(svg, e),
+      box0: nums("box"), box: nums("box"), anchor0: nums("anchor"), jac: nums("jac"), per: nums("per"),
+      at0: [...item.at], height0: item.height, length0: item.length };
+    drawHandles(svg);
+  };
+}
+let boxDrag = null;
+window.addEventListener("mousemove", (e) => {
+  const d = boxDrag, svg = $("cmpDraft") && $("cmpDraft").querySelector("svg"); if (!d || !svg) return;
+  const q = svgPoint(svg, e), dx = q[0] - d.start[0], dy = q[1] - d.start[1], min = 2;
+  let [X0, Y0, X1, Y1] = d.box0;
+  if (d.corner < 0) { X0 += dx; X1 += dx; Y0 += dy; Y1 += dy; }
+  else {
+    // 0 top-left, 1 top-right, 2 bottom-right, 3 bottom-left: the corner grabbed moves, the opposite one stays.
+    if (d.corner === 0 || d.corner === 3) X0 = Math.min(X0 + dx, X1 - min); else X1 = Math.max(X1 + dx, X0 + min);
+    if (d.corner === 0 || d.corner === 1) Y0 = Math.min(Y0 + dy, Y1 - min); else Y1 = Math.max(Y1 + dy, Y0 + min);
+    if (!d.title) {
+      // A logo stays as wide as it's tall: the larger side, from the corner that stays.
+      const s = Math.max(X1 - X0, Y1 - Y0);
+      if (d.corner === 0 || d.corner === 3) X0 = X1 - s; else X1 = X0 + s;
+      if (d.corner === 0 || d.corner === 1) Y0 = Y1 - s; else Y1 = Y0 + s;
+    }
+  }
+  d.box = [X0, Y0, X1, Y1];
+  const [w0, h0] = [d.box0[2] - d.box0[0], d.box0[3] - d.box0[1]];
+  // The anchor's new place: a title's baseline end (its forward end: the left on a left side, the right on a right
+  // side), a logo's center; through the inverse of the anchor's movement with `at`, the new `at`.
+  const anchor = d.title ? [S.side === "right" ? X1 : X0, Y1] : [(X0 + X1) / 2, (Y0 + Y1) / 2];
+  const ax = anchor[0] - d.anchor0[0], ay = anchor[1] - d.anchor0[1];
+  const [a, b, c, dd] = d.jac, det = a * dd - c * b;
+  if (Math.abs(det) > 1e-9) {
+    const du = (ax * dd - c * ay) / det, dv = (a * ay - b * ax) / det;
+    d.item.at = [Math.round((d.at0[0] + du) * 1e4) / 1e4, Math.round((d.at0[1] + dv) * 1e3) / 1e3];
+  }
+  d.item.height = Math.round(d.height0 * ((Y1 - Y0) / Math.max(1e-6, h0)) * 1e3) / 1e3;
+  if (d.title && d.length0) d.item.length = Math.round(d.length0 * ((X1 - X0) / Math.max(1e-6, w0)) * 1e4) / 1e4;
+  drawHandles(svg); redrawSoon();
+});
+window.addEventListener("mouseup", () => { if (boxDrag) { boxDrag = null; redrawSoon(); scheduleSave(); } });
+// One redraw at a time; changes made meanwhile are taken up by the next.
+let drawBusy = false, drawAgain = false;
+async function redrawSoon() {
+  if (drawBusy) { drawAgain = true; return; }
+  drawBusy = true;
+  try {
+    syncMarks();
+    const rd = await api("redraw", draftBody());
+    if (!rd.error && S.draft && $("cmpDraft")) {
+      S.draft.livery = rd.livery;
+      $("cmpDraft").innerHTML = rd.draft;
+      wireDrawing();
+    }
+  } finally {
+    drawBusy = false;
+    if (drawAgain) { drawAgain = false; redrawSoon(); }
+  }
+}
+// Delete or Backspace drops the picked one (unticked: it can be ticked again under Lettering and logos).
+window.addEventListener("keydown", (e) => {
+  if (!S.sel || S.step !== 4 || !S.sideBySide || ["INPUT", "SELECT", "TEXTAREA"].includes(e.target.tagName)) return;
+  if (e.key !== "Delete" && e.key !== "Backspace") return;
+  e.preventDefault();
+  const item = itemOf(S.sel); if (!item) return;
+  item.on = false; S.sel = null; scheduleSave(); redrawSoon();
+});
+async function loadCompare() {
+  S.compareLines = S.compare ? (await api("overlay", { shape: S.shape, fit: S.fit, scheme: S.compare, side: S.side })).areas : [];
+}
+
+// ---------------------------------------------------------------- fix: edges and check
+function renderFixEdges(card) {
+  const es = S.info.edges, e = es[S.ei], t = e && S.edges[e.id];
+  card.innerHTML = e ? `
+    <div class="prompt">Click points along <b>${esc(e.prompt)}</b>.</div>
+    <div class="hint">${CLICK_HINT} The dashed pink line is where the scheme has it now.</div>
+    <div class="row"><button id="undo">Undo point</button><button id="clear">Start over</button><span class="hint" style="margin-left:auto">${t && t.points ? t.points.length + " points" : ""}</span></div>
+    <div class="list">${es.map((x, i) => `<div class="item ${i === S.ei ? "now" : ""} ${S.edges[x.id] && S.edges[x.id].points ? "done" : ""}" data-i="${i}">
+      <span class="tick">${S.edges[x.id] && S.edges[x.id].points ? "✓" : "○"}</span>${esc(x.name)} <span class="hint">· ${x.part}, ${x.key === "below" ? "top edge" : x.key === "above" ? "bottom edge" : "outline"}</span></div>`).join("")}</div>`
+    : `<div class="prompt">This scheme has no paint lines on the fuselage or fin to trace.</div>`;
+  card.querySelectorAll("[data-i]").forEach((d) => (d.onclick = () => { S.ei = +d.dataset.i; render(); draw(); }));
+  if ($("undo")) $("undo").onclick = undo;
+  if ($("clear")) $("clear").onclick = () => { delete S.edges[e.id]; render(); draw(); };
+}
+function drawFixEdges() {
+  const es = S.info.edges, e = es[S.ei];
+  es.forEach((x, i) => { if (i !== S.ei && S.guide[x.id]) poly(S.guide[x.id], "#ff3fc855", 1, x.key === "points", [5, 4]); });
+  if (e && S.guide[e.id]) poly(S.guide[e.id], "#ff3fc8", 1.5, e.key === "points", [6, 4]);
+  es.forEach((x, i) => { const t = S.edges[x.id]; if (t && t.path) { poly(t.path, i === S.ei ? "#ffe14d" : "#7fd8ff", 2); drawBridges(t); } });
+  const t = e && S.edges[e.id];
+  if (t) t.anchors.forEach((a) => dot(a, a[2] ? "#ff8c1a" : "#ffe14d", a[2] ? 5 : 3.5));
+}
+function renderFixCheck(card) {
+  const c = S.check;
+  const parts = c ? [...new Set([...Object.keys(c.score.old), ...Object.keys(c.score.new)])] : [];
+  card.innerHTML = !c ? `<div class="prompt">Checking…</div>` : `
+    <div class="prompt">Pink is the scheme as it is, blue your version.</div>
+    <div class="row"><button class="choice ${S.sideBySide ? "" : "on"}" id="vphoto">On the photo</button><button class="choice ${S.sideBySide ? "on" : ""}" id="vside">Side by side</button></div>
+    <div class="row"><label class="row"><input type="checkbox" id="sold" ${S.show.old ? "checked" : ""} style="width:auto"> as it is</label>
+      <label class="row"><input type="checkbox" id="snew" ${S.show.new ? "checked" : ""} style="width:auto"> yours</label></div>
+    ${parts.length ? `<div class="score"><span></span><b>part</b><b>as it is</b><b>yours</b>${parts.map((p) => {
+      const o = c.score.old[p], n = c.score.new[p];
+      return `<span></span><span>${p}</span><span>${o}%</span><span class="${n > o ? "ok" : n < o ? "bad" : ""}">${n}%</span>`; }).join("")}</div>`
+      : `<div class="hint">Sample two or more colours (step 3) for a score.</div>`}
+    <div class="row"><button id="save">Save session</button><button id="copy">Copy areas</button></div>
+    <div class="hint" id="saved"></div>
+    <pre>${esc(JSON.stringify(c.areas, null, 1))}</pre>`;
+  if (!c) return;
+  $("sold").onchange = (ev) => { S.show.old = ev.target.checked; draw(); };
+  $("snew").onchange = (ev) => { S.show.new = ev.target.checked; draw(); };
+  $("vphoto").onclick = () => { S.sideBySide = false; render(); draw(); };
+  $("vside").onclick = async () => { S.sideBySide = true; render(); draw(); await loadSideBySide(); };
+  $("save").onclick = save;
+  $("copy").onclick = async () => { await navigator.clipboard.writeText(JSON.stringify(c.areas, null, 2)); $("saved").textContent = "Areas copied: paste them over the scheme's."; };
+}
+async function runCheck() {
+  const lines = {}; for (const [id, t] of Object.entries(S.edges)) if (t.points) lines[id] = t.points;
+  S.check = await api("check", { photo: S.photo, side: S.side, shape: S.shape, scheme: S.scheme, fit: S.fit, colours: S.colours, lines });
+  S.overlayOld = (await api("overlay", { shape: S.shape, fit: S.fit, scheme: S.scheme, side: S.side })).areas;
+  render(); draw();
+  if (S.sideBySide) await loadSideBySide();
+}
+async function retraceFix(e) {
+  const t = S.edges[e.id];
+  if (!t || t.anchors.length < 2) { if (t) { t.path = null; t.points = null; } return; }
+  const r = await api("trace", { photo: S.photo, side: S.side, shape: S.shape, fit: S.fit, part: e.part, anchors: t.anchors, line: e.key !== "points" });
+  t.path = r.path; t.points = r.points; t.straight = r.straight;
+}
+
+// ---------------------------------------------------------------- moving between steps
+async function enter(step) {
+  if (step < 0) { S.flow = null; S.step = 0; render(); draw(); return; }
+  if (step >= 2) { await fitting; if (!S.fit) step = 1; }
+  S.step = step;
+  if (step === 1) {
+    if (S.flow === "fix" && (!S.info || S.info.scheme !== S.scheme)) { S.info = { ...(await api("scheme", { scheme: S.scheme })), scheme: S.scheme }; S.shape = S.info.shape; }
+    if (!S.sketch || S.sketch.shape !== S.shape) S.sketch = { ...(await api("shape", { shape: S.shape })), shape: S.shape };
+    S.mi = MARKS.findIndex((n) => !(n in S.landmarks) && !S.skipped[n]); if (S.mi < 0) S.mi = MARKS.length;
+    refit();
+  }
+  if (step === 2 && S.flow === "new" && !S.paintInfo) suggestPaint();
+  if (step === 2 && S.flow === "fix") S.ci = Math.max(0, S.info.palette.findIndex((p) => !S.colours[p.name]));
+  if (step === 3 && S.flow === "fix") { S.guide = (await api("guide", { shape: S.shape, scheme: S.scheme, fit: S.fit })).lines; S.ei = Math.max(0, S.info.edges.findIndex((e) => !(S.edges[e.id] && S.edges[e.id].points))); }
+  if (step === 3 && S.flow === "new") {
+    if (!S.sketch || S.sketch.shape !== S.shape) S.sketch = { ...(await api("shape", { shape: S.shape })), shape: S.shape };
+    await redrawAreas();
+    // Pick up the walkthrough after the questions already answered.
+    const has = (k) => S.parts.fuselage.areas.some((x) => x.kind === k);
+    P.q = has("stripe") ? 2 : has("top") ? 2 : has("belly") ? 1 : 0; P.mode = "ask"; S.ai = -1;
+    // Sent back from Check to a question.
+    if (S.jumpQ != null && S.jumpQ >= 0) {
+      P.q = S.jumpQ; S.jumpQ = null;
+      if (QUESTIONS[P.q].marks && !S.found) await findMarks();
+      if (QUESTIONS[P.q].fin && (!S.parts.fin.read || !S.finJoin)) await readFin();
+      if (QUESTIONS[P.q].parts) await readParts();
+    }
+    // ?q=N: open at that question (a link to a step, and for checking the page).
+    const qn = new URLSearchParams(location.search).get("q");
+    if (qn != null) { P.q = +qn; if (QUESTIONS[P.q] && QUESTIONS[P.q].parts) await readParts(); if (QUESTIONS[P.q] && QUESTIONS[P.q].marks && !S.found) await findMarks(); if (QUESTIONS[P.q] && QUESTIONS[P.q].fin && (!S.parts.fin.read || !S.finJoin)) await readFin(); }
+  }
+  if (step === 4 && S.flow === "fix") { S.check = null; render(); draw(); await runCheck(); }
+  if (step === 4 && S.flow === "new") { S.draft = null; render(); draw(); await runDraft(); }
+  render(); draw();
+}
+$("next").onclick = () => {
+  // Paint: an area with a line still to click (a stripe's bottom edge) is finished first, not quietly half-drawn.
+  if (S.step === 3 && S.flow === "new") {
+    const all = S.allAreas(), i = all.findIndex((x) => !x.ref.auto && !areaDone(x.ref));
+    if (i >= 0) {
+      const x = all[i].ref, k = linesOf(x).findIndex(([key]) => !(x[key] && x[key].length >= 2));
+      S.ai = i; S.li = Math.max(0, k); P.mode = "line"; render(); draw();
+      $("status").textContent = `The ${x.name} still needs its ${linesOf(x)[S.li][0] === "above" ? "bottom" : linesOf(x)[S.li][0] === "below" ? "top" : "outline"} edge: click along it, or remove it with its ×.`;
+      return;
+    }
+  }
+  if (S.step === 3 && S.flow === "fix" && S.ei < S.info.edges.length - 1) { S.ei++; render(); draw(); return; }
+  enter(S.step + 1);
+};
+$("back").onclick = () => enter(S.step === 0 ? -1 : S.step - 1);
+// Start a step again: pressed once it asks, pressed again it clears (no browser pop-up).
+let clearArmed = false;
+$("clear").onclick = () => {
+  if (!clearArmed) { clearArmed = true; $("clear").textContent = "Sure? Click again"; $("clear").classList.add("primary"); setTimeout(() => { if (clearArmed) render(); }, 4000); return; }
+  if (S.step === 1) { Object.assign(S, { landmarks: {}, skipped: {}, fit: null, outlines: [], off: {}, mi: 0 }); S.partsState = PARTS0(); refit(); }
+  else if (S.step === 2) { S.colours = {}; S.colName = ""; S.paintInfo = null; for (const part of ["fuselage", "fin"]) { S.parts[part].base = ""; S.baseChosen[part] = false; } }
+  else if (S.step === 3 && S.flow === "new") {
+    S.parts = { fuselage: { base: S.parts.fuselage.base, areas: [] }, fin: { base: S.parts.fin.base, areas: [] } };
+    Object.assign(S, { partsState: PARTS0(), marks: { logos: [], titles: [] }, found: null, pend: null, ai: -1, li: 0, finLines: [] });
+    Object.assign(P, { q: 0, mode: "ask" });
+  } else if (S.step === 3 && S.flow === "fix") { S.edges = {}; S.ei = 0; }
+  $("status").textContent = "Cleared: this step starts again."; save().catch(() => {}); render(); draw();
+};
+$("skip").onclick = () => {
+  if (S.step === 1) { S.skipped[MARKS[S.mi]] = true; advanceMark(); }
+  else if (S.step === 2 && S.flow === "fix") S.ci = nextIndex(S.info.palette.length, S.ci, (i) => !S.colours[S.info.palette[i].name]);
+  render(); draw();
+};
+function nextIndex(n, from, want) { for (let k = 1; k <= n; k++) { const i = (from + k) % n; if (want(i)) return i; } return n; }
+function advanceMark() { S.mi = nextIndex(MARKS.length, S.mi, (i) => !(MARKS[i] in S.landmarks) && !S.skipped[MARKS[i]]); }
+
+let fitTimer = null, fitting = Promise.resolve();
+async function doFit() {
+  if (!S.shape) return;
+  const r = await api("fit", { shape: S.shape, landmarks: S.landmarks, camera: S.camera });
+  if (r.need) { S.fit = null; S.outlines = []; S.off = {}; } else { S.fit = r.fit; S.outlines = r.outlines; S.off = r.off; S.cameraDeg = r.cameraDeg; }
+  if (S.step === 1) render(); draw();
+}
+function refit() {
+  clearTimeout(fitTimer);
+  fitting = new Promise((done) => { fitTimer = setTimeout(() => doFit().finally(done), 60); });
+  return fitting;
+}
+async function undo() {
+  if (S.step === 1) { const k = Object.keys(S.landmarks).pop(); if (k) { delete S.landmarks[k]; S.mi = MARKS.indexOf(k); refit(); } }
+  else if (S.step === 2) { const k = Object.keys(S.colours).pop(); if (k) delete S.colours[k]; }
+  else if (S.step === 3 && S.flow === "fix") { const e = S.info.edges[S.ei], t = e && S.edges[e.id]; if (t) { t.anchors.pop(); await retraceFix(e); } }
+  else if (S.step === 3 && S.flow === "new") { const a = curArea(); const t = a && a.ref.traces[lineOf(a.ref)[0]]; if (t) { t.anchors.pop(); await traceArea(a); } }
+  render(); draw();
+}
+// Saved as you go, from lining up on: a reload or a slip doesn't lose the clicks.
+let saveTimer = null;
+function scheduleSave() {
+  if (!S.flow || !S.photo || S.step < 1 || !Object.keys(S.landmarks).length) return;
+  clearTimeout(saveTimer); saveTimer = setTimeout(() => save().catch(() => {}), 1200);
+}
+async function save() {
+  const strip = (p) => ({ base: p.base, areas: p.areas.map(({ line, autoPx, ...a }) => a) });
+  const r = await api("save", { flow: S.flow, photo: S.photo, shape: S.shape, side: S.side, camera: S.camera, scheme: sessionKey(),
+    landmarks: S.landmarks, fit: S.fit, colours: S.colours, edges: S.edges, airline: S.airline,
+    parts: { fuselage: strip(S.parts.fuselage), fin: strip(S.parts.fin) }, source: S.source, name: S.name, id: S.id, kind: S.kind,
+    partsState: { eng: S.partsState.eng, wing: S.partsState.wing, skip: S.partsState.skip }, marks: S.marks, found: S.found, baseChosen: S.baseChosen });
+  if ($("saved")) $("saved").textContent = "Saved → " + r.saved;
+}
+async function loadPhoto() {
+  if (!S.photo) return;
+  img = new Image(); img.onload = () => { fitView(); draw(); };
+  img.src = `/photo?path=${encodeURIComponent(S.photo)}&side=${S.side}`;
+  Object.assign(S, { landmarks: {}, skipped: {}, fit: null, outlines: [], off: {}, colours: {}, edges: {}, check: null, draft: null,
+    parts: { fuselage: { base: "", areas: [] }, fin: { base: "", areas: [] } }, ai: -1, finLines: [], baseChosen: { fuselage: false, fin: false }, partsState: PARTS0() });
+  S.credit = (await api("meta", { photo: S.photo })).credit || null;
+  if (S.flow === "new" && !S.shape) { const hit = TYPE_HINTS.find(([re, t]) => re.test(S.photo) && L.shapes.includes(t)); if (hit) S.shape = hit[1]; }
+  if (S.flow === "new" && !S.airline) { const n = S.photo.toLowerCase(); const hit = Object.entries(L.airlines).find(([, name]) => name && name.length > 3 && n.includes(name.toLowerCase().replace(/\s+/g, "_"))); if (hit) S.airline = hit[0]; }
+  const key = sessionKey(); if (!key || key.endsWith("unknown")) return;
+  const rec = await api("load", { photo: S.photo, scheme: key });
+  if (rec.landmarks && (rec.side || "left") === S.side) {
+    Object.assign(S, { landmarks: rec.landmarks, colours: rec.colours || {}, camera: rec.camera || "below", shape: rec.shape || S.shape,
+      edges: Array.isArray(rec.edges) ? {} : rec.edges || {} });
+    if (rec.parts) { S.parts = rec.parts; for (const p of ["fuselage", "fin"]) S.parts[p].areas.forEach((a) => (a.traces ||= {})); }
+    for (const k of ["name", "id", "kind"]) if (rec[k]) S[k] = rec[k];
+    if (rec.partsState) S.partsState = { ...PARTS0(), ...rec.partsState, read: null };
+    S.marks = rec.marks || { logos: [], titles: [] };
+    S.found = rec.found || null;
+    // The base colours as the person left them stay theirs: a reload must not let a fresh reading swap the tail's
+    // colour (an older session didn't save the choice: any base it has counts as chosen).
+    S.baseChosen = rec.baseChosen || { fuselage: !!(rec.parts && rec.parts.fuselage.base), fin: !!(rec.parts && rec.parts.fin.base) };
+    await refit();
+    $("status").textContent = `Picked up where you left off (${rec.on || "earlier"}).`;
+  }
+}
+
+// ---------------------------------------------------------------- canvas input
+cv.addEventListener("contextmenu", (e) => e.preventDefault());
+// Moving round the photo without clicking on it (the owner, 2026-11-30): on a trackpad two fingers pan and a pinch
+// zooms; ⌘ or ⌥ with a scroll zooms too (a mouse wheel); arrow keys pan, + and − zoom, f fits; and buttons.
+function zoomAt(mx, my, factor) {
+  const k = Math.min(Math.max(view.k * factor, 0.05), 20);
+  view.x = mx - (mx - view.x) * k / view.k; view.y = my - (my - view.y) * k / view.k; view.k = k; draw();
+}
+function zoomMiddle(factor) { const r = cv.getBoundingClientRect(); zoomAt(r.width / 2, r.height / 2, factor); }
+function pan(dx, dy) { view.x += dx; view.y += dy; draw(); }
+cv.addEventListener("wheel", (e) => {
+  e.preventDefault(); const r = cv.getBoundingClientRect();
+  if (e.ctrlKey || e.metaKey || e.altKey) zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0015)));
+  else pan(-e.deltaX, -e.deltaY);
+}, { passive: false });
+const near = (p, q) => Math.hypot((p[0] - q[0]) * view.k, (p[1] - q[1]) * view.k) < 9;
+cv.addEventListener("mousedown", async (e) => {
+  const p = toPhoto(e);
+  if (e.button !== 0 || space) { drag = { pan: true, sx: e.clientX, sy: e.clientY, vx: view.x, vy: view.y }; return; }
+  if (!S.flow || !img.naturalWidth) return;
+  if (S.step === 1) {
+    for (const [n, q] of Object.entries(S.landmarks)) if (near(p, q)) { drag = { mark: n }; return; }
+    const m = MARKS[S.mi]; if (!m) return;
+    S.landmarks[m] = [Math.round(p[0] * 2) / 2, Math.round(p[1] * 2) / 2]; delete S.skipped[m];
+    advanceMark(); render(); draw(); refit();
+  } else if (S.step === 2 && S.flow === "new") {
+    // A palette name is one camelCase word (the schema's rule): "dark blue" becomes darkBlue.
+    const words = (S.colName || "").trim().toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(/\s+/).filter(Boolean);
+    const name = words.length ? words[0].replace(/^[0-9]+/, "") + words.slice(1).map((w) => w[0].toUpperCase() + w.slice(1)).join("") || `colour${Object.keys(S.colours).length + 1}` : `colour${Object.keys(S.colours).length + 1}`;
+    const r = await api("sample", { photo: S.photo, side: S.side, at: p });
+    S.colours[name] = { at: [Math.round(p[0]), Math.round(p[1])], hex: r.hex }; S.colName = "";
+    render(); draw(); $("colname").focus(); suggestBases(); suggestPaint();
+  } else if (S.step === 2 && S.flow === "fix") {
+    const c = S.info.palette[S.ci]; if (!c) return;
+    const r = await api("sample", { photo: S.photo, side: S.side, at: p });
+    S.colours[c.name] = { at: [Math.round(p[0]), Math.round(p[1])], hex: r.hex };
+    S.ci = nextIndex(S.info.palette.length, S.ci, (i) => !S.colours[S.info.palette[i].name]); render(); draw();
+  } else if (S.step === 3 && S.flow === "fix") {
+    const ed = S.info.edges[S.ei]; if (!ed) return;
+    const t = (S.edges[ed.id] ||= { anchors: [], path: null, points: null });
+    for (const a of t.anchors) if (near(p, a)) { drag = { anchor: a, fix: ed }; return; }
+    t.anchors.push([Math.round(p[0]), Math.round(p[1]), e.shiftKey ? 1 : 0, e.altKey ? 1 : 0]); draw();
+    await retraceFix(ed); render(); draw();
+  } else if (S.step === 3 && S.flow === "new" && S.pend && S.pend.ready) {
+    await markClick(p);
+  } else if (S.step === 3 && S.flow === "new") {
+    const a = curArea(); if (!a || a.ref.auto || P.mode !== "line") return;
+    const k = lineOf(a.ref)[0], t = (a.ref.traces[k] ||= { anchors: [], path: null });
+    for (const q of t.anchors) if (near(p, q)) { drag = { anchor: q, area: a }; return; }
+    t.anchors.push([Math.round(p[0]), Math.round(p[1]), e.shiftKey ? 1 : 0, e.altKey ? 1 : 0]);
+    // Held and moved: a point every 30 screen pixels, like drawing; traced once on release.
+    drag = { draw: true, area: a, last: [e.clientX, e.clientY] }; draw();
+  }
+});
+window.addEventListener("mousemove", (e) => {
+  if (drag && drag.pan) { view.x = drag.vx + e.clientX - drag.sx; view.y = drag.vy + e.clientY - drag.sy; draw(); return; }
+  const p = toPhoto(e);
+  if (drag && drag.mark) { S.landmarks[drag.mark] = [Math.round(p[0] * 2) / 2, Math.round(p[1] * 2) / 2]; draw(); refit(); return; }
+  if (drag && drag.anchor) { drag.anchor[0] = Math.round(p[0]); drag.anchor[1] = Math.round(p[1]); draw(); return; }
+  if (drag && drag.draw) {
+    if (Math.hypot(e.clientX - drag.last[0], e.clientY - drag.last[1]) > 30) {
+      const k = lineOf(drag.area.ref)[0]; drag.area.ref.traces[k].anchors.push([Math.round(p[0]), Math.round(p[1]), 0]);
+      drag.last = [e.clientX, e.clientY]; draw();
+    }
+    return;
+  }
+  if (e.target === cv && img.naturalWidth) $("status").textContent = `${Math.round(p[0])}, ${Math.round(p[1])} px`;
+});
+window.addEventListener("mouseup", async () => {
+  const d = drag; drag = null;
+  if (d && d.fix) { await retraceFix(d.fix); render(); draw(); }
+  if (d && d.area) { await traceArea(d.area); render(); draw(); }
+  if (d && (d.area || d.fix || d.mark)) scheduleSave();
+});
+window.addEventListener("keydown", (e) => {
+  if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA") return;
+  if (e.key === " ") { space = true; e.preventDefault(); }
+  if (e.key === "z") undo();
+  if (e.key === "f" || e.key === "0") { fitView(); draw(); }
+  if (e.key === "+" || e.key === "=") zoomMiddle(1.25);
+  if (e.key === "-" || e.key === "_") zoomMiddle(0.8);
+  const step = e.shiftKey ? 200 : 60;
+  const arrows = { ArrowLeft: [step, 0], ArrowRight: [-step, 0], ArrowUp: [0, step], ArrowDown: [0, -step] };
+  if (arrows[e.key] && e.target.tagName !== "TEXTAREA") { e.preventDefault(); pan(...arrows[e.key]); }
+  if (e.key === "Enter" && !$("next").disabled && $("next").style.display !== "none") $("next").click();
+});
+$("zout").onclick = () => zoomMiddle(0.8);
+$("zin").onclick = () => zoomMiddle(1.25);
+$("zfit").onclick = () => { fitView(); draw(); };
+window.addEventListener("keyup", (e) => { if (e.key === " ") space = false; });
+window.addEventListener("resize", () => { resize(); drawSketch(); });
+
+(async () => {
+  L = await (await fetch("/api/list")).json();
+  const q = new URLSearchParams(location.search);
+  if (q.get("flow")) S.flow = q.get("flow");
+  if (q.get("scheme")) S.scheme = q.get("scheme");
+  if (q.get("airline")) S.airline = q.get("airline");
+  if (q.get("shape")) S.shape = q.get("shape");
+  if (q.get("view") === "side") S.sideBySide = true;
+  if (q.get("photo")) { S.photo = q.get("photo"); S.side = q.get("side") || "left"; await loadPhoto(); }
+  resize(); render();
+  if (q.get("q") && typeof QUESTIONS !== "undefined") S.jumpQ = QUESTIONS.findIndex((x) => x.id === q.get("q"));
+  if (q.get("step")) await enter(+q.get("step"));
+})();
+</script>
+</body>
+</html>

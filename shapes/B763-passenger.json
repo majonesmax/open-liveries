@@ -9,9 +9,21 @@
  "sources": [
   {
    "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/767_REV_K.pdf",
-   "title": "Boeing, 767 Airplane Characteristics for Airport Planning (D6-58328 Rev K, December 2024), 2.2.2 General Dimensions: Model 767-300, -300ER; 2.7.1 Door Clearances",
-   "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b763-passenger/); the figures are the aircraft's measurements, not a copy of the drawing. The 767-300 and -300ER passenger aircraft as Boeing draws them: plain wingtips (the document has no winglet sheet; most US 767-300ERs now fly with blended winglets, which this shape doesn't have), and door 2 (an option on the -300 and -300ER). Checks over 1.5%: the side view draws the fuselage 5.54 m tall between its own dimension arrows, labelled 5.41 m (+2.4%, as on the 767-300F's sheet); the tube is fit to the printed height (fit_height.py). The plan draws the wing tip's leading-edge corner 34.15 m from the nose and its straight tip 1.71 m long, where it prints 32.87 m and 2.29 m; the 767-200 and 767-300F sheets draw the same tip, 3.1 m apart (the -300's forward plug) where their printed figures are 2.47 m apart, so the shape keeps the drawing's (a 2.08 m tip chord with its rounded corner). Also kept from the drawing: the engine's inlet 18.92 m from the nose (the side view; the plan draws it at 18.17 m, printed 18.72 m RR/PW, 18.54 m GE), and door 2's middle at 16.6 m (drawn there here and on the door sheet 2.7.1, whose figure is 15.96 m)."
+   "title": "Boeing, 767 Airplane Characteristics for Airport Planning (D6-58328 Rev K, December 2024), 2.2.2 General Dimensions: Model 767-300, -300ER; 2.3.2 Ground Clearances: Model 767-300, -300ER; 2.7.1 Door Clearances; 3.3.7 to 3.3.20 FAA/EASA Takeoff Runway Length Requirements - Standard Day: Model 767-300, -300ER; 3.4.3 to 3.4.6 FAA/EASA Landing Runway Length Requirements - Flaps 25 and 30: Model 767-300, -300ER; 7.2.2 Landing Gear Footprint: Model 767-300, -300ER, -300 Freighter",
+   "accessed": "2026-12-01",
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b763-passenger/); the figures are the aircraft's measurements, not a copy of the drawing. The 767-300 and -300ER passenger aircraft as Boeing draws them: plain wingtips (the document has no winglet sheet; most US 767-300ERs now fly with blended winglets, which this shape doesn't have), and door 2 (an option on the -300 and -300ER). Checks over 1.5%: the side view draws the fuselage 5.54 m tall between its own dimension arrows, labelled 5.41 m (+2.4%, as on the 767-300F's sheet); the tube is fit to the printed height (fit_height.py). The plan draws the wing tip's leading-edge corner 34.15 m from the nose and its straight tip 1.71 m long, where it prints 32.87 m and 2.29 m; the 767-200 and 767-300F sheets draw the same tip, 3.1 m apart (the -300's forward plug) where their printed figures are 2.47 m apart, so the shape keeps the drawing's (a 2.08 m tip chord with its rounded corner). Also kept from the drawing: the engine's inlet 18.92 m from the nose (the side view; the plan draws it at 18.17 m, printed 18.72 m RR/PW, 18.54 m GE), and door 2's middle at 16.6 m (drawn there here and on the door sheet 2.7.1, whose figure is 15.96 m). Re-read on 2026-12-01 from the same Rev K (boeing.com's link still works) for the wing's depth, its middle line inboard, the wing-to-body fairing and the gear. The front view (layers.py --mode fills, the recipe's clip and scale, line centres at 109.8 px a meter; the stored anchors land on the re-rasterized lines) is tied to the shape by its circle's top and bottom: it draws the fuselage 5.44 m tall by line centres against the shape's 5.41 m, so its heights are scaled by 0.995. It shows the wing's upper and lower lines from the root out to 6.95 m and again from 8.75 m to the tip. The lower line is hidden only behind the nacelle. The root was placed from the upper line alone, which missed the lower line's steep run inboard: wing.z at the root is now the middle of the two lines, 0.45 m lower (-1.235), and the points out to 10.15 m are measured middles. Further out the traced middle line sits 0.02-0.03 m above the drawing's and is kept. The wing is 1.42 m deep at the root, 0.84 m by the nacelle, 0.66 m just outboard of it and 0.22 m near the tip. The fairing's section is the front view's thin outline under the fuselage: flat along the belly's line out to 1.55 m (the 767's fairing adds no depth under the body), then rounding up to a vertical line 2.71 m out where it meets the wing's lower line, about 0.9 m outside the drawn circle at that height. The side view draws the fairing's outline: from below it leaves the fuselage's sides at its fore and aft tips (17.17 and 32.49 m), and its lower line runs along the belly from about 18.5 m (behind the nacelle from 18.8 m) to 30.8 m, taken as the full run (good to about 0.3 m). The N1604R photo from below agrees within 0.3 m. Gear: the nose gear 4.55 m from the nose (14 ft 11 in), the 22.76 m wheelbase and 9.30 m track from 2.2.2, which 7.2.2 prints the same; 7.2.2's tire sizes (H37x14.0-15 nose, H46x18.0-20 main) and spacings: the nose wheels 0.64 m (25 in) apart, the main bogie's wheels 1.14 m (45 in) across an axle and its axles 1.42 m (56 in) apart. The side view draws the bogie's middle at 27.27 m against the printed 27.31 m, but the nose wheel at 4.21 m: the printed figure is taken. The ground is 4.48 m below the centerline: the mean of 2.3.2's fuselage top A, fuselage bottom B, fin tip J, nacelle bottom K and wingtip L heights (middles of their minimum and maximum) less each part's height in the shape. They spread 0.31 m, from 4.33 m (J) to 4.64 m (A and B). The door sills C, C' and H and the overwing exit E read 4.40 m (H) to 4.78 m (E) and aren't used, nor is M (the aft lower fuselage, at no part the shape places). Flaps: the takeoff charts print flaps 5, 15 and 20 (3.3.7, 3.3.9, 3.3.11, 3.3.13, 3.3.15 and 3.3.19 read) and the landing charts 3.4.3 to 3.4.6 flaps 25 and 30. The plan view draws no flap lines, so the panels are measured on a Commons photo from below (wing.flaps.note)."
+  },
+  {
+   "url": "https://ntrs.nasa.gov/citations/19960052267",
+   "title": "Rudolph, High-Lift Systems on Commercial Subsonic Airliners, NASA Contractor Report 4746 (September 1996), section 2.1.6 Boeing 767, pages 56-59",
+   "accessed": "2026-12-01",
+   "note": "The flaps' slots (wing.flaps): the 767's inboard flap is double-slotted (a main and an aft flap, changed late in development because the high-speed inboard aileron breaks the flaps' span) and its outboard flap single-slotted. The inboard aileron is drooped for low-speed operation. The slats aren't in the shape (wing.flaps.note): one inboard slat from the body to the strut and five outboard, constant in chord (about 6.7% of the trapezoidal chord at the body and 29% at the tip), turning at most 30 degrees inboard and 38 outboard."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Delta_Boeing_767-300ER_N1604R_departing_Boston_February_2025.jpg",
+   "title": "4300streetcar, Delta Boeing 767-300ER N1604R departing Boston February 2025 (Wikimedia Commons, CC BY 4.0), 2025-02-23",
+   "accessed": "2026-12-01",
+   "note": "From below with the flaps up, banked about 25 degrees. The picture is 1920 px wide, about 30.9 px a meter along the body (scaled by the shape's 53.65 m fuselage, nose tip to tail cone). It gives the flaps' panels and chords (wing.flaps.note) and a check on the wing-to-body fairing's ends: the fairing's outline leaves the fuselage's side at about 16.9 m and rejoins it at 32.4 m, against the side view's 17.17 and 32.49 m. The aircraft has blended winglets, which this shape doesn't. They don't touch these readings. Only the measurements are taken."
   }
  ],
  "fuselage": {
@@ -142,7 +154,27 @@
    [53.564, 0.153],
    [53.654, 0.073]
   ],
-  "widest": 0.287
+  "widest": 0.287,
+  "wingFairing": {
+   "x": [17.17, 32.49],
+   "full": [18.5, 30.8],
+   "section": [
+    [0, -2.704],
+    [1.0, -2.704],
+    [1.4, -2.704],
+    [1.55, -2.702],
+    [1.7, -2.682],
+    [1.85, -2.641],
+    [2.0, -2.584],
+    [2.15, -2.514],
+    [2.3, -2.421],
+    [2.45, -2.31],
+    [2.55, -2.215],
+    [2.65, -2.109],
+    [2.714, -2.04],
+    [3.087, -1.944]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -204,20 +236,95 @@
    [23.786, 35.824]
   ],
   "z": [
-   [3.087, -0.789],
-   [9.698, -0.433],
-   [9.908, -0.434],
-   [10.157, -0.418],
+   [3.087, -1.235],
+   [3.5, -1.191],
+   [4.0, -1.142],
+   [4.5, -1.084],
+   [5.0, -1.027],
+   [5.5, -0.97],
+   [6.0, -0.912],
+   [6.5, -0.853],
+   [6.95, -0.799],
+   [8.8, -0.575],
+   [9.25, -0.531],
+   [9.7, -0.485],
+   [10.15, -0.44],
    [11.033, -0.328],
    [17.665, 0.273],
    [20.851, 0.573],
    [23.786, 0.833]
   ],
+  "depth": [
+   [3.087, 1.418],
+   [3.5, 1.347],
+   [4.0, 1.259],
+   [4.5, 1.189],
+   [5.0, 1.114],
+   [5.5, 1.042],
+   [6.0, 0.962],
+   [6.5, 0.899],
+   [6.95, 0.84],
+   [8.8, 0.663],
+   [9.25, 0.643],
+   [9.7, 0.625],
+   [10.15, 0.607],
+   [11.0, 0.577],
+   [12.0, 0.553],
+   [13.0, 0.516],
+   [14.0, 0.496],
+   [15.0, 0.462],
+   [16.0, 0.435],
+   [17.0, 0.401],
+   [18.0, 0.378],
+   [19.0, 0.344],
+   [20.0, 0.322],
+   [21.0, 0.288],
+   [22.0, 0.263],
+   [23.0, 0.229],
+   [23.5, 0.22]
+  ],
   "fairings": [
-   {"y": 7.04, "x": [27.78, 30.04], "depth": 0.29, "width": 0.29},
-   {"y": 12.71, "x": [29.14, 31.74], "depth": 0.2, "width": 0.2},
-   {"y": 17.09, "x": [31.17, 33.3], "depth": 0.21, "width": 0.21}
-  ]
+   {
+    "y": 7.04,
+    "x": [27.78, 30.04],
+    "depth": 0.29,
+    "width": 0.29
+   },
+   {
+    "y": 12.71,
+    "x": [29.14, 31.74],
+    "depth": 0.2,
+    "width": 0.2
+   },
+   {
+    "y": 17.09,
+    "x": [31.17, 33.3],
+    "depth": 0.21,
+    "width": 0.21
+   }
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [2.55, 7.17],
+     "chord": 0.18,
+     "slots": 2
+    },
+    {
+     "y": [8.83, 17.77],
+     "chord": 0.23,
+     "slots": 1
+    }
+   ],
+   "detents": {
+    "takeoff-5": 5,
+    "takeoff": 15,
+    "takeoff-20": 20,
+    "landing-25": 25,
+    "landing": 30
+   },
+   "note": "The sheet's plan view draws no flap lines, so the panels are read on a Commons photo of a 767-300ER from below with the flaps up (N1604R, 4300streetcar): each flap's trailing edge runs on in line with the aileron's. The photo is banked about 25 degrees. Each span position is the mean of the two wings' readings (which cancels the bank's sideways shift) over 0.898, the scale across the body that the tailplane's tips (0.898) and the engines (0.897) both give. Its trailing edge has four surfaces a side: the inboard flap from the body to 7.17 m, the inboard (high-speed) aileron behind the engine from there to 8.83 m, the outboard flap from there to 17.77 m and the outboard aileron to the tip. The ends are good to about 0.4 m. Each chord is from the flap's front gap line (one dark line on each flap) to the trailing edge over the wing's chord, row by row along the body. The inboard flap's front line runs straight across the body's axis about 1.5 m ahead of the trailing edge, so its share grows from 0.15 at the root to 0.21 at 6.4 m (medians 0.18 and 0.17 on the two wings, 0.18 taken). The outboard flap's is 0.21-0.24 (medians 0.23 on both wings). The inboard aileron reads 0.21 and the outboard aileron 0.16, separate lines. The inboard aileron droops with the flaps at low speed (NASA CR-4746) but has no slot and no printed droop, which the format doesn't hold, so it's left out: the wing between 7.17 and 8.83 m stays up. Settings: the takeoff charts' flaps 5, 15 and 20 and the landing charts' flaps 25 and 30 (30 the largest printed). Slots: NASA CR-4746 (the inboard flap double-slotted, the outboard single-slotted). Slats aren't measured: the plan view draws none, and CR-4746 gives their chord and travel but not the five outboard panels' ends. From below only their lower edge shows."
+  }
  },
  "stabilizer": {
   "leading": [
@@ -465,6 +572,28 @@
     [2.95, 0.601],
     [2.431, 0.476]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -4.48,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 4.55,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.64,
+    "tire": [0.94, 0.356]
+   },
+   {
+    "kind": "main",
+    "x": 27.31,
+    "y": 4.65,
+    "wheels": 4,
+    "spacing": 1.14,
+    "tandem": 1.42,
+    "tire": [1.168, 0.457]
+   }
   ]
  },
  "checks": [

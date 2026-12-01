@@ -34,6 +34,8 @@ export interface RenderOptions {
  */
 export declare function renderSide(scheme: Livery, options?: RenderOptions & {
     side?: 'left' | 'right' | undefined;
+    handles?: boolean | undefined;
+    shading?: boolean | undefined;
 }): string;
 /** The scheme from below, nose left: the aircraft's left side is the top half. */
 export declare function renderBelow(scheme: Livery, options?: RenderOptions): string;

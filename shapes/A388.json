@@ -11,7 +11,25 @@
    "url": "https://www.aircraft.airbus.com/sites/default/files/2025-12/AC_A380_20251201.pdf",
    "title": "Airbus, A380 Aircraft Characteristics: Airport and Maintenance Planning (Dec 01/25), 2-2-0 General Aircraft Dimensions, A380-800 sheets 1 and 2",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a388/); the figures are the aircraft's measurements, not a copy of the drawing. Its two full decks are one tall section: the crown, belly and plan width describe it (the front view's outline lies on the two quarter-ellipses each side, widest 0.2 m below the middle), and the upper deck's windows are their own row (cabin.upperWindows). The front view is drawn 3.6% smaller than the side (its printed 79.75 m span): evened out to the side's scale. The side view draws the fuselage 8.31 m tall against the printed 8.41 m, which the front view agrees with: fit to the printed height (fit_height.py). The side view draws the inlets 0.53 m and 0.76 m ahead of the printed 22.23 m and 29.94 m, the plan 0.37 m behind them: the nacelles are moved to the printed figures (build.py's rule). The cabin windows are the drawing's; the main deck's behind the wing and its fairing, and four upper-deck ones behind dimension lines and the wingtip fence, are placed at its 0.62 m pitch. The drawing shows four main-deck doors (M1, M2, M3 over the wing, and the aft one) and three upper-deck doors. Only the wingtip fence's upper blade is drawn (the format's device rises from the wing)."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a388/); the figures are the aircraft's measurements, not a copy of the drawing. Its two full decks are one tall section: the crown, belly and plan width describe it (the front view's outline lies on the two quarter-ellipses each side, widest 0.2 m below the middle), and the upper deck's windows are their own row (cabin.upperWindows). The front view is drawn 3.6% smaller than the side (its printed 79.75 m span): evened out to the side's scale. The side view draws the fuselage 8.31 m tall against the printed 8.41 m, which the front view agrees with: fit to the printed height (fit_height.py). The side view draws the inlets 0.53 m and 0.76 m ahead of the printed 22.23 m and 29.94 m, the plan 0.37 m behind them: the nacelles are moved to the printed figures (build.py's rule). The cabin windows are the drawing's; the main deck's behind the wing and its fairing, and four upper-deck ones behind dimension lines and the wingtip fence, are placed at its 0.62 m pitch. The drawing shows four main-deck doors (M1, M2, M3 over the wing, and the aft one) and three upper-deck doors. Only the wingtip fence's upper blade is drawn (the format's device rises from the wing). Re-read on 2026-12-01 from the same document for the wing's depth, its middle line inboard, the wing-to-body fairing and the gear. The front view (layers.py --mode strokes-in-fill, the recipe's clip and scale, line centres at 83.84 px a meter; the stored anchors land on the re-rasterized lines) draws the wing's lower line all the way in to the belly fairing, which meets it 4.33 m out. The first tracing took that inboard run for the root fairing and left it out, so the root's middle line was placed 0.9 m too high; wing.z from the root to 17.5 m is now the middle of the two lines, read about every meter (none behind the inboard pylon). The root's (3.92 m) is the middle line carried in 0.48 m at its slope, as the fairing hides the lower line there (its lower line then lands on the belly). From 18.5 m out the traced middle line lands within 0.02 m of the drawing. The wing is 2.54 m deep at 4.4 m, 1.10 m by the inboard pylon, 0.75 m by the outboard one and 0.39 m at the fence (wing.depth). The lower line shows above both nacelles and is hidden only behind the pylons. The fairing's section is the front view's outline below the fuselage: a flat bottom 0.72 m below the drawn circle out to 3.0 m, rounding up to meet the wing's lower line 4.33 m out. 2-3-0 prints the belly fairing BF1 0.73 m below the forward fuselage bottom F1 (the middles of 1.74 m and 2.47 m), which agrees. The side view draws its lower line only 0.54 m below the belly, which doesn't. The front view's circle is 8.42 m tall against the shape's 8.43 m and sits 0.05 m low, so the section is eased to put the circle's bottom on the shape's belly, the top end left on the wing's lower line. Its ends are the side view's lower line: it leaves the belly at 18.6 m, is hidden behind the inboard nacelle from 21.5 m, runs at its full depth from at least 28 m to 37.4 m and rejoins the belly at 43.7 m. The forward end of the full run (24.2 m) is between the side view's line carried down at its slope (25.2 m) and the Etihad photo below (A6-APH), where the fairing's outline stands clear of the fuselage's side from about 23.3 m to 37.4 m. That photo is too soft to place its ends better than about 1 m. Gear: 2-2-0 sheet 1 prints the nose gear 4.97 m behind the nose, the wing gear 33.58 m and the body gear 36.85 m, and the tracks 12.46 m (wing gear) and 5.26 m (body gear); 7-2-0 sheet 1 prints the same (wheelbases 28.605 m and 31.881 m, tracks 12.456 m and 5.264 m), the nose wheels 1.050 m apart, the wing gear's 1.350 m across and 1.700 m between axles, the body gear's 1.530 m across (1.550 m on its middle axle) and 1.700 m between axles (3.40 m first to last). 7-2-0 sheet 2 prints the tires for every weight variant: 1270x455R22 nose (or 50x20R22) and 1400x530R23 on the wing and body gear. The ground is 6.65 m below the centerline: the mean of 2-3-0's fuselage bottom F1 and crown F2 and F3, the fin's tip VT, the tailplane's tip HT and the nacelles' bottoms N1 and N2 (middles of the MRW and 300 t columns, jacked left out) less each part's height in the shape (their x read off the figure's arrows). The fuselage's three agree (6.66-6.69 m). The others spread from 6.16 m (N2, the outboard nacelle) to 7.10 m (VT): the engines read high and the tail low, as if the wing stands higher on the drawing than at the printed weights. The wingtip fence (W1, W2) is left out: its top reads 5.64 m, a meter off, and the shape has no line at its lowest point. The door sills (M, U, C) are left out too. The drawing's own ground line sits 6.32 m below the centerline on the side view (6.39 m with the fuselage's fit to its printed height) and 6.64 m on the front view."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Etihad_Airbus_A380_A6-APH_during_cruise_over_Boston_Dec_2024.jpg",
+   "title": "4300streetcar, Etihad Airbus A380 A6-APH during cruise over Boston Dec 2024 (Wikimedia Commons, CC BY 4.0), 2024-12-31",
+   "accessed": "2026-12-01",
+   "note": "From below in cruise, flaps up, banked: the flaps' chords on rows across both wings (wing.flaps.note) and a check of the wing-to-body fairing's ends. The original is 5336 px wide; the aircraft is about 830 px long, so 11.75 px a meter along the body. Only the measurements are taken."
+  },
+  {
+   "url": "https://www.easa.europa.eu/en/downloads/7309/en",
+   "title": "EASA, TCDS EASA.A.110 Airbus A380 (Issue 16, 04 July 2023; Internet Archive, 10 March 2026)",
+   "accessed": "2026-12-01",
+   "note": "Checked for the flap settings: its airspeed limits refer to the approved flight manual, with no VFE table, so wing.flaps has no detents."
+  },
+  {
+   "url": "https://www.flightglobal.com/building-to-fly/48366.article",
+   "title": "Flight International, Building to fly (20 May 2003)",
+   "accessed": "2026-12-01",
+   "note": "The flaps' slots: the A380's high-lift system is single-slotted trailing edge flaps, leading edge slats and a two-section drooped nose device."
   }
  ],
  "fuselage": {
@@ -258,7 +276,26 @@
    [70.399, 0.094],
    [70.4, 0.227]
   ],
-  "widest": -0.197
+  "widest": -0.197,
+  "wingFairing": {
+   "x": [18.6, 43.7],
+   "full": [24.2, 37.4],
+   "section": [
+    [0.0, -4.937],
+    [1.539, -4.937],
+    [2.731, -4.942],
+    [3.03, -4.931],
+    [3.328, -4.897],
+    [3.626, -4.806],
+    [3.745, -4.749],
+    [3.924, -4.636],
+    [3.99, -4.579],
+    [4.103, -4.455],
+    [4.139, -4.409],
+    [4.234, -4.239],
+    [4.33, -3.989]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -395,7 +432,21 @@
    [39.506, 50.909]
   ],
   "z": [
-   [3.924, -2.016],
+   [3.924, -2.885],
+   [4.401, -2.776],
+   [4.998, -2.639],
+   [5.952, -2.406],
+   [7.025, -2.168],
+   [7.979, -1.959],
+   [9.053, -1.741],
+   [10.007, -1.565],
+   [10.961, -1.392],
+   [12.035, -1.216],
+   [12.989, -1.076],
+   [13.585, -0.984],
+   [15.494, -0.739],
+   [16.448, -0.632],
+   [17.521, -0.525],
    [18.537, -0.42],
    [20.429, -0.243],
    [22.831, -0.044],
@@ -414,11 +465,115 @@
    [39.506, 1.079]
   ],
   "fairings": [
-   {"y": 9.42, "x": [34.14, 39.66], "depth": 0.81, "width": 0.79},
-   {"y": 13.48, "x": [35.49, 41.06], "depth": 0.76, "width": 0.79},
-   {"y": 17.46, "x": [37.1, 44.07], "depth": 0.75, "width": 0.8},
-   {"y": 21.64, "x": [38.79, 45.64], "depth": 0.71, "width": 0.79},
-   {"y": 25.92, "x": [40.51, 46.9], "depth": 0.76, "width": 0.79}
+   {
+    "y": 9.42,
+    "x": [34.14, 39.66],
+    "depth": 0.81,
+    "width": 0.79
+   },
+   {
+    "y": 13.48,
+    "x": [35.49, 41.06],
+    "depth": 0.76,
+    "width": 0.79
+   },
+   {
+    "y": 17.46,
+    "x": [37.1, 44.07],
+    "depth": 0.75,
+    "width": 0.8
+   },
+   {
+    "y": 21.64,
+    "x": [38.79, 45.64],
+    "depth": 0.71,
+    "width": 0.79
+   },
+   {
+    "y": 25.92,
+    "x": [40.51, 46.9],
+    "depth": 0.76,
+    "width": 0.79
+   }
+  ],
+  "depth": [
+   [4.401, 2.535],
+   [4.998, 2.38],
+   [5.952, 2.153],
+   [7.025, 1.914],
+   [7.979, 1.735],
+   [9.053, 1.551],
+   [10.007, 1.425],
+   [10.961, 1.318],
+   [12.035, 1.205],
+   [12.989, 1.139],
+   [13.585, 1.097],
+   [15.494, 1.014],
+   [16.925, 0.966],
+   [18.953, 0.901],
+   [20.98, 0.883],
+   [23.008, 0.835],
+   [24.797, 0.751],
+   [26.825, 0.692],
+   [28.614, 0.656],
+   [30.403, 0.62],
+   [32.192, 0.573],
+   [33.981, 0.525],
+   [35.771, 0.489],
+   [37.56, 0.453],
+   [38.752, 0.394]
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [4.44, 11.47],
+     "chord": 0.21,
+     "slots": 1
+    },
+    {
+     "y": [11.47, 19.42],
+     "chord": 0.24,
+     "slots": 1
+    },
+    {
+     "y": [19.42, 25.4],
+     "chord": 0.22,
+     "slots": 1
+    }
+   ],
+   "note": "Ends: 2-2-0 sheet 2's plan draws the three flaps' joints across the trailing edge's band: the inboard flap from 4.44 m to 11.47 m, the mid flap to 19.42 m and the outboard flap to about 25.4 m (its outer end is drawn slanted, 25.2 to 25.6 m), with the three ailerons from 26.24 m to 34.62 m. The plan's line ahead of the trailing edge is the spoilers' edge, so its chords aren't used. Chords: on the Etihad photo below (A6-APH in cruise, flaps up), on rows across the near wing from the flap's front gap (a dark line along the span on the underside) to the trailing edge. Its span is placed by the five flap track fairings (11.9 px a meter); the photo is banked, which foreshortens the far wing, and the chords along the rows are unaffected. The panels' joints show at 11.6 m and 19.1 m, against the plan's 11.47 m and 19.42 m. The inboard flap reads 0.17-0.23 (0.21 its middle), the mid flap 0.19-0.29 (0.24; engines and canoes cross most of its rows), the outboard flap 0.18-0.24 (0.22), and the aileron beyond 0.20-0.23, a separate line. The far wing gives the inboard and mid flaps 0.21-0.25. The photo is about 12 px a meter, so each reading is good to about 0.03 of the chord. Settings: none. EASA.A.110 prints no flap settings (its airspeed limits refer to the flight manual) and the document's runway-length charts name none, so the flaps stay up. Single-slotted: Flight International (2003). Slats: the plan's lines along the leading edge, six a wing outboard of the inboard pylon (15.6 to 24.6 m and 26.44 to 38.03 m), each share its ends' mean. The two droop nose panels inboard (7.2 to 13.9 m, 0.08 of the chord) aren't in the shape: the format has no hinged-nose device. No source here prints the slats' travel, so they stay stowed."
+  },
+  "slats": [
+   {
+    "y": [15.6, 18.4],
+    "kind": "slat",
+    "chord": 0.12
+   },
+   {
+    "y": [18.4, 21.5],
+    "kind": "slat",
+    "chord": 0.12
+   },
+   {
+    "y": [21.5, 24.6],
+    "kind": "slat",
+    "chord": 0.12
+   },
+   {
+    "y": [26.44, 30.11],
+    "kind": "slat",
+    "chord": 0.125
+   },
+   {
+    "y": [30.11, 33.79],
+    "kind": "slat",
+    "chord": 0.13
+   },
+   {
+    "y": [33.79, 38.03],
+    "kind": "slat",
+    "chord": 0.14
+   }
   ]
  },
  "stabilizer": {
@@ -887,5 +1042,36 @@
    "shape": 72.595,
    "off": "+0.0%"
   }
- ]
+ ],
+ "gear": {
+  "ground": -6.65,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 4.97,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 1.05,
+    "tire": [1.27, 0.455]
+   },
+   {
+    "kind": "main",
+    "x": 33.575,
+    "y": 6.228,
+    "wheels": 4,
+    "spacing": 1.35,
+    "tandem": 1.7,
+    "tire": [1.4, 0.53]
+   },
+   {
+    "kind": "body",
+    "x": 36.851,
+    "y": 2.632,
+    "wheels": 6,
+    "spacing": 1.53,
+    "tandem": 3.4,
+    "tire": [1.4, 0.53]
+   }
+  ]
+ }
 }

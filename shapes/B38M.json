@@ -11,7 +11,25 @@
    "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/737MAX_RevK.pdf",
    "title": "Boeing, 737 MAX Airplane Characteristics for Airport Planning (D6-38A004 Rev K, July 2025), 2.2.2 General Dimensions: Model 737-8 / -8-200 / BBJ MAX 8",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b38m/); the figures are the aircraft's measurements, not a copy of the drawing. The sheet is a picture of about 24 pixels a meter, so the outlines are good to about 5 cm, not the 1 cm of the vector sheets. The Advanced Technology winglet's lower blade isn't traced."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b38m/); the figures are the aircraft's measurements, not a copy of the drawing. The sheet is a picture of about 24 pixels a meter, so the outlines are good to about 5 cm, not the 1 cm of the vector sheets. The Advanced Technology winglet's lower blade isn't traced. Boeing's link now 404s; the same Rev K is at https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737MAX_RevK.pdf. Re-read for the wing's depth, its middle line inboard of the engine and the wing-to-body fairing (2.2.2's front view, page index 25, layers.py --mode image at scale 12, the tracing's anchors checked to land on the raster's lines). The wing's lower line inboard is the thick outline running on from the fairing's (0.98 m below the upper line at 2.0 m out, as the 737-800's vector sheet draws its root 0.97 m deep); the first tracing took a thin line about 0.3 m above it, so the root sat about 0.3 m high. Outboard of the engine the lower line shows from 6.1 m out; behind the nacelle (3.8 to 6.0 m) it's hidden. The sheet draws the outboard wing thinner than the 737-800's (0.29 m at 9.8 m out against 0.43 m), within its stated accuracy of 6 inches. The fairing's lower line, 0.15 m below the belly at the centerline, is also the side view's lower line behind the engine (17.4 to 21.0 m, rising into the belly by 22.3 m), the two within 0.01 m. Its ends along the body are the 737-800's (N886NN from below) moved 0.45 m forward, the difference between the two shapes' wing leading edges 1.97 m out: the MAX 8 keeps the 737-800's wing-body join, and the side view shows only the fairing's aft end. Gear: the nose gear 4.09 m from the nose (13 ft 5 in), the 15.60 m wheelbase and 5.72 m track from 2.2.2; 7.2.1's tire sizes (27 x 7.75R15 nose, H44.5 x 16.5R21 main) and spacings (0.41 m nose, 0.86 m main). The ground is 3.23 m below the centerline: the mean of 2.3.2's fuselage top, fuselage bottom (at its arrow, 7 m from the nose), engine, upper winglet blade, horizontal and vertical stabilizer heights (middles of their minimum and maximum) less each part's height in the shape, which spread 0.29 m, from 3.11 m (the stabilizers) to 3.40 m (the bottom). The lower winglet blade isn't traced and the doors aren't used. Flaps: 3.4.4 to 3.4.6's landing charts (flaps 15, 30 and 40); the takeoff charts give no setting."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:United_Boeing_737-8_MAX_N17322_planform.jpg",
+   "title": "4300streetcar, United Boeing 737-8 MAX N17322 planform (Wikimedia Commons, CC BY 4.0), 2025-01-12",
+   "accessed": "2026-12-01",
+   "note": "The flaps' ends and chords from below (wing.flaps.note), scaled by the 39.12 m fuselage (47.8 px a meter at 1920 px wide). Only the measurements are taken."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-8_MAX_N8831L_planform.jpg",
+   "title": "4300streetcar, Southwest Boeing 737-8 MAX N8831L planform (Wikimedia Commons, CC BY 4.0), 2025-01-04",
+   "accessed": "2026-12-01",
+   "note": "A check on N17322's flap chords from below, scaled the same way. Only the measurements are taken."
+  },
+  {
+   "url": "https://ntrs.nasa.gov/citations/19960052267",
+   "title": "Rudolph, High-Lift Systems on Commercial Subsonic Airliners, NASA Contractor Report 4746 (September 1996), page 125",
+   "accessed": "2026-12-01",
+   "note": "The 737-700/-800/-900's step from triple-slotted to double-slotted trailing-edge flaps. It predates the MAX; the MAX's photos show the same two elements on each flap at the same chord places as the 737-800's."
   }
  ],
  "fuselage": {
@@ -170,7 +188,24 @@
    [39.119, 0.059],
    [39.12, 0.139]
   ],
-  "widest": 0.209
+  "widest": 0.209,
+  "wingFairing": {
+   "x": [13.25, 23.05],
+   "full": [14.45, 21.55],
+   "section": [
+    [0.0, -2.146],
+    [0.52, -2.146],
+    [0.751, -2.111],
+    [0.981, -2.065],
+    [1.212, -2.031],
+    [1.443, -1.984],
+    [1.674, -1.915],
+    [1.79, -1.88],
+    [1.847, -1.857],
+    [1.905, -1.719],
+    [2.021, -1.569]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -292,11 +327,17 @@
    [16.269, 24.643]
   ],
   "z": [
-   [2.829, -0.772],
-   [3.656, -0.701],
-   [4.912, -0.618],
-   [5.627, -0.533],
-   [6.075, -0.502],
+   [2.021, -1.078],
+   [2.252, -1.038],
+   [2.483, -0.997],
+   [2.713, -0.957],
+   [2.944, -0.911],
+   [3.175, -0.893],
+   [3.406, -0.847],
+   [3.637, -0.812],
+   [6.062, -0.541],
+   [6.524, -0.483],
+   [6.986, -0.437],
    [9.586, -0.168],
    [10.164, -0.127],
    [10.51, -0.083],
@@ -309,11 +350,65 @@
    [14.923, 0.344],
    [16.269, 0.48]
   ],
+  "depth": [
+   [2.021, 0.981],
+   [2.252, 0.901],
+   [2.483, 0.82],
+   [2.713, 0.831],
+   [2.944, 0.739],
+   [3.175, 0.704],
+   [3.406, 0.658],
+   [3.637, 0.612],
+   [6.062, 0.416],
+   [6.524, 0.369],
+   [6.986, 0.369],
+   [7.448, 0.346],
+   [8.371, 0.323],
+   [9.757, 0.289],
+   [10.681, 0.289],
+   [11.604, 0.266],
+   [12.528, 0.242]
+  ],
   "fairings": [
-   {"y": 4.18, "x": [19.31, 22.1], "depth": 0.35, "width": 0.37},
-   {"y": 6.41, "x": [19.43, 22.54], "depth": 0.32, "width": 0.37},
-   {"y": 9.04, "x": [20.2, 23.32], "depth": 0.37, "width": 0.37}
-  ]
+   {
+    "y": 4.18,
+    "x": [19.31, 22.1],
+    "depth": 0.35,
+    "width": 0.37
+   },
+   {
+    "y": 6.41,
+    "x": [19.43, 22.54],
+    "depth": 0.32,
+    "width": 0.37
+   },
+   {
+    "y": 9.04,
+    "x": [20.2, 23.32],
+    "depth": 0.37,
+    "width": 0.37
+   }
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [1.871, 5.15],
+     "chord": 0.23,
+     "slots": 2
+    },
+    {
+     "y": [5.15, 10.5],
+     "chord": 0.26,
+     "slots": 2
+    }
+   ],
+   "detents": {
+    "landing-15": 15,
+    "landing": 30,
+    "landing-40": 40
+   },
+   "note": "The sheet's plan view draws no flap lines, so the panels are read on the Commons photos of N17322 and N8831L from below (scaled by the 39.12 m fuselage): the inboard flap from the body to a slanted joint about 5.15 m out, the outboard flap from there to the aileron at 10.5 m (the 737-800's photo reads 10.4 m, the same wing). Each chord is from the flap's forward line to the trailing edge over the wing's chord, on rows across both wings: the inboard flap's chord is about 1.36 m, its share 0.20 at the root to 0.24 at 3.8 m (0.23 its middle); the outboard's 0.25-0.28 from 6.2 to 10.2 m, the three wings read within 0.02, and the 737-800's the same. The ends are good to about 0.2 m. Settings: D6-38A004 Rev K's landing charts for the 737-8 (3.4.4 to 3.4.6: flaps 15, 30 and 40, 40 the full travel); no takeoff setting is printed. Two slots: NASA CR-4746 for the 737NG's flaps, which the MAX keeps (its photos show the same two elements). Slats and Krueger flaps aren't measured."
+  }
  },
  "stabilizer": {
   "leading": [
@@ -591,6 +686,27 @@
     [2.598, 0.365],
     [2.575, 0.388]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -3.23,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 4.09,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.41,
+    "tire": [0.686, 0.197]
+   },
+   {
+    "kind": "main",
+    "x": 19.69,
+    "y": 2.86,
+    "wheels": 2,
+    "spacing": 0.86,
+    "tire": [1.13, 0.419]
+   }
   ]
  },
  "checks": [

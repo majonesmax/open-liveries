@@ -9,9 +9,21 @@
  "sources": [
   {
    "url": "https://www.embraercommercialaviation.com/wp-content/uploads/2017/02/APM_E170.pdf",
-   "title": "Embraer, Embraer 170 Airport Planning Manual (APM-1346 Rev 17, Oct 09/15), Section 2, Figure 2.1 General Aircraft Dimensions; Figure 2.4 cabin cross-section; Figure 2.6 Door Dimensions",
+   "title": "Embraer, Embraer 170 Airport Planning Manual (APM-1346 Rev 17, Oct 09/15), Section 2, Figure 2.1 General Aircraft Dimensions; Figure 2.4 cabin cross-section; Figure 2.6 Door Dimensions; Figure 2.2 Ground Clearances, Tables 2.3 and 2.4; Section 7, Figure 7.1 Footprint",
    "accessed": "2026-11-16",
-   "note": "Read from the Internet Archive's copy of 2025-09-15 (web.archive.org/web/20250915110042/...): Embraer's link now goes nowhere. Dimensions and outlines read off the side, plan and front views (tools/trace/e170/), starting from the E175's placed points less its two fuselage plugs; the figures are the aircraft's measurements, not a copy of the drawing."
+   "note": "Read from the Internet Archive's copy of 2025-09-15 (web.archive.org/web/20250915110042/...): Embraer's link now goes nowhere. Dimensions and outlines read off the side, plan and front views (tools/trace/e170/), starting from the E175's placed points less its two fuselage plugs; the figures are the aircraft's measurements, not a copy of the drawing. Gear: Figure 2.1 prints the nose gear 4.13 m behind the nose, the 10.60 m wheelbase and the 5.20 m track; Figure 7.1 (Footprint) prints 10.62 m and 5.2 m, the main wheels 0.71 m apart and the nose wheels 0.40 m, the nose tires 24 x 7.7 and the main tires H38 x 13-18. The ground is 3.01 m below the centerline: the mean of Tables 2.3 and 2.4 (Figure 2.2; the middle of each part's range over every weight and CG listed) less each part's height in the shape: the nose tip B, the forward and aft passenger doors' sills D and K, the cargo doors' sills E and H, the nacelle's low point F, the winglet's top G and the fin's tip L. They spread from 2.90 m (G and L) to 3.12 m (E); the tables print the aircraft 0 to 0.6 degree nose up. The service doors C and J are on the right and not in the shape. The wing's depth (wing.depth) and the wing-to-body fairing's section are read off Figure 2.1's front view (layers.py --mode strokes at 15.946, the front anchors' clip, line centres at 162.3 px a meter). The stored front anchors sit up to 27 px off the re-rasterized lines outboard of the nacelle and on the winglet, but the shape's wing.z lands on the lines there (within 0.005 m); the fuselage's anchors land. The front view draws the wing's lower outline from the fairing to the nacelle; the first tracing didn't use it and put the root 0.21 m high, so wing.z inboard of the nacelle (and at 5.09 m, just outboard) is now the middle of the upper and lower outlines. The root is 0.73 m deep where the lower line leaves the fairing (1.56 m out), 0.49 m beside the nacelle and 0.16 m at the winglet. The fairing's section is the front view's outline under the fuselage: a flat bottom 0.38 m below the fuselage's own circle, rounding up to meet the wing's lower line 1.55 m out. Its ends along the body (x) are the side view's outline, the oval drawn round the wing's root (8.08 to 18.64 m). The E175's drawing puts its oval's front 0.4 m further forward than this one (8.47 m less the 0.80 m plug ahead of the wing) and its aft end within 0.1 m. `full` is the E175's from below (N752YX, 9.11 to 18.84 m) less that plug: the E170 and E175 share the wing and its fairing."
+  },
+  {
+   "url": "http://www.airweb.faa.gov/Regulatory_and_Guidance_Library/rgMakeModel.nsf/0/8e7b064801cdf6a386257a5d004a8561/$FILE/A56NM%20Rev%208.pdf",
+   "title": "FAA, Type Certificate Data Sheet A56NM, Embraer ERJ 170 (Revision 8, March 22, 2012), I. Model ERJ 170-100 STD: VFE and the flap and slat deflections",
+   "accessed": "2026-12-01",
+   "note": "The flap settings (wing.flaps.detents) and slots. The table gives each detent's deflections, main/aft, the aft element's relative to the main flap: the inboard flap 0/0, 4.9/7.3 (1), 9.7/9.2 (2), 19.6/11.8 (3, 4 and 5), 34.5/13.8 (FULL); the outboard flap 0/0, 4.5/7.4, 9.2/10.2, 19.3/13.3, 34.2/15.3; the slats (1 / 2 to 4) 0/0, 12/15 (1 to 3), 20/25 (4, 5, FULL). The shape's detents are the inboard main flap's; the outboard's are within 0.5 degree. What each is for is the APM's: its takeoff charts use FLAP 1, 2 and 4, its landing charts FLAP 5 and FULL. The ERJ 170-200 (the E175) is the 170-100 LR here, as its section changes no flap item. Slots 2 on both flaps: the table deflects each one's main and aft elements apart, and from below N752YX shows two lines behind each flap's front edge. The slats' angles are printed but not their spans or chords, and from below only their lower edge shows, so they're left out. The FAA's link no longer serves it; read from the Internet Archive's copy of 2017-01-25 (Revision 3 of 2004, for the 170-100 alone, prints the same table)."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Republic_(United_Express)_Embraer_175_(long_wing)_N752YX_planform_view.jpg",
+   "title": "4300streetcar, Republic (United Express) Embraer 175 (long wing) N752YX planform view (Wikimedia Commons, CC BY 4.0), 2025-01-04",
+   "accessed": "2026-12-01",
+   "note": "The E175's readings, carried to the E170 (the same wing; the fairing moved forward by the 0.80 m plug ahead of the wing): the fairing's centerline ends 9.11 and 18.84 m on the E175 (here 8.31 and 18.04 m), the flaps' chords 0.23 to 0.26 inboard and 0.30 to 0.35 outboard, split at 4.58 m, the aileron from 9.35 m. Only the measurements are taken."
   }
  ],
  "fuselage": {
@@ -157,7 +169,23 @@
    [29.9, 0.135],
    [29.9, 0.173]
   ],
-  "widest": 0.245
+  "widest": 0.245,
+  "wingFairing": {
+   "x": [8.08, 18.64],
+   "full": [8.31, 18.04],
+   "section": [
+    [0.0, -2.063],
+    [0.6, -2.007],
+    [0.9, -1.952],
+    [1.1, -1.909],
+    [1.2, -1.857],
+    [1.3, -1.815],
+    [1.4, -1.735],
+    [1.5, -1.631],
+    [1.543, -1.567],
+    [1.55, -1.354]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -247,15 +275,56 @@
    [12.31, 17.858]
   ],
   "z": [
-   [1.451, -0.787],
+   [1.562, -0.987],
+   [1.808, -0.96],
+   [2.159, -0.917],
+   [2.56, -0.87],
+   [3.059, -0.81],
+   [3.546, -0.75],
+   [5.086, -0.581],
    [6.55, -0.446],
    [12.313, 0.082]
+  ],
+  "depth": [
+   [1.562, 0.727],
+   [1.808, 0.696],
+   [2.159, 0.659],
+   [2.56, 0.616],
+   [3.059, 0.558],
+   [3.546, 0.487],
+   [5.086, 0.357],
+   [6.811, 0.305],
+   [8.536, 0.259],
+   [10.261, 0.216],
+   [11.986, 0.16]
   ],
   "fairings": [
    {"y": 3.38, "x": [14.83, 16.47], "depth": 0.27, "width": 0.3},
    {"y": 5.75, "x": [14.09, 16.79], "depth": 0.27, "width": 0.3},
    {"y": 8.48, "x": [15.01, 17.55], "depth": 0.27, "width": 0.31}
-  ]
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [1.51, 4.58],
+     "chord": 0.24,
+     "slots": 2
+    },
+    {
+     "y": [4.58, 9.35],
+     "chord": 0.33,
+     "slots": 2
+    }
+   ],
+   "detents": {
+    "takeoff": 4.9,
+    "takeoff-10": 9.7,
+    "takeoff-20": 19.6,
+    "landing-20": 19.6,
+    "landing": 34.5
+   },
+   "note": "The E175's wing, carried: measured on E175 N752YX from below (sources), flaps up: the inboard flap from the root to the trailing edge's kink (4.58 m, a joint seen from below), 0.23 to 0.26 of the chord; the outboard flap from there to the aileron (9.35 m), 0.30 to 0.35; the aileron beyond, 0.25. Settings: FAA TCDS A56NM's deflection table, the inboard main flap's (FLAP 1 4.9, FLAP 2 9.7, FLAP 3 to 5 19.6, FULL 34.5; the outboard flap's within 0.5 degree). Takeoff FLAP 1, 2 and 4 and landing FLAP 5 and FULL are the APM's charts'. Slots 2: A56NM deflects each flap's main and aft elements apart. The slats aren't drawn: their spans and chords aren't measurable here."
+  }
  },
  "stabilizer": {
   "leading": [
@@ -434,6 +503,27 @@
     [3.151, 0.954],
     [3.151, 0.51]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -3.01,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 4.13,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.4,
+    "tire": [0.61, 0.196]
+   },
+   {
+    "kind": "main",
+    "x": 14.73,
+    "y": 2.6,
+    "wheels": 2,
+    "spacing": 0.71,
+    "tire": [0.965, 0.33]
+   }
   ]
  },
  "checks": [

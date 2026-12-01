@@ -11,6 +11,16 @@
 import * as THREE from 'three';
 import { colorOf, fuselageProfile, NEUTRAL, sideProjection, UNPAINTED_FUSELAGE, } from '../../../../renderer/dist/index.js';
 import { liftingSurface, nacelle, pylon } from './parts.js';
+/** The fuselage's material: its paint, and where a metal scheme shows its metal, a mirror finish. */
+export const fuselageMaterial = (textures) => textures.fuselageFinish
+    ? paint('#ffffff', {
+        map: textures.fuselage,
+        metalnessMap: textures.fuselageFinish,
+        roughnessMap: textures.fuselageFinish,
+        metalness: 1,
+        roughness: 1,
+    })
+    : paint('#ffffff', { map: textures.fuselage });
 /**
  * A surface from a grid of points, with texture coordinates (u, v) or ones from `uv`. Its triangles face
  * `outward` (approximately): the winding is flipped if the first one doesn't, so callers needn't think about it.
@@ -79,7 +89,7 @@ export function buildAircraft(scheme, shape, textures) {
         const angle = v * 2 * Math.PI;
         return new THREE.Vector3(u * L, center - r * Math.cos(angle), r * Math.sin(angle));
     }, [200, 72], new THREE.Vector3(0, 0, 1));
-    group.add(new THREE.Mesh(fuselage, paint('#ffffff', { map: textures.fuselage })));
+    group.add(new THREE.Mesh(fuselage, fuselageMaterial(textures)));
     // The tail cone's open end.
     const end = profile(1);
     const cap = new THREE.Mesh(new THREE.CircleGeometry((end.crown - end.belly) / 2, 32), paint(color(scheme.fuselage?.base, UNPAINTED_FUSELAGE)));

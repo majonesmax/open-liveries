@@ -9,9 +9,33 @@
  "sources": [
   {
    "url": "https://aircraft.airbus.com/en/customer-care/fleet-wide-care/airport-operations-and-aircraft-characteristics/aircraft-characteristics",
-   "title": "Airbus, A320 Aircraft Characteristics: Airport and Maintenance Planning (Jul 01/26), 2-2-0 General Aircraft Dimensions, A320neo sheets",
+   "title": "Airbus, A320 Aircraft Characteristics: Airport and Maintenance Planning (Jul 01/26), 2-2-0 General Aircraft Dimensions, A320neo sheets 1 and 2 (FIGURE-2-2-0-991-009-A01); 2-3-0 Ground Clearances, A320neo (FIGURE-2-3-0-991-032-A01); 7-2-0 Landing Gear Footprint, A320neo (FIGURE-7-2-0-991-036-A01)",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a20n/); the figures are the aircraft's measurements, not a copy of the drawing."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a20n/); the figures are the aircraft's measurements, not a copy of the drawing. Gear: sheet 1 prints the nose gear 5.07 m behind the nose, the 12.64 m wheelbase and the 7.59 m track; 7-2-0 prints the same (12.640 m, 7.590 m), the main wheels 0.927 m apart and the nose wheels 0.500 m, the 46x17R20 main tires and 30x8.8R15 nose tires on every weight variant. The ground is 3.91 m below the centerline: the mean of 2-3-0's A320neo table (the middles of the MRW forward and aft CG and maintenance-weight columns, jacked left out) less each part's height in the shape: the forward and aft fuselage bottoms F1, F2 and tops F3, F4 (their x read off the figure's arrows), the sharklet's top W1, the tailplane HT, the fin VT and the nacelle's low point N1 (the table prints the same 0.46-0.56 m for the LEAP-1A and the PW1100G). They spread from 3.73 m (W1) to 4.05 m (VT); the aft parts read lower than the forward ones, as on the A320, as if the table's aircraft stands slightly nose down. W2 is left out, as on the A320. The wing's depth (wing.depth) and the wing-to-body fairing's section are read off sheet 1's front view (layers.py --mode strokes-in-fill, the recipe's clip and scale 20, line centres at 160.7 px a meter; the stored anchors land on the re-rasterized lines). This sheet's front view is the A320's drawing: its wing and fairing lines sit on the A320 sheet's, moved by the two rasters' centerline and crown offsets, within 1-2 px (0.01 m). It draws the same three lines along the wing, and the first tracing made the same mistake as the A320's (the middle line taken for the lower one inboard of the nacelle), so the root sat about 0.35 m high; wing.z inboard of the nacelle and at 7.08 m is now the middle of the upper and lower outlines, read on this sheet. The root is 0.92 m deep, 0.56 m at the nacelle and 0.40 m just outboard of it. The fairing's section is this sheet's outline: a flat bottom 0.11 m below the fuselage's own circle, rising round to meet the wing's lower outline at the fuselage's side. Its ends along the body are this sheet's side view's outline (10.63 m and 21.93 m, the A320's 10.63 m and 21.92 m). Its full-section run is the A320's, measured from below on N653AW and N615JB (shapes/A320.json) and carried here unchanged: the two shapes' wing roots are drawn at the same place (leading edge 11.735 m from the nose on both plans)."
+  },
+  {
+   "url": "https://www.easa.europa.eu/en/downloads/16507/en",
+   "title": "EASA, Type-Certificate Data Sheet EASA.A.064, Airbus A318, A319, A320, A321 (Issue 60, 01 October 2025), Section 1: A320 Series, 10. Airspeed Limits",
+   "accessed": "2026-12-01",
+   "note": "The flap and slat settings (wing.flaps.detents, the slats' angle), from the A320-series VFE table, which covers the A320neo models: CONF 1+F 18/10 (take-off), 2 22/15 (take-off and approach), 3 22/20 (take-off, approach, landing), FULL 27/35 (landing; 27/40 on A320s with IAE or CFM LEAP-1A engines). EASA's link is behind a browser check; the Internet Archive keeps it (web.archive.org, 2026-03-09)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Flap_(aeronautics)",
+   "title": "Wikipedia, Flap (aeronautics); Airbus A321",
+   "accessed": "2026-12-01",
+   "note": "The flaps' slots (1), read as on the A320 (shapes/A320.json): Flap (aeronautics) names the A320 among types without an inboard aileron, whose flap runs continuous and single-slotted; Airbus A321 says the A321 was given double-slotted flaps to keep the A320's performance. Neither says it of the A320neo in so many words."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Spirit_Airbus_A320_N613NK_planform_view.jpg",
+   "title": "4300streetcar, Spirit Airbus A320 N613NK planform view (Wikimedia Commons, CC BY 4.0), 2025-01-04",
+   "accessed": "2026-12-01",
+   "note": "The flaps' chords, measured on this A320 from below with the flaps up (shapes/A320.json) and carried to the A320neo, which keeps the A320's wing. Only the measurements are taken."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:American_Airbus_A320_N653AW_planform.jpg",
+   "title": "4300streetcar, American Airbus A320 N653AW planform (Wikimedia Commons, CC BY 4.0), 2025-01-12",
+   "accessed": "2026-12-01",
+   "note": "The wing-to-body fairing's full-section run (12.36-20.87 m), measured on this A320 from below (shapes/A320.json, with N615JB within 0.05 m) and carried here. Only the measurements are taken."
   }
  ],
  "fuselage": {
@@ -134,7 +158,21 @@
    [37.57, 0.121],
    [37.57, 0.143]
   ],
-  "widest": 0.354
+  "widest": 0.354,
+  "wingFairing": {
+   "x": [10.63, 21.92],
+   "full": [12.36, 20.87],
+   "section": [
+    [0, -2.185],
+    [1.232, -2.185],
+    [1.481, -2.16],
+    [1.73, -2.035],
+    [1.829, -1.936],
+    [1.904, -1.811],
+    [1.954, -1.625],
+    [1.979, -1.482]
+   ]
+  }
  },
  "fin": {
   "leading": [
@@ -220,8 +258,13 @@
    [16.71, 22.033]
   ],
   "z": [
-   [2.414, -0.675],
-   [3.241, -0.6],
+   [1.979, -1.023],
+   [2.228, -0.967],
+   [2.725, -0.892],
+   [3.348, -0.802],
+   [3.908, -0.729],
+   [4.592, -0.64],
+   [7.081, -0.362],
    [8.726, -0.208],
    [11.883, 0.081],
    [12.47, 0.142],
@@ -231,10 +274,75 @@
    [16.588, 0.561],
    [16.71, 0.591]
   ],
+  "depth": [
+   [1.979, 0.918],
+   [2.228, 0.831],
+   [2.725, 0.756],
+   [3.348, 0.675],
+   [3.908, 0.628],
+   [4.592, 0.563],
+   [7.081, 0.404],
+   [8.948, 0.339],
+   [10.814, 0.308],
+   [12.059, 0.28],
+   [14.548, 0.212],
+   [15.792, 0.18]
+  ],
   "fairings": [
-   {"y": 4.84, "x": [16.17, 19.71], "depth": 0.36, "width": 0.37},
-   {"y": 8.37, "x": [16.76, 20.3], "depth": 0.4, "width": 0.35},
-   {"y": 12.09, "x": [18.46, 21.39], "depth": 0.45, "width": 0.36}
+   {
+    "y": 4.84,
+    "x": [16.17, 19.71],
+    "depth": 0.36,
+    "width": 0.37
+   },
+   {
+    "y": 8.37,
+    "x": [16.76, 20.3],
+    "depth": 0.4,
+    "width": 0.35
+   },
+   {
+    "y": 12.09,
+    "x": [18.46, 21.39],
+    "depth": 0.45,
+    "width": 0.36
+   }
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [1.97, 6.45],
+     "chord": 0.2,
+     "slots": 1
+    },
+    {
+     "y": [6.45, 13.55],
+     "chord": 0.31,
+     "slots": 1
+    }
+   ],
+   "detents": {
+    "takeoff": 10,
+    "takeoff-15": 15,
+    "approach": 20,
+    "landing": 35,
+    "landing-40": 40
+   },
+   "note": "The A320neo keeps the A320's wing, and this sheet's plan (2-2-0 A320neo sheet 2) is the A320's drawing at the trailing edge: its flap and aileron steps land on the same rows of the two rasters, within 0.03 m (the inboard flap from the body to the trailing edge's kink at 6.45 m, the outboard flap from there to the aileron at 13.55 m). The chords are the A320's, carried from shapes/A320.json, where they were read from below on Spirit A320 N613NK with the flaps up (0.2 inboard, 0.31 outboard); they weren't re-read on an A320neo. Settings: EASA.A.064's A320-series VFE table, which covers the A320neo models: CONF 1+F 18/10 (takeoff), 2 22/15 (takeoff and approach), 3 22/20 (takeoff, approach, landing), FULL 27/35 (landing), 27/40 with CFM LEAP-1A engines. The shape's nacelle stands for both the LEAP-1A and the PW1100G, so both FULL settings are kept: `landing` is the LEAP-1A's 40, `landing-35` the PW1100G's 35. Single-slotted: as on the A320 (Wikipedia). FULL is 35 with the PW1100G and 40 with the LEAP-1A: `landing` is 35, as most US A320neos have the PW1100G (Spirit, Frontier, JetBlue's), and `landing-40` the LEAP's."
+  },
+  "slats": [
+   {
+    "y": [2.3, 5.35],
+    "kind": "slat",
+    "chord": 0.1,
+    "angle": 27
+   },
+   {
+    "y": [6.2, 16.4],
+    "kind": "slat",
+    "chord": 0.17,
+    "angle": 27
+   }
   ]
  },
  "stabilizer": {
@@ -487,6 +595,27 @@
     [3.211, 0.311],
     [2.676, 0.311]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -3.91,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 5.07,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.5,
+    "tire": [0.762, 0.224]
+   },
+   {
+    "kind": "main",
+    "x": 17.71,
+    "y": 3.795,
+    "wheels": 2,
+    "spacing": 0.927,
+    "tire": [1.168, 0.432]
+   }
   ]
  },
  "checks": [

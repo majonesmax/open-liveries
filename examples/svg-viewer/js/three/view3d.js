@@ -4,6 +4,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { isMeasuredShape, renderTexture, schemeOn } from '../../../../renderer/dist/index.js';
+import { finishMask, finishPainter, isMetal, skyEnvironment } from './finish.js';
 import { buildMeasuredAircraft } from './measured-model.js';
 import { buildAircraft } from './model.js';
 /** ?angle=180&elevation=-20&zoom=3&look=4,1,17 (meters from the aircraft's middle: along, up, out to its left). */
@@ -17,8 +18,8 @@ export function cameraFromUrl(params) {
         still: params.has('angle'),
     };
 }
-/** An SVG drawn into a canvas `width` pixels wide, as a texture. */
-async function svgTexture(svg, width, renderer) {
+/** An SVG drawn into a canvas `width` pixels wide, as a texture: colors, or (`data`) numbers such as a metalness map. */
+async function svgTexture(svg, width, renderer, data = false) {
     const url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
     try {
         const image = new Image();
@@ -29,7 +30,8 @@ async function svgTexture(svg, width, renderer) {
         canvas.height = Math.round((width * image.naturalHeight) / image.naturalWidth);
         canvas.getContext('2d')?.drawImage(image, 0, 0, canvas.width, canvas.height);
         const texture = new THREE.CanvasTexture(canvas);
-        texture.colorSpace = THREE.SRGBColorSpace;
+        if (!data)
+            texture.colorSpace = THREE.SRGBColorSpace;
         texture.anisotropy = renderer.capabilities.getMaxAnisotropy();
         return texture;
     }
@@ -46,7 +48,10 @@ async function texturesFor(scheme, shape, drawnOn, renderer) {
         svgTexture(renderTexture(scheme, 'winglet', { shape, side: 'left', drawnOn }), 512, renderer),
         svgTexture(renderTexture(scheme, 'winglet', { shape, side: 'right', drawnOn }), 512, renderer),
     ]);
-    return { fuselage, finLeft, finRight, engine, wingletLeft, wingletRight };
+    const fuselageFinish = isMetal(scheme)
+        ? await svgTexture(renderTexture(finishMask(scheme), 'fuselage', { shape, drawnOn, logo: finishPainter() }), 2048, renderer, true)
+        : undefined;
+    return { fuselage, finLeft, finRight, engine, wingletLeft, wingletRight, fuselageFinish };
 }
 /** Frees an aircraft's meshes and textures. */
 function dispose(object) {
@@ -56,6 +61,7 @@ function dispose(object) {
         node.geometry.dispose();
         for (const material of [node.material].flat()) {
             material.map?.dispose();
+            material.metalnessMap?.dispose();
             material.dispose();
         }
     });
@@ -78,10 +84,12 @@ export class View3D {
         this.start = start;
         this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
         this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
-        this.scene.add(new THREE.HemisphereLight(0xdfeeff, 0x8a8f96, 2.0));
-        const sun = new THREE.DirectionalLight(0xffffff, 2.2);
+        const sun = new THREE.DirectionalLight(0xffffff, 2.0);
         sun.position.set(-30, 60, 40);
         this.scene.add(sun);
+        // Most of the fill comes from the sky's reflections now; the hemisphere keeps the shadow side from going flat.
+        this.scene.add(new THREE.HemisphereLight(0xdfeeff, 0x8a8f96, 1.0));
+        this.scene.environment = skyEnvironment(this.renderer, sun.position);
         this.controls.enableDamping = true;
         this.controls.autoRotateSpeed = 0.8;
     }

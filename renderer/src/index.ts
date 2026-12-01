@@ -76,10 +76,19 @@ function paintedOn(scheme: Livery, shape: Shape, drawnOn: Shape | undefined): Li
  */
 export function renderSide(
   scheme: Livery,
-  options: RenderOptions & { side?: 'left' | 'right' | undefined } = {},
+  options: RenderOptions & {
+    side?: 'left' | 'right' | undefined;
+    handles?: boolean | undefined;
+    shading?: boolean | undefined;
+  } = {},
 ): string {
-  const { shape = NARROWBODY, side = 'left', logo, idPrefix, drawnOn } = options;
-  return drawSide(paintedOn(scheme, shape, drawnOn), side, geometryFor(shape), { logo, idPrefix }).toString();
+  const { shape = NARROWBODY, side = 'left', logo, idPrefix, drawnOn, handles, shading } = options;
+  return drawSide(paintedOn(scheme, shape, drawnOn), side, geometryFor(shape), {
+    logo,
+    idPrefix,
+    handles,
+    shading,
+  }).toString();
 }
 
 /** The scheme from below, nose left: the aircraft's left side is the top half. */

@@ -27,8 +27,8 @@ import {
   UNPAINTED_FUSELAGE,
 } from '../../../../renderer/dist/index.js';
 import type { Livery, MeasuredShape } from '../../../../renderer/dist/index.js';
-import { finMaterial, finUv, lerp, paint, surface } from './model.js';
-import { gearLeg, halfThickness, liftingSurface, nacelle, propeller, pylon } from './parts.js';
+import { finMaterial, finUv, fuselageMaterial, lerp, paint, surface } from './model.js';
+import { AIRFOIL_DEPTH, gearLeg, halfThickness, liftingSurface, nacelle, propeller, pylon } from './parts.js';
 import type { Station } from './parts.js';
 import type { Grid, Textures } from './model.js';
 
@@ -67,6 +67,11 @@ export interface BuildOptions {
    * printed. Default: up (0).
    */
   flaps?: number | string;
+  /**
+   * The wing bent as in level flight, where the shape measures it (`wing.bend`): 1 in flight, 0 as drawn on the
+   * ground, between for a lighter load. Default: 1 with the gear up, 0 with it down.
+   */
+  bend?: number;
 }
 
 /**
@@ -86,6 +91,30 @@ export function buildMeasuredAircraft(
   const crown = (x: number): number => at(fuselage.crown, x);
   const belly = (x: number): number => at(fuselage.belly, x);
   const half = (x: number): number => at(fuselage.halfWidth, x);
+
+  // The wing's thickness ratio along the span. Where the shape measures its depth (the front view's top to bottom,
+  // `wing.depth`), the ratio that gives that depth over the chord, held from its last measured station easing to a
+  // usual airliner tip's 10% deep at the tip (drawings exaggerate a thin tip's depth); else 14% easing to 10% (a
+  // convention: 10.9% to 7.8% deep).
+  const [wingRoot, wingSpan] = ends(wing.leading, 0);
+  const wingChord = (y: number): number => at(wing.trailing, y) - at(wing.leading, y);
+  const wingDepth = wing.depth && wing.depth.length > 0 ? wing.depth : undefined;
+  const wingRatio = (y: number): number => {
+    if (!wingDepth) return 0.14 + (0.1 - 0.14) * ((y - wingRoot) / (wingSpan - wingRoot || 1));
+    const ratio = (u: number): number => at(wingDepth, u) / (AIRFOIL_DEPTH * Math.max(wingChord(u), 0.1));
+    const last = Math.max(...wingDepth.map(([u]) => u));
+    if (y <= last) return ratio(Math.max(y, wingRoot));
+    const tip = 0.1 / AIRFOIL_DEPTH;
+    return ratio(last) + (tip - ratio(last)) * Math.min((y - last) / (wingSpan - last || 1), 1);
+  };
+  // A measured wing's middle line is halfway between its top and bottom (the front view's), while the airfoil stands
+  // more above its middle than below: it's lowered by the difference, so its top and bottom are the drawing's.
+  const wingDrop = (y: number): number =>
+    wingDepth ? ((1 - 0.55) / 2) * 0.5 * wingRatio(y) * Math.max(wingChord(y), 0) : 0;
+  // In flight the wing bends up from its ground line (`wing.bend`), carrying its engines, flaps and tip with it.
+  const flex = wing.bend && wing.bend.length > 1 ? (options.bend ?? (options.gear ? 0 : 1)) : 0;
+  const wingLift = (y: number): number => (flex && wing.bend ? flex * at(wing.bend, y) : 0);
+  const wingZ = (y: number): number => at(wing.z, y) - wingDrop(y) + wingLift(y);
 
   // The widest line sits `widest` above the middle where the fuselage is a full tube; toward the nose and the tail
   // it's carried at the same share of the radius.
@@ -139,6 +168,76 @@ export function buildMeasuredAircraft(
     return scale > 0 ? height + scale * deckRise((lateral * half(refX)) / (half(x) || 1)) : height;
   };
 
+  // The wing-to-body fairing (fuselage.wingFairing): the fuselage's lower section pushed out to the fairing's measured
+  // one, seen from the section's middle (each point moved along its own direction from there), so the fairing is the
+  // fuselage's own skin and wears its paint. Its outline, from straight down out to where it meets the wing's
+  // underside, is taken as a radius by direction. Above that the push eases off to nothing where the wing's upper
+  // surface meets the fuselage: inside the wing over its root, and ahead of and behind it the fairing's side rising
+  // into the fuselage's. It's never wider than the fuselage, as seen from below. Along the body it grows from its front
+  // end to its full section and shrinks to its aft end, smoothly (the run between is from below; the easing is ours).
+  const fairing = fuselage.wingFairing;
+  const fairingAt = ((): ((x: number, lateral: number, y: number) => [number, number]) | undefined => {
+    if (!fairing || fairing.section.length < 2) return undefined;
+    const [front, aft] = fairing.x;
+    // Its full section holds only under the wing's root (within its measured full run), easing off fore and aft: held
+    // over the whole run it read as a box slung under the body (a convention, the maintainer's call on the A320).
+    const rootLeading = at(wing.leading, wingRoot);
+    const rootTrailing = at(wing.trailing, wingRoot);
+    const fullFrom = Math.max(fairing.full[0], Math.min(rootLeading, fairing.full[1]));
+    const fullTo = Math.max(Math.min(fairing.full[1], rootTrailing), fullFrom);
+    const middle = widestAt((fullFrom + fullTo) / 2);
+    // The outline as (direction from straight down, radius), out to where it meets the wing.
+    const polar = [...fairing.section]
+      .sort((p, q) => p[0] - q[0])
+      .map(([y, z]) => [Math.atan2(y, middle - z), Math.hypot(y, middle - z)] as [number, number]);
+    const meet = polar[polar.length - 1] ?? [0, 0];
+    const rootTop = wingZ(wingRoot) + 0.5 * wingRatio(wingRoot) * wingChord(wingRoot);
+    const smooth = (t: number): number => {
+      const c = Math.min(Math.max(t, 0), 1);
+      return c * c * (3 - 2 * c);
+    };
+    // Its sides (by the wing) grow from its ends to the full run; its bottom only from the full run's ends on, over as
+    // long again: seen from below, each end curves in from the sides to the centerline, as the photos show.
+    const sides = (x: number): number =>
+      x < fullFrom ? smooth((x - front) / (fullFrom - front || 1)) : smooth((aft - x) / (aft - fullTo || 1));
+    const bottom = (x: number): number =>
+      x < fullFrom + (fullFrom - front)
+        ? smooth((x - fullFrom) / (fullFrom - front || 1))
+        : smooth((fullTo - x) / (aft - fullTo || 1));
+    return (x, lateral, y) => {
+      const centre = widestAt(x);
+      const direction = Math.atan2(Math.abs(lateral), centre - y);
+      const toward = smooth(direction / (meet[0] || 1));
+      const k = bottom(x) + (sides(x) - bottom(x)) * toward;
+      if (k <= 0) return [lateral, y];
+      const radius = Math.hypot(lateral, centre - y);
+      // The fuselage's own radius where the outline meets the wing, so the push above it eases from what it was there.
+      const fuselageAt = (d: number): number => {
+        const s = Math.sin(d);
+        const c = Math.cos(d);
+        const a = half(x) || 1;
+        const b = centre - belly(x) || 1;
+        return 1 / Math.sqrt((s / a) ** 2 + (c / b) ** 2);
+      };
+      let push: number;
+      if (direction <= meet[0]) push = Math.max(at(polar, direction) - radius, 0);
+      else {
+        const up = Math.atan2(half(x), Math.max(centre - rootTop, 0.01));
+        const ease = 1 - smooth((direction - meet[0]) / (Math.max(up, meet[0] + 0.05) - meet[0]));
+        push = Math.max(meet[1] - fuselageAt(meet[0]), 0) * ease;
+      }
+      if (push <= 0) return [lateral, y];
+      const r = radius + k * push;
+      // Out no further than the fuselage's side (as seen from below), eased into that limit rather than cut at it.
+      const limit = Math.max(half(x), Math.abs(lateral));
+      const wanted = r * Math.sin(direction);
+      const room = limit - Math.abs(lateral);
+      const reach = wanted - Math.abs(lateral);
+      const out = Math.abs(lateral) + (room > 0 ? room * Math.tanh(Math.max(reach, 0) / room) : 0);
+      return [Math.sign(lateral) * out, centre - r * Math.cos(direction)];
+    };
+  })();
+
   // The fuselage: u along it, v round it from the belly up the left side and down the right.
   const body = surface(
     (u, v) => {
@@ -150,9 +249,13 @@ export function buildMeasuredAircraft(
       const c = Math.cos(angle);
       const y = c > 0 ? widest - (widest - bottom) * c : widest - (top - widest) * c;
       const lateral = half(x) * Math.sin(angle);
+      if (c > 0 && fairingAt) {
+        const [l, h] = fairingAt(x, lateral, y);
+        return new THREE.Vector3(x, h, l);
+      }
       return new THREE.Vector3(x, c < 0 ? withHump(x, lateral, y) : y, lateral);
     },
-    [400, hump ? 384 : 96],
+    [400, hump ? 384 : fairing ? 192 : 96],
     new THREE.Vector3(0, 0, 1),
     // Where the deck lifts the surface, the texture follows the height: a point takes the row the main tube has at
     // that height (the crown's above it), so the deck's sides wear the paint and windows at their height, unstretched,
@@ -168,7 +271,7 @@ export function buildMeasuredAircraft(
         }
       : undefined,
   );
-  group.add(new THREE.Mesh(body, paint('#ffffff', { map: textures.fuselage })));
+  group.add(new THREE.Mesh(body, fuselageMaterial(textures)));
   const endGap = (crown(L) - belly(L)) / 2;
   if (endGap > 0.05) {
     const cap = new THREE.Mesh(
@@ -252,7 +355,7 @@ export function buildMeasuredAircraft(
       const trailing = at(wing.trailing, y);
       return [leading, trailing, trailing - leading];
     };
-    const thicknessAt = (y: number): number => 0.14 + (0.1 - 0.14) * ((y - root) / (span - root || 1));
+    const thicknessAt = wingRatio;
     const within = <T extends { y: [number, number] }>(list: T[], y: number): T | undefined =>
       list.find((s) => y >= s.y[0] && y <= s.y[1]);
     // The fixed wing, piece by piece.
@@ -269,7 +372,7 @@ export function buildMeasuredAircraft(
       const station = (v: number): Station => {
         const y = lerp(a, b, v);
         const [leading, trailing, chord] = chordAt(y);
-        return { leading: leading + nose * chord, trailing: trailing - flap * chord, height: at(wing.z, y), out: y };
+        return { leading: leading + nose * chord, trailing: trailing - flap * chord, height: wingZ(y), out: y };
       };
       const thickness = { root: thicknessAt(a) / kept, tip: thicknessAt(b) / kept };
       const steps = Math.max(2, Math.round((40 * (b - a)) / (span - root)));
@@ -279,8 +382,9 @@ export function buildMeasuredAircraft(
     }
     if (root > 0) {
       const [leading, trailing] = chordAt(root);
-      const stub = (v: number): Station => ({ leading, trailing, height: at(wing.z, root), out: lerp(0, root, v) });
-      group.add(liftingSurface(stub, { root: 0.14, tip: 0.14 }, { top: wingTop, under: wingUnder }, side, 2, false));
+      const stub = (v: number): Station => ({ leading, trailing, height: wingZ(root), out: lerp(0, root, v) });
+      const r = wingRatio(root);
+      group.add(liftingSurface(stub, { root: r, tip: r }, { top: wingTop, under: wingUnder }, side, 2, false));
     }
     /** A thin airfoil of chord `chord(y)` from y0 to y1, its points then placed by `place` at each span station. */
     const element = (
@@ -323,7 +427,7 @@ export function buildMeasuredAircraft(
         const [, trailing, chord] = chordAt(y);
         const flap = segment.chord * chord;
         let x = trailing - flap + share * 0.7 * flap;
-        let z = at(wing.z, y) - share * 0.12 * flap;
+        let z = wingZ(y) - share * 0.12 * flap;
         return parts.map((p, k) => {
           const here = { x, z, angle: (radians * (k + 1)) / parts.length, chord: p * flap };
           x += 0.85 * here.chord * Math.cos(here.angle);
@@ -358,14 +462,14 @@ export function buildMeasuredAircraft(
           const [leading, , chord] = chordAt(y);
           const v = size(y) - u; // ahead of its trailing edge
           const tx = leading + 0.65 * size(y);
-          const tz = at(wing.z, y) - 0.03 * chord;
+          const tz = wingZ(y) - 0.03 * chord;
           return [tx - v * Math.cos(angle) - w * Math.sin(angle), tz - v * Math.sin(angle) + w * Math.cos(angle)];
         });
       } else {
         element(slat.y[0], slat.y[1], size, 0.06, (y, u, w) => {
           const [leading, , chord] = chordAt(y);
           const hx = leading + 0.05 * chord;
-          const hz = at(wing.z, y) - 0.03 * chord;
+          const hz = wingZ(y) - 0.03 * chord;
           return [hx + u * Math.cos(angle) + w * Math.sin(angle), hz - u * Math.sin(angle) + w * Math.cos(angle)];
         });
       }
@@ -375,11 +479,23 @@ export function buildMeasuredAircraft(
   for (const side of [1, -1]) {
     // Wings and tailplane: between their edges from above, at their heights from the front, with an airfoil's
     // thickness (a top and an underside).
-    const lifting = (part: typeof wing, thickness: { root: number; tip: number }, top: string, under: string): void => {
+    const lifting = (
+      part: typeof wing,
+      thickness: { root: number; tip: number },
+      top: string,
+      under: string,
+      ratio?: (y: number) => number,
+    ): void => {
       const [root, span] = ends(part.leading, 0);
       const station = (v: number): Station => {
         const y = lerp(root, span, v);
-        return { leading: at(part.leading, y), trailing: at(part.trailing, y), height: at(part.z, y), out: y };
+        return {
+          leading: at(part.leading, y),
+          trailing: at(part.trailing, y),
+          height: part === wing ? wingZ(y) : at(part.z, y),
+          out: y,
+          ...(ratio ? { thickness: ratio(y) } : {}),
+        };
       };
       group.add(liftingSurface(station, thickness, { top, under }, side));
       // Inboard of its root (measured at the fuselage's widest), the root's section carried in to the centerline:
@@ -392,17 +508,17 @@ export function buildMeasuredAircraft(
       }
     };
     if (flapAngle > 0) highLift(side);
-    else lifting(wing, { root: 0.14, tip: 0.1 }, wingTop, wingUnder);
+    else lifting(wing, { root: 0.14, tip: 0.1 }, wingTop, wingUnder, wingDepth ? wingRatio : undefined);
 
     // The flap track fairings: canoes under the wing (docs/SHAPES.md), from inside it down to their depth below its
     // lower surface, deepest a little aft of their middle and closing to a point behind the trailing edge, as the side
     // view draws them; round in section, their width from the front view (as deep as they are where not measured).
     for (const f of wing.fairings ?? []) {
       const [front, back] = f.x;
-      const top = at(wing.z, f.y);
+      const top = wingZ(f.y);
       const chord = at(wing.trailing, f.y) - at(wing.leading, f.y);
-      // From the wing's middle: half its thickness (about a tenth of the chord) and the fairing's depth below that.
-      const drop = 0.05 * chord + f.depth;
+      // From the wing's middle: its underside (measured, or about a twentieth of the chord) and the fairing's depth.
+      const drop = (wingDepth ? 0.55 * 0.5 * wingRatio(f.y) : 0.05) * chord + f.depth;
       const width = f.width ?? f.depth;
       const along = (t: number): number =>
         t < 0.55 ? Math.sin((t / 0.55) * (Math.PI / 2)) ** 0.7 : Math.cos(((t - 0.55) / 0.45) * (Math.PI / 2)) ** 1.4;
@@ -432,7 +548,11 @@ export function buildMeasuredAircraft(
       const point: Grid = (u, v) => {
         const z = lerp(low, high, v);
         const y = wingtip.front && wingtip.front.length > 1 ? at(flip(wingtip.front), z) : span;
-        return new THREE.Vector3(lerp(at(flip(wingtip.leading), z), at(flip(wingtip.trailing), z), u), z, side * y);
+        return new THREE.Vector3(
+          lerp(at(flip(wingtip.leading), z), at(flip(wingtip.trailing), z), u),
+          z + wingLift(span),
+          side * y,
+        );
       };
       // Its outer face wears the winglet as seen from that side (its areas and logos), mapped through the side view
       // into the picture's box (`wingletBox`), as the fin's face is; plain in its paint without a picture.
@@ -460,7 +580,8 @@ export function buildMeasuredAircraft(
       if (e.mount === 'tail') continue;
       const index = listed - shape.engines.slice(0, listed).filter((t) => t.mount === 'tail').length;
       const [nose, back] = e.x;
-      const centre = (x: number): number => (at(e.top, x) + at(e.bottom, x)) / 2;
+      const lift = e.mount === 'fuselage' ? 0 : wingLift(e.y);
+      const centre = (x: number): number => (at(e.top, x) + at(e.bottom, x)) / 2 + lift;
       const radius = (x: number): number => Math.max((at(e.top, x) - at(e.bottom, x)) / 2, 0.05);
       // The nacelle starts at its lip: the first station within its first meter that opens to 85% of the widest
       // there (a traced outline's top and bottom meet at a point ahead of it, which would close the intake). A
@@ -510,7 +631,7 @@ export function buildMeasuredAircraft(
         }
         continue;
       }
-      const wingHeight = at(wing.z, e.y);
+      const wingHeight = wingZ(e.y);
       if (wingHeight > centre(back)) {
         const top = (x: number): number => centre(x) + radius(x);
         const width = Math.max(r0 * 0.22, 0.2);
@@ -618,8 +739,7 @@ export function buildMeasuredAircraft(
       const leading = at(wing.leading, out);
       const chord = at(wing.trailing, out) - leading;
       const a = Math.min(Math.max((x - leading) / chord, 0.3), 0.75);
-      const t = 0.14 + (0.1 - 0.14) * ((out - root) / (span - root || 1));
-      return [leading + a * chord, at(wing.z, out) - 0.55 * halfThickness(a, t) * chord];
+      return [leading + a * chord, wingZ(out) - 0.55 * halfThickness(a, wingRatio(out)) * chord];
     };
     /** The fuselage's underside at x, y out from the centerline (its lower quarter-ellipse). */
     const underBody = (x: number, y: number): number => {

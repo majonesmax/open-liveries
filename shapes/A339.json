@@ -7,9 +7,27 @@
   "sources": [
     {
       "url": "https://www.aircraft.airbus.com/sites/default/files/2025-12/AC_A330_20251201.pdf",
-      "title": "Airbus, A330 Aircraft Characteristics: Airport and Maintenance Planning (Dec 01/25), 2-2-0 General Aircraft Dimensions, A330-900 sheets 1 and 2",
+      "title": "Airbus, A330 Aircraft Characteristics: Airport and Maintenance Planning (Dec 01/25), 2-2-0 General Aircraft Dimensions, A330-900 sheets 1 and 2; 2-3-0 Ground Clearances, A330-900 sheets 1 and 2 (FIGURE-2-3-0-991-035-A01); 7-2-0 Landing Gear Footprint, A330-900 (FIGURE-7-2-0-991-055-A01)",
       "accessed": "2026-11-15",
-      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a339/); the figures are the aircraft's measurements, not a copy of the drawing. The fuselage, fin and tailplane points are the A330-300's, which lie on this sheet; the nacelles, wing tips and sharklets are traced here. The side view is turned level from the sheet's ground attitude (0.46°). Engine out from the centerline: half the printed 18.74 m between the engines."
+      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a339/); the figures are the aircraft's measurements, not a copy of the drawing. The fuselage, fin and tailplane points are the A330-300's, which lie on this sheet; the nacelles, wing tips and sharklets are traced here. The side view is turned level from the sheet's ground attitude (0.46°). Engine out from the centerline: half the printed 18.74 m between the engines. Gear: sheet 1 prints the nose gear 6.67 m behind the nose, the main gear 32.05 m, the 10.68 m track and the nose wheels 0.71 m apart; 7-2-0 sheet 1 prints the 25.375 m wheelbase, the 10.684 m track, the four-wheel bogie's wheels 1.397 m apart across and 1.981 m apart fore and aft, the nose wheels 0.710 m apart, the 1050x395R16 nose tires and the 1400x530R23 main tires on every weight variant. The document shows no center gear on the A330-900: 7-2-0's two A330-900 sheets and 2-2-0's views draw only the nose gear and the two main bogies, and no page mentions one. The ground is 5.28 m below the centerline: the mean of 2-3-0's A330-900 tables (the middles of the MRW and 140 000 kg maintenance-weight columns, each at its forward and aft CG, jacked left out) less each part's height in the shape: the forward and aft fuselage bottoms F1, F2 and tops F3, F4 (their x read off the figure's arrows), the sharklet's top W1, the tailplane HT, the fin VT and the nacelle's low point N1 (without the drain mast). They spread from 4.85 m (F1) to 5.70 m (HT). As on the A330-300 the aft parts read lower (F1 4.85 m against F2 5.43 m, F3 4.95 m against F4 5.55 m), as if the table's aircraft stands slightly nose down. The side view's ground line, turned level, is 5.27 m below the centerline under the main gear and 5.06 m under the nose gear, so the mean lands on the main gear. The wing's depth (wing.depth) and the wing-to-body fairing's section are read off sheet 1's front view (layers.py --mode strokes-in-fill, the recipe's clip and scale 16, line centres at 81.57 px a meter; the stored anchors land on the re-rasterized lines). The front view draws the A330-300's three lines along the wing inboard of the nacelle: the upper surface, the root's lower edge (a middle line meeting the lower one at the pylon) and the lower outline rising from the fairing. The first tracing started wing.z 3.7 m out and held it level inboard, so the root sat about 0.6 m high; wing.z inboard of the nacelle is now the middle of the upper and lower outlines, from the fuselage's side (2.98 m out, 1.76 m deep) out to 8.0 m (0.86 m), where the nacelle and gear hide the lower line. The lower line is crossed by the gear's struts, so it's read off a curve fitted to its clear stretches (within 1.5 px). Outboard of the nacelle the new middles land within 0.012 m of the old. The fairing's section is the front view's outline: a flat bottom 0.31 m below the fuselage's own circle out to 1.9 m, rising round to meet the wing's lower outline 3.14 m out, 0.29 m wider than the fuselage. Its ends along the body are the A330-300's (shapes/A333.json, from that sheet's side view and China Airlines B-18315 from below), carried with the wing and moved by its root's leading edge (21.78 m from the nose here, 21.69 m there): 19.55 m to 38.80 m, with the full section 22.0-33.6 m. This sheet's side view draws the fairing's outline on the A330-300 sheet's, moved the same way, within 0.1 m at both ends."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Flap_(aeronautics)",
+      "title": "Wikipedia, Flap (aeronautics)",
+      "accessed": "2026-12-01",
+      "note": "The flaps' slots (1): the article names the A330 (with the A320, A340 and A380) among types without an inboard aileron, and says a continuous single-slotted flap needs no thrust gate. It doesn't say in so many words that the A330's flaps are single-slotted, so this is a reading of the two sentences together, as on the A330-300."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EVA_Air_Airbus_A330-300_B-16339_departing_Taoyuan_February_2026_1.jpg",
+      "title": "4300streetcar, EVA Air Airbus A330-300 B-16339 departing Taoyuan February 2026 1 (Wikimedia Commons, CC BY 4.0), 2026-02-04",
+      "accessed": "2026-12-01",
+      "note": "The flaps' chords, measured on this A330-300 from below with the flaps up (shapes/A333.json) and carried to the A330-900, which keeps its flaps. Only the measurements are taken."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:China_Airlines_Airbus_A330-300_B-18315_departing_Taoyuan_February_2026_2.jpg",
+      "title": "4300streetcar, China Airlines Airbus A330-300 B-18315 departing Taoyuan February 2026 2 (Wikimedia Commons, CC BY 4.0), 2026-02-04",
+      "accessed": "2026-12-01",
+      "note": "A check on the flaps' chords and the wing-to-body fairing's full-section run, measured on this A330-300 from below (shapes/A333.json) and carried here, moved by the wing root's leading edge. Only the measurements are taken."
     }
   ],
   "fuselage": {
@@ -201,7 +219,28 @@
       [63.592, 0.005],
       [63.66, 0.0]
     ],
-    "widest": 0.184
+    "widest": 0.184,
+    "wingFairing": {
+      "x": [19.545, 38.795],
+      "full": [21.995, 33.595],
+      "section": [
+        [0, -3.164],
+        [1.876, -3.164],
+        [2.243, -3.151],
+        [2.507, -3.078],
+        [2.623, -3.016],
+        [2.715, -2.955],
+        [2.789, -2.894],
+        [2.856, -2.833],
+        [2.911, -2.771],
+        [2.967, -2.71],
+        [3.034, -2.587],
+        [3.083, -2.465],
+        [3.12, -2.342],
+        [3.138, -2.22],
+        [3.138, -2.122]
+      ]
+    }
   },
   "fin": {
     "leading": [
@@ -364,7 +403,17 @@
       [30.941, 43.009]
     ],
     "z": [
-      [3.714, -0.65],
+      [2.979, -1.275],
+      [3.35, -1.218],
+      [3.715, -1.161],
+      [4.2, -1.073],
+      [4.8, -0.967],
+      [5.4, -0.872],
+      [6.0, -0.775],
+      [6.6, -0.682],
+      [7.2, -0.594],
+      [7.6, -0.542],
+      [8.0, -0.486],
       [11.07, -0.086],
       [12.826, 0.031],
       [17.867, 0.47],
@@ -382,11 +431,81 @@
       [30.835, 1.666],
       [30.941, 1.706]
     ],
+    "depth": [
+      [2.979, 1.764],
+      [3.35, 1.651],
+      [3.715, 1.548],
+      [4.2, 1.447],
+      [4.8, 1.332],
+      [5.4, 1.215],
+      [6.0, 1.119],
+      [6.6, 1.032],
+      [7.2, 0.954],
+      [7.6, 0.899],
+      [8.0, 0.861],
+      [11.07, 0.539],
+      [13.521, 0.539],
+      [15.973, 0.49],
+      [18.425, 0.441],
+      [20.877, 0.392],
+      [23.329, 0.368],
+      [25.78, 0.319],
+      [28.232, 0.294],
+      [29.458, 0.294],
+      [30.684, 0.208]
+    ],
     "fairings": [
-     {"y": 7.47, "x": [31.09, 35.13], "depth": 0.38, "width": 0.5},
-     {"y": 10.9, "x": [30.14, 35.53], "depth": 0.42, "width": 0.51},
-     {"y": 14.21, "x": [31.43, 36.95], "depth": 0.54, "width": 0.53},
-     {"y": 17.62, "x": [32.78, 38.41], "depth": 0.53, "width": 0.53}
+      {
+        "y": 7.47,
+        "x": [31.09, 35.13],
+        "depth": 0.38,
+        "width": 0.5
+      },
+      {
+        "y": 10.9,
+        "x": [30.14, 35.53],
+        "depth": 0.42,
+        "width": 0.51
+      },
+      {
+        "y": 14.21,
+        "x": [31.43, 36.95],
+        "depth": 0.54,
+        "width": 0.53
+      },
+      {
+        "y": 17.62,
+        "x": [32.78, 38.41],
+        "depth": 0.53,
+        "width": 0.53
+      }
+    ],
+    "flaps": {
+      "segments": [
+        {
+          "y": [3.0, 9.3],
+          "chord": 0.19,
+          "slots": 1
+        },
+        {
+          "y": [9.3, 19.7],
+          "chord": 0.3,
+          "slots": 1
+        }
+      ],
+      "note": "The A330-900 has the A330-300's flaps on a wing with a new tip (64.0 m span). This sheet's plan (2-2-0 sheet 2) draws the trailing edge as the A330-300 sheet does out to 25 m: the lines ahead of it (the spoilers' and the shroud's), the kink at 9.3 m and the step from the outboard flap to the aileron at 19.6-19.8 m land within 0.02 m, row by row; beyond 25 m the tip differs. So the panels and chord shares are the A330-300's (shapes/A333.json), carried by their span stations (y) unchanged: read from below with the flaps up on EVA Air B-16339 and checked on China Airlines B-18315, two A330-300s (sources); they weren't re-read on an A330-900. This plan draws the leading edge 0.1-0.25 m further forward than the A330-300's over the same trailing edge, so the same shares make flaps about 3% longer here. The inboard flap runs from the body (3.0 m out) to the kink (9.3 m), the outboard flap from there to the aileron (19.7 m). No settings: the AC document prints none (its section 2-3-0 gives the flaps' and slats' ground clearances extended, not their angles) and EASA.A.004 (Issue 69) has no VFE table, so the flaps stay up. Single-slotted: Wikipedia's Flap (aeronautics) names the A330 with the A320 among types without an inboard aileron, whose flap runs continuous and single-slotted; that's a reading, as on the A330-300. The slats are this plan's own leading-edge strips, which it draws deeper than the A330-300 sheet does: inboard 3.6-8.6 m, 1.4 m narrowing to 1.25 m (0.13-0.155 of the chord, against 0.10-0.12 there), and outboard 9.7-28.7 m, 1.2 m narrowing to 0.64 m (0.165 inboard to 0.235 near the tip, 0.19 on average). No source here prints their travel, so they stay stowed."
+    },
+    "slats": [
+      {
+        "y": [3.6, 8.6],
+        "kind": "slat",
+        "chord": 0.14
+      },
+      {
+        "y": [9.7, 28.7],
+        "kind": "slat",
+        "chord": 0.19
+      }
     ]
   },
   "stabilizer": {
@@ -609,6 +728,28 @@
         [3.101, 0.674],
         [2.648, 0.674]
       ]
+    ]
+  },
+  "gear": {
+    "ground": -5.28,
+    "legs": [
+      {
+        "kind": "nose",
+        "x": 6.67,
+        "y": 0,
+        "wheels": 2,
+        "spacing": 0.71,
+        "tire": [1.05, 0.395]
+      },
+      {
+        "kind": "main",
+        "x": 32.05,
+        "y": 5.342,
+        "wheels": 4,
+        "spacing": 1.397,
+        "tandem": 1.981,
+        "tire": [1.4, 0.53]
+      }
     ]
   },
   "checks": [

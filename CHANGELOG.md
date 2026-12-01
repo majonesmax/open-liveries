@@ -3,6 +3,78 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.01
+
+Compared with 2026.11.28.2. Totals: 393 schemes (370 drawn) from 210 airlines. 1490 tagged airframes. 83 shapes.
+
+### Schemes
+
+- Adds 4 schemes:
+  - `AQ1946/aloha-1985` Aloha white with orange and yellow stripes, the script title and the flower (1985)
+  - `DJT/standard` Sky blue and charcoal
+  - `FL1950/frontier-1978` Frontier white with orange, red-orange and red stripes sweeping to the tail (1978)
+  - `HP1981/america-west-1983` America West white with blue pinstripes and the sun and W (1983)
+
+### Shapes
+
+- Changes `A20N` Airbus A320neo with sharklets: sources, fuselage, wing, gear.
+- Changes `A21N` Airbus A321neo (ACF) with sharklets: sources, fuselage, wing, gear.
+- Changes `A319` Airbus A319-100 with sharklets: sources, fuselage, wing, gear.
+- Changes `A320` Airbus A320-200 with sharklets: sources, fuselage, wing, gear.
+- Changes `A321` Airbus A321-200 with sharklets (CFM56): sources, fuselage, wing, gear.
+- Changes `A332` Airbus A330-200: sources, fuselage, wing, gear.
+- Changes `A333` Airbus A330-300: sources, fuselage, wing, gear.
+- Changes `A339` Airbus A330-900: sources, fuselage, wing, gear.
+- Changes `A359` Airbus A350-900: sources, fuselage, wing, gear.
+- Changes `A35K-freighter` Airbus A350F: sources, fuselage, wing, gear.
+- Changes `A35K` Airbus A350-1000: sources, fuselage, wing, gear.
+- Changes `A388` Airbus A380-800: sources, fuselage, wing, gear.
+- Changes `AT76` ATR 72-600: sources, wing, gear.
+- Changes `B38M` Boeing 737-8 (737 MAX 8): sources, fuselage, wing, gear.
+- Changes `B39M` Boeing 737-9 (737 MAX 9): sources, fuselage, wing, gear.
+- Changes `B737` Boeing 737-700 (with winglets): sources, fuselage, wing, gear.
+- Changes `B738` Boeing 737-800 with winglets: sources, fuselage, wing, gear.
+- Changes `B739` Boeing 737-900ER with winglets: sources, fuselage, wing, gear.
+- Changes `B744-passenger` Boeing 747-400: sources, fuselage, wing, gear.
+- Changes `B744` Boeing 747-400F: sources, fuselage, wing, gear.
+- Changes `B748-passenger` Boeing 747-8 Intercontinental: sources, fuselage, wing, gear.
+- Changes `B748` Boeing 747-8F: sources, fuselage, wing, gear.
+- Changes `B752` Boeing 757-200 (PW2000 nacelles), plain wingtips: sources, fuselage, wing.
+- Changes `B763-passenger` Boeing 767-300ER (passenger), plain wingtips: sources, fuselage, wing, gear.
+- Changes `B763` Boeing 767-300 Freighter: sources, fuselage, wing, gear.
+- Changes `B772` Boeing 777-200ER: sources, fuselage, wing, gear.
+- Changes `B77L` Boeing 777F: sources, fuselage, wing, gear.
+- Changes `B77W` Boeing 777-300ER: sources, fuselage, wing, gear.
+- Changes `B788` Boeing 787-8: sources, fuselage, wing, gear.
+- Changes `B789` Boeing 787-9: sources, fuselage, wing, gear.
+- Changes `B78X` Boeing 787-10: sources, fuselage, wing, gear.
+- Changes `BCS1` Airbus A220-100: sources, fuselage, wing, gear.
+- Changes `BCS3` Airbus A220-300: sources, fuselage, wing, gear.
+- Changes `CRJ2` Mitsubishi (Bombardier) CRJ200: sources, fuselage, wing, gear.
+- Changes `CRJ7` Mitsubishi (Bombardier) CRJ700: sources, fuselage, wing, gear.
+- Changes `CRJ9` Mitsubishi (Bombardier) CRJ900: sources, fuselage, wing, gear.
+- Changes `DH8D` De Havilland Canada Dash 8-400: sources, wing, gear.
+- Changes `E170` Embraer 170: sources, fuselage, wing, gear.
+- Changes `E190` Embraer 190: sources, fuselage, wing, gear.
+- Changes `E195` Embraer 195: sources, fuselage, wing, gear.
+- Changes `E75L` Embraer 175 with the enhanced wingtip: sources, fuselage, wing, gear.
+- Changes `MD11-passenger` McDonnell Douglas MD-11: sources, fuselage, wing, gear, checks.
+- Changes `MD11` McDonnell Douglas MD-11F: sources, fuselage, wing, gear, checks.
+
+### Airlines and operators
+
+- Adds 1 airline: `DJT` La Compagnie.
+
+### Format
+
+- Adds to `schema/shape.schema.json`: `$defs/surface/bend`, `$defs/surface/depth`, `fuselage/wingFairing`, `fuselage/wingFairing/full`, `fuselage/wingFairing/section`, `fuselage/wingFairing/x`.
+- Changes the renderer (`renderer/src`): `cli.ts`, `colors.ts`, `index.ts`, `labels.ts`, `measured.ts`, `paint.ts`, `side-labels.ts`, `side.ts`, `svg.ts`.
+- Changes the viewer (`examples/svg-viewer/src`): `three/finish.ts`, `three/measured-model.ts`, `three/model.ts`, `three/parts.ts`, `three/view3d.ts`.
+
+### Docs and tools
+
+- Changes `README.md`, `docs/SHAPES.md`, `tools/bench.html`, `tools/bench.py`, `tools/export_shapes.py`, `tools/fontmatch.py`, `tools/get_fonts.sh`, `tools/ocr.swift`, `tools/photo_trace.py`, `tools/sources.py`, `tools/trace/README.md`, `tools/validate.py`.
+
 ## 2026.11.28.2
 
 Compared with 2026.11.28. Totals: 389 schemes (366 drawn) from 206 airlines. 1490 tagged airframes. 83 shapes.

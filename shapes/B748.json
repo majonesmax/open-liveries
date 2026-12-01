@@ -9,9 +9,21 @@
  "sources": [
   {
    "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/747-8_Rev_E.pdf",
-   "title": "Boeing, 747-8 Airplane Characteristics for Airport Planning (D6-58326-3 Rev E, January 2026), 2.2.1 General Dimensions: Model 747-8F, and 2.7.1 Door Locations",
-   "accessed": "2026-11-15",
-   "note": "The 747-8's sheets are low-resolution binarized scans with the sheet's grid drawn through the aircraft, too coarse to trace as the other shapes are: so the shape is the 747-400F's measured outlines (shapes/B744.json, from D6-58326-1) with the 747-8's two fuselage plugs, 4.10 m ahead of the wing and 1.49 m behind it (the door table 2.7.1 puts doors 2 and 3 4.1 m, doors 4 and 5 5.6 m further back than the 747-400's; 74.22 m nose to tail cone), and its new wing (raked tips), GEnx-2B nacelles and their positions read off the scans (tools/trace/b748/derive.py) to about 0.1 m. The fin and tailplane are the 747-400's, moved back with the plugs (the sheet prints the tailplane 21.99 m across, the 747-400's 22.17 m). Doors as the 747-400F's, moved with the plugs, but for the main-deck cargo door, where the scan draws it (its middle at the printed 48.26 m), and the one passenger door (the forward one). Confidence medium for the scans."
+   "title": "Boeing, 747-8 Airplane Characteristics for Airport Planning (D6-58326-3 Rev E, January 2026), 2.2.1 General Dimensions: Model 747-8F, and 2.7.1 Door Locations; 2.3.1 Ground Clearances: Model 747-8F; 3.3 FAA/EASA Takeoff Runway Length Requirements (3.3.1-3.3.8); 3.4.1 and 3.4.2 FAA/EASA Landing Runway Length Requirements - Flaps 30 and 25; 7.2 Landing Gear Footprint",
+   "accessed": "2026-12-01",
+   "note": "The 747-8's sheets are low-resolution binarized scans with the sheet's grid drawn through the aircraft, too coarse to trace as the other shapes are: so the shape is the 747-400F's measured outlines (shapes/B744.json, from D6-58326-1) with the 747-8's two fuselage plugs, 4.10 m ahead of the wing and 1.49 m behind it (the door table 2.7.1 puts doors 2 and 3 4.1 m, doors 4 and 5 5.6 m further back than the 747-400's; 74.22 m nose to tail cone), and its new wing (raked tips), GEnx-2B nacelles and their positions read off the scans (tools/trace/b748/derive.py) to about 0.1 m. The fin and tailplane are the 747-400's, moved back with the plugs (the sheet prints the tailplane 21.99 m across, the 747-400's 22.17 m). Doors as the 747-400F's, moved with the plugs, but for the main-deck cargo door, where the scan draws it (its middle at the printed 48.26 m), and the one passenger door (the forward one). Confidence medium for the scans. Re-read on 2026-12-01 (the same Rev E) for the wing's depth, its middle line inboard, the wing-to-body fairing, gear and flaps. The front view of 2.2.1 (747-8F; the 747-8's 2.2.2 is the same wing and body and wasn't re-measured) was rasterized as tools/trace/b748/derive.py says (layers.py --mode image, scale 12, its clip; 51.6 px a meter): the derive script's points land on the re-rasterized lines (the upper and lower lines at 2300 px within 3 px, the inlet rings on the nacelles). Line centres. The lower line shows from 3.6 m out (the fairing hides it inboard) to the inboard nacelle and again from 14 m out, the upper line throughout. The first tracing placed the root 4.01 m out from the upper line less half a depth read 7.9 m out (-1.77 m); the lower line's steeper run inboard puts the root's middle 0.35 m lower (-2.12 m, at 3.26 m, with the lower line carried in the last 0.36 m on its own slope). Inboard of 10 m wing.z is now the measured middles; beyond it the first tracing's, which lands within 0.06 m. The wing is 2.04 m deep at the root, 1.30 m at 8.3 m, 0.82 m at 14 m and 0.30 m at 32 m (each reading good to about 0.1 m: the scan's lines are 10 px thick and binarized). The fairing's section is the front view's outline below the body: a flat bottom 0.19 m below the drawn circle out to 2.46 m, curving up at the body's side to the wing's lower line. The drawn circle's bottom is 0.07 m below the shape's lowest belly, so the section is raised by it, its top end left on the wing's lower line at the root. The drawing carries the curve on to meet the wing about 3.6 m out, past the body's side, which the model doesn't hold. Its ends are from the B-2487 photo (below). The side view's belly runs along a grid line there and the fairing can't be told from it. Gear: 2.2.1/2.2.2's nose gear 7.74 m from the nose (25 ft 5 in); 7.2's 28.12 m from it to the wing gear and 3.07 m on to the body gear, the wing gear's 11.00 m and the body gear's 3.84 m track, tires 1.19 m apart (46.8 in) and bogies of 1.44 m (56.5 in); 2.2's 29.66 m to the main gear's middle agrees (29.655 m). 7.2's tires: 50x20.0R22 nose and 52x21.0R22 main. The ground is 5.73 m below the centerline: the mean of 2.3.1's fin tip (K), tailplane tip (L), wingtip (M) and nacelle bottoms (N outboard, P inboard; the shape's are the GEnx-2B's read off this document) less each part's height in the shape. They spread 0.33 m, from 5.60 m (N) to 5.93 m (L); K, M and P read 5.67, 5.70 and 5.72 m. M's maximum is printed 6.48 m, under its minimum: its 22 ft 5 in (6.83 m) is used. A is the raised nose door's top and B the nose door sill, which the shape doesn't draw. The door sills (C, D, F, G, U) read 5.9-6.1 m, deeper than the rest by the drawn door outlines' bottoms; E, under the wing's trailing edge, isn't a part the shape places. They aren't used."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Air_China_Boeing_747-8_B-2487_IAD_MD1.jpg",
+   "title": "Acroterion, Air China Boeing 747-8 B-2487 IAD MD1 (Wikimedia Commons, CC BY-SA 4.0), 2025-04-26",
+   "accessed": "2026-12-01",
+   "note": "A 747-8I from below and behind, flaps and gear up: the flaps' ends and chords (wing.flaps.note) and the wing-to-body fairing's ends. The photo is oblique, so the fairing's ends are placed on the nearer side by the nearer wing's root (17.7 px a meter along the chord there): its side leaves the body at 20.9 m forward and 46.5 m aft; its rounded ends take about 4.4 m forward and 3.1 m aft to reach its whole section (full, 25.3 to 43.4 m), the farther side's join landing at about 25.4 and 46.6 m. No level photo from below was found, so the ends are good to about 0.7 m. The photo also shows four flap track fairings a wing (about 6.0, 8.8, 15.0 and 18.4 m out); the shape has the outer two. Only the measurements are taken."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Boeing_747-8",
+   "title": "Boeing 747-8, Wikipedia: Design (single-slotted outboard flaps and double-slotted inboard flaps)",
+   "accessed": "2026-12-01",
+   "note": "The flaps' slots only: the 747-8's new wing has double-slotted inboard and single-slotted outboard flaps."
   }
  ],
  "fuselage": {
@@ -229,6 +241,20 @@
     [3.048, 1.227],
     [3.098, 1.029]
    ]
+  },
+  "wingFairing": {
+   "x": [20.9, 46.5],
+   "full": [25.3, 43.4],
+   "section": [
+    [0, -3.912],
+    [1.0, -3.912],
+    [2.0, -3.912],
+    [2.46, -3.912],
+    [2.66, -3.747],
+    [2.85, -3.553],
+    [3.04, -3.398],
+    [3.256, -3.142]
+   ]
   }
  },
  "fin": {
@@ -314,19 +340,74 @@
    [34.205, 55.097]
   ],
   "z": [
-   [4.012, -1.766],
-   [7.631, -1.675],
-   [7.91, -1.662],
+   [3.256, -2.12],
+   [3.62, -2.091],
+   [4.4, -2.052],
+   [5.37, -1.979],
+   [6.34, -1.872],
+   [7.31, -1.766],
+   [8.28, -1.65],
+   [10.02, -1.441],
    [11.824, -1.13],
    [19.545, -0.262],
    [27.282, 0.454],
    [31.12, 0.761],
    [34.05, 0.976]
   ],
+  "depth": [
+   [3.256, 2.045],
+   [3.62, 1.986],
+   [4.4, 1.812],
+   [5.37, 1.57],
+   [6.34, 1.55],
+   [7.31, 1.337],
+   [8.28, 1.298],
+   [10.02, 1.095],
+   [14.09, 0.82],
+   [15.83, 0.82],
+   [16.7, 0.72],
+   [17.58, 0.62],
+   [24.55, 0.513],
+   [27.46, 0.42],
+   [29.5, 0.375],
+   [30.95, 0.38],
+   [31.82, 0.3]
+  ],
   "fairings": [
-   {"y": 14.94, "x": [40.78, 44.88], "depth": 0.42, "width": 0.6},
-   {"y": 18.41, "x": [42.17, 46.27], "depth": 0.51, "width": 0.6}
-  ]
+   {
+    "y": 14.94,
+    "x": [40.78, 44.88],
+    "depth": 0.42,
+    "width": 0.6
+   },
+   {
+    "y": 18.41,
+    "x": [42.17, 46.27],
+    "depth": 0.51,
+    "width": 0.6
+   }
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [3.256, 11.2],
+     "chord": 0.26,
+     "slots": 2
+    },
+    {
+     "y": [13.0, 21.1],
+     "chord": 0.31,
+     "slots": 1
+    }
+   ],
+   "detents": {
+    "takeoff": 10,
+    "takeoff-20": 20,
+    "landing-25": 25,
+    "landing": 30
+   },
+   "note": "2.2.1's and 2.2.2's plans are scans too coarse to show the flaps' lines, so the panels are read on a Commons photo from below with the flaps and gear up (B-2487, below). The photo is oblique (from below and behind), so it's turned to put the fuselage level and each wing is read along rows parallel to it, where shares of the chord hold. Span positions on the nearer wing are placed by the two pylons' aft fairings (11.93 and 21.18 m printed), which put the raked tip's end within a few pixels of 34.2 m; the chord in pixels over the plan's chord holds at 17.5 to 20 px a meter along the span, which bears the placing out. Ends: the inboard flap runs from the body to 11.2 m, the inboard aileron behind the inboard engine from 11.2 to 13.0 m, the outboard flap from 13.0 m to the outboard pylon (21.1 m) and the outboard aileron from 21.6 to 28.3 m; good to about 0.3 m. The body hides the inboard flap's first meter. Chords: on the nearer wing the inboard flap's front line reads 0.22-0.23 of the chord by the body, 0.24-0.26 at 6.5-8.3 m and 0.28-0.32 at 9.3-10.9 m, with its aft flap's joint at 0.09-0.12 throughout; the farther wing, foreshortened about half, reads 0.23-0.25, 0.26-0.27 and 0.30-0.34 at the same places. The model holds one chord a panel: 0.26 is its mean along the span. The outboard flap reads 0.30 on the nearer wing (13.2-19.4 m, every row within 0.01) and 0.30-0.325 on the farther one, one line and no joint behind it: 0.31. The ailerons read 0.21 (outboard, both wings within 0.01) and about 0.21 (inboard), separate lines; they aren't modeled. Slots: the 747-8's new wing has a double-slotted inboard and single-slotted outboard flap (Wikipedia, below), unlike the 747-400's triple-slotted ones; the photo's aft joint inboard and none outboard agree. Settings: 3.3's takeoff charts (flaps 20 on all, flaps 10 on 3.3.4 and 3.3.8 at standard + 35 °C) and 3.4.1 and 3.4.2's landing charts (flaps 30 and 25, 30 the full travel), the same for the 747-8F and 747-8. The Krueger flaps show along the leading edge, but no source here prints their travel, so none are given."
+  }
  },
  "stabilizer": {
   "leading": [
@@ -521,6 +602,37 @@
     [6.195, 2.636],
     [5.8, 2.661]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -5.73,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 7.74,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.91,
+    "tire": [1.27, 0.508]
+   },
+   {
+    "kind": "body",
+    "x": 38.93,
+    "y": 1.92,
+    "wheels": 4,
+    "spacing": 1.19,
+    "tandem": 1.44,
+    "tire": [1.321, 0.533]
+   },
+   {
+    "kind": "main",
+    "x": 35.86,
+    "y": 5.5,
+    "wheels": 4,
+    "spacing": 1.19,
+    "tandem": 1.44,
+    "tire": [1.321, 0.533]
+   }
   ]
  },
  "checks": [

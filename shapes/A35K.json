@@ -7,9 +7,27 @@
   "sources": [
     {
       "url": "https://aircraft.airbus.com/en/customer-care/fleet-wide-care/airport-operations-and-aircraft-characteristics/aircraft-characteristics",
-      "title": "Airbus, A350 Aircraft Characteristics: Airport and Maintenance Planning (Jul 01/26), 2-2-0 General Aircraft Dimensions (A350-1000, sheets 1-2); 2-7-0 Door Location",
+      "title": "Airbus, A350 Aircraft Characteristics: Airport and Maintenance Planning (Jul 01/26), 2-2-0 General Aircraft Dimensions (A350-1000, sheets 1-2); 2-7-0 Door Location; 2-3-0 Ground Clearances, A350-1000 (FIGURE-2-3-0-991-009-B01); 7-2-0 Landing Gear Footprint, A350-1000 (FIGURE-7-2-0-991-002-A01)",
       "accessed": "2026-11-15",
-      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a35k/), starting from the A350-900's points moved by the fuselage plugs; the figures are the aircraft's measurements, not a copy of the drawing. Shaded picture sheets of about 40 pixels a meter: outlines good to about 3 cm. Door 3, over the wing, is placed from the door-location figure; the windows behind the wing's lines at the drawing's pitch; the cockpit panes are the A350-900's. As on the A350-900's sheet, the plan draws the tailplane about 3% wider than its printed 18.79 m span (the front view agrees with the print); the shape keeps the plan's."
+      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a35k/), starting from the A350-900's points moved by the fuselage plugs; the figures are the aircraft's measurements, not a copy of the drawing. Shaded picture sheets of about 40 pixels a meter: outlines good to about 3 cm. Door 3, over the wing, is placed from the door-location figure; the windows behind the wing's lines at the drawing's pitch; the cockpit panes are the A350-900's. As on the A350-900's sheet, the plan draws the tailplane about 3% wider than its printed 18.79 m span (the front view agrees with the print); the shape keeps the plan's. Gear: 7-2-0 prints the 32.484 m wheelbase, the 10.734 m track, the six-wheel bogie's axles 1.400 m apart (2.800 m first to last), its forward and aft axles' wheels 1.397 m apart across and the centre axle's 1.474 m, the nose wheels 0.748 m apart, the 1 050x395R16 nose tires and the 50x20R22 main tires (1.27 x 0.508 m). `spacing` is the forward and aft axles' 1.397 m; the format has one spacing a leg, so the centre axle's 0.08 m wider pair isn't drawn. Sheet 1 prints the nose gear 4.63 m behind the nose, the 32.48 m wheelbase, the 10.73 m track and the 1.40 and 1.47 m across the axles. The ground is 5.63 m below the centerline: the mean of 2-3-0's A350-1000 table (the middles of the MRW forward and aft CG and the 160 000 kg forward and aft CG columns, jacked left out) less each part's height in the shape: the forward and aft fuselage bottoms F1 (10.6 m), F2 (51.4 m) and tops F3 (12.5 m), F4 (54.0 m), their x read off the figure's arrows scaled by its doors and wheels, the wingtip's top W1, the tailplane HT, the fin VT and the nacelle's low point N1 (without the drain mast). They spread from 5.45 m (F4) to 5.84 m (VT); the A350-900's spread 5.48-5.85 m. The wing's depth (wing.depth) and the wing-to-body fairing's section are read off sheet 1's front view (layers.py --mode lines, the recipe's clip and scale 8, line centres at 40.36 px a meter, good to about 3 cm). It is the A350-900 sheet's drawing moved 2 px across and 7 px up, and draws the same three lines inboard of the nacelle and two outboard. The stored front anchors (a35k/front.anchors.json) sit 2-5 px below this raster's lines (snap.py pulls them on); the crown's line centre is at 392 px where recipe.json's crownTop is 397, so every height the build took from the front view (the wing's and tailplane's z, the wingtip's front line) is about 0.12 m high against the side view's fuselage, and the wing stands about 0.12 m higher than on the A350-900 and A350F shapes. That isn't corrected here. wing.z inboard of the nacelle is the middle of the upper and lower outlines in the shape's own frame (crownTop 397), so it meets the existing line outboard: the root is 1.80 m deep and its middle 0.48 m below the first tracing's (the A350-900's was 0.48 m high too), out to 8.3 m (1.07 m deep), where the nacelle hides the lower line. Outboard of the nacelle the middles read in that frame land within 0.01 m of the existing line to 25 m; from 26 to 27.9 m the existing line dips up to 0.13 m below them. The fairing's section is the front view's outline: a flat bottom 0.53 m below the side view's belly, with the drawing's crown on the side view's (2-3-0 prints BF2, under the wing, 0.44-0.60 m below F1), rounding up to the wing's lower outline at the root; its top end is eased 0.12 m up onto the wing's lower line as the shape places it. Its ends along the body are this sheet's side view's outline (23.29 m to 46.71 m, the A350-900 sheet's 19.49 and 42.81 m moved 3.8 and 3.9 m by the forward plug). Its full-section run is the A350-900's measured from below (F-WXWB, sources), carried by the wing root: from 0.52 m behind the root's leading edge (25.77 m) to its trailing edge (39.75 m)."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Airbus_A350",
+      "title": "Wikipedia, Airbus A350; Flap (aeronautics)",
+      "accessed": "2026-12-01",
+      "note": "The flaps' slots (1), carried from the A350-900: Airbus A350 says the wing has an advanced dropped-hinge flap similar to the A380's; Flap (aeronautics) names the A380 among types without an inboard aileron and says a continuous single-slotted flap needs no thrust gate. Neither says in so many words that the A350's flaps are single-slotted, so this is a reading."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A350-900_B-58501_departing_Taoyuan_February_2026_2.jpg",
+      "title": "4300streetcar, Starlux Airlines Airbus A350-900 B-58501 departing Taoyuan February 2026 2 (Wikimedia Commons, CC BY 4.0), 2026-02-04",
+      "accessed": "2026-12-01",
+      "note": "The flaps' chords as shares of the chord, measured on this A350-900 from below with the flaps up (shapes/A359.json) and carried to this shape, whose drawing gives the same wing. Only the measurements are taken."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A350-900_XWB_Airbus_Industries_(AIB)_MSN_001_-_F-WXWB_(10223079236).jpg",
+      "title": "Laurent Errera, Airbus A350-900 XWB Airbus Industries (AIB) MSN 001 - F-WXWB (Wikimedia Commons, CC BY-SA 2.0), 2013-10-11",
+      "accessed": "2026-12-01",
+      "note": "The wing-to-body fairing's full-section run, measured on this A350-900 from directly below (shapes/A359.json: from 0.52 m behind the wing root's leading edge to its trailing edge) and carried here by this shape's wing root. Only the measurements are taken."
     }
   ],
   "fuselage": {
@@ -252,7 +270,24 @@
       [72.248, 0.143],
       [72.25, 0.347]
     ],
-    "widest": 0.273
+    "widest": 0.273,
+    "wingFairing": {
+      "x": [23.29, 46.71],
+      "full": [26.29, 39.75],
+      "section": [
+        [0.0, -3.605],
+        [0.842, -3.605],
+        [1.338, -3.563],
+        [1.833, -3.495],
+        [2.329, -3.371],
+        [2.577, -3.262],
+        [2.763, -3.111],
+        [2.899, -2.987],
+        [2.986, -2.85],
+        [3.048, -2.576],
+        [3.122, -2.329]
+      ]
+    }
   },
   "fin": {
     "leading": [
@@ -377,11 +412,18 @@
       [28.865, 47.352]
     ],
     "z": [
-      [3.097, -0.958],
-      [5.327, -0.73],
-      [6.101, -0.636],
-      [6.937, -0.556],
-      [8.477, -0.382],
+      [3.122, -1.43],
+      [3.32, -1.399],
+      [3.816, -1.325],
+      [4.311, -1.195],
+      [4.807, -1.115],
+      [5.302, -1.003],
+      [5.798, -0.941],
+      [6.293, -0.867],
+      [6.789, -0.786],
+      [7.284, -0.693],
+      [7.78, -0.625],
+      [8.276, -0.545],
       [8.966, -0.341],
       [9.511, -0.271],
       [9.79, -0.251],
@@ -412,10 +454,74 @@
       [27.934, 1.384],
       [28.865, 1.462]
     ],
+    "depth": [
+      [3.122, 1.796],
+      [3.32, 1.759],
+      [3.816, 1.71],
+      [4.311, 1.573],
+      [4.807, 1.511],
+      [5.302, 1.388],
+      [5.798, 1.363],
+      [6.293, 1.288],
+      [6.789, 1.251],
+      [7.284, 1.189],
+      [7.78, 1.127],
+      [8.276, 1.065],
+      [12.735, 0.632],
+      [13.974, 0.582],
+      [15.213, 0.52],
+      [17.691, 0.434],
+      [20.168, 0.372],
+      [22.646, 0.334],
+      [25.124, 0.297],
+      [27.602, 0.26]
+    ],
     "fairings": [
-     {"y": 7.86, "x": [35.83, 40.71], "depth": 0.42, "width": 0.6},
-     {"y": 12.61, "x": [37.23, 41.96], "depth": 0.46, "width": 0.61},
-     {"y": 17.0, "x": [38.88, 43.29], "depth": 0.47, "width": 0.62}
+      {
+        "y": 7.86,
+        "x": [35.83, 40.71],
+        "depth": 0.42,
+        "width": 0.6
+      },
+      {
+        "y": 12.61,
+        "x": [37.23, 41.96],
+        "depth": 0.46,
+        "width": 0.61
+      },
+      {
+        "y": 17.0,
+        "x": [38.88, 43.29],
+        "depth": 0.47,
+        "width": 0.62
+      }
+    ],
+    "flaps": {
+      "segments": [
+        {
+          "y": [3.03, 10.6],
+          "chord": 0.14,
+          "slots": 1
+        },
+        {
+          "y": [10.6, 20.4],
+          "chord": 0.195,
+          "slots": 1
+        }
+      ],
+      "note": "The inboard flap runs from the body (3.03 m out, the plan's trailing edge's root) past the trailing edge's kink to 10.6 m, the outboard flap from there to the aileron at 20.4 m, as on the A350-900. 2-2-0 sheet 2's plan draws the A350-900's wing: its trailing edge and the spoilers' and shroud's lines (0.8-0.9 and 1.6-1.9 m ahead of it) land within about 0.1 m of the A350-900 sheet's, row by row from 3 to 28.5 m out, with the same steps (the inboard and outboard flaps meeting at 10.5-10.6 m, the flap and aileron at 20.3-20.6 m). The -1000's trailing-edge extension isn't drawn there, and no source here gives its size, so it isn't in the shape. The chords are the A350-900's (shapes/A359.json), read from below with the flaps up on Starlux A350-900 B-58501 (sources), carried as shares of the chord: the inboard flap 0.14, the outboard 0.195. No openly licensed Commons photo of an A350-1000 from directly below with the flaps up was found: Starlux B-58551's departure photos are oblique, with the chord too foreshortened to read, and Virgin Atlantic G-VPRD's from below on approach have the flaps down. No settings: the AC document prints none and EASA.A.151 (Issue 33) has no VFE table, so the flaps stay up. Single-slotted: as on the A350-900, a reading of Wikipedia (sources). The leading-edge devices are the A350-900's plan strips, carried: the droop nose (drawn as a slat) 4.5-9.8 m and the slats from 11.1 m to the wing's end here (28.86 m; the A350-900's run to 29.1 m). No source here prints their travel, so they stay stowed."
+    },
+    "slats": [
+      {
+        "y": [4.5, 9.8],
+        "kind": "slat",
+        "chord": 0.1
+      },
+      {
+        "y": [11.1, 28.86],
+        "kind": "slat",
+        "chord": 0.13
+      }
     ]
   },
   "stabilizer": {
@@ -639,6 +745,28 @@
         [3.563, 0.323],
         [3.266, 0.323]
       ]
+    ]
+  },
+  "gear": {
+    "ground": -5.63,
+    "legs": [
+      {
+        "kind": "nose",
+        "x": 4.63,
+        "y": 0,
+        "wheels": 2,
+        "spacing": 0.748,
+        "tire": [1.05, 0.395]
+      },
+      {
+        "kind": "main",
+        "x": 37.114,
+        "y": 5.367,
+        "wheels": 6,
+        "spacing": 1.397,
+        "tandem": 2.8,
+        "tire": [1.27, 0.508]
+      }
     ]
   },
   "checks": [

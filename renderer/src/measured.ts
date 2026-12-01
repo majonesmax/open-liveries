@@ -29,6 +29,10 @@ interface Surface {
   trailing: Line;
   /** Front view: [y, z] root to tip. */
   z: Line;
+  /** Front view: [y, meters] top to bottom, from the root out where the drawing shows it clearly. */
+  depth?: Line;
+  /** A wing's rise in level flight over `z` (on the ground): [y, meters], root (0) to tip. */
+  bend?: Line;
   /** A wing's flap track fairings: out from the centerline, front and aft ends, depth below the wing (meters). */
   fairings?: { y: number; x: [number, number]; depth: number; width?: number }[];
   /** A wing's trailing-edge flaps: each panel's ends (y), chord share and slots; the settings printed, in degrees. */
@@ -59,6 +63,11 @@ export interface MeasuredShape {
     widest?: number;
     /** An upper deck above the main tube (a 747's): its top from the side, its width from the front. */
     hump?: { crown: Line; width: number; section?: Line };
+    /**
+     * The wing-to-body fairing: its ends and full-section run along the body (from below) and its lower outline at
+     * full section, [y, z] from the centerline to the wing's underside (front view).
+     */
+    wingFairing?: { x: [number, number]; full: [number, number]; section: Line };
   };
   fin: { leading: Line; trailing: Line; fillet?: Line; rudder?: Line };
   /** On the fuselage, or on the fin (a T-tail). */
