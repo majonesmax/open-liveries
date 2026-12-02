@@ -64,6 +64,8 @@ scheme, a partner's paint, its own tail art). Tagged in these ways, strongest fi
 - **Addresses:** a US N-number's address is a calculation (`tools/nnumber.py`), and `validate.py` checks every one.
   Others come from the registry or an aircraft database. `tools/seen.py` asks adsb.lol which tagged jets are flying
   now, confirms the address and sets `lastSeen`. That's evidence the airframe exists and flies, not of its paint.
+- **Tail designs** (`tail`) say which of a scheme's fin designs a jet wears where its jets differ (JetBlue's Tartan,
+  Stripes), from a dated photo of that jet's fin (docs/COORDINATES.md › Tail designs).
 - **Per-jet art** (`art`) is each jet's own art, like Frontier's animals. It comes from the airline's pages and the
   name painted on the nose in Commons photos. Where the two disagree, the dated photo wins.
 
@@ -101,6 +103,12 @@ There are four passes, in order. The last three are inferences and say so in the
    A jet is tagged only when **each of two weeks on its own** decides the same partner and adsbdb doesn't name
    another. Either way it says who the jet flies for now, not what it's painted. A jet moved between partners keeps
    its old paint for a while, so these stay low until a photo.
+
+A few SkyWest jets fly partners' flights in SkyWest's own colors (`SKW/skywest`, since 2026-12-01: N741EV, N752SK,
+N754EV, N718EV). They're tagged from photos like any other paint, and the flying passes leave them alone: pass 4
+doesn't learn flight-number ranges from them, and `regional_merge.py` lists one as "differs" when its flying names a
+partner. That's expected, not a mistag. `SKW/skywest` isn't SkyWest's default, so an untagged SkyWest jet still has
+no scheme until its partner is known.
 
 The tools for 2 to 4 are `tools/regional_blocks.py`, `regional_brands.py`, `regional_partners.py` and
 `regional_merge.py`. They're for the maintainer. A contributor doesn't need them to add or change a scheme. `regional_partners.py

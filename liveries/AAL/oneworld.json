@@ -1,0 +1,804 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "oneworld",
+  "airline": "AAL",
+  "name": "oneworld (2013 livery)",
+  "kind": "alliance",
+  "from": "2015",
+  "confidence": "medium",
+  "drawnOn": "B738",
+  "description": "American's 2013 silver scheme with its 'American' title replaced by the oneworld mark: 'member of' small over a large navy-violet 'oneworld' ('one' heavy, 'world' thin) across the forward windows, 'American Airlines' in slate under the windows below it with the Flight Symbol ahead; the oneworld roundel between the forward door and the cockpit. The flag fin and the aft stripes are the standard's.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/American_Airlines",
+      "title": "Wikipedia: American Airlines (livery history)",
+      "accessed": "2026-11-13",
+      "note": "Introduction of the livery and Flight Symbol."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:American_Airbus_A321neo_N434AN_on_final_approach_to_Boston_December_2025.jpg",
+      "title": "American Airbus A321neo N434AN on final approach to Boston December 2025.jpg (CC BY 4.0)",
+      "accessed": "2026-11-13",
+      "note": "N434AN left side, 2025-12-31: all geometry, titles, Flight Symbol, fin stripes."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:American_Airlines_Airbus_A321neo_N455AN_departing_Boston_March_2025_1.jpg",
+      "title": "American Airlines Airbus A321neo N455AN departing Boston March 2025 1.jpg (CC BY 4.0)",
+      "accessed": "2026-11-13",
+      "note": "N455AN right side from below, 2025-03-11: the stripes wrap under the tail cone; the belly plain silver."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N434AN_(55091684685).jpg",
+      "title": "N434AN (55091684685).jpg (CC BY-SA 4.0)",
+      "accessed": "2026-11-15",
+      "note": "N434AN right side, 2026-02-11, near level: the title and Flight Symbol from the right, title height and baseline."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N991NN_@_DFW,_2019-10-23.jpg",
+      "title": "N991NN @ DFW, 2019-10-23.jpg (CC BY-SA 2.0)",
+      "accessed": "2026-11-15",
+      "note": "737-800 N991NN right side, 2019-10-23: the scheme checked on the measured 737-800 shape (tools/photo_trace.py, doors pinned)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N837NN_MIA_Landing_12_AA_B737_823_OneWorld_Small_(53507536904).png",
+      "title": "N837NN MIA Landing 12 AA B737 823 OneWorld Small (53507536904).png (CC BY-SA 2.0, Mark Bess)",
+      "accessed": "2026-12-01",
+      "note": "N837NN landing at Miami, right side, side-on, 2024-02-03: the titles' ends and heights measured against the 737-800's length (nose tip to tail cone) and the window line by eye. On the right 'world' runs forward to just behind the forward door, 'one' aft, 'member of' over 'one'; 'American Airlines' under the windows below 'world' with the Flight Symbol ahead of it; the oneworld roundel between the forward door and the cockpit."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:American_OneWorld_Boeing_737-800_N838NN_after_take_off_from_Miami_Dec_2019.jpg",
+      "title": "American OneWorld Boeing 737-800 N838NN after take off from Miami Dec 2019.jpg (CC BY 4.0, 4300streetcar)",
+      "accessed": "2026-12-01",
+      "note": "N838NN, right side climbing, 2019-12-28: the same layout on American's other oneworld 737-800."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:American_Airlines_Oneworld_livery_inbound_to_Santa_Barbara_(54828392066).jpg",
+      "title": "American Airlines Oneworld livery inbound to Santa Barbara (54828392066).jpg (CC BY 4.0, Glenn Beltz)",
+      "accessed": "2026-12-01",
+      "note": "A 737-800 in the scheme, right side from ahead, 2025-04-26: still flying."
+    },
+    {
+      "url": "https://www.planespotters.net/photo/1952538/n837nn-american-airlines-boeing-737-823-wl",
+      "title": "Planespotters photo 1952538 (evidence only)",
+      "accessed": "2026-12-01",
+      "note": "N837NN's left side, the maintainer's saved sighting 2026-11-28 (DFW): 'oneworld' reading forward to aft from just behind the forward door ('one' forward), 'member of' above 'one', 'American Airlines' under it with the Flight Symbol ahead, the roundel ahead of the door. Evidence for the left side's layout only; nothing measured from it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-823(w)_%E2%80%98N837NN%E2%80%99_American_Airlines_(30702712886).jpg",
+      "title": "Boeing 737-823(w) 'N837NN' American Airlines (30702712886).jpg (CC BY-SA 2.0, Alan Wilson)",
+      "accessed": "2026-12-01",
+      "note": "N837NN taxiing, left side, side-on, 2016-03-06: the titles, the Flight Symbol and the roundel measured off it against the 737-800's length (nose tip to tail cone, 1705 px) and its fuselage depth at the wing (180 px), by eye, no fitted trace."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:American_Airlines_B737-823,_N837NN,_as_AA_1037_MIA-EWR_(21165802518).jpg",
+      "title": "American Airlines B737-823, N837NN, as AA 1037 MIA-EWR (21165802518).jpg (CC BY 2.0)",
+      "accessed": "2026-12-01",
+      "note": "N837NN's left side at Miami, 2015-09-01: the same."
+    }
+  ],
+  "palette": {
+    "silver": {
+      "hex": "#C6CBD3",
+      "official": false,
+      "name": "silver (mica) fuselage"
+    },
+    "red": {
+      "hex": "#E0303A",
+      "official": false
+    },
+    "blue": {
+      "hex": "#1866AE",
+      "official": false,
+      "name": "flag blue"
+    },
+    "lightBlue": {
+      "hex": "#7FB0E0",
+      "official": false,
+      "name": "light lines in the blue"
+    },
+    "white": {
+      "hex": "#E9ECEF",
+      "official": false,
+      "name": "stripe white"
+    },
+    "title": {
+      "hex": "#5F758D",
+      "official": false,
+      "name": "title slate grey: measured off N434AN on both sides (2025-12-31, 2026-02-11) as a share of the silver beside it in the same light, scaled to the palette's silver"
+    },
+    "symRed": {
+      "hex": "#C8213A",
+      "official": false,
+      "name": "Flight Symbol red"
+    },
+    "symBlue": {
+      "hex": "#3FA2DE",
+      "official": false,
+      "name": "Flight Symbol blue"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false,
+      "name": "polished inlet lip"
+    },
+    "flagNavy": {
+      "hex": "#1F2A5C",
+      "official": false
+    },
+    "oneworld": {
+      "hex": "#2E2C8C",
+      "official": false,
+      "name": "oneworld blue-violet (as American prints it)"
+    },
+    "oneworldNavy": {
+      "hex": "#1E1F6E",
+      "official": false,
+      "name": "oneworld navy (roundel)"
+    }
+  },
+  "finish": "metallic",
+  "fuselage": {
+    "base": "silver",
+    "areas": [
+      {
+        "name": "stripes' white ground wrapping round the aft door",
+        "color": "white",
+        "points": [
+          [
+            0.836,
+            1
+          ],
+          [
+            0.792,
+            -0.29
+          ],
+          [
+            1,
+            -0.29
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "red stripe over the aft door",
+        "color": "red",
+        "points": [
+          [
+            0.83,
+            0.6
+          ],
+          [
+            0.818,
+            0.36
+          ],
+          [
+            1,
+            0.36
+          ],
+          [
+            1,
+            0.6
+          ]
+        ],
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "red stripe through the aft door",
+        "color": "red",
+        "points": [
+          [
+            0.812,
+            0.138
+          ],
+          [
+            0.8,
+            -0.135
+          ],
+          [
+            1,
+            -0.135
+          ],
+          [
+            1,
+            0.138
+          ]
+        ],
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "silver"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "rudder": "white",
+    "areas": [
+      {
+        "name": "red stripe (tip)",
+        "color": "red",
+        "points": [
+          [
+            0,
+            0.905
+          ],
+          [
+            1,
+            0.905
+          ],
+          [
+            1,
+            1.0
+          ],
+          [
+            0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "red stripe",
+        "color": "red",
+        "points": [
+          [
+            0,
+            0.644
+          ],
+          [
+            1,
+            0.644
+          ],
+          [
+            1,
+            0.775
+          ],
+          [
+            0,
+            0.775
+          ]
+        ]
+      },
+      {
+        "name": "red stripe",
+        "color": "red",
+        "points": [
+          [
+            0,
+            0.383
+          ],
+          [
+            1,
+            0.383
+          ],
+          [
+            1,
+            0.514
+          ],
+          [
+            0,
+            0.514
+          ]
+        ]
+      },
+      {
+        "name": "red stripe",
+        "color": "red",
+        "points": [
+          [
+            0,
+            0.117
+          ],
+          [
+            1,
+            0.117
+          ],
+          [
+            1,
+            0.252
+          ],
+          [
+            0,
+            0.252
+          ]
+        ]
+      },
+      {
+        "name": "blue field (the flag's canton) along the leading edge",
+        "color": "blue",
+        "points": [
+          [
+            0,
+            0.12
+          ],
+          [
+            0.48,
+            0.12
+          ],
+          [
+            0.5,
+            1.0
+          ],
+          [
+            0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "name": "thin light line across the blue",
+        "color": "lightBlue",
+        "points": [
+          [
+            0,
+            0.238
+          ],
+          [
+            0.49,
+            0.238
+          ],
+          [
+            0.49,
+            0.262
+          ],
+          [
+            0,
+            0.262
+          ]
+        ],
+        "confidence": "low"
+      },
+      {
+        "name": "thin light line across the blue",
+        "color": "lightBlue",
+        "points": [
+          [
+            0,
+            0.368
+          ],
+          [
+            0.49,
+            0.368
+          ],
+          [
+            0.49,
+            0.392
+          ],
+          [
+            0,
+            0.392
+          ]
+        ],
+        "confidence": "low"
+      },
+      {
+        "name": "thin light line across the blue",
+        "color": "lightBlue",
+        "points": [
+          [
+            0,
+            0.503
+          ],
+          [
+            0.49,
+            0.503
+          ],
+          [
+            0.49,
+            0.527
+          ],
+          [
+            0,
+            0.527
+          ]
+        ],
+        "confidence": "low"
+      },
+      {
+        "name": "thin light line across the blue",
+        "color": "lightBlue",
+        "points": [
+          [
+            0,
+            0.633
+          ],
+          [
+            0.49,
+            0.633
+          ],
+          [
+            0.49,
+            0.657
+          ],
+          [
+            0,
+            0.657
+          ]
+        ],
+        "confidence": "low"
+      },
+      {
+        "name": "thin light line across the blue",
+        "color": "lightBlue",
+        "points": [
+          [
+            0,
+            0.763
+          ],
+          [
+            0.49,
+            0.763
+          ],
+          [
+            0.49,
+            0.787
+          ],
+          [
+            0,
+            0.787
+          ]
+        ],
+        "confidence": "low"
+      },
+      {
+        "name": "thin light line across the blue",
+        "color": "lightBlue",
+        "points": [
+          [
+            0,
+            0.888
+          ],
+          [
+            0.49,
+            0.888
+          ],
+          [
+            0.49,
+            0.912
+          ],
+          [
+            0,
+            0.912
+          ]
+        ],
+        "confidence": "low"
+      }
+    ],
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "silver",
+    "inner": "silver",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "engines": {
+    "cowling": "silver",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "AAL/flight-symbol",
+      "place": "fuselage",
+      "at": [
+        0.155,
+        -0.38
+      ],
+      "height": 0.3,
+      "colors": [
+        "symRed",
+        "symBlue"
+      ],
+      "description": "The Flight Symbol, small, just ahead of 'American Airlines'.",
+      "reference": "https://commons.wikimedia.org/wiki/File:American_Airlines_logo_2013.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        9,
+        10,
+        5,
+        6
+      ]
+    },
+    {
+      "mark": "ONE/oneworld-roundel",
+      "place": "fuselage",
+      "at": [
+        0.096,
+        0.11
+      ],
+      "height": 0.5,
+      "colors": [
+        "oneworldNavy",
+        "white"
+      ],
+      "description": "The oneworld roundel (navy disc, white 'oneworld') between the forward door and the cockpit.",
+      "confidence": "medium",
+      "sourceRefs": [
+        9,
+        10,
+        5,
+        6
+      ]
+    },
+    {
+      "mark": "AAL/us-flag",
+      "place": "fuselage",
+      "at": [
+        0.737,
+        0.031
+      ],
+      "height": 0.134,
+      "colors": [
+        "red",
+        "white",
+        "flagNavy"
+      ],
+      "description": "A small US flag ahead of the registration on the rear fuselage.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "member of",
+      "place": "fuselage",
+      "at": [
+        0.148,
+        0.44
+      ],
+      "height": 0.2,
+      "color": "oneworld",
+      "length": 0.09,
+      "style": "Small lowercase geometric sans over the start of 'oneworld', from just behind the forward door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        9,
+        10
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Futura Book"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      },
+      "side": "left"
+    },
+    {
+      "text": "one",
+      "place": "fuselage",
+      "at": [
+        0.145,
+        -0.17
+      ],
+      "height": 1.1,
+      "color": "oneworld",
+      "length": 0.145,
+      "style": "The oneworld wordmark: 'one' heavy, across the forward windows from just behind the forward door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        9,
+        10
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Heavy",
+          "Futura Heavy"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      },
+      "side": "left"
+    },
+    {
+      "text": "world",
+      "place": "fuselage",
+      "at": [
+        0.293,
+        -0.17
+      ],
+      "height": 1.1,
+      "color": "oneworld",
+      "length": 0.197,
+      "style": "'world' thin, straight after 'one', ending over the wing's leading edge.",
+      "confidence": "medium",
+      "sourceRefs": [
+        9,
+        10
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Ultra Light",
+          "Futura Light"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      },
+      "side": "left"
+    },
+    {
+      "text": "member of",
+      "place": "fuselage",
+      "at": [
+        0.4,
+        0.44
+      ],
+      "height": 0.2,
+      "color": "oneworld",
+      "length": 0.09,
+      "style": "Small lowercase geometric sans over 'one' (aft on the right).",
+      "confidence": "medium",
+      "sourceRefs": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Futura Book"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      },
+      "side": "right"
+    },
+    {
+      "text": "one",
+      "place": "fuselage",
+      "at": [
+        0.345,
+        -0.17
+      ],
+      "height": 1.1,
+      "color": "oneworld",
+      "length": 0.145,
+      "style": "'one' heavy; on the right it's aft, reading from the aft end.",
+      "confidence": "medium",
+      "sourceRefs": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Heavy",
+          "Futura Heavy"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      },
+      "side": "right"
+    },
+    {
+      "text": "world",
+      "place": "fuselage",
+      "at": [
+        0.145,
+        -0.17
+      ],
+      "height": 1.1,
+      "color": "oneworld",
+      "length": 0.197,
+      "style": "'world' thin, forward on the right, ending just behind the forward door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Ultra Light",
+          "Futura Light"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      },
+      "side": "right"
+    },
+    {
+      "text": "American Airlines",
+      "place": "fuselage",
+      "at": [
+        0.167,
+        -0.48
+      ],
+      "height": 0.22,
+      "color": "title",
+      "length": 0.147,
+      "style": "'American Airlines' in the 2013 lettering, slate, under the windows below 'world' (forward), after the Flight Symbol.",
+      "confidence": "medium",
+      "sourceRefs": [
+        9,
+        10,
+        5,
+        6
+      ],
+      "type": {
+        "similar": [
+          "Gotham Medium",
+          "Avenir Next Demi Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "official": "American Sans"
+      }
+    }
+  ],
+  "notes": "Measured on the left side of N837NN (Commons, 2016-03-06), side-on, against the 737-800's length and its fuselage depth by eye (no fitted trace): 'one' runs x 0.145-0.290 and 'world' 0.293-0.490, their ascenders 1.1 of the fuselage's height (about 4.2 m), the baseline under the windows; 'member of' over 'one'; 'American Airlines' x 0.167-0.314 lower down with the Flight Symbol just ahead; the oneworld roundel ahead of the forward door. The right side (N837NN 2024, N838NN 2019) carries the same stretch reading from its aft end ('one' aft). Still worn: Commons 2024-02-03 and 2025-04-26, and the maintainer's sighting of N837NN on 2026-11-28. The fin and the aft stripes are AAL/standard's (measured on the A321neo; its notes say how the 737-800's stripes sit a little higher). N838NN wears it too; American's wide-bodies with oneworld titles (777s, 767s, 757s) aren't drawn here.",
+  "history": "New 2026-12-01 (the maintainer's saved sighting of N837NN at DFW, 2026-11-28). N837NN wore it by September 2015 (Commons); its 2012 photos show it in the polished-metal scheme."
+}

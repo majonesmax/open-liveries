@@ -1,0 +1,95 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "black",
+  "airline": "LYM",
+  "name": "Key Lime Air (all black)",
+  "kind": "standard",
+  "confidence": "low",
+  "drawnOn": "E145",
+  "description": "All black (a very dark navy-black) fuselage, fin, nacelles and wings, with no titles. On each nacelle's side, just behind the inlet, three nested blue crescents bowed aft: a solid deep-blue half disc, then a lighter blue crescent and a thin pale-blue one. The registration small in blue on the tail cone.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Embraer_EMB-145LR_ERJ145LR_(N835HK,_cn_145670)_(6-21-2025).jpg",
+      "title": "Embraer EMB-145LR ERJ145LR (N835HK, cn 145670) (6-21-2025).jpg (CC BY-SA 4.0, ZLEA)",
+      "accessed": "2026-12-01",
+      "note": "N835HK left side climbing out, 2025-06-21, distant: black all over, the blue crescents on the nacelle's forward half, the registration in blue under the nacelle. Too soft to measure more than that."
+    }
+  ],
+  "palette": {
+    "black": {
+      "hex": "#141722",
+      "official": false,
+      "name": "navy-black"
+    },
+    "deepBlue": {
+      "hex": "#1F5FD6",
+      "official": false
+    },
+    "skyBlue": {
+      "hex": "#3EB2EE",
+      "official": false
+    },
+    "paleBlue": {
+      "hex": "#A6DDF4",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "black",
+    "areas": [],
+    "radome": {
+      "color": "black"
+    },
+    "windows": "plain",
+    "confidence": "low",
+    "sourceRefs": [0]
+  },
+  "fin": {
+    "base": "black",
+    "rudder": "black",
+    "mirrored": true,
+    "confidence": "low",
+    "sourceRefs": [0]
+  },
+  "stabilizer": {
+    "top": "black",
+    "under": "black"
+  },
+  "wings": {
+    "top": "black",
+    "under": "black"
+  },
+  "engines": {
+    "cowling": "black",
+    "inletLip": "lip",
+    "areas": [
+      {
+        "name": "deep-blue half disc behind the inlet",
+        "color": "deepBlue",
+        "smooth": true,
+        "points": [[0.03, 0.75, 1], [0.12, 0.6], [0.17, 0], [0.12, -0.6], [0.03, -0.75, 1]]
+      },
+      {
+        "name": "lighter blue crescent",
+        "color": "skyBlue",
+        "smooth": true,
+        "points": [[0.12, 0.85, 1], [0.26, 0.6], [0.31, 0], [0.26, -0.6], [0.12, -0.85, 1], [0.21, -0.45], [0.245, 0], [0.21, 0.45]]
+      },
+      {
+        "name": "thin pale-blue crescent",
+        "color": "paleBlue",
+        "smooth": true,
+        "points": [[0.2, 0.95, 1], [0.38, 0.65], [0.44, 0], [0.38, -0.65], [0.2, -0.95, 1], [0.35, -0.5], [0.405, 0], [0.35, 0.5]]
+      }
+    ],
+    "confidence": "low",
+    "sourceRefs": [0]
+  },
+  "notes": "From one distant open photo (N835HK, 2025-06-21): the crescents' shape, sizes and blues are by eye and low. Not drawn: the registration in blue. Key Lime's other ERJ-145s don't wear this: N974DC is white with thin blue swirling lines (Commons, 2026-01 and 02) and N971DC wears Denver Air Connection's blue and green with 'DAC' on the fin (2026-04). So this isn't the airline's default; it's tagged on the jets seen in it.",
+  "history": "New 2026-12-01, from the owner's saved plane N835HK (LYM5115 into Minneapolis). Key Lime Air is a Denver charter and Part 135/121 operator that also flies as Denver Air Connection."
+}

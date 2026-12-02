@@ -268,11 +268,15 @@ def number_partners(flying: Flying, tagged: dict[str, str]) -> dict[tuple[str, i
 
 
 def tagged_well() -> dict[str, str]:
-    """The SKW/RPA jets tagged high or medium, still in that scheme: address → livery."""
+    """The SKW/RPA jets tagged high or medium in a partner's scheme, still in it: address → livery. A jet in the
+    regional's own colors (SKW/skywest) says nothing about whose flight numbers it flies, so it isn't one."""
+    partners = {k.split("/")[0] for k in HUBS}
     out = {}
     for operator in OPERATORS:
         data = json.loads((AIRFRAMES / f"{operator}.json").read_text())
         for a in data["airframes"]:
+            if a["livery"].split("/")[0] not in partners:
+                continue
             if a.get("hex") and a["confidence"] in ("high", "medium") and not a.get("to"):
                 out[a["hex"]] = a["livery"]
     return out

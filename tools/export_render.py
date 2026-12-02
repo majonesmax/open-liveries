@@ -46,7 +46,8 @@ def stripped(value: Any, key: str = "") -> Any:
     if isinstance(value, dict):
         out = {}
         for k, v in value.items():
-            if k in DROP or (k == "name" and key in ("areas", "palette")):
+            # A scheme's tail designs come as schemes of their own (common.with_tail), so not inside it as well.
+            if k in DROP or (k == "name" and key in ("areas", "palette")) or (k == "tails" and not key):
                 continue
             out[k] = stripped(v, k)
         return out

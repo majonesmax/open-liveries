@@ -1,0 +1,227 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "ALK",
+  "name": "SriLankan Airlines",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "1999",
+  "drawnOn": "A333",
+  "description": "White, with 'SriLankan' large across the forward windows, 'Sri' in a lighter blue and 'Lankan' in navy, in the airline's calligraphic lettering. A blue band under the belly from the nose gear to behind the wing, lighter blue along its top edge over navy. On the white fin the airline's bird (a stylized peacock, the 'Srilankan bird'): a crimson body and neck sweeping up from the fin's root to a small head with a white eye at the top of the trailing edge, a green sweep ahead of it and an orange one behind, all curving up and forward; the crimson runs on down onto the body ahead of the fin to a point over the aft door. 'www.srilankan.com' small in plum over the aft windows, red winglets, white nacelles with a small bird.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_A330_take_off.jpg",
+      "title": "Sri Lanka A330 take off.jpg (CC BY-SA 4.0, Inahohara315)",
+      "accessed": "2026-12-01",
+      "note": "4R-ALP left side, side-on on the runway at Narita, 2024-07-13: fitted to the measured A330-300 shape (nose, tail, fin tip, both end doors; within 16 px, camera 10° below); the title's ends and baseline, 'www.srilankan.com', the bird's fields on the fin (photo_trace fields) and the crimson band's run onto the body, the belly band's front. The jet also wears the 2024-2025 'Kandy Esala Perahera' decals (not drawn)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:SriLankan_Airbus_A330-300_Kandy_Esala_Perahera.jpg",
+      "title": "SriLankan Airbus A330-300 Kandy Esala Perahera.jpg (CC BY-SA 4.0, Stephan Tournay)",
+      "accessed": "2026-12-01",
+      "note": "4R-ALP left side on the ramp at Frankfurt, 2025-07-27: the title close up ('Sri' lighter blue, 'Lankan' navy), the fin's bird (green, crimson and orange sweeps, the head with a white eye at the top), red winglets, white nacelles with the small bird."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:SriLankan_Airlines_4R-ALP_Airbus_A330-343_Melbourne_International_Airport_(MEL_YMML)_(52269158576).jpg",
+      "title": "SriLankan Airlines 4R-ALP Airbus A330-343 Melbourne International Airport (MEL YMML) (52269158576).jpg (CC BY-SA 2.0, Mitchul Hope)",
+      "accessed": "2026-12-01",
+      "note": "4R-ALP right side from below at Melbourne, 2022-08-07, the standard scheme with no decals: flipped and fitted to the A330-300 shape (within 29 px, camera 20° below); the blue belly band from the nose gear to behind the wing (a lighter blue edge over navy), the fin's bird mirrored (it faces forward on both sides), the right side's titles."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:4R-ALP_05122015LHR_(23486101742).jpg",
+      "title": "4R-ALP 05122015LHR (23486101742).jpg (CC BY-SA 2.0, John Taggart)",
+      "accessed": "2026-12-01",
+      "note": "4R-ALP right side at Heathrow, 2015-12-05: the same scheme ten years earlier, without the decals."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:4R-ALP,_London_Heathrow,_June_27th_2025.jpg",
+      "title": "4R-ALP, London Heathrow, June 27th 2025.jpg (CC BY-SA 4.0, Matt Taylor)",
+      "accessed": "2026-12-01",
+      "note": "4R-ALP from ahead and below on approach to Heathrow, 2025-06-27: the belly band's navy and its lighter blue edge, the nacelles' bird."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "sriBlue": {
+      "hex": "#2C77C4",
+      "official": false,
+      "name": "'Sri' (lighter blue)"
+    },
+    "navy": {
+      "hex": "#1A2D6B",
+      "official": false,
+      "name": "'Lankan' (navy)"
+    },
+    "crimson": {
+      "hex": "#B21F3B",
+      "official": false,
+      "name": "the bird's body, the winglets"
+    },
+    "green": {
+      "hex": "#0E6E4D",
+      "official": false
+    },
+    "orange": {
+      "hex": "#E2612C",
+      "official": false
+    },
+    "bandBlue": {
+      "hex": "#1C72B4",
+      "official": false,
+      "name": "the belly band's lighter top edge"
+    },
+    "bandNavy": {
+      "hex": "#0E2A5A",
+      "official": false,
+      "name": "the belly band's navy"
+    },
+    "plum": {
+      "hex": "#7A2C55",
+      "official": false,
+      "name": "the web address"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "belly band, lighter edge",
+        "color": "bandBlue",
+        "smooth": true,
+        "points": [[0.19, -1], [0.205, -0.8], [0.235, -0.6], [0.3, -0.52], [0.4, -0.52], [0.5, -0.56], [0.62, -0.63], [0.7, -0.72], [0.735, -0.85], [0.75, -1]]
+      },
+      {
+        "name": "belly band, navy",
+        "color": "bandNavy",
+        "smooth": true,
+        "points": [[0.21, -1], [0.24, -0.7], [0.3, -0.6], [0.4, -0.6], [0.5, -0.64], [0.62, -0.7], [0.69, -0.79], [0.72, -0.9], [0.73, -1]]
+      },
+      {
+        "name": "the bird's crimson run onto the body",
+        "color": "crimson",
+        "smooth": true,
+        "points": [[0.795, 0.23, 1], [0.82, 0.22], [0.84, 0.29], [0.862, 0.38], [0.883, 0.56], [0.9, 0.8], [0.912, 1], [0.872, 1], [0.856, 0.75], [0.841, 0.46], [0.82, 0.34]]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [0, 1, 2, 3, 4]
+  },
+  "fin": {
+    "base": "white",
+    "rudder": "white",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "crimson bird (body, neck and head)",
+        "color": "crimson",
+        "smooth": true,
+        "points": [[0.86, 0.893], [0.9, 0.893], [0.94, 0.836], [0.96, 0.793], [0.96, 0.721], [0.92, 0.671], [0.74, 0.564], [0.72, 0.529], [0.71, 0.429], [0.75, 0.329], [0.75, 0.214], [0.72, 0.15], [0.62, 0.04], [0.6, 0, 1], [0.3, 0, 1], [0.34, 0.093], [0.38, 0.164], [0.38, 0.3], [0.32, 0.443], [0.32, 0.536], [0.4, 0.6], [0.7, 0.671], [0.79, 0.707], [0.85, 0.771], [0.85, 0.821], [0.83, 0.85]]
+      },
+      {
+        "name": "green sweep ahead of the bird",
+        "color": "green",
+        "smooth": true,
+        "points": [[0.19, 0.571], [0.26, 0.564], [0.25, 0.45], [0.3, 0.336], [0.3, 0.236], [0.27, 0.171], [0.2, 0.114], [0.1, 0.071], [0.03, 0.071], [0.02, 0.1], [0.07, 0.129], [0.12, 0.207], [0.12, 0.3], [0.09, 0.371], [0.08, 0.464], [0.12, 0.536]]
+      },
+      {
+        "name": "orange sweep behind the bird",
+        "color": "orange",
+        "smooth": true,
+        "points": [[0.8, 0.429], [0.84, 0.414], [0.91, 0.329], [0.95, 0.236], [0.95, 0.129], [0.92, 0.071], [0.84, 0.014], [0.84, 0, 1], [0.72, 0, 1], [0.8, 0.114], [0.83, 0.2], [0.83, 0.286], [0.79, 0.4]]
+      },
+      {
+        "name": "the bird's eye",
+        "color": "white",
+        "points": [[0.905, 0.85], [0.92, 0.85], [0.92, 0.87], [0.905, 0.87]]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [0, 1, 2, 3]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "crimson",
+    "inner": "crimson",
+    "confidence": "high",
+    "sourceRefs": [0, 1, 2, 3]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [1, 2, 4]
+  },
+  "titles": [
+    {
+      "text": "SriLankan",
+      "place": "fuselage",
+      "at": [0.109, -0.112],
+      "height": 0.62,
+      "length": 0.24,
+      "color": "navy",
+      "parts": [
+        {
+          "text": "Sri",
+          "color": "sriBlue"
+        },
+        {
+          "text": "Lankan",
+          "color": "navy"
+        }
+      ],
+      "style": "The airline's calligraphic wordmark, large across the forward windows from just behind the first door to ahead of the wing (the glass through its letters): a tall swash S and L, the rest lowercase with brush-like terminals; 'Sri' in a lighter blue, 'Lankan' in navy.",
+      "type": {
+        "similar": ["Optima", "Myriad Pro"],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed",
+        "xHeight": 0.56
+      },
+      "confidence": "medium",
+      "sourceRefs": [0, 1, 2]
+    },
+    {
+      "text": "www.srilankan.com",
+      "place": "fuselage",
+      "at": [0.644, 0.307],
+      "height": 0.19,
+      "length": 0.123,
+      "color": "plum",
+      "style": "Small plum italic-looking lowercase web address over the aft windows, ahead of the aft door.",
+      "type": {
+        "similar": ["Optima Italic", "Myriad Pro Italic"],
+        "weight": 400,
+        "slantDeg": 8,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      },
+      "confidence": "medium",
+      "sourceRefs": [0, 2, 3]
+    }
+  ],
+  "notes": "Measured on 4R-ALP (left, Narita 2024-07-13) fitted to shapes/A333.json, the belly band checked on the right side (Melbourne 2022-08-07, fitted from 20° below, and Heathrow 2025-06-27): 'SriLankan' x 0.109-0.349 with its baseline at y -0.11 and the S's top at 0.51; 'www.srilankan.com' x 0.644-0.767, its baseline at y 0.31; the crimson's point on the body at x 0.795, y 0.23; the band's top edge between y -0.52 and -0.72 (the two photos differ by about 0.1 there: low). The fin's fields were read off the Narita photo (photo_trace fields) and cleaned by hand. Not drawn: the small bird on the nacelles (a logo would need a traced mark; the fin's bird is drawn as areas), the Sri Lankan flag and the jet's name under the cockpit, the registration, 'Visit Sri Lanka' under the belly (Melbourne photo, unreadable), the 2024-2025 'Kandy Esala Perahera' decals on 4R-ALP (title and dancers over the aft windows). The A320neo family and A330-200 aren't measured: drawn by landmarks from the A330-300.",
+  "history": "New 2026-12-01, from the owner's saved plane (4R-ALP into Heathrow). SriLankan has worn the bird on white since it took the name in 1999 (Air Lanka before)."
+}

@@ -93,6 +93,10 @@ def titles(livery: Livery) -> list[Compact]:
             entry["parts"] = [{"t": p["text"], "c": resolve_color(livery, p["color"])} for p in title["parts"]]
         if title.get("length"):
             entry["len"] = title["length"]
+        # Set in an extended face: a reader with only ordinary faces stretches it to its length (Air France's
+        # AIRFRANCE fell short and its hallmark floated behind it). Add-only: older readers ignore it.
+        if lettering.get("width") == "extended":
+            entry["wide"] = True
         if title.get("rotationDeg"):
             entry["rot"] = title["rotationDeg"]
         if title.get("mark"):

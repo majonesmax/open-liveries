@@ -175,6 +175,10 @@ def check_leads() -> list[str]:
     return problems
 
 
+# Each scheme's tail designs (its `tails`) by ref, as check_livery finds them, for the airframes wearing one.
+TAILS: dict[str, set[str]] = {}
+
+
 def check_livery(
     path: Path, livery_schema: Draft202012Validator, airlines: dict[str, Any], shape_ids: set[str]
 ) -> tuple[list[str], str | None]:
@@ -193,6 +197,14 @@ def check_livery(
             problems.append(f"{rel}: {where}: '{c}' isn't in the palette")
     for key, paint in d.get("types", {}).items():
         problems += [f"{rel}: types.{key}: {p}" for p in type_problems(d, key, paint, shape_ids)]
+    for key, design in d.get("tails", {}).items():
+        palette = {**d.get("palette", {}), **design.get("palette", {})}
+        problems += [
+            f"{rel}: tails.{key}: {where}: '{c}' isn't in the palette"
+            for where, c in colors_in(design)
+            if not c.startswith("#") and c not in palette
+        ]
+        TAILS.setdefault(f"{d.get('airline')}/{d.get('id')}", set()).add(key)
     sources = d.get("sources", [])
     for where, i in source_refs_in(d):
         if i >= len(sources):
@@ -202,7 +214,7 @@ def check_livery(
                 f"{rel}: {where}: measured from {sources[i]['url']}, which is evidence only (CONTRIBUTING.md)"
             )
     problems += [f"{rel}: {p}" for p in title_problems(d.get("titles", []))]
-    problems += [f"{rel}: {p}" for p in gradient_problems({k: d[k] for k in (*PARTS, "types") if k in d})]
+    problems += [f"{rel}: {p}" for p in gradient_problems({k: d[k] for k in (*PARTS, "types", "tails") if k in d})]
     if d.get("from") and d.get("to") and d["to"] < d["from"]:
         problems.append(f"{rel}: 'to' is before 'from'")
     if d.get("airline") not in airlines.get("airlines", {}):
@@ -226,6 +238,8 @@ def check_airframes(
         ref = livery_ref(d["airline"], a["livery"])
         if ref not in ids:
             problems.append(f"{rel}: {reg}: no livery {ref}")
+        elif a.get("tail") and a["tail"] not in TAILS.get(ref, set()):
+            problems.append(f"{rel}: {reg}: {ref} has no tail design '{a['tail']}'")
         derived = nnumber.icao(reg)
         if derived and a.get("hex") and a["hex"] != derived:
             problems.append(f"{rel}: {reg}: hex {a['hex']} but an N-number's is {derived}")

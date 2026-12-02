@@ -3,6 +3,59 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.02
+
+Compared with 2026.12.01. Totals: 400 schemes (377 drawn) from 214 airlines. 1496 tagged airframes. 83 shapes.
+
+### Schemes
+
+- Adds 7 schemes:
+  - `AAL/oneworld` oneworld (2013 livery)
+  - `AJT/white` All white with a small logo
+  - `ALK/standard` SriLankan Airlines
+  - `ANA/green-jet` ANA Green Jet (ANA Future Promise)
+  - `LYM/black` Key Lime Air (all black)
+  - `SKU/standard` Sky Airline
+  - `SKW/skywest` SkyWest Airlines (own colors)
+- Changes 13 schemes (the fields that differ):
+  - `AAL/american-100-america250-commemorative` America250 decal: description, logos, notes
+  - `ACA/fly-the-flag-2026` Fly the Flag (Team Canada, Milano Cortina 2026): logos
+  - `AFR/standard` 2009 livery: sources, notes, types
+  - `AJT/standard` Amerijet (star A): description, fuselage, logos, titles, notes
+  - `APZ/standard` Air Premia livery (2021): titles, notes
+  - `BAW/standard` Chatham Dockyard (Union Flag): sources, fin, logos, notes
+  - `CMP/standard` Globe livery: description, sources, palette, fuselage, fin, notes, types
+  - `HAL/standard` Pualani (2017 livery): palette, fuselage, logos, notes
+  - `ITY/standard` Blue livery: sources, titles, notes, types
+  - `JBU/standard` Blue/Blue Belly (2014 refresh): description, sources, tails
+  - `MXY/standard` Breeze blue: description, sources, palette, fuselage, fin, engines, logos, titles, notes, history
+  - `UAL/standard-2010` 2010 livery (post-merger, Continental colors): description, sources, fuselage, notes
+  - `UAL/standard` 2019 livery (Evo Blue): sources, fuselage, notes
+
+### Airframes
+
+- Tags 6 airframes. Moves 4 airframes to another scheme. By airline:
+  - `AAL` American Airlines: tags 1 airframe (N837NN).
+  - `AJT` Amerijet International: tags 1 airframe (N566NC).
+  - `ANA` All Nippon Airways: tags 1 airframe (JA871A).
+  - `JBU` JetBlue: tags 2 airframes (N3240J, N559JB).
+  - `LYM` Key Lime Air: tags 1 airframe (N835HK).
+  - `SKW` SkyWest Airlines: moves 4 airframes to another scheme (N718EV to `SKW/skywest`, N741EV to `SKW/skywest`, N752SK to `SKW/skywest`, N754EV to `SKW/skywest`).
+
+### Airlines and operators
+
+- Adds 4 airlines: `ALK` SriLankan Airlines, `LYM` Key Lime Air, `SKU` Sky Airline, `SKX` Sky Airline Peru.
+- Adds 1 operator: `SKX` wears `SKU/standard`.
+
+### Format
+
+- Adds to `schema/airframes.schema.json`: `airframes[]/tail`.
+- Adds to `schema/livery.schema.json`: `$defs/tailPaint`, `$defs/tailPaint/confidence`, `$defs/tailPaint/fin`, `$defs/tailPaint/name`, `$defs/tailPaint/note`, `$defs/tailPaint/palette`, `$defs/tailPaint/sourceRefs`, `tails`.
+
+### Docs and tools
+
+- Changes `README.md`, `docs/COORDINATES.md`, `docs/UPDATING.md`, `tools/common.py`, `tools/export_compact.py`, `tools/export_render.py`, `tools/regional_partners.py`, `tools/shapes.py`, `tools/validate.py`.
+
 ## 2026.12.01
 
 Compared with 2026.11.28.2. Totals: 393 schemes (370 drawn) from 210 airlines. 1490 tagged airframes. 83 shapes.

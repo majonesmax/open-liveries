@@ -151,10 +151,36 @@ def select_schemes() -> Selection:
                 if not scheme or "fuselage" not in scheme or scheme["confidence"] == "approximate":
                     continue
                 selection.liveries[ref] = scheme
+            if airframe.get("tail"):
+                # Its own tail design within the scheme (JetBlue's): the scheme with that design's fin, as its own
+                # ref (docs/COORDINATES.md, Tail designs).
+                base = selection.liveries[ref]
+                ref = tail_ref(ref, airframe["tail"])
+                if ref not in selection.liveries:
+                    selection.liveries[ref] = with_tail(base, airframe["tail"])
             if airframe.get("hex"):
                 selection.by_hex[airframe["hex"]] = ref
             selection.by_reg[airframe["registration"]] = ref
     return selection
+
+
+def tail_ref(ref: str, tail: str) -> str:
+    """A scheme with one of its tail designs, as the exports name it: "JBU/standard+tartan"."""
+    return f"{ref}+{tail}"
+
+
+def with_tail(livery: Livery, tail: str) -> Livery:
+    """The scheme with its `tails[tail]` design laid over its paint (docs/COORDINATES.md, Tail designs): the design's
+    palette merged by name, its fin's keys replacing the scheme's (areas whole), its name after the scheme's; without
+    `tails`."""
+    design = livery["tails"][tail]
+    merged: dict[str, Any] = {k: v for k, v in livery.items() if k != "tails"}
+    merged["name"] = f"{livery['name']}, {design['name']} tail"
+    if "palette" in design:
+        merged["palette"] = {**livery.get("palette", {}), **design["palette"]}
+    if "fin" in design:
+        merged["fin"] = {**cast(dict[str, Any], livery.get("fin", {})), **design["fin"]}
+    return cast(Livery, merged)
 
 
 TYPE_PARTS = ("fuselage", "fin", "stabilizer", "wings", "winglets", "engines")

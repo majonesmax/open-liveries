@@ -149,6 +149,8 @@ Livery = TypedDict(
         "drawnOn": NotRequired[str],
         # Paint that differs on one type, by shape id: partial parts over the scheme's (common.paint_for).
         "types": NotRequired[dict[str, dict[str, Any]]],
+        # Tail designs some of its jets wear, by id: a fin over the scheme's (common.with_tail).
+        "tails": NotRequired[dict[str, dict[str, Any]]],
     },
 )
 
@@ -178,6 +180,8 @@ Airframe = TypedDict(
         "notes": NotRequired[str],
         "status": NotRequired[str],
         "art": NotRequired[Art],
+        # Which of the scheme's tail designs it wears (the scheme's `tails`).
+        "tail": NotRequired[str],
     },
 )
 

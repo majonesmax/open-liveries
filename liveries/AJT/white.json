@@ -1,0 +1,98 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "white",
+  "airline": "AJT",
+  "name": "All white with a small logo",
+  "kind": "standard",
+  "from": "2025-12",
+  "confidence": "low",
+  "drawnOn": "B763",
+  "description": "An all-white 767 freighter with only the small Amerijet star-A and name behind the forward door: white fin with no mark, white engines. How Amerijet flies a newly leased jet before it's painted.",
+  "sources": [
+    {
+      "url": "https://amerijet.com/blog/amerijet-expands-fleet-with-newly-acquired-boeing-b767-300bcf-freighter",
+      "title": "Amerijet: Amerijet expands fleet with newly acquired Boeing B767-300BCF freighter (2025-12-05)",
+      "accessed": "2026-12-01",
+      "note": "Announces N566NC, leased from Airborne Capital. Its photo (airline press image, credited MightyWingsOfTheSkies) shows the jet on the ramp from ahead, left side: all white, the small star-A and 'Amerijet' behind the forward door, white fin and engines. Read only, not measured: the angle is steep."
+    },
+    {
+      "url": "https://www.planespotters.net/photo/1939292/n566nc-amerijet-international-boeing-767-3bger-bcf",
+      "title": "Planespotters photo 1939292 (FlyMe), evidence only",
+      "accessed": "2026-12-01",
+      "note": "The maintainer's saved sighting near Miami, 2026-12-01 (AJT823): its photo shows N566NC all white with a small mark ahead of the wing and a small flag aft."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1F2C7A",
+      "official": false,
+      "name": "Amerijet navy"
+    },
+    "red": {
+      "hex": "#E0303A",
+      "official": false,
+      "name": "Amerijet red"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "white",
+    "windows": "hidden",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "logos": [
+    {
+      "mark": "AJT/star-a",
+      "place": "fuselage",
+      "at": [
+        0.125,
+        -0.05
+      ],
+      "height": 0.13,
+      "colors": [
+        "navy",
+        "red"
+      ],
+      "description": "The small star-A, with 'Amerijet' in small navy letters after it (not drawn), behind the forward door. Its place is read by eye off a steep press photo.",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "notes": "A plain scheme for leased jets flown before they're painted. Only the airline's press image of N566NC (December 2025) shows it, from ahead: the logo's size and place are approximate and the small name after it isn't drawn. The registration, a small US flag aft and the windows' plugs aren't drawn.",
+  "history": "New 2026-12-01 (the maintainer's saved sighting of N566NC, 2026-12-01). N566NC flew for Northern Air Cargo and Aloha Air Cargo before Amerijet leased it in December 2025."
+}

@@ -351,3 +351,32 @@ shape, and `tools/common.py` has `paint_for` for the tools. `tools/export_compac
 `types`. Per key that's only the compact keys that differ once the entry is laid over the scheme (`paint_for`). So an
 app drawing on a measured shape (`tools/export_shapes.py`) takes the shape id's entry, else its designator's, over the
 scheme's own keys. On a built-in shape it takes none.
+
+## Tail designs
+
+Some airlines give each jet one of several fin designs within one scheme. JetBlue's 2014 scheme has Tartan, Stripes,
+Dots, Balloons and a dozen more, spread across the fleet. Each jet's design is its own, so it can't go in `types`. A
+scheme lists its designs in `tails`, keyed by a short id. An airframe wearing one names it in its `tail`
+(`airframes/`). One that doesn't wears the scheme's own fin.
+
+```json
+"tails": {
+  "tartan": {
+    "name": "Tartan",
+    "note": "A navy fin crossed by a plaid of bright-blue and lime lines (N559JB, 2023).",
+    "confidence": "low",
+    "sourceRefs": [8],
+    "palette": { "tartanNavy": { "hex": "#1B2B6A", "official": false } },
+    "fin": { "base": "tartanNavy", "areas": [ ... ] }
+  }
+}
+```
+
+- **What a design holds:** its `name`, `note`, `confidence`, `sourceRefs`, a `palette` and the `fin`. The fin replaces
+  the keys it names in the scheme's fin (`areas` whole) and keeps the rest. The scheme's titles and logos stay, so the
+  fin's lettering is drawn over the design as on the aircraft.
+- **How the exports carry it:** as a scheme of its own, the scheme with the design laid over it, named
+  `<ref>+<tail>` (`"JBU/standard+tartan"`). The airframes wearing it point at that ref. An app that draws schemes by
+  ref needs nothing new. `tools/common.py` has `with_tail`.
+- **Not for one jet's own art:** a portrait or picture unique to one jet (Frontier's animals) is the airframe's `art`.
+  A tail design is paint several jets share, described as areas.

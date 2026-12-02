@@ -1,0 +1,169 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "SKU",
+  "name": "Sky Airline",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2018",
+  "drawnOn": "A20N",
+  "description": "All white, with 'SKY' in big heavy purple capitals over the forward windows, the K's arms a green chevron. A purple fin with white bands at its root and tip and a big green chevron pointing forward on it. Green sharklets and a green tailplane. White nacelles with 'skyairline.com' in purple; 'A320neo' or 'A321neo' small in purple aft.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:CC-AZE_SCEL_Feb._23rd_2019.jpg",
+      "title": "CC-AZE SCEL Feb. 23rd 2019.jpg (CC BY-SA 4.0, Sky KoreSCL)",
+      "accessed": "2026-12-01",
+      "note": "CC-AZE (A320neo) left side, side-on taxiing at Santiago, 2019-02-23: fitted to the measured A320neo shape (nose, tail, fin tip, both doors; within 27 px, camera 1° below); the title's ends, baseline and cap height, the fin's purple field between white root and tip bands, the green chevron's corners, green sharklets and tailplane, 'skyairline.com' on the nacelle."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:CC-AZO_en_SCEL.jpg",
+      "title": "CC-AZO en SCEL.jpg (CC BY-SA 4.0, Sky KoreSCL)",
+      "accessed": "2026-12-01",
+      "note": "CC-AZO (A320neo) right side from ahead at Santiago, 2019-11-16: the right side's title and chevron (pointing forward, so the fin is mirrored), green sharklets."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:CC-AZP_Conce.jpg",
+      "title": "CC-AZP Conce.jpg (CC BY-SA 4.0, Sky KoreSCL)",
+      "accessed": "2026-12-01",
+      "note": "CC-AZP (A320neo) left side from ahead at Concepción, 2019-12-10: the same scheme."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:CC-DCA_A321neo_SKY_12.06.2022.jpg",
+      "title": "CC-DCA A321neo SKY 12.06.2022.jpg (CC BY-SA 4.0, Maurice Becker)",
+      "accessed": "2026-12-01",
+      "note": "CC-DCA (A321neo) right side taking off at Santiago, 2022-06-12: the A321neos wear the same scheme, the title at the forward door."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F4F6",
+      "official": false
+    },
+    "purple": {
+      "hex": "#4A1F78",
+      "official": false,
+      "name": "Sky purple"
+    },
+    "green": {
+      "hex": "#3CCB3F",
+      "official": false,
+      "name": "Sky green"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [0, 1, 2, 3]
+  },
+  "fin": {
+    "base": "white",
+    "rudder": "white",
+    "fillet": "white",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "purple field between the white root and tip bands",
+        "color": "purple",
+        "points": [[-0.05, 0.13], [1.05, 0.13], [1.05, 0.9], [-0.05, 0.9]]
+      },
+      {
+        "name": "green chevron pointing forward",
+        "color": "green",
+        "points": [[0.277, 0.528, 1], [0.276, 0.759, 1], [0.541, 0.761, 1], [0.458, 0.529, 1], [0.818, 0.278, 1], [0.658, 0.276, 1]]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [0, 1, 3]
+  },
+  "stabilizer": {
+    "top": "green",
+    "under": "green"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "green",
+    "inner": "green",
+    "confidence": "high",
+    "sourceRefs": [0, 1, 2, 3]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [0, 2]
+  },
+  "titles": [
+    {
+      "text": "SKY",
+      "place": "fuselage",
+      "at": [0.195, -0.09],
+      "height": 0.64,
+      "length": 0.149,
+      "color": "purple",
+      "parts": [
+        {
+          "text": "S",
+          "color": "purple"
+        },
+        {
+          "text": "K",
+          "color": "green"
+        },
+        {
+          "text": "Y",
+          "color": "purple"
+        }
+      ],
+      "style": "Big heavy geometric purple capitals over the forward windows between the first door and the wing (the glass through them). The K is a purple stem with its arms a green chevron; drawn here as a green K.",
+      "type": {
+        "similar": ["Montserrat Black", "Gotham Black"],
+        "weight": 900,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [0, 1, 2]
+    },
+    {
+      "text": "skyairline.com",
+      "place": "engines",
+      "at": [0.25, -0.2],
+      "height": 0.22,
+      "length": 0.42,
+      "color": "purple",
+      "style": "Small purple lowercase web address on the nacelle's side.",
+      "type": {
+        "similar": ["Montserrat SemiBold"],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      },
+      "confidence": "low",
+      "sourceRefs": [0]
+    }
+  ],
+  "notes": "Measured on CC-AZE (left, 2019-02-23) fitted to shapes/A20N.json: 'SKY' x 0.195-0.344, its baseline at y -0.09 and cap height to 0.55; the fin's purple from y 0.13 to 0.90 (white root and tip bands), the chevron's tip at fin (0.28, 0.53) and its arms' ends at x 0.54-0.82. Not drawn: the K's purple stem (the whole K is drawn green), 'A320neo'/'A321neo' in purple over the aft windows' end, the registration, the Chilean flag. No open photo after 2022: newer jets (CC-AZK, the owner's saved plane 2026-12-01) look the same in spotter photos.",
+  "history": "New 2026-12-01, from the owner's saved plane CC-AZK, flying for Sky Airline Peru (SKX) Lima-Miami. Sky's purple and green scheme came with its switch to a low-cost model and the A320neos (2018-2019)."
+}

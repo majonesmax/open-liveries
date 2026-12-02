@@ -114,6 +114,31 @@
     "lip": {
       "hex": "#C9CDD2",
       "official": false
+    },
+    "petalViolet": {
+      "hex": "#8E2A80",
+      "official": false,
+      "name": "violet-magenta petals (aft flowers)"
+    },
+    "flowerRed": {
+      "hex": "#C4174A",
+      "official": false,
+      "name": "red flowers (aft)"
+    },
+    "petalPink": {
+      "hex": "#C2547E",
+      "official": false,
+      "name": "pale pink petals (aft)"
+    },
+    "petalWine": {
+      "hex": "#8E1C4E",
+      "official": false,
+      "name": "wine petals (aft flowers)"
+    },
+    "petalOrchid": {
+      "hex": "#B5368F",
+      "official": false,
+      "name": "orchid petals (aft flowers)"
     }
   },
   "finish": "gloss",
@@ -176,36 +201,64 @@
         "color": "magenta",
         "points": [
           [
-            0.695416422980725,
-            -1
-          ],
-          [
-            0.707,
+            0.774,
             -1.0
           ],
           [
-            0.726,
-            -0.452
+            0.772,
+            -0.844
           ],
           [
-            0.778,
-            0.059
+            0.76,
+            -0.713
           ],
           [
-            0.827,
-            0.463
+            0.745,
+            -0.59
           ],
           [
-            0.851,
+            0.729,
+            -0.41
+          ],
+          [
+            0.73,
+            -0.262
+          ],
+          [
+            0.742,
+            -0.128
+          ],
+          [
+            0.746,
+            0.0
+          ],
+          [
+            0.746,
+            0.128
+          ],
+          [
+            0.772,
+            0.19
+          ],
+          [
+            0.772,
+            0.41
+          ],
+          [
+            0.775,
+            0.59
+          ],
+          [
+            0.792,
+            0.713
+          ],
+          [
+            0.817,
+            0.85
+          ],
+          [
+            0.857,
             1.0
-          ],
-          [
-            0.8569879795428244,
-            1
-          ],
-          [
-            0.8843590956036982,
-            1
           ],
           [
             0.87,
@@ -213,7 +266,7 @@
           ],
           [
             0.8335630202954094,
-            -1
+            -1.0
           ]
         ],
         "confidence": "low",
@@ -228,15 +281,15 @@
         "points": [
           [
             0.8335630202954094,
-            -1
+            -1.0
           ],
           [
             0.87,
             -0.166
           ],
           [
-            0.8843590956036982,
-            1
+            0.857,
+            1.0
           ],
           [
             1,
@@ -377,6 +430,30 @@
       "sourceRefs": [
         1,
         2,
+        6
+      ]
+    },
+    {
+      "mark": "HAL/aft-flowers",
+      "place": "fuselage",
+      "at": [
+        0.809,
+        0.0
+      ],
+      "height": 2.0,
+      "colors": [
+        "purple",
+        "petalViolet",
+        "flowerRed",
+        "petalPink",
+        "white",
+        "petalWine",
+        "petalOrchid"
+      ],
+      "description": "The flower spray where the aft body turns purple: large red flowers, violet, orchid and wine petals, a pale pink flower, white stamens and white swashes, from about 31.4 to 40.6 m back on the A321neo, over the purple's front; the areas' magenta fringe stands for it where it isn't drawn.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Hawaiian_Airlines_Airbus_A321neo_N226HA.jpg",
+      "confidence": "medium",
+      "sourceRefs": [
         6
       ]
     }
@@ -684,6 +761,6 @@
       ]
     }
   },
-  "notes": "Drawn from N208HA (A321neo, Nov 2023, climbing and tilted) and checked against the A330 N382HA in August 2025, after the Alaska Air Group merger: the Hawaiian brand and this scheme carry on. The gray lei and the magenta flowers are artwork reduced to bands. Hawaiian's 787-9s were moved to Alaska's 'global' livery; the A330s, A321neos and 717s keep this one. Re-checked 2026-11-15 on N208HA: the title runs from just behind the forward door (x 0.144) to just ahead of the second door (0.298), about 1 m longer than first drawn; its baseline sits about half a window's height above the window tops, as drawn. Drawn on the A321neo, the type it was measured on; the A330-200 is about as common in the fleet (and the 717), but the only recent A330 photo (N382HA, 2025) is an oblique ramp view, too foreshortened to measure from: on the A330 the title starts nearer the nose as a share (about 0.09 on that photo). The lei and the flower fringe are artwork reduced to bands, left as polygons. On the 717 (sources 3-5, 2019-2022) the lei is there too, as gray flowers on the upper body from behind the title back to the engine (faint in flat light: N483HA's left side shows none), and the purple with lilac flowers starts at the engine with no magenta fringe on the body; drawn on the 717's shape these come from `types.B712`, measured on N483HA (side-on) and N490HA, with the title under the windows as there.",
+  "notes": "Drawn from N208HA (A321neo, Nov 2023, climbing and tilted) and checked against the A330 N382HA in August 2025, after the Alaska Air Group merger: the Hawaiian brand and this scheme carry on. The gray lei and the magenta flowers are artwork reduced to bands. Hawaiian's 787-9s were moved to Alaska's 'global' livery; the A330s, A321neos and 717s keep this one. Re-checked 2026-11-15 on N208HA: the title runs from just behind the forward door (x 0.144) to just ahead of the second door (0.298), about 1 m longer than first drawn; its baseline sits about half a window's height above the window tops, as drawn. Drawn on the A321neo, the type it was measured on; the A330-200 is about as common in the fleet (and the 717), but the only recent A330 photo (N382HA, 2025) is an oblique ramp view, too foreshortened to measure from: on the A330 the title starts nearer the nose as a share (about 0.09 on that photo). The lei and the flower fringe are artwork reduced to bands, left as polygons. On the 717 (sources 3-5, 2019-2022) the lei is there too, as gray flowers on the upper body from behind the title back to the engine (faint in flat light: N483HA's left side shows none), and the purple with lilac flowers starts at the engine with no magenta fringe on the body; drawn on the 717's shape these come from `types.B712`, measured on N483HA (side-on) and N490HA, with the title under the windows as there. The aft flower spray is a logo too (2026-12-01, the owner's saved N205HA showed the flowers the card lacked): HAL/aft-flowers, its box the body's full height at x 0.809 (y -1 to 1), from 31.4 to 40.6 m on the A321neo, placed off N226HA by its aft door (the photo's door frame is the shape's door at 35.98-37.00 m); redrawn the same day as clean shapes. N230HA, N208HA and N228HA (right side, mirrored) show the same art, so it's the A321neo's standard. The magenta fringe and the purple's front sit just behind the spray's front edge, so where the spray is drawn they're under it and where it isn't they stand for it; the purple meets the crown at 0.857, behind the fin's fillet. On the 717 (types.B712) it isn't drawn: its purple starts at the engine with lilac flowers.",
   "history": "Replaces Skyarium v1's approximate standard (a few colors from memory). The 2017 livery refreshed the long-running Pualani scheme; Hawaiian became part of Alaska Air Group in September 2024."
 }

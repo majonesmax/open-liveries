@@ -32,6 +32,12 @@
       "title": "EI-HJD @ NCE, 2024-01-18.jpg (CC BY-SA 2.0)",
       "accessed": "2026-11-13",
       "note": "A320neo EI-HJD from below, 2024-01-18: blue belly, white engines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:An_ITA_Airways_A220-100_(I-ADVC)_at_London_City_Airport,_2024.jpg",
+      "title": "An ITA Airways A220-100 (I-ADVC) at London City Airport, 2024.jpg (CC0)",
+      "accessed": "2026-12-01",
+      "note": "A220-100 I-ADVC, left side, 2024-09-23: ITA wholly above the window row, its foot at the windows' tops, AIRWAYS wholly under it."
     }
   ],
   "palette": {
@@ -280,9 +286,9 @@
       "place": "fuselage",
       "at": [
         0.177,
-        0.15
+        0.29
       ],
-      "height": 0.33,
+      "height": 0.28,
       "color": "silver",
       "style": "The ITA wordmark: wide geometric capitals of thin-to-medium uniform stroke, the A's crossbar a small red wedge; over the forward windows.",
       "confidence": "high",
@@ -290,7 +296,8 @@
         0,
         1,
         2,
-        3
+        3,
+        4
       ],
       "type": {
         "similar": [
@@ -309,11 +316,11 @@
       "text": "AIRWAYS",
       "place": "fuselage",
       "at": [
-        0.188,
-        -0.08
+        0.185,
+        -0.03
       ],
-      "height": 0.15,
-      "length": 0.092,
+      "height": 0.16,
+      "length": 0.1,
       "color": "silver",
       "style": "Spaced capitals centered under ITA, the window line between them.",
       "confidence": "high",
@@ -321,7 +328,8 @@
         0,
         1,
         2,
-        3
+        3,
+        4
       ],
       "type": {
         "similar": [
@@ -336,6 +344,71 @@
       }
     }
   ],
-  "notes": "The fin carries a faint pattern of small line icons (Italian landmarks and symbols) in a slightly lighter blue; not drawn. The ITA wordmark is lettering, so it's a title; its red crossbar wedge is described, not drawn. The tricolor on the fin runs parallel to the trailing edge, constant in width (so wider as a share near the tip). Winglets not seen clearly. Re-checked 2026-11-15 on EI-HOM (A320neo, fitted to the A320 shape): the fin's tricolor is narrower and further aft than drawn (at the root x 0.72-0.94, at the tip 0.37-0.99; about 0.4 m at the root); the tail-cone stripes agree. The titles start about 0.9 m further aft than drawn: ITA x 0.177-0.289, its foot on the window bottoms; AIRWAYS x 0.188-0.28 under the windows. Re-checked 2026-11-27 on I-ADVA and EI-HLE (A220-100, left sides): the engines' tricolor flash is about half the cowling's height, in its middle (it was drawn at a fifth).",
-  "history": "Replaced Skyarium v1's approximation (green and navy). ITA Airways launched in October 2021 as Alitalia's successor with this blue scheme; ex-Alitalia aircraft were repainted into it."
+  "notes": "The fin carries a faint pattern of small line icons (Italian landmarks and symbols) in a slightly lighter blue; not drawn. The ITA wordmark is lettering, so it's a title; its red crossbar wedge is described, not drawn. The tricolor on the fin runs parallel to the trailing edge, constant in width (so wider as a share near the tip). Winglets not seen clearly. Re-checked 2026-11-15 on EI-HOM (A320neo, fitted to the A320 shape): the fin's tricolor is narrower and further aft than drawn (at the root x 0.72-0.94, at the tip 0.37-0.99; about 0.4 m at the root); the tail-cone stripes agree. The titles start about 0.9 m further aft than drawn: ITA x 0.177-0.289; AIRWAYS x 0.188-0.28 under the windows. Re-checked 2026-11-27 on I-ADVA and EI-HLE (A220-100, left sides): the engines' tricolor flash is about half the cowling's height, in its middle (it was drawn at a fifth). Re-measured 2026-12-01 on EI-HOM (fitted to A20N with tools/photo_trace.py, doors pinned) after the owner's saved I-ADVE (A220-100) showed the windows running through ITA: ITA sits wholly above the window row, its foot at the windows' tops (y 0.29-0.57 by the shape's window row), and AIRWAYS wholly under it (y -0.03 to 0.13, x 0.185-0.285); I-ADVC (A220-100) shows the same. It had been drawn with its lower half across the windows.",
+  "history": "Replaced Skyarium v1's approximation (green and navy). ITA Airways launched in October 2021 as Alitalia's successor with this blue scheme; ex-Alitalia aircraft were repainted into it.",
+  "types": {
+    "BCS1": {
+      "note": "Measured on the A220-100 (I-ADVC, left side from a little above, 2024-09-23, placed by its window row since the three-quarter view fits the shape loosely): ITA wholly above the windows and about twice their height, its foot just over their tops; AIRWAYS smaller than on the A320s (about 0.8 of a window's height) with a clear gap under the windows. Fitted from the A320neo, AIRWAYS came out as tall as ITA and touching the windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        4
+      ],
+      "titles": [
+        {
+          "text": "ITA",
+          "place": "fuselage",
+          "at": [
+            0.195,
+            0.32
+          ],
+          "height": 0.34,
+          "color": "silver",
+          "style": "The ITA wordmark: wide geometric capitals of thin-to-medium uniform stroke, the A's crossbar a small red wedge; over the forward windows.",
+          "confidence": "medium",
+          "sourceRefs": [
+            4
+          ],
+          "type": {
+            "similar": [
+              "Futura Medium",
+              "Gilroy Medium"
+            ],
+            "weight": 500,
+            "slantDeg": 0,
+            "width": "extended",
+            "strokes": "uniform",
+            "case": "upper"
+          },
+          "length": 0.105
+        },
+        {
+          "text": "AIRWAYS",
+          "place": "fuselage",
+          "at": [
+            0.201,
+            -0.1
+          ],
+          "height": 0.11,
+          "length": 0.09,
+          "color": "silver",
+          "style": "Spaced capitals centered under ITA, the window line between them.",
+          "confidence": "medium",
+          "sourceRefs": [
+            4
+          ],
+          "type": {
+            "similar": [
+              "Futura Medium",
+              "Gilroy Medium"
+            ],
+            "weight": 500,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "upper"
+          }
+        }
+      ]
+    }
+  }
 }

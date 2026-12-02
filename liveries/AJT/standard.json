@@ -6,7 +6,7 @@
   "kind": "standard",
   "confidence": "low",
   "drawnOn": "B763",
-  "description": "White fuselage with a red pinstripe over a navy one the length of the side; a red curve sweeps down from the fin's root into a navy lower tail cone; 'AMERIJET' in navy with its star-A first letter and 'INTERNATIONAL' in red under it ahead of the wing; a navy fin with the star-A logo (a navy star crossed by red and white bars) low on it; navy winglets with the logo.",
+  "description": "White fuselage with red, navy and red pinstripes along the side, broken for the title; a red curve sweeps down from the fin's root into a navy lower tail cone; 'AMERIJET' in navy with its star-A first letter and 'INTERNATIONAL' in red under it ahead of the wing; a navy fin with the star-A logo (a navy star crossed by red and white bars) low on it; navy winglets with the logo.",
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Amerijet_International",
@@ -74,59 +74,159 @@
     "base": "white",
     "areas": [
       {
-        "name": "red pinstripe",
+        "name": "red pinstripe, ahead of the title",
         "color": "red",
-        "below": [
+        "points": [
           [
             0.03,
-            0.14
+            0.06
           ],
           [
-            0.84,
-            0.14
-          ]
-        ],
-        "above": [
+            0.119,
+            0.06
+          ],
           [
-            0.03,
+            0.119,
             0.1
           ],
           [
-            0.84,
+            0.03,
             0.1
           ]
         ],
-        "confidence": "low",
+        "confidence": "medium",
         "sourceRefs": [
-          1
+          3
         ]
       },
       {
-        "name": "navy pinstripe",
-        "color": "navy",
-        "below": [
+        "name": "red pinstripe, aft of the title",
+        "color": "red",
+        "points": [
           [
-            0.03,
-            0.03
+            0.31,
+            0.06
           ],
           [
-            0.86,
-            0.03
+            0.84,
+            0.06
+          ],
+          [
+            0.84,
+            0.1
+          ],
+          [
+            0.31,
+            0.1
           ]
         ],
-        "above": [
+        "confidence": "medium",
+        "sourceRefs": [
+          3
+        ]
+      },
+      {
+        "name": "navy pinstripe, ahead of the title",
+        "color": "navy",
+        "points": [
           [
             0.03,
-            -0.01
+            -0.02
+          ],
+          [
+            0.116,
+            -0.02
+          ],
+          [
+            0.116,
+            0.017
+          ],
+          [
+            0.03,
+            0.017
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          3
+        ]
+      },
+      {
+        "name": "navy pinstripe, aft of the title",
+        "color": "navy",
+        "points": [
+          [
+            0.304,
+            -0.02
           ],
           [
             0.86,
-            -0.01
+            -0.02
+          ],
+          [
+            0.86,
+            0.017
+          ],
+          [
+            0.304,
+            0.017
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          3
+        ]
+      },
+      {
+        "name": "lower red pinstripe, ahead of the title",
+        "color": "red",
+        "points": [
+          [
+            0.032,
+            -0.093
+          ],
+          [
+            0.113,
+            -0.093
+          ],
+          [
+            0.113,
+            -0.057
+          ],
+          [
+            0.032,
+            -0.057
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          3
+        ]
+      },
+      {
+        "name": "lower red pinstripe, aft of the title",
+        "color": "red",
+        "points": [
+          [
+            0.302,
+            -0.093
+          ],
+          [
+            0.9,
+            -0.093
+          ],
+          [
+            0.9,
+            -0.057
+          ],
+          [
+            0.302,
+            -0.057
           ]
         ],
         "confidence": "low",
         "sourceRefs": [
-          1
+          3
         ]
       },
       {
@@ -263,26 +363,6 @@
     },
     {
       "mark": "AJT/star-a",
-      "place": "fuselage",
-      "at": [
-        0.15,
-        0.0
-      ],
-      "height": 0.45,
-      "colors": [
-        "navy",
-        "red"
-      ],
-      "description": "The star-A as the first letter of 'AMERIJET'.",
-      "reference": "https://commons.wikimedia.org/wiki/File:N269CM_Boeing_767-333ER(BDSF)_Amerijet_International_BGI_20.11.25_(54959295871).jpg",
-      "confidence": "medium",
-      "sourceRefs": [
-        1
-      ],
-      "side": "left"
-    },
-    {
-      "mark": "AJT/star-a",
       "place": "winglets",
       "at": [
         0.5,
@@ -299,46 +379,26 @@
       "sourceRefs": [
         1
       ]
-    },
-    {
-      "mark": "AJT/star-a",
-      "place": "fuselage",
-      "at": [
-        0.284,
-        0.0
-      ],
-      "height": 0.45,
-      "colors": [
-        "navy",
-        "red"
-      ],
-      "description": "The star-A as the first letter of 'AMERIJET'.",
-      "reference": "https://commons.wikimedia.org/wiki/File:N269CM_Boeing_767-333ER(BDSF)_Amerijet_International_BGI_20.11.25_(54959295871).jpg",
-      "confidence": "medium",
-      "sourceRefs": [
-        3,
-        4
-      ],
-      "side": "right"
     }
   ],
   "titles": [
     {
-      "text": "MERIJET",
+      "text": "AMERIJET",
+      "mark": "AJT/wordmark",
       "place": "fuselage",
       "at": [
-        0.175,
+        0.118,
         -0.11
       ],
       "height": 0.32,
       "color": "navy",
-      "style": "'MERIJET' after the star-A in heavy, wide navy capitals.",
+      "style": "The Amerijet wordmark: the outlined star-A (its upper arms the A, a red and a white stripe down one) and 'merijet' in slanted navy stencil capitals with a star over the i; the same reading on both sides, so the star-A is forward on the left and aft on the right.",
       "confidence": "medium",
       "sourceRefs": [
         1,
         2
       ],
-      "length": 0.14,
+      "length": 0.197,
       "type": {
         "similar": [
           "Eurostile Extended Black",
@@ -361,7 +421,7 @@
       ],
       "height": 0.12,
       "color": "red",
-      "style": "'INTERNATIONAL' small in red capitals under the title.",
+      "style": "'INTERNATIONAL' small, in red italic capitals under the end of the name.",
       "confidence": "low",
       "sourceRefs": [
         1,
@@ -373,7 +433,7 @@
           "Helvetica Neue Medium"
         ],
         "weight": 500,
-        "slantDeg": 0,
+        "slantDeg": 12,
         "width": "normal",
         "strokes": "uniform",
         "case": "upper"
@@ -381,7 +441,8 @@
       "side": "left"
     },
     {
-      "text": "MERIJET",
+      "text": "AMERIJET",
+      "mark": "AJT/wordmark",
       "place": "fuselage",
       "at": [
         0.124,
@@ -389,13 +450,13 @@
       ],
       "height": 0.32,
       "color": "navy",
-      "style": "'MERIJET' after the star-A in heavy, wide navy capitals.",
+      "style": "The Amerijet wordmark: the outlined star-A (its upper arms the A, a red and a white stripe down one) and 'merijet' in slanted navy stencil capitals with a star over the i; the same reading on both sides, so the star-A is forward on the left and aft on the right.",
       "confidence": "medium",
       "sourceRefs": [
         3,
         4
       ],
-      "length": 0.14,
+      "length": 0.197,
       "type": {
         "similar": [
           "Eurostile Extended Black",
@@ -418,7 +479,7 @@
       ],
       "height": 0.12,
       "color": "red",
-      "style": "'INTERNATIONAL' small in red capitals under the title.",
+      "style": "'INTERNATIONAL' small, in red italic capitals under the end of the name.",
       "confidence": "low",
       "sourceRefs": [
         3,
@@ -430,7 +491,7 @@
           "Helvetica Neue Medium"
         ],
         "weight": 500,
-        "slantDeg": 0,
+        "slantDeg": 12,
         "width": "normal",
         "strokes": "uniform",
         "case": "upper"
@@ -438,6 +499,6 @@
       "side": "right"
     }
   ],
-  "notes": "Drawn from one right-side photo of 767-300 N269CM (November 2025). Right-side photo only; the left side is assumed to mirror it. Re-checked 2026-11-15 with left (N237CM 2024-10-11) and right (N349CM 2023-01-17, N432AX 2023-06-25) photos: the star-A is the A of AMERIJET, so it sits ahead of MERIJET on the left and aft of it on the right, with INTERNATIONAL under the name's end as read; each side now has its own title pair and star (the right had shown the star forward and INTERNATIONAL aft). Right side: MERIJET x 0.124-0.264, INTERNATIONAL 0.124-0.201, star centred at 0.284.",
+  "notes": "Drawn from one right-side photo of 767-300 N269CM (November 2025). Right-side photo only; the left side is assumed to mirror it. Re-checked 2026-11-15 with left (N237CM 2024-10-11) and right (N349CM 2023-01-17, N432AX 2023-06-25) photos: the star-A is the A of AMERIJET, so it sits ahead of MERIJET on the left and aft of it on the right, with INTERNATIONAL under the name's end as read; each side now has its own title pair and star (the right had shown the star forward and INTERNATIONAL aft). Right side: MERIJET x 0.124-0.264, INTERNATIONAL 0.124-0.201, star centred at 0.284. 2026-12-01 (the owner's saved N566NC read '★MERIJET'): the star-A and MERIJET are one wordmark, a title naming AJT/wordmark (Commons File:Amerijet_Logo.svg, public domain, matches N237CM and N349CM), its box from the star-A's outer point to MERIJET's end (left x 0.118-0.315, right 0.124-0.321, baseline and cap height as MERIJET's were); the separate fuselage star-A logos are gone. The pinstripes re-measured on N349CM (right side, flipped and fitted to B763, placed by its plugged window row): three of them, red over navy over red, each about 0.035 tall, stopping just ahead of the title (x 0.113-0.12) and starting again just aft of the star-A's lower arm (x 0.30-0.31); they'd been drawn as two running through it. The lower red runs aft under the navy tail toward the tail cone; where it ends there isn't measured (drawn to x 0.9).",
   "history": "Replaces Skyarium v1's approximate standard (a few colors from memory)."
 }

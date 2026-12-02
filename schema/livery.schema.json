@@ -173,6 +173,16 @@
       "additionalProperties": {
         "$ref": "#/$defs/typePaint"
       }
+    },
+    "tails": {
+      "description": "The airline's tail designs within this scheme, where its jets' fins differ one from another (JetBlue's Tartan, Stripes, Dots), keyed by a short id: each design's fin, laid over the scheme's own fin. An airframe wearing one says so (airframes' `tail`); one that doesn't wears the scheme's own fin (docs/COORDINATES.md, Tail designs).",
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/tailPaint"
+      }
     }
   },
   "$defs": {
@@ -233,6 +243,45 @@
           "items": {
             "$ref": "#/$defs/title"
           }
+        }
+      }
+    },
+    "tailPaint": {
+      "description": "One tail design: its fin replaces the keys it names in the scheme's fin, the rest kept (areas replace the fin's areas whole); palette colors are added to the scheme's, or replace those of the same name. The scheme's titles and logos stay.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "fin",
+        "confidence"
+      ],
+      "properties": {
+        "name": {
+          "description": "The design's name, as the airline calls it ('Tartan').",
+          "type": "string"
+        },
+        "note": {
+          "description": "What it looks like and from which photos.",
+          "type": "string"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "sourceRefs": {
+          "$ref": "#/$defs/sourceRefs"
+        },
+        "palette": {
+          "description": "Colors this design adds to the scheme's palette.",
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^[a-z][a-zA-Z0-9]*$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/paletteColor"
+          }
+        },
+        "fin": {
+          "$ref": "#/$defs/fin"
         }
       }
     },

@@ -6,7 +6,7 @@
   "kind": "standard",
   "confidence": "medium",
   "drawnOn": "BCS3",
-  "description": "Breeze blue all over the forward and middle fuselage; behind the wing the fuselage turns navy, crossed by a pale-blue diagonal; 'Breeze' in white over the forward windows with a small tick over the 'ee'; the fin navy with a white swoosh sweeping up from the root and pale blue below it; navy-blue engines.",
+  "description": "Breeze blue over the forward and middle fuselage; from about the wing's trailing edge the fuselage turns navy along a diagonal; a big ice-blue swoosh, a V whose forward arm drops from under the crown to near the belly and whose aft arm rises across the rear fuselage and up the navy fin to a point near its tip; 'Breeze' large in navy just behind the forward door, its 'ez' in ice blue under a small ice-blue tick; navy engines.",
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Breeze_Airways",
@@ -24,6 +24,18 @@
       "title": "Airbus A220-371 (N237BZ, cn 55285) (1-16-2026).jpg (CC BY-SA 4.0)",
       "accessed": "2026-11-13",
       "note": "N237BZ right side, 2026-01-16: the same scheme; 'flybreeze.com' small on the aft fuselage."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N206BZ_-_KHPN_-_28-12-23_(2).jpg",
+      "title": "N206BZ - KHPN - 28-12-23 (2).jpg (Coldstreamer20, CC BY 4.0)",
+      "accessed": "2026-12-02",
+      "note": "N206BZ (A220-300) left side, true side-on, 2023-12-28: fitted to shapes/BCS3.json with tools/photo_trace.py; the swoosh, the navy edge, the title and the tick measured off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N211BZ_-_KHPN_-_1-10-23.jpg",
+      "title": "N211BZ - KHPN - 1-10-23.jpg (Dave Montiverdi, CC BY-SA 4.0)",
+      "accessed": "2026-12-02",
+      "note": "N211BZ right side, slightly from behind, 2023-10-01: the same scheme; the tick's shape and the title's colours read close up."
     }
   ],
   "palette": {
@@ -33,14 +45,9 @@
       "name": "Breeze blue"
     },
     "navy": {
-      "hex": "#1A2F80",
+      "hex": "#142B5C",
       "official": false,
       "name": "navy"
-    },
-    "pale": {
-      "hex": "#8EC0F0",
-      "official": false,
-      "name": "pale blue"
     },
     "white": {
       "hex": "#F4F5F7",
@@ -53,6 +60,11 @@
     "lip": {
       "hex": "#C9CDD2",
       "official": false
+    },
+    "ice": {
+      "hex": "#C8DCF2",
+      "official": false,
+      "name": "ice blue"
     }
   },
   "finish": "gloss",
@@ -60,76 +72,137 @@
     "base": "blue",
     "areas": [
       {
-        "name": "navy aft fuselage",
+        "name": "navy aft fuselage, its front edge a diagonal from the crown over the wing's trailing edge to the belly",
         "color": "navy",
         "points": [
           [
-            0.7640718562874251,
+            0.6136,
+            1
+          ],
+          [
+            0.6302,
+            0.392
+          ],
+          [
+            0.663,
+            0
+          ],
+          [
+            0.7163,
             -1
-          ],
-          [
-            0.76,
-            -0.697
-          ],
-          [
-            0.731,
-            -0.172
-          ],
-          [
-            0.683,
-            0.342
-          ],
-          [
-            0.635,
-            0.697
-          ],
-          [
-            0.6287425149700598,
-            1
-          ],
-          [
-            1,
-            1
           ],
           [
             1,
             -1
+          ],
+          [
+            1,
+            1
           ]
         ],
+        "smooth": true,
         "sourceRefs": [
-          1,
+          3,
+          4,
           2
-        ],
-        "smooth": true
+        ]
       },
       {
-        "name": "pale-blue diagonal across the navy",
-        "color": "pale",
+        "name": "ice-blue swoosh: the V across the rear fuselage, its aft arm running on up the fin",
+        "color": "ice",
         "points": [
           [
-            0.701,
-            0.64
+            0.6738,
+            0.6695
           ],
           [
-            0.754,
-            0.64
+            0.7019,
+            0.2242
           ],
           [
-            0.796,
-            -0.318
+            0.7183,
+            0.0134
           ],
           [
-            0.781,
-            -0.641
+            0.7396,
+            -0.2818
           ],
           [
-            0.754,
-            -0.325
+            0.7639,
+            -0.9433
+          ],
+          [
+            0.7658,
+            -1.0
+          ],
+          [
+            0.7687,
+            -0.93
+          ],
+          [
+            0.7868,
+            -0.4639
+          ],
+          [
+            0.803,
+            -0.2263
+          ],
+          [
+            0.8154,
+            -0.0529
+          ],
+          [
+            0.8296,
+            0.1598
+          ],
+          [
+            0.843,
+            0.3965
+          ],
+          [
+            0.8573,
+            0.8874
+          ],
+          [
+            0.8582,
+            1.0
+          ],
+          [
+            0.8621,
+            1.0
+          ],
+          [
+            0.8083,
+            1.0
+          ],
+          [
+            0.8055,
+            0.9151
+          ],
+          [
+            0.7844,
+            0.3382
+          ],
+          [
+            0.7604,
+            0.0058
+          ],
+          [
+            0.7446,
+            0.1548
+          ],
+          [
+            0.7299,
+            0.2915
+          ],
+          [
+            0.696,
+            0.6686
           ]
         ],
-        "confidence": "low",
         "sourceRefs": [
-          1,
+          3,
+          4,
           2
         ]
       }
@@ -140,7 +213,8 @@
     "windows": "plain",
     "confidence": "medium",
     "sourceRefs": [
-      1,
+      3,
+      4,
       2
     ]
   },
@@ -148,71 +222,109 @@
     "base": "navy",
     "areas": [
       {
-        "name": "pale blue under the swoosh",
-        "color": "pale",
+        "name": "ice-blue swoosh carried up from the fuselage on the same two parallel straight edges, cut off square-ish to a sharp point near the tip's trailing edge",
+        "color": "ice",
         "points": [
           [
-            -0.001,
-            0.019
+            0.4463,
+            -0.0252
           ],
           [
-            1.006,
-            -0.019
+            0.4771,
+            0.0035
           ],
           [
-            0.927,
-            0.328
+            0.5295,
+            0.0781
           ],
           [
-            0.413,
-            0.212
+            0.5506,
+            0.1125
+          ],
+          [
+            0.5633,
+            0.1469
+          ],
+          [
+            0.5816,
+            0.1813
+          ],
+          [
+            0.6493,
+            0.2731
+          ],
+          [
+            0.7196,
+            0.3534
+          ],
+          [
+            0.7872,
+            0.4222
+          ],
+          [
+            0.8636,
+            0.4911
+          ],
+          [
+            0.9588,
+            0.5656
+          ],
+          [
+            0.76,
+            0.5327
+          ],
+          [
+            0.5739,
+            0.4999
+          ],
+          [
+            0.3992,
+            0.467
+          ],
+          [
+            0.235,
+            0.4341
+          ],
+          [
+            0.1854,
+            0.3365
+          ],
+          [
+            0.1351,
+            0.2217
+          ],
+          [
+            0.1223,
+            0.1643
+          ],
+          [
+            0.1303,
+            0.1126
+          ],
+          [
+            0.127,
+            0.0954
+          ],
+          [
+            0.0786,
+            0.0035
+          ],
+          [
+            0.046,
+            -0.0252
           ]
         ],
-        "confidence": "low",
         "sourceRefs": [
-          1,
-          2
-        ]
-      },
-      {
-        "name": "white swoosh rising from the root's leading edge to the aft fin",
-        "color": "white",
-        "points": [
-          [
-            0.028,
-            0.019
-          ],
-          [
-            0.301,
-            0.212
-          ],
-          [
-            0.835,
-            0.598
-          ],
-          [
-            0.868,
-            0.483
-          ],
-          [
-            0.459,
-            0.158
-          ],
-          [
-            0.187,
-            0.004
-          ]
-        ],
-        "sourceRefs": [
-          1,
-          2
+          3,
+          4
         ]
       }
     ],
     "mirrored": true,
     "confidence": "medium",
     "sourceRefs": [
-      1,
+      3,
+      4,
       2
     ]
   },
@@ -225,7 +337,8 @@
     "inletLip": "lip",
     "confidence": "medium",
     "sourceRefs": [
-      1,
+      3,
+      4,
       2
     ]
   },
@@ -234,19 +347,19 @@
       "mark": "MXY/tick",
       "place": "fuselage",
       "at": [
-        0.292,
-        0.2
+        0.2551,
+        0.2397
       ],
-      "height": 0.3,
+      "height": 0.34,
       "colors": [
-        "white"
+        "ice"
       ],
-      "description": "A small white tick (a stylised bird or breeze stroke) over the 'ee' of the title.",
+      "description": "A small ice-blue tick (a bird in flight) over the 'ez' of the title: its short stroke forward and its long one sweeping up aft, the same way round on both sides. It crosses the window line.",
       "reference": "https://commons.wikimedia.org/wiki/File:Breeze_Airways_logo.svg",
-      "confidence": "low",
+      "confidence": "medium",
       "sourceRefs": [
-        1,
-        2
+        3,
+        4
       ]
     }
   ],
@@ -255,30 +368,45 @@
       "text": "Breeze",
       "place": "fuselage",
       "at": [
-        0.177,
-        -0.175
+        0.1464,
+        -0.1524
       ],
-      "height": 0.27,
-      "color": "white",
-      "style": "Breeze's wordmark: medium-weight geometric sans, capital B, in white just under the forward windows.",
+      "height": 0.271,
+      "color": "navy",
+      "style": "Breeze's wordmark: heavy geometric sans, capital B, in navy with the 'ez' in ice blue, large just behind the forward door, its capitals' tops at the window line's bottom.",
       "confidence": "medium",
       "sourceRefs": [
-        1,
+        3,
+        4,
         2
       ],
       "type": {
         "similar": [
-          "Gotham Medium",
-          "Avenir Next Medium"
+          "Gotham Black",
+          "Avenir Next Heavy"
         ],
-        "weight": 600,
+        "weight": 800,
         "slantDeg": 0,
         "width": "normal",
         "strokes": "uniform",
         "case": "mixed",
-        "xHeight": 0.75
+        "xHeight": 0.8
       },
-      "length": 0.162
+      "length": 0.155,
+      "parts": [
+        {
+          "text": "Bre",
+          "color": "navy"
+        },
+        {
+          "text": "ez",
+          "color": "ice"
+        },
+        {
+          "text": "e",
+          "color": "navy"
+        }
+      ]
     },
     {
       "text": "flybreeze.com",
@@ -309,6 +437,6 @@
       "length": 0.08
     }
   ],
-  "notes": "Drawn from two A220-300s in early 2026 (N256BZ left, N237BZ right). Breeze launched in 2021 with a white fuselage and navy tail; this all-blue scheme replaced it later (its year isn't confirmed here, so 'from' is left out), and some aircraft may still wear the white one. The navy section's pale diagonals are simplified. Re-checked 2026-11-15 on N256BZ (near side-on) and N237BZ: the title sits under the windows (cap height y -0.175 to 0.1, x 0.177 to 0.339; it had been drawn reaching over them), lowercase 0.75 of the B; the tick crosses the windows over the 'ee' (centred y 0.2, 0.3 tall); the navy's front edge is a convex curve, now smooth. 'flybreeze.com' added: small, under the wing's trailing edge, mostly hidden by the flaps on the left photo and seen whole on the right (x about 0.59 to 0.67 once the right photo's perspective is allowed for; low).",
-  "history": "Replaces Skyarium v1's approximate standard (a few colors from memory)."
+  "notes": "Drawn from A220-300s: N206BZ (left, true side-on, 2023-12) fitted to the measured shape for the swoosh, the navy edge, the title and the tick; N211BZ (right, 2023-10) and N237BZ (right, 2026-01) agree; N256BZ (left, 2026-02) earlier. Breeze launched in 2021 with a white fuselage and navy tail; this all-blue scheme replaced it later (its year isn't confirmed here, so 'from' is left out), and some aircraft may still wear the white one. Redrawn 2026-12-02: the swoosh had been drawn as a small fin check and a separate patch. It's one V, painted as areas: its forward arm's tip under the crown at x 0.67, its point near the belly at x 0.76, its aft arm crossing the crown at x 0.81 to 0.87 and running on up the fin to a point near the tip. It's constructed, not traced: on N206BZ the V's point, the notch, the forward arm's top and the band's tip were measured, and the band's two edges fitted as one pair of parallel straight lines (side view, 42.8° up, 1.41 m apart) running from the body onto the fin; the forward arm is a wedge of two straight edges, its top cut level under the crown; the band's end is cut straight from where its forward edge stops (fin y 0.43) to the tip. The fuselage and fin areas are computed from the same lines in meters on shapes/BCS3.json, so the band doesn't jog at the fin's root; the extra points along some edges are on those lines (the tail cone tapers and the fin's chord share bends a straight line), not traced. In the photos the forward arm's upper edge and the band's top bow a little; drawn straight here. The title is navy with an ice-blue 'ez' (not white) and starts just behind the forward door (x 0.146; it had been 0.177), cap height y -0.15 to 0.12. The swoosh and the 'ez' are a very pale blue, near white in sunshine. 'flybreeze.com' is small under the wing's trailing edge (low).",
+  "history": "Replaces Skyarium v1's approximate standard (a few colors from memory). Redrawn 2026-12-02 from N206BZ: the swoosh and the title."
 }

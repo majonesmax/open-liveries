@@ -1,0 +1,164 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "skywest",
+  "airline": "SKW",
+  "name": "SkyWest Airlines (own colors)",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "CRJ7",
+  "description": "SkyWest's own scheme, worn by the few jets not in a partner's paint. White above, with a royal-blue swoosh along the lower body from under the cockpit that widens aft and sweeps up behind the engines into an all-blue tail cone and fin. A thin gray line runs over the blue from ahead of the wing, dips under the wing and loops up round behind the nacelle. 'SkyWest' in blue bold italics ahead of the wing with 'AIRLINES' spaced small under it; 'SkyWest' big in white italics slanting up the blue fin. Blue winglets, white nacelles.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N741EV_-_Bombardier_CRJ-701ER_-_SkyWest_Airlines_(48755757098).jpg",
+      "title": "N741EV - Bombardier CRJ-701ER - SkyWest Airlines (48755757098).jpg (CC BY 2.0, Colin Brown)",
+      "accessed": "2026-12-01",
+      "note": "N741EV left side on approach, 2019-09-18: fitted to the measured CRJ-700 shape (nose, tail, fin top, forward door, first and last windows; within 5 px, camera 16° below); the forward title and 'AIRLINES', the blue swoosh's top edge and the gray line over it, the loop round behind the nacelle, the fin's title."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N752SK_-_Bombardier_CRJ-701ER_-_SkyWest_Airlines_(31916550568).jpg",
+      "title": "N752SK - Bombardier CRJ-701ER - SkyWest Airlines (31916550568).jpg (CC BY 2.0, Colin Brown)",
+      "accessed": "2026-12-01",
+      "note": "N752SK right side taxiing at Phoenix, seen from above, 2018-11-08: flipped and fitted (camera 14° above): the gray loop and the blue tail cone and fin seen from above the swoosh, the right side's titles (the fin's reads up toward the tip from that side too)."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F4F2",
+      "official": false
+    },
+    "blue": {
+      "hex": "#1C49A6",
+      "official": false,
+      "name": "SkyWest blue"
+    },
+    "gray": {
+      "hex": "#6E7278",
+      "official": false,
+      "name": "the line over the swoosh, 'AIRLINES'"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "blue swoosh, tail cone and the body under the fin",
+        "color": "blue",
+        "smooth": true,
+        "points": [[0.17, -1], [0.25, -0.9], [0.3, -0.74], [0.38, -0.53], [0.46, -0.46], [0.52, -0.47], [0.6, -0.5], [0.7, -0.66], [0.78, -0.73], [0.84, -0.74], [0.88, -0.58], [0.896, -0.2], [0.894, 0.2], [0.883, 0.55], [0.866, 0.85], [0.85, 1], [1.05, 1], [1.05, -1]]
+      },
+      {
+        "name": "gray line over the swoosh, looping up behind the nacelle",
+        "color": "gray",
+        "smooth": true,
+        "points": [[0.265, -0.72, 1], [0.31, -0.58], [0.41, -0.36], [0.51, -0.3], [0.58, -0.31], [0.67, -0.44], [0.76, -0.6], [0.83, -0.64], [0.872, -0.45], [0.886, -0.1], [0.877, 0.3], [0.862, 0.62], [0.848, 0.8, 1], [0.838, 0.74], [0.85, 0.5], [0.862, 0.2], [0.866, -0.1], [0.855, -0.42], [0.825, -0.55], [0.76, -0.52], [0.67, -0.37], [0.58, -0.24], [0.51, -0.23], [0.41, -0.29], [0.32, -0.5]]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [0, 1]
+  },
+  "fin": {
+    "base": "blue",
+    "rudder": "blue",
+    "fillet": "blue",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [0, 1]
+  },
+  "stabilizer": {
+    "top": "blue",
+    "under": "white"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "blue",
+    "inner": "blue",
+    "confidence": "high",
+    "sourceRefs": [0, 1]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [0, 1]
+  },
+  "titles": [
+    {
+      "text": "SkyWest",
+      "place": "fuselage",
+      "at": [0.242, -0.257],
+      "height": 0.31,
+      "length": 0.109,
+      "color": "blue",
+      "style": "Bold blue italic wordmark below the windows ahead of the wing.",
+      "type": {
+        "similar": ["Futura Bold Oblique", "Helvetica Neue Heavy Italic"],
+        "weight": 800,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.7
+      },
+      "confidence": "medium",
+      "sourceRefs": [0, 1]
+    },
+    {
+      "text": "AIRLINES",
+      "place": "fuselage",
+      "at": [0.282, -0.335],
+      "height": 0.06,
+      "length": 0.055,
+      "color": "gray",
+      "style": "Small widely spaced gray capitals under the wordmark's second half.",
+      "type": {
+        "similar": ["Optima"],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      },
+      "confidence": "low",
+      "sourceRefs": [0, 1]
+    },
+    {
+      "text": "SkyWest",
+      "place": "fin",
+      "at": [0.134, 0.108],
+      "height": 0.25,
+      "length": 0.95,
+      "rotationDeg": 30,
+      "color": "white",
+      "style": "The wordmark big in white italics slanting up the blue fin toward the trailing edge's top.",
+      "type": {
+        "similar": ["Futura Bold Oblique", "Helvetica Neue Heavy Italic"],
+        "weight": 800,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.7
+      },
+      "confidence": "medium",
+      "sourceRefs": [0, 1]
+    }
+  ],
+  "notes": "Measured on N741EV (left, 2019-09-18) fitted to shapes/CRJ7.json, checked on N752SK (right, 2018-11-08): the title x 0.242-0.351, baseline y -0.26; the gray line from x 0.27 rising to y -0.3 over the wing root and looping up behind the nacelle at x 0.87-0.89; the fin's title from fin (0.13, 0.11) to (0.65, 0.57). The swoosh under the wing is seen only from below or above (low there). Not drawn: the fleet number on the nose and fin, the US flag and registration. Not the airline's default: nearly all of SkyWest's jets wear a partner's paint (airframes/SKW.json), so this is tagged by airframe. The CRJ-200s in SkyWest titles (N928EV, 2025-12) wear a plainer white with a blue fin and no swoosh, not drawn yet.",
+  "history": "New 2026-12-01, from the owner's saved plane N754EV (SKW4958 into Dallas Love, drawn American Eagle). SkyWest's own scheme dates from the 2000s; since 2018-2019 a handful of CRJ-700s and CRJ-550s fly in it while working partners' flights."
+}
