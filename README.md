@@ -67,34 +67,34 @@ goes. Then it draws the plane.
 <!-- stats:start -->
 *Counted by `tools/stats.py` on 2026-12-02.*
 
-- **400 schemes** from **206 airlines**: 288 standard, 82 special, 24 retro, 6 alliance.
-- **340 drawn** with colored areas you can reproduce. The other 60 are described in words only so far. 374 have their titles set out, 339 their logos placed.
+- **406 schemes** from **206 airlines**: 288 standard, 87 special, 24 retro, 7 alliance.
+- **345 drawn** with colored areas you can reproduce. The other 61 are described in words only so far. 380 have their titles set out, 345 their logos placed.
 - **206 airlines' everyday schemes** (288 with freighter and older variants), plus **94 operators** that fly in another airline's paint (regionals in their mainline's).
-- **1506 airframes tagged** (registration, usually its ICAO address, and the scheme it wears): 1496 current and 10 past. 193 have their own tail art.
-- **86 leads**: special schemes seen on public lists, not yet researched.
+- **1516 airframes tagged** (registration, usually its ICAO address, and the scheme it wears): 1506 current and 10 past. 193 have their own tail art.
+- **85 leads**: special schemes seen on public lists, not yet researched.
 
 | Scheme confidence | Schemes |
 |---|--:|
-| medium | 285 |
-| high | 83 |
+| medium | 289 |
+| high | 85 |
 | low | 32 |
 
 | Airframe confidence | Airframes |
 |---|--:|
-| medium | 749 |
-| high | 410 |
+| medium | 754 |
+| high | 415 |
 | low | 347 |
 
 Evidence behind each airframe's tag, by its first source (most have more than one):
 
 | Evidence | Airframes |
 |---|--:|
-| dated photo (Wikimedia Commons) | 616 |
+| dated photo (Wikimedia Commons) | 625 |
 | aircraft database (adsbdb) | 249 |
 | where it flies (adsb.lol flight history) | 235 |
 | the airline or its press release | 161 |
 | Wikipedia | 76 |
-| aviation press and other | 67 |
+| aviation press and other | 68 |
 | FAA aircraft registry | 63 |
 | spotter fleet list (names only) | 31 |
 | aircraft database (hexdb) | 8 |
@@ -103,8 +103,8 @@ Sources cited by the schemes:
 
 | Source | Citations |
 |---|--:|
-| dated photo (Wikimedia Commons) | 1909 |
-| aviation press and other | 235 |
+| dated photo (Wikimedia Commons) | 1946 |
+| aviation press and other | 241 |
 | Wikipedia | 167 |
 | the airline or its press release | 64 |
 | aircraft database (hexdb) | 1 |
@@ -118,9 +118,9 @@ Sources cited by the schemes:
 | GTI | 40 |
 | CFG | 37 |
 | QTR | 28 |
+| JBU | 26 |
 | ASA | 25 |
 | KAL | 23 |
-| JBU | 21 |
 <!-- stats:end -->
 
 How these are gathered and what to rerun to keep them current: [docs/UPDATING.md](docs/UPDATING.md).

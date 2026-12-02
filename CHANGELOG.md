@@ -3,6 +3,39 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.02.2
+
+Compared with 2026.12.02. Totals: 406 schemes (383 drawn) from 214 airlines. 1506 tagged airframes. 83 shapes.
+
+### Schemes
+
+- Adds 6 schemes:
+  - `CSC/panda-route-b32g6` Panda Route: the panda in the swim ring (B-32G6)
+  - `CXA/un-sdg` United Dream (UN Sustainable Development Goals)
+  - `DAL/skyteam` SkyTeam (Delta)
+  - `JBU/wicked-blue` Wicked Blue (Boston postcard)
+  - `NCR/30-years` 30 Glorious Years
+  - `SJX/airsorayama-silver` AIRSORAYAMA Silver
+- Changes 4 schemes (the fields that differ):
+  - `JBU/prism` Blue/Blue Belly (2014 refresh), Prism tail: sources
+  - `JBU/standard` Blue/Blue Belly (2014 refresh): description, sources, tails
+  - `NCR/standard` National: notes
+  - `SJX/standard` STARLUX livery (2020): notes
+
+### Airframes
+
+- Tags 10 airframes. By airline:
+  - `CSC` Sichuan Airlines: tags 1 airframe (B-32G6).
+  - `CXA` Xiamen Airlines: tags 1 airframe (B-1356).
+  - `DAL` Delta Air Lines: tags 1 airframe (N3758Y).
+  - `JBU` JetBlue: tags 5 airframes (N3023J, N3058J, N3215J, N537JT, N991JT).
+  - `NCR` National Airlines: tags 1 airframe (N936CA).
+  - `SJX` STARLUX Airlines: tags 1 airframe (B-58553).
+
+### Docs and tools
+
+- Changes `README.md`, `leads.tsv`.
+
 ## 2026.12.02
 
 Compared with 2026.12.01. Totals: 400 schemes (377 drawn) from 214 airlines. 1496 tagged airframes. 83 shapes.

@@ -1,0 +1,889 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "un-sdg",
+  "airline": "CXA",
+  "name": "United Dream (UN Sustainable Development Goals)",
+  "kind": "special",
+  "from": "2018-03",
+  "commemorates": "The UN's Sustainable Development Goals",
+  "description": "Xiamen blue from the nose cap over the whole top and the aft body to the tail, white below it from the nose to behind the wing. White egret, '厦门航空' and 'XIAMENAIR' over the forward windows. Under them, in blue: on the left '联合国 大会通过 / 可持续发展 目标' with the 目 drawn as a frame holding the SDG wheel; on the right 'SUSTAINABLE DEVELOPMENT GOALS / Adopted by the UN General Assembly' with the wheel as the O. Huge white 'in support of the UN' along the aft body on both sides. Blue fin with the white egret. The aft body and fin carry the 17 SDG icons as faint tone-on-tone line art.",
+  "confidence": "high",
+  "drawnOn": "B789",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B-1356_Boeing_787-9_Xiamen_Air_LHR_2.11.21.jpg",
+      "title": "B-1356 Boeing 787-9 Xiamen Air LHR 2.11.21.jpg (CC BY-SA 2.0, Colin Cooke Photo)",
+      "accessed": "2026-12-02",
+      "note": "Left side, side-on on approach, 2021-11-02. Fitted to shapes/B789.json (nose, tail, fin tip, doors 1 and 4; 2-32 px off): the white lower forward side, every left-side title and logo, the fin's egret."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B-1356@PEK_(20180411153702).jpg",
+      "title": "B-1356@PEK (20180411153702).jpg (CC BY-SA 4.0, N509FZ)",
+      "accessed": "2026-12-02",
+      "note": "Right side, side-on on the ground, 2018-04-11. Flipped and fitted to shapes/B789.json (8-29 px off): the right side's titles (the English SDG block, 'in support of the UN' reading from the tail)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B-1356@PEK_(20180411153712).jpg",
+      "title": "B-1356@PEK (20180411153712).jpg (CC BY-SA 4.0, N509FZ)",
+      "accessed": "2026-12-02",
+      "note": "Right side of the nose, close, 2018-04-11: the SDG wheel and the English block's lettering and layout, measured against door 1's width."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:XiamenAir_Boeing_787-9_Dreamliner_B-1356_(United_Nations_special_livery)_taxiing_at_JFK_Airport.jpg",
+      "title": "XiamenAir Boeing 787-9 Dreamliner B-1356 (United Nations special livery) taxiing at JFK Airport.jpg (CC BY-SA 4.0, Adam Moreira)",
+      "accessed": "2026-12-02",
+      "note": "Left side, side-on from above, 2019-06-22. Fitted to shapes/B789.json (1-10 px off): where the white lower side ends behind the wing, and that the aft body is one blue (no darker belly band)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Tail_of_B-1356_(20180321101808).jpg",
+      "title": "Tail of B-1356 (20180321101808).jpg (CC BY-SA 4.0, N509FZ)",
+      "accessed": "2026-12-02",
+      "note": "Left side of the tail, close, 2018-03-21: the tone-on-tone SDG icon pattern on the fin and aft body."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:09192018_XiamenAir_B789_B-1356_KSEA_NASEDIT_(44747952442).jpg",
+      "title": "09192018 XiamenAir B789 B-1356 KSEA NASEDIT (44747952442).jpg (CC BY-SA 2.0, Nathan Coats)",
+      "accessed": "2026-12-02",
+      "note": "Left side of the nose, close, 2018-09-19: the Chinese SDG block and the 目 drawn as a slanted frame holding the SDG wheel."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Xiamen_Airlines_B787-9_(B-1356)_@_PEK,_Jan_2020.jpg",
+      "title": "Xiamen Airlines B787-9 (B-1356) @ PEK, Jan 2020.jpg (CC BY-SA 4.0, N509FZ)",
+      "accessed": "2026-12-02",
+      "note": "Left side from below on approach, 2020-01-02: checks the left side."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Xiamen_Airlines_B-1356_(United_Dream_Livery)_Boeing_787-9_Dreamliner_Melbourne_International_Airport_(MEL_YMML)_(52206298669).jpg",
+      "title": "Xiamen Airlines B-1356 (United Dream Livery) Boeing 787-9 Dreamliner Melbourne International Airport (MEL YMML) (52206298669).jpg (CC BY-SA 2.0, Mitchul Hope)",
+      "accessed": "2026-12-02",
+      "note": "Right side from below, 2022-07-10: the newest dated open photo; the scheme unchanged."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:B-1356_(aircraft)",
+      "title": "Category:B-1356 (aircraft) (Wikimedia Commons)",
+      "accessed": "2026-12-02",
+      "note": "41 photos, 2018-03 to 2022-07, all in this scheme."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "blue": {
+      "hex": "#1A8FE0",
+      "name": "Xiamen blue",
+      "official": false
+    },
+    "title": {
+      "hex": "#1E5BB0",
+      "name": "title blue",
+      "official": false
+    },
+    "cowl": {
+      "hex": "#E8EAEC",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "blue",
+    "areas": [
+      {
+        "name": "white lower forward side, under the blue that runs from the nose cap to the tail",
+        "color": "white",
+        "points": [
+          [
+            0.0,
+            -0.45
+          ],
+          [
+            0.02,
+            -0.2
+          ],
+          [
+            0.05,
+            -0.09
+          ],
+          [
+            0.09,
+            -0.02
+          ],
+          [
+            0.15,
+            0.01
+          ],
+          [
+            0.22,
+            0.012
+          ],
+          [
+            0.3,
+            -0.02
+          ],
+          [
+            0.38,
+            -0.06
+          ],
+          [
+            0.46,
+            -0.1
+          ],
+          [
+            0.54,
+            -0.12
+          ],
+          [
+            0.572,
+            -0.17
+          ],
+          [
+            0.566,
+            -0.42
+          ],
+          [
+            0.561,
+            -0.7
+          ],
+          [
+            0.558,
+            -1.0
+          ],
+          [
+            0.0,
+            -1.0
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          3,
+          1
+        ]
+      }
+    ],
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "fin": {
+    "base": "blue",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      4
+    ]
+  },
+  "wings": {
+    "top": "#BCC1C7",
+    "under": "#C9CDD2",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "cowl",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "CXA/egret",
+      "place": "fin",
+      "at": [
+        0.55,
+        0.32
+      ],
+      "height": 0.19,
+      "colors": [
+        "white"
+      ],
+      "description": "The egret in white on the blue fin, flying forward on both sides, as on the standard scheme.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Xiamen_Airlines_logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "mark": "CXA/egret",
+      "place": "fuselage",
+      "at": [
+        0.189,
+        0.355
+      ],
+      "height": 0.19,
+      "colors": [
+        "white"
+      ],
+      "description": "The egret small in white ahead of the Chinese title, flying forward on both sides.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "CXA/skyteam",
+      "place": "fuselage",
+      "at": [
+        0.065,
+        0.25
+      ],
+      "height": 0.19,
+      "colors": [
+        "white"
+      ],
+      "description": "The SkyTeam badge in white behind the cockpit.",
+      "reference": "https://commons.wikimedia.org/wiki/File:SkyTeam_Logo_2010.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "CXA/sdg-wheel",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.16,
+        -0.221
+      ],
+      "height": 0.234,
+      "colors": [
+        "#E5243B",
+        "#DDA63A",
+        "#4C9F38",
+        "#C5192D",
+        "#FF3A21",
+        "#26BDE2",
+        "#FCC30B",
+        "#A21942",
+        "#FD6925",
+        "#DD1367",
+        "#FD9D24",
+        "#BF8B2E",
+        "#3F7E44",
+        "#0A97D9",
+        "#56C02B",
+        "#00689D",
+        "#19486A"
+      ],
+      "description": "The UN's SDG colour wheel as the O of 'GOALS': a ring of 17 segments with white gaps, goal 1's red just clockwise of the top and the rest clockwise in the goals' order and colours.",
+      "reference": "https://www.un.org/sustainabledevelopment/news/communications-material/",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "CXA/sdg-mu",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.1835,
+        -0.448
+      ],
+      "height": 0.226,
+      "colors": [
+        "title",
+        "#E5243B",
+        "#DDA63A",
+        "#4C9F38",
+        "#C5192D",
+        "#FF3A21",
+        "#26BDE2",
+        "#FCC30B",
+        "#A21942",
+        "#FD6925",
+        "#DD1367",
+        "#FD9D24",
+        "#BF8B2E",
+        "#3F7E44",
+        "#0A97D9",
+        "#56C02B",
+        "#00689D",
+        "#19486A"
+      ],
+      "description": "The 目 of '目标' drawn as a forward-slanted blue frame (the character's outline) with the SDG colour wheel upright inside it.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        5
+      ]
+    },
+    {
+      "mark": "CXA/sdg-icons-tonal",
+      "place": "fuselage",
+      "at": [
+        0.7,
+        0.25
+      ],
+      "height": 1.2,
+      "colors": [
+        "#1679C8"
+      ],
+      "description": "The 17 SDG icons as line art in a slightly darker blue, tone on tone, scattered over the aft body behind the wing (a power button, sun, steaming bowl, buildings, houses among them). Faint: it reads only close up.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        4
+      ]
+    },
+    {
+      "mark": "CXA/sdg-icons-tonal",
+      "place": "fin",
+      "at": [
+        0.5,
+        0.45
+      ],
+      "height": 0.8,
+      "colors": [
+        "#1679C8"
+      ],
+      "description": "The same tone-on-tone icon pattern over the whole fin, behind the egret.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        4
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "厦门航空",
+      "place": "fuselage",
+      "at": [
+        0.2143,
+        0.268
+      ],
+      "height": 0.175,
+      "length": 0.0686,
+      "color": "white",
+      "style": "White Chinese sans with thin vertical rules between the characters, as on the standard scheme. On the right side it still runs from the nose.",
+      "type": {
+        "similar": [
+          "PingFang SC Regular",
+          "Source Han Sans SC"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "XIAMEN",
+      "place": "fuselage",
+      "at": [
+        0.3053,
+        0.284
+      ],
+      "height": 0.156,
+      "length": 0.0767,
+      "color": "white",
+      "style": "White bold geometric capitals, set tight against 'AIR'.",
+      "type": {
+        "similar": [
+          "Avenir Next Bold",
+          "Gotham Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ],
+      "side": "left"
+    },
+    {
+      "text": "AIR",
+      "place": "fuselage",
+      "at": [
+        0.3841,
+        0.284
+      ],
+      "height": 0.156,
+      "length": 0.026,
+      "color": "white",
+      "style": "The same face in a light weight, run on from 'XIAMEN'.",
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Gotham Book"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ],
+      "side": "left"
+    },
+    {
+      "text": "AIR",
+      "place": "fuselage",
+      "at": [
+        0.3053,
+        0.284
+      ],
+      "height": 0.156,
+      "length": 0.026,
+      "color": "white",
+      "style": "The same face in a light weight; on the right side it comes first from the nose.",
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Gotham Book"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        1
+      ],
+      "side": "right"
+    },
+    {
+      "text": "XIAMEN",
+      "place": "fuselage",
+      "at": [
+        0.3333,
+        0.284
+      ],
+      "height": 0.156,
+      "length": 0.0767,
+      "color": "white",
+      "style": "White bold geometric capitals, set tight against 'AIR'.",
+      "type": {
+        "similar": [
+          "Avenir Next Bold",
+          "Gotham Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        1
+      ],
+      "side": "right"
+    },
+    {
+      "text": "联合国",
+      "place": "fuselage",
+      "at": [
+        0.1282,
+        -0.344
+      ],
+      "height": 0.132,
+      "length": 0.0245,
+      "color": "title",
+      "style": "'United Nations' in blue, a bold upright Chinese sans, ahead of the SDG name.",
+      "type": {
+        "similar": [
+          "PingFang SC Semibold",
+          "Source Han Sans SC Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        5
+      ],
+      "side": "left"
+    },
+    {
+      "text": "大会通过",
+      "place": "fuselage",
+      "at": [
+        0.1291,
+        -0.46
+      ],
+      "height": 0.061,
+      "length": 0.0238,
+      "color": "title",
+      "style": "'Adopted by the General Assembly', small, thin and widely spaced under it.",
+      "type": {
+        "similar": [
+          "PingFang SC Regular",
+          "Source Han Sans SC"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        5
+      ],
+      "side": "left"
+    },
+    {
+      "text": "可持续发展",
+      "place": "fuselage",
+      "at": [
+        0.164,
+        -0.268
+      ],
+      "height": 0.117,
+      "length": 0.0575,
+      "color": "title",
+      "style": "'Sustainable development' in blue, a semibold Chinese sans slanted forward a little.",
+      "type": {
+        "similar": [
+          "PingFang SC Semibold",
+          "Source Han Sans SC Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        5
+      ],
+      "side": "left"
+    },
+    {
+      "text": "标",
+      "place": "fuselage",
+      "at": [
+        0.1918,
+        -0.561
+      ],
+      "height": 0.226,
+      "length": 0.019,
+      "color": "title",
+      "style": "The 标 of '目标' (goals), larger, on a second line; the 目 before it is the slanted frame holding the SDG wheel (a logo).",
+      "type": {
+        "similar": [
+          "PingFang SC Semibold",
+          "Source Han Sans SC Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        5
+      ],
+      "side": "left"
+    },
+    {
+      "text": "SUSTAINABLE",
+      "place": "fuselage",
+      "at": [
+        0.185,
+        -0.204
+      ],
+      "height": 0.1,
+      "length": 0.056,
+      "color": "title",
+      "style": "Heavy blue capitals, the SDG logotype's, the upper of two lines aft of 'GOALS' (reading from the tail on this side).",
+      "type": {
+        "similar": [
+          "Avenir Next Heavy",
+          "Gotham Black"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "side": "right"
+    },
+    {
+      "text": "DEVELOPMENT",
+      "place": "fuselage",
+      "at": [
+        0.185,
+        -0.338
+      ],
+      "height": 0.1,
+      "length": 0.056,
+      "color": "title",
+      "style": "The same, the lower line.",
+      "type": {
+        "similar": [
+          "Avenir Next Heavy",
+          "Gotham Black"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "side": "right"
+    },
+    {
+      "text": "G",
+      "place": "fuselage",
+      "at": [
+        0.169,
+        -0.338
+      ],
+      "height": 0.234,
+      "length": 0.014,
+      "color": "title",
+      "style": "'GOALS' in the same heavy blue capitals, twice the height; its O is the SDG wheel (a logo).",
+      "type": {
+        "similar": [
+          "Avenir Next Heavy",
+          "Gotham Black"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "side": "right"
+    },
+    {
+      "text": "ALS",
+      "place": "fuselage",
+      "at": [
+        0.121,
+        -0.338
+      ],
+      "height": 0.234,
+      "length": 0.031,
+      "color": "title",
+      "style": "The rest of 'GOALS', ahead of the wheel.",
+      "type": {
+        "similar": [
+          "Avenir Next Heavy",
+          "Gotham Black"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "side": "right"
+    },
+    {
+      "text": "Adopted by the UN General Assembly",
+      "place": "fuselage",
+      "at": [
+        0.152,
+        -0.44
+      ],
+      "height": 0.055,
+      "length": 0.089,
+      "color": "title",
+      "style": "A light italic line in blue under the block.",
+      "type": {
+        "similar": [
+          "Myriad Pro Light Italic",
+          "Frutiger Light Italic"
+        ],
+        "weight": 300,
+        "slantDeg": 10,
+        "width": "normal",
+        "strokes": "uniform",
+        "xHeight": 0.62
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "side": "right"
+    },
+    {
+      "text": "in support of the",
+      "place": "fuselage",
+      "at": [
+        0.5905,
+        -0.379
+      ],
+      "height": 0.425,
+      "length": 0.195,
+      "color": "white",
+      "style": "Tall white condensed lower case, light, from the wing to the aft door.",
+      "type": {
+        "similar": [
+          "Oswald Light",
+          "DIN Condensed Light"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.66
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        3
+      ],
+      "side": "left"
+    },
+    {
+      "text": "UN",
+      "place": "fuselage",
+      "at": [
+        0.7978,
+        -0.477
+      ],
+      "height": 0.483,
+      "length": 0.047,
+      "color": "white",
+      "style": "'UN' in heavier condensed white capitals, the same height, just behind door 4.",
+      "type": {
+        "similar": [
+          "Oswald SemiBold",
+          "DIN Condensed Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        3
+      ],
+      "side": "left"
+    },
+    {
+      "text": "in support of the",
+      "place": "fuselage",
+      "at": [
+        0.66,
+        -0.365
+      ],
+      "height": 0.425,
+      "length": 0.195,
+      "color": "white",
+      "style": "The same line on the right side, reading from the tail: 'in' aft by door 4.",
+      "type": {
+        "similar": [
+          "Oswald Light",
+          "DIN Condensed Light"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.66
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "side": "right"
+    },
+    {
+      "text": "UN",
+      "place": "fuselage",
+      "at": [
+        0.603,
+        -0.355
+      ],
+      "height": 0.43,
+      "length": 0.047,
+      "color": "white",
+      "style": "'UN' forward of the line on the right side, under the wing's root.",
+      "type": {
+        "similar": [
+          "Oswald SemiBold",
+          "DIN Condensed Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "side": "right"
+    }
+  ],
+  "notes": "Measured on the 787-9's measured shape from fitted photos: the left side on B-1356 at Heathrow (2021) and JFK (2019), the right side on the 2018 Beijing photos (that fit is 15-30 px off, so the right side's positions are checked against door 1's width on the close photo and are about ±0.01 of the body's length). The white lower side's top edge is one designed curve from the nose cap's foot to behind the wing, where it turns down to the belly ahead of the main gear. The aft body is one blue: it only looks darker underneath in the air. The title colours: white on the blue, a darker title blue on the white. The 目 and the wheel as the O of GOALS are logos placed in the titles' line, as on the aircraft. The 17 SDG icons in tone-on-tone line art (aft body, fin) are described only: at a few percent contrast they can't be measured off these photos. The wheel's colours are the UN's published ones; the photos agree. The registration and 'BOEING 787-9' small aft aren't drawn.",
+  "history": "Delivered new in this scheme in March 2018 as Xiamen Airlines' tribute to the UN Sustainable Development Goals (named 'United Dream'). Open photos run to July 2022; it was still reported flying in it in 2025 (spotter logs, evidence only)."
+}

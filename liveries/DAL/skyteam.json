@@ -1,0 +1,302 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "skyteam",
+  "airline": "DAL",
+  "name": "SkyTeam (Delta)",
+  "kind": "alliance",
+  "from": "2012",
+  "confidence": "high",
+  "drawnOn": "B738",
+  "description": "SkyTeam's alliance scheme on Delta's 737-800: a polished-silver fuselage with 'SKYTEAM' in large, widely spaced navy capitals over the forward windows and Delta's red widget and navy 'DELTA' under them. SkyTeam's swirl of three navy ribbons is painted large across the rear fuselage over the wing, running up to the crown. The fin and dorsal fillet are navy with the SkyTeam emblem in white (the open ring, the swirl and 'SKYTEAM' lettered round it). Silver engines, navy winglets.",
+  "sources": [
+    {
+      "url": "https://www.skyteam.com/en/about",
+      "title": "SkyTeam: about",
+      "accessed": "2026-12-02",
+      "note": "The alliance Delta co-founded in 2000; its member jets wear the alliance scheme."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N3758Y_-_Boeing_737-832_-_Delta_Air_Lines_(40725992240).jpg",
+      "title": "N3758Y - Boeing 737-832 - Delta Air Lines (40725992240).jpg (CC BY 2.0, Colin Brown)",
+      "accessed": "2026-12-02",
+      "note": "N3758Y right side taxiing at Atlanta, 2018-05-31, true side-on. Flipped and fitted to shapes/B738.json (nose, tail, fin tip, both doors; within about 20 px aft): the titles' ends and heights, the widget, the flag, the fin's emblem and the fuselage swirl's extent."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Boeing_737-832_N3758Y_(cn_30814-923)_Skyteam_(9869157946).jpg",
+      "title": "Delta Air Lines Boeing 737-832 N3758Y (cn 30814-923) Skyteam (9869157946).jpg (CC BY-SA 2.0, Tomás Del Coro)",
+      "accessed": "2026-12-02",
+      "note": "N3758Y left side, front quarter on approach at Las Vegas, 2013-09-19: the only left-side view. The widget ahead of 'DELTA', 'SKYTEAM' behind the forward door, the fin's emblem the same picture as on the right (ring and lettering on the aft side), the swirl's ribbons rising toward the nose."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_2001_Boeing_737-832_N3758Y_(cn_30814-923)_Skyteam_(18031129950).jpg",
+      "title": "Delta Air Lines 2001 Boeing 737-832 N3758Y (cn 30814-923) Skyteam (18031129950).jpg (CC BY-SA 2.0, Tomás Del Coro)",
+      "accessed": "2026-12-02",
+      "note": "N3758Y right side taking off at Las Vegas, 2015-05-28, in sun: the colours (silver body, navy fin and winglets)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N3758Y_Boeing_737_Delta_(7432719320).jpg",
+      "title": "N3758Y Boeing 737 Delta (7432719320).jpg (CC BY-SA 3.0, Aeroprints.com)",
+      "accessed": "2026-12-02",
+      "note": "N3758Y right side taking off, 2012-06-24: the scheme in its first year."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Boeing_737-800_landing_in_TPA.jpg",
+      "title": "Delta Air Lines Boeing 737-800 landing in TPA.jpg (CC BY 4.0, Matthew Groh)",
+      "accessed": "2026-12-02",
+      "note": "N3758Y right side landing at Tampa, 2023-11-07: the scheme unchanged, the latest open-licensed photo."
+    }
+  ],
+  "palette": {
+    "silver": {
+      "hex": "#C6CCD1",
+      "official": false,
+      "name": "polished-look silver"
+    },
+    "skyNavy": {
+      "hex": "#0B2160",
+      "official": false,
+      "name": "SkyTeam navy"
+    },
+    "white": {
+      "hex": "#F3F3F1",
+      "official": false
+    },
+    "red": {
+      "hex": "#C8102E",
+      "official": false,
+      "name": "widget red"
+    },
+    "darkRed": {
+      "hex": "#8E0A22",
+      "official": false,
+      "name": "widget's shaded facet"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false,
+      "name": "polished inlet lip"
+    },
+    "flagRed": {
+      "hex": "#B22234",
+      "official": false
+    },
+    "flagNavy": {
+      "hex": "#14215E",
+      "official": false
+    }
+  },
+  "finish": "metallic",
+  "fuselage": {
+    "base": "silver",
+    "areas": [],
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "skyNavy",
+    "rudder": "skyNavy",
+    "fillet": "skyNavy",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "stabilizer": {
+    "top": "silver",
+    "under": "silver"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "skyNavy",
+    "inner": "skyNavy",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "silver",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "SKT/skyteam",
+      "place": "fin",
+      "at": [
+        0.55,
+        0.485
+      ],
+      "height": 0.47,
+      "colors": [
+        "white"
+      ],
+      "description": "The SkyTeam emblem in white, large across the fin: an open ring, three ribbons swirling inside it, 'SKYTEAM' lettered round its open side. The same picture on both sides (ring and lettering on the aft side from the right, the forward side from the left), not mirrored.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Skyteam_Logo_Alliance.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "SKT/swirl",
+      "place": "fuselage",
+      "at": [
+        0.694,
+        0.035
+      ],
+      "height": 1.89,
+      "colors": [
+        "skyNavy"
+      ],
+      "description": "SkyTeam's swirl drawn huge in navy across the rear fuselage over the wing, about 8 m long and as tall as the body: three ribbons looping into each other, the big loop aft, their ends sweeping up and forward to the crown. Faces forward on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Skyteam_Logo_Alliance.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "DAL/widget",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.291,
+        -0.14
+      ],
+      "height": 0.18,
+      "colors": [
+        "red",
+        "darkRed"
+      ],
+      "description": "Delta's red widget just aft of 'DELTA' on the right, so it reads first.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Delta_logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "mark": "DAL/widget",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.169,
+        -0.14
+      ],
+      "height": 0.18,
+      "colors": [
+        "red",
+        "darkRed"
+      ],
+      "description": "Delta's red widget just ahead of 'DELTA' on the left.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Delta_logo.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        2
+      ]
+    },
+    {
+      "mark": "DAL/us-flag",
+      "place": "fuselage",
+      "at": [
+        0.818,
+        0.53
+      ],
+      "height": 0.15,
+      "colors": [
+        "flagRed",
+        "white",
+        "flagNavy"
+      ],
+      "description": "A small US flag beside the registration over the rear windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "SKYTEAM",
+      "place": "fuselage",
+      "at": [
+        0.181,
+        0.345
+      ],
+      "height": 0.3,
+      "length": 0.198,
+      "color": "skyNavy",
+      "style": "SkyTeam's wordmark: large, widely spaced navy capitals over the forward windows, from behind the forward door.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Futura Medium",
+          "Century Gothic"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "DELTA",
+      "place": "fuselage",
+      "at": [
+        0.1876,
+        -0.24
+      ],
+      "height": 0.18,
+      "length": 0.084,
+      "color": "skyNavy",
+      "style": "Delta's wordmark, small and navy under the forward windows, the widget leading it.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Whitney Semibold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on N3758Y's right side (Atlanta, 2018-05-31, flipped and fitted to shapes/B738.json with both doors). Commons has no side-on photo of the left side; its layout comes from a front-quarter view (Las Vegas, 2013-09-19), read by eye: 'SKYTEAM' and 'DELTA' cover the same stretch as on the right, the widget leading 'DELTA' on each side. 'SKYTEAM' runs x 0.181-0.379 with its baseline over the windows (y about 0.345) and capitals about 1.2 m tall; 'DELTA' x 0.188-0.272 under the windows; the widget at x 0.291 on the right. The fuselage swirl spans x about 0.59-0.80, from the crown down to y -0.71; it's the emblem's swirl stretched about 1.4 times along the body (2.1 : 1 against the emblem's 1.47 : 1). Its ribbons are 0.3-0.5 m wide linework, so it's a logo, not areas, and a renderer without the artwork shows the plain silver there. The fin's emblem is centred x 0.55, y 0.485, 0.47 of the fin's height. The registration (navy, over the rear windows) isn't drawn.",
+  "history": "Delta's SkyTeam 737-800: N3758Y has worn it since 2012 (dated Commons photos 2012-2023; it was in the standard 2007 livery in 2010-2011). New in this round; no SkyTeam scheme for Delta before."
+}

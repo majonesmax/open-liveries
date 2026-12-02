@@ -1,0 +1,805 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "30-years",
+  "airline": "NCR",
+  "name": "30 Glorious Years",
+  "kind": "special",
+  "from": "2021",
+  "confidence": "medium",
+  "drawnOn": "B744",
+  "description": "National's 30th-anniversary scheme, adapted from the Global SuperTanker's red and gold: a white upper fuselage over a red lower body that rises under the upper deck and sweeps down behind it, edged in front by a champagne band from the nose. A thin champagne swoosh runs down from behind the upper deck, crosses the side over the wing and runs aft along the red as a tapering band. 'NATIONAL' in gold heavy italic capitals on the red, led by a gold italic block (ahead on the left, aft on the right), 'www.nationalairlines.com' in gold under it, the name 'LORI' small on the nose, a gold '30 Glorious Years' emblem behind the upper deck door and 'We Deliver The World' in red script-like italics on the white aft. The fin is red along its leading edge and tip, gold behind, with two red swooshes and a red lower corner sweeping up to the trailing edge. White nacelles with a red triangle and a gold line, red tailplane and winglets.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N936CA_LAX_09.03.22_(52571081226).jpg",
+      "title": "N936CA LAX 09.03.22 (52571081226).jpg (CC BY-SA 2.0, Michael Steffen)",
+      "accessed": "2026-12-02",
+      "note": "747-400BCF N936CA, left side from below on approach to LAX, 2022-03-09. Fitted to shapes/B744-passenger.json (nose, tail, fin tip, the crown and belly 12 m back; camera about 22 degrees below): the red body's edge ahead of and behind the wing, the champagne band and swoosh, the titles' ends and heights, the emblem, the fin's fields (photo_trace fields, then redrawn as clean curves), the nacelles' triangle."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N936CA_-_Boeing_747-446(BCF)_-_National_Airlines_30th_Anniversary_scheme_BHX_301024.jpg",
+      "title": "N936CA - Boeing 747-446(BCF) - National Airlines 30th Anniversary scheme BHX 301024.jpg (CC BY 2.0, kitmasterbloke)",
+      "accessed": "2026-12-02",
+      "note": "N936CA left side from the front quarter, parked at Birmingham, 2024-10-31 (too foreshortened to fit): the red edge and the swoosh over the wing that the LAX photo's wing hides, the fin's bands, the red tailplane, the nacelle's red triangle and gold line. Shows the scheme still worn in late 2024."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N936CA_Boeing_747-446BCF_National_Airlines_STN_9.1.24_(53454401689).jpg",
+      "title": "N936CA Boeing 747-446BCF National Airlines STN 9.1.24 (53454401689).jpg (CC BY-SA 2.0, Colin Cooke Photo)",
+      "accessed": "2026-12-02",
+      "note": "N936CA right side climbing out of Stansted, 2024-01-09: the right side's layout, the block aft of 'NATIONAL', the emblem and 'LORI' as on the left, the winglet's red and gold."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#EEEFEF",
+      "official": false
+    },
+    "red": {
+      "hex": "#C8141E",
+      "official": false
+    },
+    "gold": {
+      "hex": "#B8975A",
+      "official": false,
+      "name": "the titles' and fin's gold"
+    },
+    "champagne": {
+      "hex": "#BBB09A",
+      "official": false,
+      "name": "the band and swoosh's pale gold"
+    },
+    "wingGray": {
+      "hex": "#C9CCD0",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C4C8CC",
+      "official": false,
+      "name": "polished inlet lip"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "hidden",
+    "areas": [
+      {
+        "name": "champagne swoosh: down from behind the upper deck, across the side over the wing, then aft along the red, tapering",
+        "color": "champagne",
+        "smooth": true,
+        "points": [
+          [
+            0.33,
+            0.37,
+            1
+          ],
+          [
+            0.381,
+            0.275
+          ],
+          [
+            0.43,
+            0.19
+          ],
+          [
+            0.482,
+            0.095
+          ],
+          [
+            0.55,
+            -0.05
+          ],
+          [
+            0.62,
+            -0.105
+          ],
+          [
+            0.69,
+            -0.125
+          ],
+          [
+            0.81,
+            -0.16
+          ],
+          [
+            0.89,
+            -0.235,
+            1
+          ],
+          [
+            0.89,
+            -0.4,
+            1
+          ],
+          [
+            0.55,
+            -0.4,
+            1
+          ],
+          [
+            0.5,
+            0.02
+          ],
+          [
+            0.43,
+            0.15
+          ],
+          [
+            0.38,
+            0.25
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "champagne band over the red from the nose, running into the red behind the upper deck",
+        "color": "champagne",
+        "smooth": true,
+        "points": [
+          [
+            0.0,
+            -0.5
+          ],
+          [
+            0.022,
+            -0.27
+          ],
+          [
+            0.065,
+            -0.04
+          ],
+          [
+            0.153,
+            0.075
+          ],
+          [
+            0.241,
+            0.17
+          ],
+          [
+            0.31,
+            0.175
+          ],
+          [
+            0.355,
+            0.07
+          ],
+          [
+            0.4,
+            -0.12,
+            1
+          ],
+          [
+            0.4,
+            -0.4,
+            1
+          ],
+          [
+            0.0,
+            -0.9
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "red lower body: rising under the upper deck, sweeping down behind it, low over the wing and rising a little aft to the tail",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.0,
+            -0.6
+          ],
+          [
+            0.021,
+            -0.44
+          ],
+          [
+            0.065,
+            -0.2
+          ],
+          [
+            0.109,
+            -0.115
+          ],
+          [
+            0.153,
+            -0.035
+          ],
+          [
+            0.197,
+            0.03
+          ],
+          [
+            0.241,
+            0.07
+          ],
+          [
+            0.285,
+            0.075
+          ],
+          [
+            0.33,
+            0.035
+          ],
+          [
+            0.365,
+            -0.07
+          ],
+          [
+            0.41,
+            -0.17
+          ],
+          [
+            0.47,
+            -0.265
+          ],
+          [
+            0.55,
+            -0.31
+          ],
+          [
+            0.68,
+            -0.305
+          ],
+          [
+            0.77,
+            -0.29
+          ],
+          [
+            0.86,
+            -0.26
+          ],
+          [
+            0.94,
+            -0.235
+          ],
+          [
+            1.0,
+            -0.21
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            -1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "gold italic block ahead of the title (left)",
+        "color": "gold",
+        "side": "left",
+        "points": [
+          [
+            0.113,
+            -0.31,
+            1
+          ],
+          [
+            0.139,
+            -0.31,
+            1
+          ],
+          [
+            0.148,
+            -0.11,
+            1
+          ],
+          [
+            0.122,
+            -0.11,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "gold italic block aft of the title (right)",
+        "color": "gold",
+        "side": "right",
+        "points": [
+          [
+            0.293,
+            -0.31,
+            1
+          ],
+          [
+            0.319,
+            -0.31,
+            1
+          ],
+          [
+            0.31,
+            -0.11,
+            1
+          ],
+          [
+            0.284,
+            -0.11,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          2
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "gold",
+    "rudder": "gold",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "red leading edge, widening over the tip",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.28,
+            0.0
+          ],
+          [
+            0.265,
+            0.14
+          ],
+          [
+            0.25,
+            0.32
+          ],
+          [
+            0.255,
+            0.5
+          ],
+          [
+            0.28,
+            0.66
+          ],
+          [
+            0.34,
+            0.78
+          ],
+          [
+            0.42,
+            0.85
+          ],
+          [
+            0.53,
+            0.91
+          ],
+          [
+            0.67,
+            0.955
+          ],
+          [
+            0.8,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "upper red swoosh, from a point mid-fin to the trailing edge",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.36,
+            0.335,
+            1
+          ],
+          [
+            0.395,
+            0.465
+          ],
+          [
+            0.49,
+            0.565
+          ],
+          [
+            0.66,
+            0.632
+          ],
+          [
+            0.83,
+            0.655
+          ],
+          [
+            1.0,
+            0.665
+          ],
+          [
+            1.0,
+            0.618
+          ],
+          [
+            0.83,
+            0.605
+          ],
+          [
+            0.62,
+            0.55
+          ],
+          [
+            0.47,
+            0.455
+          ],
+          [
+            0.405,
+            0.38
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "lower red swoosh, from the root to the trailing edge",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.45,
+            0.04,
+            1
+          ],
+          [
+            0.47,
+            0.14
+          ],
+          [
+            0.55,
+            0.275
+          ],
+          [
+            0.68,
+            0.355
+          ],
+          [
+            0.83,
+            0.378
+          ],
+          [
+            1.0,
+            0.392
+          ],
+          [
+            1.0,
+            0.352
+          ],
+          [
+            0.83,
+            0.338
+          ],
+          [
+            0.67,
+            0.297
+          ],
+          [
+            0.56,
+            0.215
+          ],
+          [
+            0.5,
+            0.11
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "red lower trailing corner",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.57,
+            0.0
+          ],
+          [
+            0.6,
+            0.06
+          ],
+          [
+            0.67,
+            0.115
+          ],
+          [
+            0.81,
+            0.15
+          ],
+          [
+            1.0,
+            0.162
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "red",
+    "under": "red",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "red",
+    "inner": "red",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "areas": [
+      {
+        "name": "thin gold line along the top of the fan cowl",
+        "color": "gold",
+        "points": [
+          [
+            0.0,
+            0.52,
+            1
+          ],
+          [
+            0.48,
+            0.52,
+            1
+          ],
+          [
+            0.48,
+            0.6,
+            1
+          ],
+          [
+            0.0,
+            0.6,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "red triangle: the fan cowl's forward part, cut by a diagonal from its upper aft corner down to the inlet's bottom",
+        "color": "red",
+        "points": [
+          [
+            0.0,
+            0.4,
+            1
+          ],
+          [
+            0.42,
+            0.4,
+            1
+          ],
+          [
+            0.0,
+            -0.85,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "NCR/30-glorious-years",
+      "place": "fuselage",
+      "at": [
+        0.3075,
+        0.4
+      ],
+      "height": 0.62,
+      "colors": [
+        "gold"
+      ],
+      "description": "The anniversary emblem in gold outline: a large calligraphic '3' and '0' whose strokes loop into each other, with 'GLORIOUS YEARS OF' and a small National wordmark lettered inside the '0'. Behind the upper deck door on both sides.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "NATIONAL",
+      "place": "fuselage",
+      "at": [
+        0.146,
+        -0.36
+      ],
+      "height": 0.27,
+      "length": 0.135,
+      "color": "gold",
+      "style": "National's heavy italic capitals in gold on the red, tightly set, the block ahead of them on the left and aft of them on the right.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Futura Extra Bold Oblique",
+          "Helvetica Neue Black Italic"
+        ],
+        "weight": 800,
+        "slantDeg": 14,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "www.nationalairlines.com",
+      "place": "fuselage",
+      "at": [
+        0.108,
+        -0.6
+      ],
+      "height": 0.16,
+      "length": 0.131,
+      "color": "gold",
+      "style": "Plain sans in gold, under the title.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Arial",
+          "Helvetica"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      }
+    },
+    {
+      "text": "LORI",
+      "place": "fuselage",
+      "at": [
+        0.049,
+        -0.5
+      ],
+      "height": 0.137,
+      "length": 0.018,
+      "color": "gold",
+      "style": "The aircraft's name, small gold italic capitals under the cockpit.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Medium Italic",
+          "Arial Italic"
+        ],
+        "weight": 500,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "We Deliver The World",
+      "place": "fuselage",
+      "at": [
+        0.6775,
+        0.08
+      ],
+      "height": 0.24,
+      "length": 0.118,
+      "color": "red",
+      "style": "The slogan in red light italic sans on the white aft fuselage, over the wing's trailing edge.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Arial Italic",
+          "Helvetica Oblique"
+        ],
+        "weight": 400,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.72
+      }
+    }
+  ],
+  "notes": "Measured on N936CA's left side (LAX 2022-03-09, fitted to shapes/B744-passenger.json, the converted 747-400BCF's long upper deck) and checked on Birmingham 2024-10-31 (left, front quarter) and Stansted 2024-01-09 (right). The red body's edge: up to y 0.075 under the upper deck at x 0.27-0.29, down through y -0.17 at x 0.41 and -0.31 over the wing (x 0.55-0.68, under the wing in the LAX photo, so its lowest stretch is read off the Birmingham photo and is less sure), to -0.21 at the tail. 'NATIONAL' runs x 0.146-0.281 with capitals about 1.4 m tall, much smaller and lower than on the standard scheme; the LAX photo's angle tilts it, so its baseline is the average of both ends. 'We Deliver The World' is hidden at its start by the wing on that photo: its end (x 0.796) is measured and its start placed by its letters' spacing. The fin's fields were read off the fitted photo and redrawn as smooth curves, the swooshes' pointed starts as corners. The winglets are red with gold stripes like the fin's (not drawn). The block on the right side is placed by the standard scheme's layout and the Stansted photo, not fitted. The registration and small US flag on the aft fuselage aren't drawn.",
+  "history": "Painted for National's 30th anniversary on the 747-400BCF N936CA when it returned to service in 2021, adapted from the red and gold of the Global SuperTanker 747 (Colin Cooke's Stansted caption). Still worn in 2024 (Stansted January, Birmingham October)."
+}

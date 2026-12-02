@@ -1,0 +1,333 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "airsorayama-silver",
+  "airline": "SJX",
+  "name": "AIRSORAYAMA Silver",
+  "kind": "special",
+  "from": "2026-07",
+  "confidence": "medium",
+  "drawnOn": "A35K",
+  "description": "A collaboration with the artist Hajime Sorayama on one A350-1000. The whole aircraft is a liquid-metal silver (a non-mirror metallic paint made for it with Pantone), with gold accents. Along the lower forward fuselage a gold band sweeps up from under the nose gear to a point under the forward cabin, a slim navy blade tucked under its tip, then runs level to the wing: the side-view edges of a 'mechanical shark' drawn on the belly. 'STARLUX' and 'AIRSORAYAMA' in thin white extended capitals above the forward windows. The fin is plain silver with STARLUX's two slanted bars in pale silver and a white eight-point star; no weave. Silver engines, light wings. Its sister B-58554 is the Gold version.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_A350-1041_B-58553_-_TPE_RCTP_-_05-JUL-2026.jpg",
+      "title": "Starlux Airlines A350-1041 B-58553 - TPE RCTP - 05-JUL-2026.jpg (CC BY-SA 4.0, Steven Byles)",
+      "accessed": "2026-12-02",
+      "note": "B-58553, left side taxiing at Taoyuan, 2026-07-05, true side-on: fitted to the A350-1000 shape (doors 1 and 4, nose, fin; 1–18 px). Every measurement: belly band and blade, titles, fin bars and star, colors."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:RCTP_l_05-JUL-2026_-_55374026067.jpg",
+      "title": "RCTP l 05-JUL-2026 - 55374026067.jpg (CC BY-SA 4.0, Steven Byles)",
+      "accessed": "2026-12-02",
+      "note": "B-58553, left side ten seconds later against a different background: confirms the gold band and navy blade are paint, not reflections, and the titles and fin."
+    },
+    {
+      "url": "https://www.businesswire.com/news/home/20260127386011/en",
+      "title": "Business Wire: STARLUX Airlines and Hajime Sorayama unveil AIRSORAYAMA on two Airbus A350-1000 aircraft (2026-01-27)",
+      "accessed": "2026-12-02",
+      "note": "Evidence only: the two jets (B-58553 Silver, B-58554 Gold), the custom metallic paints, the shark motif on the belly and the co-branded logo on the fuselage, belly, wingtips and crown."
+    },
+    {
+      "url": "https://airwaysmag.com/new-post/starlux-airsorayama-a350-1000-delivery-ceremony",
+      "title": "Airways: STARLUX AIRSORAYAMA A350-1000 delivery ceremony",
+      "accessed": "2026-12-02",
+      "note": "Evidence only: the Silver jet delivered from Toulouse to Taoyuan in early July 2026."
+    }
+  ],
+  "commemorates": "STARLUX's collaboration with the artist Hajime Sorayama",
+  "palette": {
+    "silver": {
+      "hex": "#727A83",
+      "official": false,
+      "name": "liquid-metal silver (custom Pantone metallic)"
+    },
+    "gold": {
+      "hex": "#968460",
+      "official": false,
+      "name": "gold accent"
+    },
+    "navy": {
+      "hex": "#1C2130",
+      "official": false,
+      "name": "STARLUX navy"
+    },
+    "paleSilver": {
+      "hex": "#D0D5D8",
+      "official": false
+    },
+    "white": {
+      "hex": "#F2F2F3",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#D4D8DC",
+      "official": false
+    },
+    "engineSilver": {
+      "hex": "#8E959C",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    }
+  },
+  "finish": "metallic",
+  "fuselage": {
+    "base": "silver",
+    "areas": [
+      {
+        "name": "gold band of the belly's shark: a blade sweeping up from under the nose gear to a point under the forward cabin, then level to the wing (aft of the engine unseen)",
+        "color": "gold",
+        "smooth": true,
+        "points": [
+          [
+            0.095,
+            -1
+          ],
+          [
+            0.1081,
+            -0.74
+          ],
+          [
+            0.1452,
+            -0.556
+          ],
+          [
+            0.1669,
+            -0.513
+          ],
+          [
+            0.1887,
+            -0.474
+          ],
+          [
+            0.2022,
+            -0.476,
+            1
+          ],
+          [
+            0.2536,
+            -0.533,
+            1
+          ],
+          [
+            0.3348,
+            -0.553
+          ],
+          [
+            0.394,
+            -0.598
+          ],
+          [
+            0.44,
+            -0.73,
+            1
+          ],
+          [
+            0.45,
+            -1
+          ]
+        ]
+      },
+      {
+        "name": "navy blade under the gold band's point",
+        "color": "navy",
+        "smooth": true,
+        "points": [
+          [
+            0.14,
+            -1
+          ],
+          [
+            0.1613,
+            -0.644
+          ],
+          [
+            0.2,
+            -0.55
+          ],
+          [
+            0.2482,
+            -0.52,
+            1
+          ],
+          [
+            0.2209,
+            -0.603
+          ],
+          [
+            0.1883,
+            -0.721
+          ],
+          [
+            0.17,
+            -1
+          ]
+        ]
+      }
+    ],
+    "radome": {
+      "color": "silver"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "silver",
+    "mirrored": true,
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "engineSilver",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "SJX/bars",
+      "place": "fin",
+      "at": [
+        0.52,
+        0.47
+      ],
+      "height": 0.44,
+      "colors": [
+        "paleSilver"
+      ],
+      "description": "STARLUX's two slanted bars, pale silver on the silver fin, high on the fin as on the standard scheme.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_A350-1041_B-58553_-_TPE_RCTP_-_05-JUL-2026.jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "SJX/star",
+      "place": "fin",
+      "at": [
+        0.78,
+        0.58
+      ],
+      "height": 0.13,
+      "colors": [
+        "white"
+      ],
+      "description": "A white star aft of the bars: long points up, down, fore and aft and short ones on the diagonals.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_A350-1041_B-58553_-_TPE_RCTP_-_05-JUL-2026.jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "STARLUX",
+      "mark": "SJX/wordmark",
+      "place": "fuselage",
+      "at": [
+        0.2185,
+        0.25
+      ],
+      "height": 0.2,
+      "length": 0.095,
+      "color": "white",
+      "style": "STARLUX's wordmark in thin white extended capitals above the windows behind door 1 (the A's have no crossbar).",
+      "type": {
+        "similar": [
+          "Michroma",
+          "Eurostile Extended"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "AIRSORAYAMA",
+      "mark": "SJX/airsorayama",
+      "place": "fuselage",
+      "at": [
+        0.3544,
+        0.22
+      ],
+      "height": 0.197,
+      "length": 0.154,
+      "color": "white",
+      "style": "The collaboration's name in the same thin extended lettering, above the windows behind door 2: crossbar-less A's, the O crossed by a line.",
+      "type": {
+        "similar": [
+          "Michroma",
+          "Eurostile Extended"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "B-58553",
+      "registration": true,
+      "place": "fuselage",
+      "at": [
+        0.1186,
+        -0.087
+      ],
+      "height": 0.077,
+      "length": 0.0254,
+      "color": "white",
+      "style": "The registration in small white capitals under the windows behind door 1.",
+      "type": {
+        "similar": [
+          "Helvetica Neue Medium",
+          "Arial"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "notes": "Only the left side is known: the two open photos (2026-07-05) are both of it, and no openly licensed photo of the right side or the belly was found. The right side is drawn as the left, which is an assumption. The shark is on the belly and is seen here only as the edges of its gold and navy where they come up the side; its linework under the belly isn't drawn, and the two areas close along the belly's centerline, so from below they read as a plain gold panel with a navy edge: a stand-in. A second small registration high on the aft fuselage ahead of the fin isn't drawn. The gold looks dark bronze in the photos because it's in the belly's shade; its tone is estimated, as is the silver's (both photos are in bright overcast light). Aft of the engine the belly is hidden, so where the gold band ends under the wing is a guess kept short. The press says the AIRSORAYAMA logo is also on the belly, the wingtips and the crown: the crown's large titles show only edge-on and the right winglet's from inside, so they're left out. Small 'AIRBUS A350-1000' lettering not drawn.",
+  "history": "New scheme. Unveiled 2026-01-27 with its Gold sister and delivered to Taoyuan in July 2026."
+}
