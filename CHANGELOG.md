@@ -3,6 +3,20 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.02.3
+
+Compared with 2026.12.02.2. Totals: 406 schemes (383 drawn) from 214 airlines. 1506 tagged airframes. 83 shapes.
+
+### Schemes
+
+- Changes 6 schemes (the fields that differ):
+  - `AAL/american-100-america250-commemorative` America250 decal: fuselage
+  - `AAL/eagle` American Eagle (2013 livery): fuselage
+  - `AAL/oneworld` oneworld (2013 livery): fuselage
+  - `AAL/standard` 2013 livery: fuselage
+  - `KAL/standard` 2025 livery: fuselage
+  - `SJX/airsorayama-silver` AIRSORAYAMA Silver: fuselage
+
 ## 2026.12.02.2
 
 Compared with 2026.12.02. Totals: 406 schemes (383 drawn) from 214 airlines. 1506 tagged airframes. 83 shapes.
