@@ -1,0 +1,509 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "star-alliance",
+  "airline": "ANA",
+  "name": "Star Alliance (ANA)",
+  "kind": "alliance",
+  "confidence": "high",
+  "drawnOn": "B789",
+  "description": "Fuselage: all white. Titles: very large, thin, widely spaced 'STAR ALLIANCE' in black capitals from just behind the forward door to over the wing, the windows through their lower half; ANA's blue logo ('ANA' with its two-bar slash) small and low under the forward windows; the small grey Star Alliance star behind the cockpit. Tail: black fin with a light grey leading edge and the Star Alliance star (five white faceted triangles) large across its middle. White engines.",
+  "sources": [
+    {
+      "url": "https://www.staralliance.com/en/about",
+      "title": "Star Alliance: about",
+      "accessed": "2026-12-02",
+      "note": "The alliance ANA founded in 1997; member jets wear the alliance scheme."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:ANA_JA872A_at_LAX_(55038654071).jpg",
+      "title": "ANA JA872A at LAX (55038654071).jpg (CC BY-SA 4.0, Liam Thompson)",
+      "accessed": "2026-12-02",
+      "note": "Sister 787-9 JA872A in the same scheme, right side, level and side-on at LAX, 2026-01-10: fitted to shapes/B789.json (nose, tail, fin, doors 1 and 4; within about 13 px, 0.4 m). The right side's 'STAR ALLIANCE', the ANA logo with its slash ahead of the letters, the cockpit star, the fin's star and the aft flag read off it (measured)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Haneda-Airport-Terminal3---2025-06-15_027.jpg",
+      "title": "Haneda-Airport-Terminal3---2025-06-15 027.jpg (CC BY 4.0, Yuki Uchida)",
+      "accessed": "2026-12-02",
+      "note": "JA880A left side from the terminal, 2025-06-15, small but side-on: fitted to shapes/B789.json (within 8 px, about 0.6 m). The left side's 'STAR ALLIANCE', ANA logo, cockpit star, fin star and aft flag read off it (measured)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:JA880A_(55049235454).jpg",
+      "title": "JA880A (55049235454).jpg (CC BY-SA 4.0, Liam Thompson)",
+      "accessed": "2026-12-02",
+      "note": "JA880A left side from below and behind on approach to LAX, 2026-01-17: the black fin and its star, the title's aft letters, white engines, registration and 'Air Japan' with the flag aft."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:JA880A_(55048976221).jpg",
+      "title": "JA880A (55048976221).jpg (CC BY-SA 4.0, Liam Thompson)",
+      "accessed": "2026-12-02",
+      "note": "JA880A left front three-quarter on approach to LAX, 2026-01-17: the nose is plain white (no paint wraps it), the small star behind the cockpit, the blue ANA logo with the slash aft of the letters, the fin's light leading edge."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:ANA_All_Nippon_Airways_B787-981,_JA880A,_MSN_447_(07_2016),_as_NH_126_Tokyo_(HND)_-_Los_Angeles_(LAX),_Flight_time_9_36_(54206846789).jpg",
+      "title": "ANA All Nippon Airways B787-981, JA880A … NH 126 … (54206846789).jpg (CC BY 2.0)",
+      "accessed": "2026-12-02",
+      "note": "JA880A right side at LAX, 2024-12-09, still in ANA's standard Triton Blue: it was repainted in this scheme between 2024-12-09 and 2025-06-15."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:ANA_JA872A_787-9_HND_26-09-2024.jpg",
+      "title": "ANA JA872A 787-9 HND 26-09-2024.jpg (CC BY 4.0, BWard 1997)",
+      "accessed": "2026-12-02",
+      "note": "JA872A right rear three-quarter at Haneda, 2024-09-26: the fin's star and the title's aft half, white engines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:ANA_Star_Alliance_Livery_787.png",
+      "title": "ANA Star Alliance Livery 787.png (CC BY-SA 4.0, Vismay Bhadra)",
+      "accessed": "2026-12-02",
+      "note": "787-9 JA899A right front three-quarter, 2019-10-29: the same layout on ANA's 787-9s since at least 2019."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F7",
+      "official": false
+    },
+    "starBlack": {
+      "hex": "#191D29",
+      "official": false,
+      "name": "Star Alliance black (navy-black in shade)"
+    },
+    "starWhite": {
+      "hex": "#ECEEF0",
+      "official": false,
+      "name": "the star's lit facets"
+    },
+    "starGray": {
+      "hex": "#9AA1A9",
+      "official": false,
+      "name": "the star's shaded facets"
+    },
+    "edgeGray": {
+      "hex": "#C4C8CD",
+      "official": false,
+      "name": "the fin's leading edge"
+    },
+    "smallStar": {
+      "hex": "#8E9399",
+      "official": false,
+      "name": "the cockpit star's grey"
+    },
+    "triton": {
+      "hex": "#1F3F9E",
+      "official": false,
+      "name": "Triton Blue"
+    },
+    "mohican": {
+      "hex": "#1BA6E4",
+      "official": false,
+      "name": "Mohican Blue"
+    },
+    "red": {
+      "hex": "#D7263D",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false,
+      "name": "polished inlet lip"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "ANA logo's slash, left side (aft of the letters): Triton Blue bar",
+        "color": "triton",
+        "side": "left",
+        "points": [
+          [
+            0.1657,
+            -0.365
+          ],
+          [
+            0.1735,
+            -0.365
+          ],
+          [
+            0.1845,
+            -0.12
+          ],
+          [
+            0.1767,
+            -0.12
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          4
+        ]
+      },
+      {
+        "name": "ANA logo's slash, left side: Mohican Blue bar",
+        "color": "mohican",
+        "side": "left",
+        "points": [
+          [
+            0.1735,
+            -0.365
+          ],
+          [
+            0.1757,
+            -0.365
+          ],
+          [
+            0.1867,
+            -0.12
+          ],
+          [
+            0.1845,
+            -0.12
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          4
+        ]
+      },
+      {
+        "name": "ANA logo's slash, right side (ahead of the letters): Triton Blue bar",
+        "color": "triton",
+        "side": "right",
+        "points": [
+          [
+            0.15,
+            -0.385
+          ],
+          [
+            0.159,
+            -0.385
+          ],
+          [
+            0.151,
+            -0.128
+          ],
+          [
+            0.1395,
+            -0.128
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "ANA logo's slash, right side: Mohican Blue bar",
+        "color": "mohican",
+        "side": "right",
+        "points": [
+          [
+            0.1475,
+            -0.385
+          ],
+          [
+            0.15,
+            -0.385
+          ],
+          [
+            0.1395,
+            -0.128
+          ],
+          [
+            0.137,
+            -0.128
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "fin": {
+    "base": "starBlack",
+    "rudder": "starBlack",
+    "fillet": "starBlack",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "light grey leading edge",
+        "color": "edgeGray",
+        "points": [
+          [
+            -0.05,
+            -0.05
+          ],
+          [
+            0.04,
+            -0.05
+          ],
+          [
+            0.045,
+            1.05
+          ],
+          [
+            -0.05,
+            1.05
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          4
+        ]
+      }
+    ],
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "pylon": "white",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      3,
+      4
+    ]
+  },
+  "logos": [
+    {
+      "mark": "SAL/star-alliance",
+      "place": "fin",
+      "at": [
+        0.59,
+        0.33
+      ],
+      "height": 0.45,
+      "colors": [
+        "starWhite",
+        "starGray"
+      ],
+      "description": "The Star Alliance star large across the black fin's middle: five white triangles, each faceted like a low pyramid (one face lit, two shaded), round a pentagon, about as wide as the chord there.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Star_Alliance_Logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "SAL/star-alliance",
+      "place": "fuselage",
+      "at": [
+        0.07,
+        0.256
+      ],
+      "height": 0.15,
+      "colors": [
+        "smallStar",
+        "white"
+      ],
+      "description": "The small grey Star Alliance star just behind the cockpit windows, ahead of the forward door, as on ANA's standard.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "mark": "ANA/japan-flag",
+      "place": "fuselage",
+      "at": [
+        0.76,
+        -0.062
+      ],
+      "height": 0.08,
+      "colors": [
+        "white",
+        "red"
+      ],
+      "side": "left",
+      "description": "A small Japanese flag after 'Air Japan', above 'BOEING 787-9', ahead of the aft door.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        2,
+        3
+      ]
+    },
+    {
+      "mark": "ANA/japan-flag",
+      "place": "fuselage",
+      "at": [
+        0.78,
+        -0.1
+      ],
+      "height": 0.08,
+      "colors": [
+        "white",
+        "red"
+      ],
+      "side": "right",
+      "description": "The same small flag on the right, beside 'Air Japan' ahead of the aft door.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "STAR ALLIANCE",
+      "mark": "SAL/wordmark",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.121,
+        0.024
+      ],
+      "height": 0.55,
+      "length": 0.51,
+      "color": "starBlack",
+      "style": "The Star Alliance wordmark: very large, thin, widely spaced geometric capitals from just behind the forward door to over the wing, the windows through their lower half.",
+      "type": {
+        "similar": [
+          "Futura Light",
+          "Avenir Next Ultra Light",
+          "Century Gothic"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "STAR ALLIANCE",
+      "mark": "SAL/wordmark",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.134,
+        0.04
+      ],
+      "height": 0.54,
+      "length": 0.518,
+      "color": "starBlack",
+      "style": "The same wordmark on the right, measured on JA872A: it starts about 2 m behind the forward door and ends over the wing.",
+      "type": {
+        "similar": [
+          "Futura Light",
+          "Avenir Next Ultra Light",
+          "Century Gothic"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        6
+      ]
+    },
+    {
+      "text": "ANA",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.12,
+        -0.367
+      ],
+      "height": 0.245,
+      "length": 0.044,
+      "color": "triton",
+      "style": "The ANA wordmark in Triton Blue, low under the forward windows between doors 1 and 2, its two-bar slash after it (aft, drawn as areas).",
+      "type": {
+        "similar": [
+          "Eurostile Extended Black",
+          "Microgramma Bold Extended"
+        ],
+        "weight": 800,
+        "slantDeg": 18,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        2,
+        4
+      ]
+    },
+    {
+      "text": "ANA",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.162,
+        -0.378
+      ],
+      "height": 0.225,
+      "length": 0.045,
+      "color": "triton",
+      "style": "The ANA wordmark on the right: the slash (drawn as areas) is ahead of the letters, so the logo reads 'ANA' then the slash from this side too.",
+      "type": {
+        "similar": [
+          "Eurostile Extended Black",
+          "Microgramma Bold Extended"
+        ],
+        "weight": 800,
+        "slantDeg": 18,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        7
+      ]
+    }
+  ],
+  "notes": "Measured on two 787-9s in the same scheme: the left side on JA880A (2025-06-15, fitted to shapes/B789.json) and the right on sister ship JA872A (2026-01-10, fitted the same way), checked on JA880A's 2026-01-17 approach photos. 'STAR ALLIANCE' runs x 0.121-0.631 on the left and 0.134-0.652 on the right (about a metre further aft, read on another airframe and a sharper photo), baseline just over the window line's bottom, cap height to y about 0.57. ANA's logo is low under the forward windows (x 0.12-0.19 left, 0.14-0.21 right), smaller than on the standard scheme. The fin's star is centred x 0.55 (right) to 0.63 (left) in fin space, drawn at 0.59. The nose is plain white: nothing wraps it. Not drawn: the registration (black, aft), 'Air Japan' and 'BOEING 787-9' in small black lettering by the aft flag, and the door markings. Wings and tailplane seen only from below in grey.",
+  "history": "New 2026-12-02. ANA has flown Star Alliance jets since the alliance's early years; 787-9 JA899A wore this layout in 2019 and JA872A by 2024-09. JA880A was repainted into it between 2024-12-09 (standard, LAX) and 2025-06-15."
+}

@@ -3,6 +3,52 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.03
+
+Compared with 2026.12.02.3. Totals: 422 schemes (399 drawn) from 214 airlines. 1530 tagged airframes. 83 shapes.
+
+### Schemes
+
+- Adds 16 schemes:
+  - `AAL/medal-of-honor` Flagship Valor (Medal of Honor)
+  - `AAL/stand-up-to-cancer` Stand Up To Cancer
+  - `AAY/raider-nation` Raider Nation
+  - `AAY/vegas-golden-knights` Vegas Golden Knights
+  - `ANA/pikachu-jet` Pikachu Jet NH (ピカチュウジェットNH)
+  - `ANA/star-alliance` Star Alliance (ANA)
+  - `AVA/star-alliance` Star Alliance (Avianca)
+  - `CMP/star-alliance` Star Alliance (Copa)
+  - `CPA/cargo-80th-anniversary` Cathay Cargo 80th anniversary (lettuce-leaf retro)
+  - `DAL/thank-you` Thank You
+  - `DLH/star-alliance` Star Alliance (Lufthansa)
+  - `JBU/bluemanity` Bluemanity
+  - `JBU/bluericua` Bluericua (Puerto Rico)
+  - `JBU/for-good` JetBlue for Good (Blue By Popular Demand)
+  - `JBU/retro` What's Old Is Blue Again (retro)
+  - `KLM/skyteam` SkyTeam (KLM)
+- Changes 1 scheme (the fields that differ):
+  - `DAL/skyteam` SkyTeam (Delta): logos
+
+### Airframes
+
+- Tags 24 airframes. By airline:
+  - `AAL` American Airlines: tags 4 airframes (N162AA, N167AN, N791AN, N796AN).
+  - `AAY` Allegiant Air: tags 2 airframes (N302NV, N328NV).
+  - `ANA` All Nippon Airways: tags 2 airframes (JA880A, JA894A).
+  - `ASA` Alaska Airlines: tags 1 airframe (N491AS).
+  - `AVA` Avianca: tags 2 airframes (N342AV, N689TA).
+  - `CMP` Copa Airlines: tags 2 airframes (HP-1728CMP, HP-1830CMP).
+  - `CPA` Cathay Pacific: tags 1 airframe (B-LJE).
+  - `DAL` Delta Air Lines: tags 3 airframes (N3761R, N381DN, N391DN).
+  - `DLH` Lufthansa: tags 1 airframe (D-AIGN).
+  - `JBU` JetBlue: tags 4 airframes (N598JB, N763JB, N779JB, N809JB).
+  - `KLM` KLM Royal Dutch Airlines: tags 1 airframe (PH-BVD).
+  - `UAL` United Airlines: tags 1 airframe (N76522).
+
+### Docs and tools
+
+- Changes `README.md`, `leads.tsv`.
+
 ## 2026.12.02.3
 
 Compared with 2026.12.02.2. Totals: 406 schemes (383 drawn) from 214 airlines. 1506 tagged airframes. 83 shapes.

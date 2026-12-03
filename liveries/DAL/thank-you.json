@@ -1,0 +1,615 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "thank-you",
+  "airline": "DAL",
+  "name": "Thank You",
+  "kind": "special",
+  "from": "2020-02-14",
+  "confidence": "medium",
+  "drawnOn": "A321",
+  "description": "Delta's 2007 standard paint (white over a narrow navy belly, navy engines, the widget fin) with 'THANK YOU' in huge red capitals about 2 m tall along both sides, from just ahead of door 2 to above the wing's trailing edge, running from under the windows to above them. Every one of Delta's roughly 90,000 employees' names is lettered small inside the red letters. The usual widget and 'DELTA' sit over the forward windows, and four navy lines on the nose read 'DEDICATED TO / THE WORLD'S BEST / EMPLOYEES & / CUSTOMERS'.",
+  "sources": [
+    {
+      "url": "https://news.delta.com/following-16b-profit-sharing-payout-delta-unveils-thank-you-plane-featuring-all-90000-employee-0",
+      "title": "Delta News Hub: Following $1.6B profit sharing payout, Delta unveils 'thank you' plane featuring all 90,000 employee names",
+      "accessed": "2026-12-02",
+      "note": "Unveiled 2020-02-14 at Atlanta: an A321 lettered 'THANK YOU' with every employee's name in the letters (the release said for about a year)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N391DN_-_Airbus_A321-211_-_Delta_Air_Lines_(51987097006).jpg",
+      "title": "N391DN - Airbus A321-211 - Delta Air Lines (51987097006).jpg (CC BY 2.0, Colin Brown)",
+      "accessed": "2026-12-02",
+      "note": "N391DN left side taxiing at Atlanta, 2022-04-06, long lens and nearly side-on: fitted to shapes/A321.json (nose, tail, fin, both end doors) and read against all four doors: the titles' ends and heights, the widget, 'DELTA', the flag, the nose dedication, the navy belly's end."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_\"Thank_You\"_Plane_-_49534506957.jpg",
+      "title": "Delta \"Thank You\" Plane - 49534506957.jpg (CC BY 2.0, John Paul Van Wert for Rank Studios)",
+      "accessed": "2026-12-02",
+      "note": "N391DN left side in the TechOps paint hangar, 2020-02-12, wide angle: the widget ahead of 'DELTA', 'THANK' starting just ahead of door 2, the nose dedication, navy engines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_\"Thank_You\"_Plane_-_49534507017.jpg",
+      "title": "Delta \"Thank You\" Plane - 49534507017.jpg (CC BY 2.0, John Paul Van Wert for Rank Studios)",
+      "accessed": "2026-12-02",
+      "note": "N391DN right side in the paint hangar, 2020-02-12, nearly side-on but wide angle: flipped and read against the doors and windows: 'THANK YOU' (the U round door 2), 'DELTA' behind door 1 with the widget aft of it, the flag and registration."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_\"Thank_You\"_Plane.jpg",
+      "title": "Delta \"Thank You\" Plane.jpg (CC BY 2.0, John Paul Van Wert for Rank Studios)",
+      "accessed": "2026-12-02",
+      "note": "Right side close up aft of door 1, 2020: the letters' shape and weight, the widget aft of 'DELTA'."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_\"Thank_You\"_Plane_-_49533783498.jpg",
+      "title": "Delta \"Thank You\" Plane - 49533783498.jpg (CC BY 2.0, John Paul Van Wert for Rank Studios)",
+      "accessed": "2026-12-02",
+      "note": "Right side of the nose, 2020-02-12: the four-line navy dedication under the cockpit windows and the small SkyTeam emblem by door 1."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_\"Thank_You\"_Plane_-_49534278961.jpg",
+      "title": "Delta \"Thank You\" Plane - 49534278961.jpg (CC BY 2.0, John Paul Van Wert for Rank Studios)",
+      "accessed": "2026-12-02",
+      "note": "Close up of a letter, 2020-02-12: the red letters are filled with employees' names in fine darker-red lettering, with 'Keep Climbing' and 'No One Better Connects the World' along the top."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_\"Thank_You\"_Plane_-_49533783558.jpg",
+      "title": "Delta \"Thank You\" Plane - 49533783558.jpg (CC BY 2.0, John Paul Van Wert for Rank Studios)",
+      "accessed": "2026-12-02",
+      "note": "The fin and rear fuselage, left side, 2020-02-12: the standard widget fin, the flag and registration."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F3F1",
+      "official": false
+    },
+    "navy": {
+      "hex": "#0B1F45",
+      "official": false,
+      "name": "Delta blue (navy)"
+    },
+    "red": {
+      "hex": "#C8102E",
+      "official": false,
+      "name": "widget red"
+    },
+    "darkRed": {
+      "hex": "#8E0A22",
+      "official": false,
+      "name": "widget's shaded facet"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false,
+      "name": "polished inlet lip"
+    },
+    "flagRed": {
+      "hex": "#C8102E",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "navy belly, from behind the radome to a rounded end before the tail",
+        "color": "navy",
+        "points": [
+          [
+            0.025,
+            -0.75
+          ],
+          [
+            0.08,
+            -0.62
+          ],
+          [
+            0.3,
+            -0.58
+          ],
+          [
+            0.55,
+            -0.48
+          ],
+          [
+            0.68,
+            -0.45
+          ],
+          [
+            0.74,
+            -0.5
+          ],
+          [
+            0.775,
+            -0.7
+          ],
+          [
+            0.785,
+            -1
+          ],
+          [
+            0.02,
+            -1
+          ]
+        ],
+        "sourceRefs": [
+          1,
+          2
+        ],
+        "smooth": true
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "navy",
+    "areas": [
+      {
+        "name": "widget, bright upper facet",
+        "color": "red",
+        "points": [
+          [
+            0,
+            0.722
+          ],
+          [
+            1,
+            0.722
+          ],
+          [
+            1,
+            0.595
+          ],
+          [
+            0.57,
+            0.39
+          ],
+          [
+            0,
+            0.555
+          ]
+        ],
+        "sourceRefs": [
+          1,
+          7
+        ]
+      },
+      {
+        "name": "widget, shaded left facet",
+        "color": "darkRed",
+        "points": [
+          [
+            0,
+            0.555
+          ],
+          [
+            0.57,
+            0.39
+          ],
+          [
+            0.73,
+            -0.04
+          ],
+          [
+            0.58,
+            -0.04
+          ],
+          [
+            0,
+            0.42
+          ]
+        ],
+        "sourceRefs": [
+          1,
+          7
+        ]
+      },
+      {
+        "name": "widget, bright lower-right facet",
+        "color": "red",
+        "points": [
+          [
+            0.75,
+            0.32
+          ],
+          [
+            1,
+            0.465
+          ],
+          [
+            1,
+            0.225
+          ]
+        ],
+        "sourceRefs": [
+          1,
+          7
+        ]
+      },
+      {
+        "name": "widget, shaded lower-right facet",
+        "color": "darkRed",
+        "points": [
+          [
+            0.75,
+            0.32
+          ],
+          [
+            1,
+            0.225
+          ],
+          [
+            1,
+            -0.04
+          ],
+          [
+            0.806,
+            -0.04
+          ]
+        ],
+        "sourceRefs": [
+          1,
+          7
+        ]
+      }
+    ],
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      7
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "navy",
+    "inner": "navy",
+    "confidence": "high",
+    "sourceRefs": [
+      1
+    ]
+  },
+  "engines": {
+    "cowling": "navy",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "DAL/widget",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.144,
+        0.367
+      ],
+      "height": 0.204,
+      "colors": [
+        "red",
+        "darkRed"
+      ],
+      "description": "Delta's red widget just behind door 1 and ahead of 'DELTA' on the left.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Delta_logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "DAL/widget",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.226,
+        0.367
+      ],
+      "height": 0.204,
+      "colors": [
+        "red",
+        "darkRed"
+      ],
+      "description": "Delta's red widget just aft of 'DELTA' on the right, so it reads first.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Delta_logo.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        3,
+        4
+      ]
+    },
+    {
+      "mark": "SKT/skyteam",
+      "place": "fuselage",
+      "at": [
+        0.091,
+        0.4
+      ],
+      "height": 0.17,
+      "colors": [
+        "navy"
+      ],
+      "description": "A small navy SkyTeam emblem (ring, swirl and lettering) just ahead of the top of door 1, above the dedication.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Skyteam_Logo_Alliance.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        5
+      ]
+    },
+    {
+      "mark": "DAL/us-flag",
+      "place": "fuselage",
+      "at": [
+        0.733,
+        0.37
+      ],
+      "height": 0.18,
+      "colors": [
+        "flagRed",
+        "white",
+        "navy"
+      ],
+      "description": "A small US flag ahead of the registration over the rear windows, on both sides.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3,
+        7
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "THANK YOU",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.273,
+        -0.14
+      ],
+      "height": 0.665,
+      "length": 0.401,
+      "color": "red",
+      "style": "Huge red sans capitals about 2 m tall, evenly spaced, from below the window line to well above it; the windows show through the letters. Each letter is filled with employees' names in fine darker-red type (not drawn).",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Whitney Semibold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "THANK YOU",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.291,
+        -0.14
+      ],
+      "height": 0.665,
+      "length": 0.39,
+      "color": "red",
+      "style": "Huge red sans capitals about 2 m tall, evenly spaced, from below the window line to well above it; the windows show through the letters. Each letter is filled with employees' names in fine darker-red type (not drawn).",
+      "confidence": "medium",
+      "sourceRefs": [
+        3,
+        4
+      ],
+      "type": {
+        "similar": [
+          "Whitney Semibold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "DELTA",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.161,
+        0.3
+      ],
+      "height": 0.19,
+      "length": 0.08,
+      "color": "navy",
+      "style": "Delta's wordmark, widely spaced navy capitals over the forward windows, the widget ahead of it.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Whitney Semibold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "DELTA",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.129,
+        0.3
+      ],
+      "height": 0.19,
+      "length": 0.081,
+      "color": "navy",
+      "style": "Delta's wordmark just behind door 1 on the right, the widget aft of it.",
+      "confidence": "medium",
+      "sourceRefs": [
+        3,
+        4
+      ],
+      "type": {
+        "similar": [
+          "Whitney Semibold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "DEDICATED TO",
+      "place": "fuselage",
+      "at": [
+        0.053,
+        0.05
+      ],
+      "height": 0.045,
+      "length": 0.03,
+      "color": "navy",
+      "style": "The dedication's small first line. Navy humanist capitals in a centred block under the cockpit windows, ahead of door 1, on both sides.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        5
+      ],
+      "type": {
+        "similar": [
+          "Whitney Semibold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "THE WORLD'S BEST",
+      "place": "fuselage",
+      "at": [
+        0.036,
+        -0.03
+      ],
+      "height": 0.105,
+      "length": 0.0645,
+      "color": "navy",
+      "style": "The dedication's second and widest line. Navy humanist capitals in a centred block under the cockpit windows, ahead of door 1, on both sides.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        5
+      ],
+      "type": {
+        "similar": [
+          "Whitney Semibold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "EMPLOYEES &",
+      "place": "fuselage",
+      "at": [
+        0.045,
+        -0.24
+      ],
+      "height": 0.1,
+      "length": 0.0465,
+      "color": "navy",
+      "style": "The dedication's third line. Navy humanist capitals in a centred block under the cockpit windows, ahead of door 1, on both sides.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        5
+      ],
+      "type": {
+        "similar": [
+          "Whitney Semibold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "CUSTOMERS",
+      "place": "fuselage",
+      "at": [
+        0.048,
+        -0.4
+      ],
+      "height": 0.11,
+      "length": 0.0416,
+      "color": "navy",
+      "style": "The dedication's last line. Navy humanist capitals in a centred block under the cockpit windows, ahead of door 1, on both sides.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        5
+      ],
+      "type": {
+        "similar": [
+          "Whitney Semibold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on N391DN's left side (Atlanta, 2022-04-06), fitted to shapes/A321.json; the fit sat about 0.5 m aft against the four doors, so positions were read against the doors (door 2 at 13.9 m, door 3 at 24.8 m). 'THANK YOU' runs x 0.273-0.674 on the left (12.2-30.0 m) with its baseline at y -0.14 (0.45 m under the centreline) and caps about 2 m tall; door 2 sits under the T's crossbar. The right side was read from a wide-angle hangar photo (2020-02-12) against its doors and windows: there the U wraps round door 2, and the title starts about 0.7 m further aft (x 0.291-0.681), so each side has its own. 'DELTA' and the widget swap order between the sides as on the fleet: widget, then 'DELTA' on the left; 'DELTA' straight behind door 1, then the widget on the right. 'DELTA' is about 3.5 m long here, shorter than on the A321neo standard (4.5 m). The employees' names inside the letters (about 45,000 a side) and the 'Keep Climbing' lines are fine lettering, not drawn. The fin, navy belly, engines and winglets are the standard's (the fin and belly checked on the 2022 photo; the belly's end at about x 0.77 from the side). No photo shows N391DN from below, so the standard's belly 'DELTA' and widget are left out rather than assumed. The registration and the fin's fleet number 3091 aren't drawn.",
+  "history": "Unveiled 2020-02-14 at Atlanta on Delta's profit-sharing day; the decals took 48 panels and more than a week at TechOps (Delta News Hub). Delta said it would fly for about a year, but N391DN was still in it in April 2022 (Commons) and in about May 2026 (FlightAware photo, evidence only)."
+}

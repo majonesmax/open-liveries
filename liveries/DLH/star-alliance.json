@@ -1,0 +1,271 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "star-alliance",
+  "airline": "DLH",
+  "name": "Star Alliance (Lufthansa)",
+  "kind": "alliance",
+  "confidence": "high",
+  "drawnOn": "A343",
+  "from": "2014",
+  "description": "Star Alliance's scheme on Lufthansa's A340-300: an all-white fuselage with very large, thin, widely spaced 'STAR ALLIANCE' in black capitals from just behind the forward door to over the wing, the cabin windows through their lower part. Lufthansa's own titles in the 2018 design: dark-blue 'Lufthansa' in Lufthansa Head under the forward windows, the thin blue crane-in-ring on the nose and the small Star Alliance star behind the cockpit. Black fin and dorsal fillet with the Star Alliance star (five white faceted triangles) across its middle. Light gray-white engines.",
+  "sources": [
+    {
+      "url": "https://www.staralliance.com/en/about",
+      "title": "Star Alliance: about",
+      "accessed": "2026-12-03",
+      "note": "The alliance Lufthansa co-founded in 1997; its member jets wear the alliance scheme."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:D-AIGN@PEK_(20231016092028).jpg",
+      "title": "D-AIGN@PEK (20231016092028).jpg (CC BY-SA 4.0, N509FZ)",
+      "accessed": "2026-12-03",
+      "note": "D-AIGN right side landing at Beijing, 2023-10-16, near side-on. Flipped and fitted to shapes/A343.json (nose, tail, fin tip, fin root, both end doors; within about 13 px, 0.4 m): the titles' ends and heights, the nose crane, the cockpit star and the fin's star read off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:D-AIGN_AIRCRAFT_Airbus_A340-313_-1a.jpg",
+      "title": "D-AIGN AIRCRAFT Airbus A340-313 -1a.jpg (CC BY-SA 4.0, Sg1959)",
+      "accessed": "2026-12-03",
+      "note": "D-AIGN right side from below after take-off, 2026-04-22 (with -1b and -1c of the same pass): the newest photos; the scheme unchanged from 2023."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:D-AIGN_Lufthansa_A343_%22Solingen%22_FRA_(50514443711).jpg",
+      "title": "D-AIGN Lufthansa A343 \"Solingen\" FRA (50514443711).jpg (CC BY 2.0, TJDarmstadt)",
+      "accessed": "2026-12-03",
+      "note": "D-AIGN left side from below at Frankfurt, 2020-10-04: the only recent left side. The same layout as the right ('STAR' from just aft of the forward door, 'Lufthansa' under it, crane on the nose, star behind the cockpit), the 2018 titles already on; checked by eye, not fitted."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:D-AIGN@PEK_(20231016092023).jpg",
+      "title": "D-AIGN@PEK (20231016092023).jpg (CC BY-SA 4.0, N509FZ)",
+      "accessed": "2026-12-03",
+      "note": "D-AIGN right side front quarter, 2023-10-16: the colours in sun (black fin and fillet, gray-white engines)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Lufthansa,_Airbus_A340-313,_D-AIGN_(13057926204).jpg",
+      "title": "Lufthansa, Airbus A340-313, D-AIGN (13057926204).jpg (CC BY-SA 2.0, Kiefer.)",
+      "accessed": "2026-12-03",
+      "note": "D-AIGN right side, 2014-03-09: already in the Star Alliance scheme (with Lufthansa's titles of the time); a photo of 2013-06-16 (D-AIGN (9727372514).jpg) still shows the 1988 scheme."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "starBlack": {
+      "hex": "#1B1F2B",
+      "official": false,
+      "name": "Star Alliance black (navy-black in shade)"
+    },
+    "starWhite": {
+      "hex": "#F1F1EE",
+      "official": false,
+      "name": "the star's lit facets"
+    },
+    "starGray": {
+      "hex": "#A9ADB3",
+      "official": false,
+      "name": "the star's shaded facets"
+    },
+    "blue": {
+      "hex": "#05164D",
+      "name": "Lufthansa Blue",
+      "official": false
+    },
+    "cowl": {
+      "hex": "#E1E4E8",
+      "official": false,
+      "name": "gray-white cowling"
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "smallStar": {
+      "hex": "#8A8F96",
+      "official": false,
+      "name": "the cockpit star's gray"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "starBlack",
+    "rudder": "starBlack",
+    "fillet": "starBlack",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "cowl",
+    "inner": "cowl",
+    "confidence": "low",
+    "sourceRefs": [
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "cowl",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2,
+      4
+    ]
+  },
+  "logos": [
+    {
+      "mark": "SAL/star-alliance",
+      "place": "fin",
+      "at": [
+        0.56,
+        0.38
+      ],
+      "height": 0.45,
+      "colors": [
+        "starWhite",
+        "starGray"
+      ],
+      "description": "The Star Alliance star across the fin's middle, a little below half its height: five white triangles, each faceted like a low pyramid (one face lit, two shaded), set round a pentagon.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Star_Alliance_Logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mark": "SAL/star-alliance",
+      "place": "fuselage",
+      "at": [
+        0.064,
+        0.29
+      ],
+      "height": 0.12,
+      "colors": [
+        "smallStar",
+        "white"
+      ],
+      "description": "The small gray Star Alliance star just behind the cockpit windows, as on Lufthansa's standard.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ]
+    },
+    {
+      "mark": "DLH/crane-ring",
+      "place": "fuselage",
+      "at": [
+        0.044,
+        -0.07
+      ],
+      "height": 0.25,
+      "colors": [
+        "blue"
+      ],
+      "description": "Lufthansa's 2018 crane in a thin ring, dark blue line art on the white, under the cockpit windows on the nose.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        3
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "STAR ALLIANCE",
+      "place": "fuselage",
+      "at": [
+        0.1,
+        0.075
+      ],
+      "height": 0.6,
+      "length": 0.507,
+      "color": "starBlack",
+      "style": "The Star Alliance wordmark: very large, thin, widely spaced geometric capitals from just behind the forward door to over the wing, the cabin windows through their lower part. Spaced far wider than any typeface sets it, so it names a mark.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Futura Light",
+          "Avenir Next Ultra Light",
+          "Century Gothic"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "mark": "SAL/wordmark"
+    },
+    {
+      "text": "Lufthansa",
+      "place": "fuselage",
+      "at": [
+        0.107,
+        -0.26
+      ],
+      "height": 0.24,
+      "length": 0.104,
+      "color": "blue",
+      "style": "Lufthansa Head (the 2018 lettering): a bold, slightly tight grotesque, mixed case, upright, dark blue, under the forward windows and below 'STAR ALLIANCE'.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "type": {
+        "official": "Lufthansa Head",
+        "similar": [
+          "Montserrat ExtraBold",
+          "Helvetica Neue Bold",
+          "Arial Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    }
+  ],
+  "notes": "Measured on D-AIGN's right side (Beijing, 2023-10-16), flipped and fitted to shapes/A343.json with the nose, tail, fin tip and root and both end doors; checked against the left side from below (Frankfurt, 2020-10-04) by eye and the newest photos (2026-04-22, right side from below). 'STAR ALLIANCE' runs x 0.100-0.607, its baseline at about y 0.05 at the front and 0.10 at the back (0.075 drawn), cap top about y 0.60-0.73; 'Lufthansa' x 0.107-0.211, baseline y -0.26, cap height 0.24; the nose crane centred x 0.044, y -0.07; the fin's star centred x 0.56, y 0.38, 0.45 of the fin's height. The fin's black carries forward over the dorsal fillet; the rear fuselage under the fin stays white. Lufthansa's titles follow the 2018 design (Lufthansa Head in the darker 2018 blue, thin-ring crane on the nose) on every photo from 2020 on; in 2014 the jet carried the same layout with the titles of the time. The winglets look plain light gray from below (2020, one face only, no crane seen): low confidence. Not drawn: the small white 'GN' near the fin's tip, the registration and German flag ahead of the rear door, the type and the city name ('Solingen') small over the rear windows.",
+  "history": "Lufthansa's Star Alliance A340-300 D-AIGN: in the 1988 scheme on 2013-06-16, in the Star Alliance scheme by 2014-03-09; its Lufthansa titles were updated to the 2018 design by 2020-10-04 (the 2019-08-19 photo doesn't show them). New in this round."
+}

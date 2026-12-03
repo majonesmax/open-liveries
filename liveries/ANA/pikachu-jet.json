@@ -1,0 +1,1135 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "pikachu-jet",
+  "airline": "ANA",
+  "name": "Pikachu Jet NH (ピカチュウジェットNH)",
+  "kind": "special",
+  "from": "2023-06-04",
+  "confidence": "low",
+  "drawnOn": "B789",
+  "description": "ANA's Pokémon 787-9 JA894A, from The Pokémon Company's 'Pokémon Air Adventures' (そらとぶピカチュウプロジェクト): flying Pokémon from around the world gather with Pikachu and head for a light of hope. White, with a yellow burst of light forward and a light-blue and navy sky with white clouds aft; Pikachu with balloons forward on the right, a huge Rayquaza forward on the left and across the middle, Latias, Latios, Charizard and Vivillons. The fin is ANA's standard Triton Blue with the white 'ANA'. The ANA logo and 'Inspiration of JAPAN' sit forward on the right and aft of the wing on the left. Poké Balls on the white engines.",
+  "sources": [
+    {
+      "url": "https://www.ana.co.jp/ja/jp/international/theme/pikachujet/",
+      "title": "ANA: そらとぶピカチュウプロジェクト (Pikachu Jet NH page), airline press image",
+      "accessed": "2026-12-02",
+      "note": "ANA's own right-side and left-side drawings of JA894A (img-jet01.jpg, img-jet02.jpg): fitted to shapes/B789.json by the nose, tail, fin tip and doors 1 and 4 (within 7 px of 2700); the colour fields, titles, stars and logos read off them (measured, never copied or shipped). ANA names Charizard, Latias, Latios, Vivillon and a large Rayquaza flying with Pikachu toward a light of hope, with Pokémon inside the engines too."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:(JPN-Chiba)_All_Nippon_Airways_Boeing_787-9_JA894A_@_RJAA_2026-06-13.jpg",
+      "title": "(JPN-Chiba) All Nippon Airways Boeing 787-9 JA894A @ RJAA 2026-06-13.jpg (CC BY 4.0, S5A-0043)",
+      "accessed": "2026-12-02",
+      "note": "JA894A from behind on the right at Narita, 2026-06-13: the standard Triton Blue fin with white 'ANA' and the Mohican Blue trailing strip, the navy and sky-blue aft fuselage with white clouds, the 'Pokémon' logo by the tail, the art forward, the white engine with a Poké Ball, as ANA's drawing has them."
+    },
+    {
+      "url": "https://flightaware.com/photos/view/4028676-94022d953be063855e8e5ce73c40047bbcce9391",
+      "title": "FlightAware photo of JA894A, 2026-06-17",
+      "accessed": "2026-12-02",
+      "note": "Evidence only (not measured): JA894A in this paint on 2026-06-17."
+    },
+    {
+      "url": "https://www.aviationwire.jp/archives/278098",
+      "title": "Aviation Wire (2023-06-04): ANA's Pikachu Jet NH enters service",
+      "accessed": "2026-12-02",
+      "note": "787-9 JA894A, painted in Taipei over about 20 days, unveiled at Haneda 2023-06-03, first flight NH847 Haneda-Bangkok 2023-06-04; to fly about five years."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:JA894A_(26124890298).jpg",
+      "title": "JA894A (26124890298).jpg (CC BY-SA 2.0)",
+      "accessed": "2026-12-02",
+      "note": "JA894A in ANA's standard scheme, 2018-01-14, before this paint."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F7",
+      "official": false
+    },
+    "glow": {
+      "hex": "#FEE002",
+      "official": false,
+      "name": "the light of hope's yellow"
+    },
+    "skyBlue": {
+      "hex": "#00A3E8",
+      "official": false,
+      "name": "the sky's light blue"
+    },
+    "skyNavy": {
+      "hex": "#0A318E",
+      "official": false,
+      "name": "the sky's navy"
+    },
+    "triton": {
+      "hex": "#1F3F9E",
+      "official": false,
+      "name": "Triton Blue"
+    },
+    "mohican": {
+      "hex": "#1BA6E4",
+      "official": false,
+      "name": "Mohican Blue"
+    },
+    "starGray": {
+      "hex": "#8E9399",
+      "official": false
+    },
+    "red": {
+      "hex": "#D7263D",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC5",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false,
+      "name": "bare metal inlet lip"
+    },
+    "tailCone": {
+      "hex": "#D9DADC",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "Right: the yellow 'light of hope' Pikachu flies into, from behind the forward door to the wing root, crown to belly (white rays cross it)",
+        "color": "glow",
+        "side": "right",
+        "points": [
+          [
+            0.082,
+            1
+          ],
+          [
+            0.308,
+            1
+          ],
+          [
+            0.331,
+            0.31
+          ],
+          [
+            0.329,
+            -1
+          ],
+          [
+            0.213,
+            -1
+          ],
+          [
+            0.181,
+            -0.422
+          ],
+          [
+            0.169,
+            -0.022
+          ],
+          [
+            0.124,
+            0.099
+          ],
+          [
+            0.1,
+            0.364
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "Right: light-blue sky aft of the wing to the aft door, crown to belly",
+        "color": "skyBlue",
+        "side": "right",
+        "points": [
+          [
+            0.534,
+            1
+          ],
+          [
+            0.784,
+            1
+          ],
+          [
+            0.784,
+            -1
+          ],
+          [
+            0.534,
+            -1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "Right: navy diagonal of the sky along the crown",
+        "color": "skyNavy",
+        "side": "right",
+        "points": [
+          [
+            0.586,
+            1
+          ],
+          [
+            0.784,
+            1
+          ],
+          [
+            0.784,
+            0.409
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "smooth": true
+      },
+      {
+        "name": "Right: navy of the sky low over the belly ahead of the aft door",
+        "color": "skyNavy",
+        "side": "right",
+        "points": [
+          [
+            0.618,
+            -1
+          ],
+          [
+            0.678,
+            -0.297
+          ],
+          [
+            0.784,
+            -0.281
+          ],
+          [
+            0.784,
+            -1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "smooth": true
+      },
+      {
+        "name": "Right: navy aft, from the aft door to the tail cone, over a white swoosh low down",
+        "color": "skyNavy",
+        "side": "right",
+        "points": [
+          [
+            0.784,
+            1
+          ],
+          [
+            0.985,
+            1
+          ],
+          [
+            0.985,
+            -0.3
+          ],
+          [
+            0.918,
+            -0.404
+          ],
+          [
+            0.886,
+            -0.656
+          ],
+          [
+            0.858,
+            -0.128
+          ],
+          [
+            0.838,
+            -0.276
+          ],
+          [
+            0.806,
+            -0.267
+          ],
+          [
+            0.784,
+            -0.16
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "smooth": true
+      },
+      {
+        "name": "Right: a round white cloud around the aft door",
+        "color": "white",
+        "side": "right",
+        "points": [
+          [
+            0.81,
+            0.819
+          ],
+          [
+            0.83,
+            0.564
+          ],
+          [
+            0.839,
+            0.165
+          ],
+          [
+            0.83,
+            -0.165
+          ],
+          [
+            0.81,
+            -0.272
+          ],
+          [
+            0.789,
+            -0.112
+          ],
+          [
+            0.781,
+            0.187
+          ],
+          [
+            0.789,
+            0.54
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "smooth": true
+      },
+      {
+        "name": "Left: the yellow light behind Rayquaza's head, from behind the forward door to the wing root (white rays cross it)",
+        "color": "glow",
+        "side": "left",
+        "points": [
+          [
+            0.096,
+            1
+          ],
+          [
+            0.325,
+            1
+          ],
+          [
+            0.317,
+            0.303
+          ],
+          [
+            0.285,
+            -0.131
+          ],
+          [
+            0.245,
+            -1
+          ],
+          [
+            0.153,
+            -1
+          ],
+          [
+            0.141,
+            -0.186
+          ],
+          [
+            0.125,
+            0.092
+          ],
+          [
+            0.112,
+            0.363
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "Left: navy diagonal band rising aft past the wing",
+        "color": "skyNavy",
+        "side": "left",
+        "points": [
+          [
+            0.56,
+            -0.187
+          ],
+          [
+            0.804,
+            0.32
+          ],
+          [
+            0.804,
+            0.052
+          ],
+          [
+            0.56,
+            -0.313
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ],
+        "smooth": true
+      },
+      {
+        "name": "Left: light-blue band under it",
+        "color": "skyBlue",
+        "side": "left",
+        "points": [
+          [
+            0.56,
+            -0.387
+          ],
+          [
+            0.804,
+            0.034
+          ],
+          [
+            0.804,
+            -0.115
+          ],
+          [
+            0.56,
+            -0.629
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "Left: navy aft, from over the aft door to the tail cone, reaching the belly only just ahead of the aft door; white under it aft (registration on the white)",
+        "color": "skyNavy",
+        "side": "left",
+        "points": [
+          [
+            0.842,
+            1
+          ],
+          [
+            1.0,
+            1
+          ],
+          [
+            1.0,
+            -0.2
+          ],
+          [
+            0.952,
+            -0.26
+          ],
+          [
+            0.911,
+            -0.367
+          ],
+          [
+            0.895,
+            -0.3
+          ],
+          [
+            0.87,
+            -0.25
+          ],
+          [
+            0.83,
+            -0.12
+          ],
+          [
+            0.8,
+            -0.1
+          ],
+          [
+            0.792,
+            -0.6
+          ],
+          [
+            0.79,
+            -1
+          ],
+          [
+            0.755,
+            -1
+          ],
+          [
+            0.76,
+            -0.246
+          ],
+          [
+            0.79,
+            -0.049
+          ],
+          [
+            0.834,
+            0.362
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "smooth": true
+      },
+      {
+        "name": "Left: a round white cloud by the 'Pokémon' logo",
+        "color": "white",
+        "side": "left",
+        "points": [
+          [
+            0.869,
+            1
+          ],
+          [
+            0.893,
+            0.904
+          ],
+          [
+            0.903,
+            0.104
+          ],
+          [
+            0.894,
+            -0.458
+          ],
+          [
+            0.869,
+            -0.634
+          ],
+          [
+            0.845,
+            -0.305
+          ],
+          [
+            0.834,
+            0.123
+          ],
+          [
+            0.844,
+            0.623
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ],
+        "smooth": true
+      },
+      {
+        "name": "Right: ANA logo's slash (ahead of the letters), Triton Blue bar",
+        "color": "triton",
+        "side": "right",
+        "points": [
+          [
+            0.1505,
+            0.41
+          ],
+          [
+            0.159,
+            0.41
+          ],
+          [
+            0.156,
+            0.61
+          ],
+          [
+            0.148,
+            0.61
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "Right: ANA logo's slash, Mohican Blue bar",
+        "color": "mohican",
+        "side": "right",
+        "points": [
+          [
+            0.1485,
+            0.41
+          ],
+          [
+            0.1505,
+            0.41
+          ],
+          [
+            0.148,
+            0.61
+          ],
+          [
+            0.146,
+            0.61
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "Left: ANA logo's slash (aft of the letters), Triton Blue bar",
+        "color": "triton",
+        "side": "left",
+        "points": [
+          [
+            0.713,
+            0.478
+          ],
+          [
+            0.7225,
+            0.478
+          ],
+          [
+            0.7265,
+            0.733
+          ],
+          [
+            0.717,
+            0.733
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "Left: ANA logo's slash, Mohican Blue bar",
+        "color": "mohican",
+        "side": "left",
+        "points": [
+          [
+            0.7225,
+            0.478
+          ],
+          [
+            0.7255,
+            0.478
+          ],
+          [
+            0.7295,
+            0.733
+          ],
+          [
+            0.7265,
+            0.733
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "low",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "triton",
+    "areas": [
+      {
+        "name": "white leading edge",
+        "color": "white",
+        "points": [
+          [
+            -0.05,
+            0
+          ],
+          [
+            0.05,
+            0
+          ],
+          [
+            0.06,
+            1.05
+          ],
+          [
+            -0.05,
+            1.05
+          ]
+        ]
+      },
+      {
+        "name": "Mohican Blue strip along the trailing edge",
+        "color": "mohican",
+        "points": [
+          [
+            0.9,
+            -0.05
+          ],
+          [
+            1.05,
+            -0.05
+          ],
+          [
+            1.05,
+            1.05
+          ],
+          [
+            0.78,
+            1.05
+          ]
+        ]
+      }
+    ],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "pylon": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "ANA/pikachu-jet-nh-art",
+      "licensed": "The Pokémon Company",
+      "place": "fuselage",
+      "at": [
+        0.24,
+        0.05
+      ],
+      "height": 1.6,
+      "colors": [
+        "#FFE100",
+        "#E60012",
+        "#00A99D",
+        "#8C7DBE"
+      ],
+      "description": "Right side, forward: Pikachu flying with a bunch of coloured balloons (red, pink, orange, teal, blue, purple) over the yellow light, between doors 1 and 2 from the crown nearly to the belly; Togekiss (white) low ahead of it, a Vivillon by the nose. Pokémon artwork, never drawn from here.",
+      "side": "right",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "ANA/pikachu-jet-nh-art",
+      "licensed": "The Pokémon Company",
+      "place": "fuselage",
+      "at": [
+        0.55,
+        0.1
+      ],
+      "height": 1.8,
+      "colors": [
+        "#009944",
+        "#00A0E9",
+        "#E60012"
+      ],
+      "description": "Right side, over the wing: Rayquaza's green body rising aft, blue Latios over it near the crown and red Latias under it, with Vivillons, over the sky and clouds. Pokémon artwork.",
+      "side": "right",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "ANA/pikachu-jet-nh-art",
+      "licensed": "The Pokémon Company",
+      "place": "fuselage",
+      "at": [
+        0.9,
+        -0.2
+      ],
+      "height": 0.8,
+      "colors": [
+        "#0A318E"
+      ],
+      "description": "Right side, aft: a dark-blue winged Pokémon low ahead of the tail, under the 'Pokémon' logo. Pokémon artwork.",
+      "side": "right",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "ANA/pikachu-jet-nh-art",
+      "licensed": "The Pokémon Company",
+      "place": "fuselage",
+      "at": [
+        0.27,
+        0.1
+      ],
+      "height": 1.8,
+      "colors": [
+        "#009944",
+        "#E60012",
+        "#F08080"
+      ],
+      "description": "Left side, forward: Rayquaza's huge green head, jaws open, between doors 1 and 2 over the yellow light, its claws reaching up behind; Vivillons around it and by the nose. Pokémon artwork.",
+      "side": "left",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "ANA/pikachu-jet-nh-art",
+      "licensed": "The Pokémon Company",
+      "place": "fuselage",
+      "at": [
+        0.45,
+        0.4
+      ],
+      "height": 0.9,
+      "colors": [
+        "#F5D9A8",
+        "#00A99D",
+        "#808080"
+      ],
+      "description": "Left side, over the wing root along the crown: two small flying Pokémon (a grey-and-yellow flying squirrel and a cream owl) and Rayquaza's body. Pokémon artwork.",
+      "side": "left",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "ANA/pikachu-jet-nh-art",
+      "licensed": "The Pokémon Company",
+      "place": "fuselage",
+      "at": [
+        0.69,
+        -0.3
+      ],
+      "height": 1.0,
+      "colors": [
+        "#F08300",
+        "#00A99D"
+      ],
+      "description": "Left side, aft of the wing: Charizard (orange, teal wings) flying forward under the ANA logo. Pokémon artwork.",
+      "side": "left",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "ANA/pokemon-logo",
+      "licensed": "The Pokémon Company",
+      "place": "fuselage",
+      "at": [
+        0.864,
+        0.39
+      ],
+      "height": 0.16,
+      "colors": [
+        "#FFCB05",
+        "#2A75BB"
+      ],
+      "description": "The yellow-and-blue 'Pokémon' wordmark above the aft fuselage's art, near the tail.",
+      "side": "right",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "ANA/pokemon-logo",
+      "licensed": "The Pokémon Company",
+      "place": "fuselage",
+      "at": [
+        0.864,
+        0.377
+      ],
+      "height": 0.16,
+      "colors": [
+        "#FFCB05",
+        "#2A75BB"
+      ],
+      "description": "The 'Pokémon' wordmark, the same on the left.",
+      "side": "left",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "ANA/poke-ball",
+      "licensed": "The Pokémon Company",
+      "place": "engines",
+      "at": [
+        0.33,
+        0.0
+      ],
+      "height": 1.0,
+      "colors": [
+        "#E60012",
+        "#FFFFFF",
+        "#000000"
+      ],
+      "description": "A Poké Ball (red top, white bottom, black band and button) on each engine's outboard cowl; Pokémon are painted on the engines' inboard sides too.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "SAL/star-alliance",
+      "place": "fuselage",
+      "at": [
+        0.077,
+        0.267
+      ],
+      "height": 0.12,
+      "colors": [
+        "starGray"
+      ],
+      "description": "Star Alliance's small grey star behind the cockpit, as on the standard.",
+      "side": "right",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "reference": "https://commons.wikimedia.org/wiki/File:Star_Alliance_Logo.svg"
+    },
+    {
+      "mark": "SAL/star-alliance",
+      "place": "fuselage",
+      "at": [
+        0.076,
+        0.342
+      ],
+      "height": 0.12,
+      "colors": [
+        "starGray"
+      ],
+      "description": "The same on the left.",
+      "side": "left",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "reference": "https://commons.wikimedia.org/wiki/File:Star_Alliance_Logo.svg"
+    },
+    {
+      "mark": "ANA/japan-flag",
+      "place": "fuselage",
+      "at": [
+        0.124,
+        0.481
+      ],
+      "height": 0.09,
+      "colors": [
+        "white",
+        "red"
+      ],
+      "description": "A small Japanese flag ahead of the ANA logo, as on the standard.",
+      "side": "right",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg"
+    }
+  ],
+  "titles": [
+    {
+      "text": "ANA",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.161,
+        0.41
+      ],
+      "height": 0.2,
+      "length": 0.027,
+      "color": "triton",
+      "style": "The ANA wordmark over the windows between doors 1 and 2, on the yellow, its slash ahead (areas).",
+      "type": {
+        "similar": [
+          "Eurostile Extended Black",
+          "Microgramma Bold Extended"
+        ],
+        "weight": 800,
+        "slantDeg": 18,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "text": "Inspiration of JAPAN",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.147,
+        0.3
+      ],
+      "height": 0.09,
+      "length": 0.041,
+      "color": "triton",
+      "style": "Small slogan right under the ANA logo, as wide as it.",
+      "type": {
+        "similar": [
+          "Frutiger 55 Roman",
+          "Myriad Pro Regular"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.66
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "text": "ANA",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.683,
+        0.478
+      ],
+      "height": 0.255,
+      "length": 0.028,
+      "color": "triton",
+      "style": "The ANA wordmark high over the aft windows, aft of the wing, its slash after it (areas), the slogan following on the same line.",
+      "type": {
+        "similar": [
+          "Eurostile Extended Black",
+          "Microgramma Bold Extended"
+        ],
+        "weight": 800,
+        "slantDeg": 18,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "text": "Inspiration of JAPAN",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.734,
+        0.508
+      ],
+      "height": 0.12,
+      "length": 0.092,
+      "color": "triton",
+      "style": "Slogan on the same line as the ANA logo, aft of it, ending ahead of the navy.",
+      "type": {
+        "similar": [
+          "Frutiger 55 Roman",
+          "Myriad Pro Regular"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.66
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "text": "ANA",
+      "place": "fin",
+      "at": [
+        0.45,
+        0.13
+      ],
+      "height": 0.2,
+      "color": "white",
+      "style": "As on ANA's standard: the ANA wordmark in white, very large, set diagonally reading up the fin toward the tip.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Extended Black",
+          "Microgramma Bold Extended"
+        ],
+        "weight": 800,
+        "slantDeg": 18,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "rotationDeg": 50,
+      "length": 0.7
+    }
+  ],
+  "notes": "Drawn from ANA's own left and right drawings (airline press images, fitted to shapes/B789.json) and checked on the one open photo (2026-06-13, right side from behind). The Pokémon are licensed artwork: they're described in words (the 'licensed' logos, placed at their middles) and never drawn. Only the background they fly over is drawn, at the scale of its big masses: the yellow light forward and the light-blue and navy sky with round white clouds aft, a different layout on each side. Where a character covers the background the field is drawn through it as the drawings' surroundings show; the rays and smaller clouds aren't drawn. The two sides' titles differ: forward over the yellow on the right (ANA's logo above a small slogan), aft of the wing on the left (logo and slogan in one line). Not drawn: the registration and 'Air Japan' aft, the © line under the forward windows on the right. No open photo of the left side or the nose (the drawings show the nose white); the colour fields' edges are approximate (low).",
+  "history": "New 2026-12-02. Unveiled at Haneda 2023-06-03, in service from 2023-06-04 (NH847 to Bangkok); planned to fly about five years (to about 2028)."
+}

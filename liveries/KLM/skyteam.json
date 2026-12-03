@@ -1,0 +1,249 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "skyteam",
+  "airline": "KLM",
+  "name": "SkyTeam (KLM)",
+  "kind": "alliance",
+  "from": "2009",
+  "confidence": "high",
+  "drawnOn": "B77W",
+  "description": "SkyTeam's alliance scheme on KLM's 777-300ER: a polished-look silver fuselage with 'SKYTEAM' in large, widely spaced navy capitals over the forward windows from just behind the first door, and KLM's crown over 'KLM' in blue under them. SkyTeam's swirl of three navy ribbons is painted huge across the rear fuselage between the last two doors, from the crown to the belly. The fin is navy with the SkyTeam emblem in white (the open ring, the swirl and 'SKYTEAM' lettered round it). Silver engines.",
+  "sources": [
+    {
+      "url": "https://www.skyteam.com/en/about",
+      "title": "SkyTeam: about",
+      "accessed": "2026-12-03",
+      "note": "The alliance KLM belongs to; its member jets wear the alliance scheme."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_B777-300ER_(PH-BVD)_@_MAN,_March_2017.jpg",
+      "title": "KLM B777-300ER (PH-BVD) @ MAN, March 2017.jpg (CC BY-SA 2.0, Riik@mctr)",
+      "accessed": "2026-12-03",
+      "note": "PH-BVD left side on the runway at Manchester, 2017-03-15, true side-on. Fitted to shapes/B77W.json (nose, fin tip and root, both end doors, belly; within about 12 px, 0.4 m): the titles' ends and heights, the crown, the fuselage swirl's extent and the fin's emblem read off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:PH-BVD_18-6-22_Schiphol_(52644679615).jpg",
+      "title": "PH-BVD 18-6-22 Schiphol (52644679615).jpg (CC BY 2.0, Pete Macklin)",
+      "accessed": "2026-12-03",
+      "note": "PH-BVD left side, front three-quarter, taxiing at Schiphol, 2022-06-18: the same layout five years on; the colours in daylight (navy fin and swirl, the brighter blue of the KLM logo, silver body and engines); the paint doesn't change round the nose."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:PH-BVD_Climb_Out_4L_KL_B777_306_ER_Nationaal_Park_Amboseli_SkyTeam_Small_(53259718019).png",
+      "title": "PH-BVD Climb Out 4L KL B777 306 ER Nationaal Park Amboseli SkyTeam Small (53259718019).png (CC BY-SA 2.0, Mark Bess)",
+      "accessed": "2026-12-03",
+      "note": "PH-BVD left side climbing out, 2023-10-15: the newest open-licensed photo; the scheme unchanged."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:KLM,_PH-BVD,_Boeing_777-306(ER)_(51531247778).jpg",
+      "title": "KLM, PH-BVD, Boeing 777-306(ER) (51531247778).jpg (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2026-12-03",
+      "note": "PH-BVD right side from below, 2021-07-05: the newest right side. The same layout as the left (titles over the same stretch, swirl between the last two doors), the fin's emblem the same picture as on the left (lettering on the upper left, not mirrored)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_B777-306ER_(PH-BVD)_landing_at_Amsterdam_Airport_Schiphol_in_2018_(9).jpg",
+      "title": "KLM B777-306ER (PH-BVD) landing at Amsterdam Airport Schiphol in 2018 (9).jpg (CC0, Pasci23456)",
+      "accessed": "2026-12-03",
+      "note": "PH-BVD right side, near side-on, 2018-06-21: a second right side for the titles' and swirl's places."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_B777-306ER_(PH-BVD)_taking_off_from_Amsterdam_Airport_Schiphol.jpg",
+      "title": "KLM B777-306ER (PH-BVD) taking off from Amsterdam Airport Schiphol.jpg (CC0, Haafie1)",
+      "accessed": "2026-12-03",
+      "note": "PH-BVD in the scheme on 2009-08-18, its first year."
+    }
+  ],
+  "palette": {
+    "silver": {
+      "hex": "#C6CCD1",
+      "official": false,
+      "name": "polished-look silver"
+    },
+    "skyNavy": {
+      "hex": "#1C2A62",
+      "official": false,
+      "name": "SkyTeam navy (a little bluer on this jet than on Delta's)"
+    },
+    "white": {
+      "hex": "#F3F3F1",
+      "official": false
+    },
+    "klmBlue": {
+      "hex": "#1F4E9C",
+      "official": false,
+      "name": "the KLM logo's blue as painted here (brighter than the navy)"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false,
+      "name": "polished inlet lip"
+    }
+  },
+  "finish": "metallic",
+  "fuselage": {
+    "base": "silver",
+    "areas": [],
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "skyNavy",
+    "rudder": "skyNavy",
+    "fillet": "skyNavy",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2,
+      4
+    ]
+  },
+  "stabilizer": {
+    "top": "silver",
+    "under": "silver"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "silver",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "SKT/skyteam",
+      "place": "fin",
+      "at": [
+        0.57,
+        0.45
+      ],
+      "height": 0.42,
+      "colors": [
+        "white"
+      ],
+      "description": "The SkyTeam emblem in white, large across the fin: an open ring, three ribbons swirling inside it, 'SKYTEAM' lettered round its open upper-left side. The same picture on both sides (lettering upper left as seen from either side), not mirrored.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Skyteam_Logo_Alliance.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "mark": "SKT/swirl",
+      "place": "fuselage",
+      "at": [
+        0.76,
+        0.0
+      ],
+      "height": 1.95,
+      "colors": [
+        "skyNavy"
+      ],
+      "description": "SkyTeam's swirl drawn huge in navy across the rear fuselage between the last two doors, about 12 m long and as tall as the body: three ribbons looping into each other, their ends sweeping up and forward to the crown and down to the belly, the cabin windows through it. The same way round on both sides (not mirrored): photos of the right side (PH-BVD 2018-06-21, N3758Y 2018) show it as on the left.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Skyteam_Logo_Alliance.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "mark": "KLM/crown",
+      "place": "fuselage",
+      "at": [
+        0.171,
+        -0.05
+      ],
+      "height": 0.24,
+      "colors": [
+        "klmBlue"
+      ],
+      "description": "The KLM crown (a small cross over four balls on a bar) in blue, centred over the 'KLM' under the forward windows.",
+      "reference": "https://commons.wikimedia.org/wiki/File:KLM_logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "SKYTEAM",
+      "place": "fuselage",
+      "at": [
+        0.121,
+        0.19
+      ],
+      "height": 0.355,
+      "length": 0.198,
+      "color": "skyNavy",
+      "style": "SkyTeam's wordmark: large, widely spaced navy capitals over the forward windows, from just behind the first door to past the second.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Futura Medium",
+          "Century Gothic"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "KLM",
+      "place": "fuselage",
+      "at": [
+        0.1405,
+        -0.45
+      ],
+      "height": 0.23,
+      "length": 0.058,
+      "color": "klmBlue",
+      "style": "The KLM wordmark in blue under the crown, below the forward windows.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Extended",
+          "Eurostile Extended Bold",
+          "Arial Black"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on PH-BVD's left side (Manchester, 2017-03-15, fitted to shapes/B77W.json with the nose, fin tip and root, both end doors and the belly) and checked on the newer left sides (2022-06-18, 2023-10-15) and right sides (2018-06-21, 2021-07-05): no change in the layout across them. 'SKYTEAM' runs x 0.121-0.319, its baseline just over the windows (y about 0.19), cap top y about 0.545; 'KLM' x 0.140-0.198, baseline y -0.45, cap height 0.23; the crown centred x 0.171, y -0.05. The fuselage swirl spans x about 0.65-0.82, from the crown down to the belly; it's linework (ribbons 0.4-0.6 m wide), so it's a logo, not areas, and a renderer without the artwork shows plain silver there. The fin's emblem is centred x 0.57, y 0.45, 0.42 of the fin's height. The fin's leading edge shows a thin light strip on the 2022 photo (likely bare metal), not drawn. Not drawn: the name 'Nationaal Park Amboseli' and the small 'AIRFRANCE KLM' under the cockpit, the registration with the Dutch and EU flags and 'Boeing 777' by the rear door. No open-licensed photo after 2023-10-15 was found; FlightAware shows it flying in May 2026 (evidence it's in service, not of its paint).",
+  "history": "KLM's SkyTeam 777-300ER: PH-BVD has worn it since its delivery year (Commons photos 2009-08-18 to 2023-10-15). New in this round; no SkyTeam scheme for KLM before."
+}

@@ -1,0 +1,853 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "bluericua",
+  "airline": "JBU",
+  "name": "Bluericua (Puerto Rico)",
+  "kind": "special",
+  "confidence": "medium",
+  "drawnOn": "A320",
+  "from": "2018",
+  "commemorates": "Puerto Rico: JetBlue's tribute to the island and its people.",
+  "description": "Fuselage: bright blue all over, the belly navy from the nose to behind the wing, its top edge the silhouette of Old San Juan: low hills, houses and a palm tree under the cockpit, then the cathedral's dome and El Morro's walls with a garita (sentry box) behind the wing. Thin white lines (kite strings) curl over the rear fuselage and up the fin. 'jetBlue' large in white over the forward windows. Aft, a pinwheel of coral and yellow petals on a stick by the aft door and a green and yellow kite (chiringa) by the tailplane. Tail: blue, an orange bird-shaped kite with yellow wings at the tip, a green pandereta (tambourine) with a yellow star below it and 'jetBlue' in white. Engines navy with 'jetblue.com'. Named 'Bluericua' under the cockpit with a small Puerto Rican flag.",
+  "sources": [
+    {
+      "url": "https://www.businesswire.com/news/home/20251002169259/en/",
+      "title": "JetBlue: Isla del Bluencanto release (Business Wire, 2025-10-02)",
+      "accessed": "2026-12-03",
+      "note": "Calls Isla del Bluencanto JetBlue's second Puerto Rico livery after Bluericua (2018)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N779JB_-_KHPN_-_27-7-23.jpg",
+      "title": "N779JB - KHPN - 27-7-23.jpg (CC BY-SA 4.0, Dave Montiverdi)",
+      "accessed": "2026-12-03",
+      "note": "N779JB left side, near level, at White Plains, 2023-07-27: fitted to shapes/A320.json (nose, tail, fin tip, both doors, first window; within 14 px, camera level). The skyline's edge, the art's places and the titles read off it. Its radome was white that day (a replacement); the 2024 photos show it blue again."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:JetBlue_A320_%22Bluericua%22_N779JB_on_approach_to_Boston_October_2024_2.jpg",
+      "title": "JetBlue A320 \"Bluericua\" N779JB on approach to Boston October 2024 2.jpg (CC BY 4.0, 4300streetcar)",
+      "accessed": "2026-12-03",
+      "note": "N779JB left side from below, 2024-10-05, the newest photo: the same paint as in 2023, the blue radome, the navy belly."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:JetBlue_A320_%22Bluericua%22_N779JB_on_approach_to_Boston_October_2024_1.jpg",
+      "title": "JetBlue A320 \"Bluericua\" N779JB on approach to Boston October 2024 1.jpg (CC BY 4.0, 4300streetcar)",
+      "accessed": "2026-12-03",
+      "note": "N779JB from ahead and below on the left, 2024-10-05: the nose is the body's blue with the navy belly under it; nothing else wraps the nose."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:JetBlue_A320_%22Bluericua%22_N779JB_on_approach_to_Boston_October_2024_3.jpg",
+      "title": "JetBlue A320 \"Bluericua\" N779JB on approach to Boston October 2024 3.jpg (CC BY 4.0, 4300streetcar)",
+      "accessed": "2026-12-03",
+      "note": "N779JB left side from below and behind, 2024-10-05: the navy belly ends behind the wing at the skyline's last tower; the aft belly is blue."
+    },
+    {
+      "url": "https://www.flightaware.com/live/flight/N779JB",
+      "title": "FlightAware: N779JB",
+      "accessed": "2026-12-03",
+      "note": "Evidence only: N779JB still flying for JetBlue in 2026-01."
+    }
+  ],
+  "palette": {
+    "blue": {
+      "hex": "#0A9BE0",
+      "official": false,
+      "name": "Bluericua bright blue"
+    },
+    "navy": {
+      "hex": "#0F2148",
+      "official": false,
+      "name": "skyline navy"
+    },
+    "white": {
+      "hex": "#F4F5F7",
+      "official": false
+    },
+    "coral": {
+      "hex": "#F98A6E",
+      "official": false,
+      "name": "kite and petal coral"
+    },
+    "yellow": {
+      "hex": "#F9CF16",
+      "official": false
+    },
+    "green": {
+      "hex": "#5DB84A",
+      "official": false,
+      "name": "kite and pandereta green"
+    },
+    "seaGreen": {
+      "hex": "#9CCFB4",
+      "official": false,
+      "name": "pale green under the fort"
+    },
+    "engineNavy": {
+      "hex": "#14275A",
+      "official": false,
+      "name": "jetBlue navy"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false,
+      "name": "polished inlet lip"
+    },
+    "flagRed": {
+      "hex": "#B22234",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "blue",
+    "areas": [
+      {
+        "name": "navy belly topped by the Old San Juan skyline",
+        "color": "navy",
+        "points": [
+          [
+            0.0039,
+            -1.0
+          ],
+          [
+            0.0303,
+            -0.68
+          ],
+          [
+            0.0684,
+            -0.6238
+          ],
+          [
+            0.0784,
+            -0.5284
+          ],
+          [
+            0.0891,
+            -0.4579
+          ],
+          [
+            0.0939,
+            -0.4008,
+            1
+          ],
+          [
+            0.0998,
+            -0.4013,
+            1
+          ],
+          [
+            0.1037,
+            -0.4472
+          ],
+          [
+            0.1137,
+            -0.4378,
+            1
+          ],
+          [
+            0.1289,
+            -0.4397,
+            1
+          ],
+          [
+            0.1332,
+            -0.3887
+          ],
+          [
+            0.1373,
+            -0.3651
+          ],
+          [
+            0.1408,
+            -0.39
+          ],
+          [
+            0.1428,
+            -0.5144,
+            1
+          ],
+          [
+            0.1532,
+            -0.5646
+          ],
+          [
+            0.2937,
+            -0.5557
+          ],
+          [
+            0.4928,
+            -0.4688
+          ],
+          [
+            0.6567,
+            -0.4644,
+            1
+          ],
+          [
+            0.6576,
+            -0.3559,
+            1
+          ],
+          [
+            0.6607,
+            -0.281
+          ],
+          [
+            0.6691,
+            -0.2263
+          ],
+          [
+            0.6771,
+            -0.2888
+          ],
+          [
+            0.6792,
+            -0.3679,
+            1
+          ],
+          [
+            0.6796,
+            -0.4531,
+            1
+          ],
+          [
+            0.6995,
+            -0.4758,
+            1
+          ],
+          [
+            0.6998,
+            -0.3707,
+            1
+          ],
+          [
+            0.7255,
+            -0.4092,
+            1
+          ],
+          [
+            0.7264,
+            -0.2771,
+            1
+          ],
+          [
+            0.7289,
+            -0.2264
+          ],
+          [
+            0.7317,
+            -0.2855,
+            1
+          ],
+          [
+            0.732,
+            -0.4222,
+            1
+          ],
+          [
+            0.7237,
+            -0.7437,
+            1
+          ],
+          [
+            0.735,
+            -1.0
+          ],
+          [
+            0.0039,
+            -1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "name": "pale green ground at the skyline's aft end",
+        "color": "seaGreen",
+        "points": [
+          [
+            0.727,
+            -0.5496
+          ],
+          [
+            0.7621,
+            -0.6833
+          ],
+          [
+            0.7618,
+            -1.0
+          ],
+          [
+            0.735,
+            -1.0
+          ],
+          [
+            0.7237,
+            -0.7437
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "pinwheel by the aft door (its petals' extent)",
+        "color": "coral",
+        "smooth": true,
+        "points": [
+          [
+            0.8295,
+            0.3138
+          ],
+          [
+            0.827,
+            0.5221
+          ],
+          [
+            0.8196,
+            0.7282
+          ],
+          [
+            0.8092,
+            0.8415
+          ],
+          [
+            0.7985,
+            0.7079
+          ],
+          [
+            0.7907,
+            0.5201
+          ],
+          [
+            0.7874,
+            0.3341
+          ],
+          [
+            0.7899,
+            0.1727
+          ],
+          [
+            0.7973,
+            0.0554
+          ],
+          [
+            0.8077,
+            0.0001
+          ],
+          [
+            0.8183,
+            0.0309
+          ],
+          [
+            0.8262,
+            0.1404
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "kite (chiringa) by the tailplane",
+        "color": "green",
+        "points": [
+          [
+            0.8439,
+            0.5128,
+            1
+          ],
+          [
+            0.8702,
+            0.4939,
+            1
+          ],
+          [
+            0.8662,
+            -0.0816,
+            1
+          ],
+          [
+            0.8423,
+            -0.2865,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "blue"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "fin": {
+    "base": "blue",
+    "rudder": "blue",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "bird-shaped kite at the tip",
+        "color": "coral",
+        "smooth": true,
+        "points": [
+          [
+            0.3283,
+            0.8851
+          ],
+          [
+            0.4908,
+            0.8595
+          ],
+          [
+            0.6352,
+            0.8301
+          ],
+          [
+            0.9642,
+            0.805,
+            1
+          ],
+          [
+            0.9112,
+            0.775
+          ],
+          [
+            0.7718,
+            0.7372
+          ],
+          [
+            0.7563,
+            0.6812
+          ],
+          [
+            0.8293,
+            0.6181
+          ],
+          [
+            0.7786,
+            0.588,
+            1
+          ],
+          [
+            0.6878,
+            0.6249
+          ],
+          [
+            0.6252,
+            0.6881
+          ],
+          [
+            0.443,
+            0.6986
+          ],
+          [
+            0.267,
+            0.6717,
+            1
+          ],
+          [
+            0.283,
+            0.7354
+          ],
+          [
+            0.3721,
+            0.7918
+          ],
+          [
+            0.3381,
+            0.8478
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "the bird's yellow wings",
+        "color": "yellow",
+        "smooth": true,
+        "points": [
+          [
+            0.3818,
+            0.7844
+          ],
+          [
+            0.6168,
+            0.8039
+          ],
+          [
+            0.8155,
+            0.7934,
+            1
+          ],
+          [
+            0.677,
+            0.7369
+          ],
+          [
+            0.6607,
+            0.6808,
+            1
+          ],
+          [
+            0.4996,
+            0.7549
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "pandereta (tambourine)",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.5827,
+            0.4676
+          ],
+          [
+            0.526,
+            0.5122
+          ],
+          [
+            0.4199,
+            0.549
+          ],
+          [
+            0.3138,
+            0.5597
+          ],
+          [
+            0.231,
+            0.5481
+          ],
+          [
+            0.1988,
+            0.5106
+          ],
+          [
+            0.2234,
+            0.4658
+          ],
+          [
+            0.2903,
+            0.4212
+          ],
+          [
+            0.3884,
+            0.3844
+          ],
+          [
+            0.4771,
+            0.3737
+          ],
+          [
+            0.5494,
+            0.3853
+          ],
+          [
+            0.5902,
+            0.4228
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "engineNavy",
+    "inner": "engineNavy",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "engines": {
+    "cowling": "engineNavy",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "JBU/bluericua-skyline",
+      "place": "fuselage",
+      "at": [
+        0.41,
+        -0.6
+      ],
+      "height": 0.8,
+      "colors": [
+        "navy",
+        "seaGreen"
+      ],
+      "description": "The Old San Juan skyline in navy silhouette along the lower body, the belly under it navy: under the cockpit low hills, a small house, a long low building with a lit window, a house with a pitched roof and a palm tree; behind the wing a domed church with a lantern and the stepped walls of El Morro ending in a garita (a round sentry box with a domed cap), pale green ground under the last wall. Small windows are picked out in green and yellow.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "JBU/bluericua-pinwheel",
+      "place": "fuselage",
+      "at": [
+        0.8085,
+        0.42
+      ],
+      "height": 0.85,
+      "colors": [
+        "coral",
+        "yellow",
+        "white"
+      ],
+      "description": "A pinwheel (rehilete) of four or five rounded petals, alternately coral and yellow round a small dark hub, on a thin stick that runs down and forward; a thin white rectangle outlines the aft door behind it, and light-blue and yellow streamers trail from its foot.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "mark": "JBU/bluericua-kite",
+      "place": "fuselage",
+      "at": [
+        0.856,
+        0.1
+      ],
+      "height": 0.9,
+      "colors": [
+        "green",
+        "yellow",
+        "white"
+      ],
+      "description": "A diamond kite (chiringa) in green and yellow triangles split by a white diagonal, its lower half behind the tailplane from the side.",
+      "confidence": "low",
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "mark": "JBU/bluericua-bird",
+      "place": "fin",
+      "at": [
+        0.62,
+        0.74
+      ],
+      "height": 0.3,
+      "colors": [
+        "coral",
+        "yellow"
+      ],
+      "description": "A bird-shaped kite flying up toward the tip: coral body and tail, broad wings spread across the fin with yellow inner feathers; its white string loops down the fin past the tambourine.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "JBU/bluericua-pandereta",
+      "place": "fin",
+      "at": [
+        0.4,
+        0.467
+      ],
+      "height": 0.19,
+      "colors": [
+        "green",
+        "yellow",
+        "white"
+      ],
+      "description": "A pandereta (hand drum) seen face on, a little tilted: a green rim with small jingles, a pale mint head and a big yellow five-pointed star on it; a white string runs from it to the fin's leading edge.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "JBU/us-flag",
+      "place": "fuselage",
+      "at": [
+        0.6956,
+        0.448
+      ],
+      "height": 0.11,
+      "colors": [
+        "flagRed",
+        "white",
+        "engineNavy"
+      ],
+      "description": "A small US flag ahead of the registration over the rear windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "jetBlue",
+      "place": "fuselage",
+      "at": [
+        0.1814,
+        0.0875
+      ],
+      "height": 0.436,
+      "length": 0.1504,
+      "color": "white",
+      "style": "The jetBlue wordmark in white over the forward windows behind the door.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Gotham Rounded Bold",
+          "VAG Rounded Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.76
+      }
+    },
+    {
+      "text": "jetBlue",
+      "place": "fin",
+      "at": [
+        0.284,
+        0.174
+      ],
+      "height": 0.13,
+      "length": 0.573,
+      "color": "white",
+      "style": "The wordmark in white across the middle of the fin, under the tambourine.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Gotham Rounded Bold",
+          "VAG Rounded Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.76
+      }
+    },
+    {
+      "text": "N779JB",
+      "place": "fuselage",
+      "at": [
+        0.7101,
+        0.39
+      ],
+      "height": 0.12,
+      "length": 0.0398,
+      "color": "white",
+      "registration": true,
+      "style": "The registration in white bold sans capitals over the rear windows, after a small US flag.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Gotham Bold",
+          "Helvetica Neue Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "jetblue.com",
+      "place": "engines",
+      "at": [
+        0.43,
+        0.0
+      ],
+      "height": 0.25,
+      "length": 0.36,
+      "color": "white",
+      "style": "Bold rounded lower case along the cowling's side.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Gotham Rounded Bold",
+          "VAG Rounded Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.72
+      }
+    }
+  ],
+  "notes": "Drawn from the left side at White Plains (2023-07-27), fitted to the A320's measured shape, and checked on three photos from below on approach to Boston (2024-10-05, the newest). The art is the airline's: its big colour fields are areas (the navy skyline belly, the pinwheel's and the kite's extent, the fin's bird and tambourine) and the detail is in the logo entries (docs/LOGOS.md). The skyline's edge is traced on the 2023 photo; where the engine hides it (about x 0.31-0.48) it's carried straight between what shows either side, and the 2024 photos from below show the belly navy right across there. The thin white kite strings (looping over the rear fuselage from over the wing to the tail, and down the fin from the bird) are too thin to be areas and aren't drawn; nor are the small white 'AIRBUS A320' under the registration, the jet's name 'Bluericua' with a small Puerto Rican flag under the cockpit, or the skyline's small lit windows. Only the left side is seen in open photos; the right side is drawn as the left (both sides, mirrored on the fin), not confirmed. The radome was white in July 2023, a replacement part; it's blue in 2021, April 2023 and October 2024, as drawn. N779JB has wingtip fences, not sharklets: navy, as the winglets here."
+}
