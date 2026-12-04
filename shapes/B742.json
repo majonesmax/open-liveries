@@ -12,7 +12,7 @@
    "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/commercial/airports/acaps/747-400_Rev_F.pdf",
    "title": "Boeing, 747-400 Airplane Characteristics for Airport Planning (D6-58326-1 Rev F, December 2024), 2.2.1 General Dimensions: Model 747-400; 2.2.1 plan's flap and aileron lines; 3.3.16 F.A.R. Takeoff Runway-Length Requirements (flaps 10 and 20); 3.4.1 and 3.4.2 F.A.R. Landing Runway-Length Requirements (flaps 25 and 30)",
    "accessed": "2026-11-25",
-   "note": "The nose, cockpit, fuselage, main-deck windows, doors, wing, nacelles, fin and tailplane are the 747-400's measured outlines (shapes/B744-passenger.json; the upper deck is the 747-400F's short one, shapes/B744.json), changed by tools/trace/b742/derive.py as D6-58326's 747-100B/-200 pages say. Flaps: their spans and chords read off 2.2.1's plan, settings off 3.3.16's and 3.4's charts."
+   "note": "The nose, cockpit, fuselage, main-deck windows, doors, wing, nacelles, fin and tailplane are the 747-400's measured outlines (shapes/B744-passenger.json; the upper deck is the 747-400F's short one, shapes/B744.json), changed by tools/trace/b742/derive.py as D6-58326's 747-100B/-200 pages say. Flaps: their spans and chords read off 2.2.1's plan, settings off 3.3.16's and 3.4's charts. The wing-to-body fairing (fuselage.wingFairing) is the 747-400's (shapes/B744-passenger.json: its section from 2.2.1's front view, its ends from the side view and a photo from below), as it is there: this shape keeps that fuselage and wing root."
   },
   {
    "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747_123sp.pdf",
@@ -271,6 +271,25 @@
     [2.875, 1.568],
     [3.048, 1.222],
     [3.098, 1.024]
+   ]
+  },
+  "wingFairing": {
+   "x": [13.9, 40.9],
+   "full": [20.3, 39.7],
+   "section": [
+    [0, -3.563],
+    [0.897, -3.563],
+    [1.515, -3.563],
+    [1.886, -3.563],
+    [2.133, -3.551],
+    [2.38, -3.503],
+    [2.628, -3.431],
+    [2.751, -3.367],
+    [2.875, -3.284],
+    [2.999, -3.171],
+    [3.122, -3.082],
+    [3.246, -3.012],
+    [3.37, -2.978]
    ]
   }
  },

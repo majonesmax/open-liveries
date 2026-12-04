@@ -3,6 +3,29 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.04
+
+Compared with 2026.12.03. Totals: 422 schemes (399 drawn) from 214 airlines. 1530 tagged airframes. 83 shapes.
+
+### Shapes
+
+- Changes `B722-passenger` Boeing 727-200: sources, fuselage.
+- Changes `B722` Boeing 727-200F: sources, fuselage.
+- Changes `B733` Boeing 737-300: sources, fuselage.
+- Changes `B742` Boeing 747-200: sources, fuselage.
+- Changes `B74S` Boeing 747SP: sources, fuselage.
+- Changes `DC10` McDonnell Douglas DC-10-30: sources, fuselage.
+- Changes `DC91` McDonnell Douglas DC-9-10: sources, fuselage.
+- Changes `DC93` McDonnell Douglas DC-9-30: sources, fuselage.
+- Changes `DC95` McDonnell Douglas DC-9-50: sources, fuselage.
+- Changes `L101-500` Lockheed L-1011-500 TriStar: sources, fuselage.
+- Changes `L101` Lockheed L-1011-1 TriStar: sources, fuselage.
+- Changes `MD82` McDonnell Douglas MD-80 (MD-81, MD-82, MD-83, MD-88): sources, fuselage.
+
+### Docs and tools
+
+- Changes `docs/SHAPES.md`.
+
 ## 2026.12.03
 
 Compared with 2026.12.02.3. Totals: 422 schemes (399 drawn) from 214 airlines. 1530 tagged airframes. 83 shapes.

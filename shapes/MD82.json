@@ -20,7 +20,7 @@
    "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/MD90.pdf",
    "title": "Boeing, MD-90-30/-30ER Airplane Characteristics for Airport Planning (MDC K9099, October 2002), 2.2 General Airplane Dimensions, 2.3 Ground Clearances",
    "accessed": "2026-11-15",
-   "note": "The fuselage, wing, fin and tailplane, as measured for the MD-90 (shapes/MD90.json), with its 1.45 m stretch ahead of the wing taken out: the MD-90 is the MD-80's airframe with that plug (the two documents' fuselage lengths, 43.03 m and 41.58 m, and wheelbases, 23.52 m and 22.05 m, differ by it)."
+   "note": "The fuselage, wing, fin and tailplane, as measured for the MD-90 (shapes/MD90.json), with its 1.45 m stretch ahead of the wing taken out: the MD-90 is the MD-80's airframe with that plug (the two documents' fuselage lengths, 43.03 m and 41.58 m, and wheelbases, 23.52 m and 22.05 m, differ by it). The wing-to-body fairing (fuselage.wingFairing) is the MD-90's too, read off 2.3's views (layers.py --mode strokes, the md90 recipe's clips and scale; line centres). The front view draws it as a second line under the fuselage's circle: a flat bottom 0.30 m below the circle out to 0.78 m, rounding up to meet the wing's lower line at the root (1.68 m out). The front view draws the circle 3% larger than the side view (3.72 m tall), so the section is scaled by the circle to the shape's tube (181.2 px a meter, the circle's bottom on the shape's belly ahead of the wing). Its bottom (-2.10 m) lands within 0.02 m of the shape's belly under the wing, which the side view draws bulging 0.31 m below the cabin's line. Ends, from 2.3's side view less the 1.45 m plug: the fairing's oval on the fuselage's side runs from 18.41 m to 28.51 m (its fore and aft tips), and its bottom bulges below the belly from 21.55 m to 26.84 m, taken as the full run (good to about 0.1 m). No level photo from below was used."
   }
  ],
  "fuselage": {
@@ -148,7 +148,28 @@
    [39.38, 0.728],
    [41.58, 0.386]
   ],
-  "widest": 0.06
+  "widest": 0.06,
+  "wingFairing": {
+   "x": [18.41, 28.51],
+   "full": [21.55, 26.84],
+   "section": [
+    [0, -2.104],
+    [0.778, -2.104],
+    [0.889, -2.096],
+    [0.999, -2.074],
+    [1.109, -2.024],
+    [1.14, -1.999],
+    [1.206, -1.944],
+    [1.267, -1.889],
+    [1.319, -1.834],
+    [1.371, -1.779],
+    [1.421, -1.723],
+    [1.471, -1.668],
+    [1.529, -1.613],
+    [1.589, -1.574],
+    [1.678, -1.533]
+   ]
+  }
  },
  "fin": {
   "leading": [

@@ -413,7 +413,14 @@ side view (an outline behind the engine), checked on a Commons photo of a 787-8 
 about 15°, which shows the fairing's lower corner as a 0.7 m bulge on one side only. The model rolled the same way
 draws the same bulge. The 787-8's and -10's are their own sheets', with the full-width run placed from the engine as
 on the -9. The 737 MAX 8, A320, A321 and A321neo (batch 1, 2026-12-01) have their own front views' sections and
-ends from their side views or Commons photos from below; their gear and flaps are in the sections below.
+ends from their side views or Commons photos from below; their gear and flaps are in the sections below. The ghost
+flights' older types (2026-12-04): the 727-200F and passenger 727, 737-300, DC-9-10/-30/-50, MD-80, DC-10-30 and
+L-1011-1 have their own front views' sections. Ends: the 727's and MD-80's from their side views, the DC-9's from a
+Commons photo from below (the -10's and -50's placed from the wing root as on the -30), the L-1011's from its
+maintenance manual's fairing stations (6-30-00 zone 190, FS 737.5 to 1665). The 737-300's are the 737-800's and the
+DC-10's the MD-11's, placed from the wing root (no usable photo). The 747-100/-200, 747SP and L-1011-500 carry the
+747-400's and L-1011-1's through their derive.py plugs. The A300B4 has none: its document's front views draw the wing
+running straight into the round fuselage, with no fairing line to measure.
 
 **Flap track fairings** (`wing.fairings`, left out where none are drawn) are the canoes hanging under a wing's trailing
 edge. They make a side view read as an airliner. Each is its middle's distance out from the centerline (`y`, from the
