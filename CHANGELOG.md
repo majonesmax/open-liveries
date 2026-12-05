@@ -3,6 +3,51 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.05
+
+Compared with 2026.12.04. Totals: 428 schemes (406 drawn) from 216 airlines. 1544 tagged airframes. 83 shapes.
+
+### Schemes
+
+- Adds 6 schemes:
+  - `AAY/together-we-fly` Together We Fly
+  - `AHY/standard` Navy and sky-blue sweep
+  - `JBU/spotlight` 2023 livery, Spotlight (repainted A320s)
+  - `LGL/2025` Modernised livery
+  - `OMA/standard` Teal and gold swooshes
+  - `SAS/80th-anniversary` 80th anniversary
+- Changes 4 schemes (the fields that differ):
+  - `BAW/bea-red-square-retro` BEA 'Red Square' retro (BA100): drawnOn, description, sources, palette, fuselage, fin, wings, winglets, engines, logos, titles, notes (now drawn)
+  - `DLH/100-years-xxl-crane` 100 Years (1926|2026) XXL crane: sources, notes, palette, logos, types
+  - `JBU/blueprint-ii` Blueprint II: sources, fuselage, fin, logos, titles, notes
+  - `LGL/standard` Flag tail: sources, types, notes
+
+### Airframes
+
+- Tags 14 airframes. Updates the records of 1 airframe. By airline:
+  - `AAY` Allegiant Air: tags 1 airframe (N197NV).
+  - `AHY` Azerbaijan Airlines: tags 1 airframe (VP-BTN).
+  - `BAW` British Airways: updates the records of 1 airframe.
+  - `CSB` CSB: tags 1 airframe (N752CS).
+  - `JBU` JetBlue: tags 5 airframes (N2205J, N3196J, N603JB, N976JT, N982JB).
+  - `KAL` Korean Air: tags 1 airframe (HL7621).
+  - `LGL` Luxair: tags 3 airframes (LX-LBB, LX-LBD, LX-LBL).
+  - `OMA` Oman Air: tags 1 airframe (A4O-SF).
+  - `SAS` Scandinavian Airlines: tags 1 airframe (LN-RKR).
+
+### Airlines and operators
+
+- Adds 2 airlines: `AHY` Azerbaijan Airlines, `OMA` Oman Air.
+
+### Format
+
+- Adds to `schema/livery.schema.json`: `$defs/fuselage/windowsCovered`.
+- Changes the renderer (`renderer/src`): `paint.ts`, `scheme.ts`.
+
+### Docs and tools
+
+- Changes `README.md`, `docs/COORDINATES.md`, `tools/export_compact.py`.
+
 ## 2026.12.04
 
 Compared with 2026.12.03. Totals: 422 schemes (399 drawn) from 214 airlines. 1530 tagged airframes. 83 shapes.

@@ -31,6 +31,18 @@
       "title": "Luxair, Embraer 195-E2, LX-LED (101) (CC BY-SA 4.0, GilPe)",
       "accessed": "2026-11-21",
       "note": "LX-LED boarding, close from the front left, 2026-09-03: the red lion under the cockpit, the title's start behind the door."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Luxair_737-8_MAX_LX-LBL_by_Anna_Zvereva.jpg",
+      "title": "Luxair 737-8 MAX LX-LBL by Anna Zvereva (CC BY-SA 2.0), 2023-08-14",
+      "accessed": "2026-12-05",
+      "note": "LX-LBL taxiing at Luxembourg, left side, level: fitted to shapes/B38M.json (doors within 10 px). The blue sweep's front edge traced, the fin's bands, both titles and the lion probed on it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Luxair_737-8_MAX_LX-LBK_by_Linus_Follert.jpg",
+      "title": "Luxair 737-8 MAX LX-LBK by Linus Follert (CC BY-SA 2.0), 2024-04-21",
+      "accessed": "2026-12-05",
+      "note": "LX-LBK taking off at Luxembourg, left side, distant: the same small title and blue sweep as LX-LBL (checked by eye)."
     }
   ],
   "palette": {
@@ -454,8 +466,141 @@
           }
         }
       ]
+    },
+    "B38M": {
+      "note": "Measured on LX-LBL (737-8, 2023-08-14) fitted to this shape: the blue sweep leaves the crown farther aft than the 737-700's (x 0.61, behind the wing) and curves down past the aft door to the belly at x 0.88; the titles start just behind the forward door. The fin's bands agree with the scheme's within 0.05 and are kept. LX-LBK (2024) matches.",
+      "confidence": "medium",
+      "sourceRefs": [
+        4,
+        5
+      ],
+      "fuselage": {
+        "areas": [
+          {
+            "name": "light blue from the fin down over the rear fuselage, its front edge curving from the crown behind the wing down past the aft door to the belly",
+            "color": "blue",
+            "smooth": true,
+            "points": [
+              [
+                0.606,
+                1
+              ],
+              [
+                0.638,
+                0.8
+              ],
+              [
+                0.674,
+                0.63
+              ],
+              [
+                0.7,
+                0.54
+              ],
+              [
+                0.73,
+                0.43
+              ],
+              [
+                0.765,
+                0.29
+              ],
+              [
+                0.8,
+                0.1
+              ],
+              [
+                0.84,
+                -0.17
+              ],
+              [
+                0.865,
+                -0.44
+              ],
+              [
+                0.886,
+                -0.7
+              ],
+              [
+                0.895,
+                -1
+              ],
+              [
+                1,
+                -1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "confidence": "medium",
+            "sourceRefs": [
+              4
+            ]
+          }
+        ]
+      },
+      "titles": [
+        {
+          "text": "Luxair",
+          "place": "fuselage",
+          "at": [
+            0.166,
+            0.281
+          ],
+          "height": 0.264,
+          "length": 0.105,
+          "color": "title",
+          "style": "Light blue rounded geometric lower case with a capital L, above the forward windows from behind the forward door.",
+          "confidence": "high",
+          "sourceRefs": [
+            4
+          ],
+          "type": {
+            "similar": [
+              "Avenir Next Demi Bold",
+              "Nunito Sans Bold"
+            ],
+            "weight": 600,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.6
+          }
+        },
+        {
+          "text": "Luxembourg Airlines",
+          "place": "fuselage",
+          "at": [
+            0.284,
+            0.374
+          ],
+          "height": 0.1,
+          "length": 0.08,
+          "color": "ink",
+          "style": "Small dark gray sans, mixed case, behind 'Luxair' above the windows.",
+          "confidence": "medium",
+          "sourceRefs": [
+            4
+          ],
+          "type": {
+            "similar": [
+              "Avenir Next",
+              "Helvetica Neue"
+            ],
+            "weight": 400,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.7
+          }
+        }
+      ]
     }
   },
-  "notes": "Measured on LX-LBR (737-700, left side, Palma, September 2026) fitted to the 737-700 shape (drawnOn B737); the E195-E2 (the maintainer's sighting of LX-LEA) differs in its title and body and has its own entry under types.E295, placed from oblique photos only (low confidence). The fin's bands slope down toward the leading edge and wave a little: red over a line from the leading edge at y 0.54 to the trailing edge at 0.76, light blue under one from 0.39 to 0.60, read off the photo column by column; the fin is in shade in this photo, so its red is taken lighter than it reads there. The 737's blue sweep leaves the crown over the wing (x 0.58) and runs straight down to the belly behind the aft door (x 0.9). The right side isn't in these photos: assumed the same. Luxair's Dash 8-400s and 737-800/8s wear versions of it; not checked.",
+  "notes": "Measured on LX-LBR (737-700, left side, Palma, September 2026) fitted to the 737-700 shape (drawnOn B737); the E195-E2 (the maintainer's sighting of LX-LEA) differs in its title and body and has its own entry under types.E295, placed from oblique photos only (low confidence). The fin's bands slope down toward the leading edge and wave a little: red over a line from the leading edge at y 0.54 to the trailing edge at 0.76, light blue under one from 0.39 to 0.60, read off the photo column by column; the fin is in shade in this photo, so its red is taken lighter than it reads there. The 737's blue sweep leaves the crown over the wing (x 0.58) and runs straight down to the belly behind the aft door (x 0.9). The right side isn't in these photos: assumed the same. Luxair's Dash 8-400s and 737-800/8s wear versions of it; not checked. The 737-8s in this scheme (LX-LBL 2023, LX-LBK 2024) have their own paint in `types.B38M`, measured on LX-LBL (2026-12-05). Luxair's modernised livery (the huge title, a smaller blue sweep low on the rear fuselage, a reshaped fin) is its own scheme, LGL/2025, on the jets delivered or repainted in it.",
   "history": "New 2026-11-21 (the maintainer's sightings: LX-LEA, E195-E2)."
 }

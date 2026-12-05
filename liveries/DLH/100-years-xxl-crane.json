@@ -122,9 +122,21 @@
       "title": "D-AIXL, 2026-04-06 (André Gerwing, CC BY-SA 4.0)",
       "accessed": "2026-11-22",
       "note": "A350-900 from below: the same blue belly panel with a white '100', white behind."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_747-800i_D-ABYN_100th_Anniversary_livery_short_final_at_LAX.jpg",
+      "title": "Lufthansa 747-800i D-ABYN 100th Anniversary livery short final at LAX, 2026-07-14 (Liam Thompson, CC BY-SA 4.0)",
+      "accessed": "2026-12-05",
+      "note": "Left side from below on short final, unglared: checked the render on shapes/B748-passenger.json against it. The fin's white leading edge (root to tip, round the tip's front corner) measured on it; the crane's edges, the wedge and '100' agree with the scheme as drawn."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_747-800_D-ABYG_on_short_final_at_LAX.jpg",
+      "title": "Lufthansa 747-800 D-ABYG on short final at LAX, 2026-07-28 (Liam Thompson, CC BY-SA 4.0)",
+      "accessed": "2026-12-05",
+      "note": "A 747-8I in the older scheme from the same spot: the same white leading edge on the fin, so it's the 747-8's, not the special's art."
     }
   ],
-  "notes": "Same design on D-ABYN (B748), D-ABPU (B789), D-AIXL (A359), D-AING (A20N) and the A380 D-AIMH; an A350-1000 due autumn 2026, and the newsroom (4 March 2026) counts a second A320neo. Drawn 2026-11-22: the scheme's own geometry is the 747-8I's (D-ABYN), measured on Commons photos fitted to shapes/B748-passenger.json and on three Lufthansa newsroom press photos (measured only); `drawnOn` names B748 (the schema takes designators; the 747-8I's own shape gets the same paint exactly through `types.B748-passenger`). The A350-900, 787-9 and A320neo carry the design adapted to each type (where the neck starts, the crown's blue, the wedge's point), each measured on its own airframe's photos in `types`. The A380 D-AIMH isn't measured: it draws the 747's geometry fitted by landmarks, which won't place the crane between its decks as painted. Not drawn: the faint grey crane drawing above the '100' on the left, the small crane beside the belly '100' on the A320neo, the registration, flags and door marks. On the 747 the hump's blue top over the neck's front is approximate: an upper deck wears the crown's paint carried up, so the white beak can't reach onto the hump as it does on the aircraft.",
+  "notes": "Same design on D-ABYN (B748), D-ABPU (B789), D-AIXL (A359), D-AING (A20N) and the A380 D-AIMH; an A350-1000 due autumn 2026, and the newsroom (4 March 2026) counts a second A320neo. Drawn 2026-11-22: the scheme's own geometry is the 747-8I's (D-ABYN), measured on Commons photos fitted to shapes/B748-passenger.json and on three Lufthansa newsroom press photos (measured only); `drawnOn` names B748 (the schema takes designators; the 747-8I's own shape gets the same paint exactly through `types.B748-passenger`). The A350-900, 787-9 and A320neo carry the design adapted to each type (where the neck starts, the crown's blue, the wedge's point), each measured on its own airframe's photos in `types`. The A380 D-AIMH isn't measured: it draws the 747's geometry fitted by landmarks, which won't place the crane between its decks as painted. The faint grey crane drawing over the wing root on the left is a logo entry (DLH/crane-sketch, low confidence). On the 747-8 the fin's leading edge is white root to tip (`types`), as on Lufthansa's other 747-8s; the A350, 787 and A320neo fins don't show it. Not drawn: the small crane beside the belly '100' on the A320neo, the registration, flags and door marks. On the 747 the hump's blue top over the neck's front is approximate: an upper deck wears the crown's paint carried up, so the white beak can't reach onto the hump as it does on the aircraft. Rechecked 2026-12-05 against D-ABYN on short final at LAX (2026-07-14) and the 2026-06-20 photo refitted: the aft wedge's top edge (reaching the crown just ahead of the fin, a thin white strip above it), the neck, the sliver and the '100' agree within about 0.03 of the fuselage.",
   "from": "2026-02",
   "drawnOn": "B748",
   "palette": {
@@ -144,6 +156,11 @@
     },
     "lip": {
       "hex": "#C3C7CC",
+      "official": false
+    },
+    "sketch": {
+      "hex": "#C8CDD2",
+      "name": "the faint grey crane drawing",
       "official": false
     }
   },
@@ -550,6 +567,25 @@
         8,
         11
       ]
+    },
+    {
+      "mark": "DLH/crane-sketch",
+      "side": "left",
+      "place": "fuselage",
+      "at": [
+        0.604,
+        0.28
+      ],
+      "height": 0.75,
+      "colors": [
+        "sketch"
+      ],
+      "description": "A huge faint grey drawing of the crane (no ring) on the white over the wing root, above and ahead of the grey '100', its lower part behind the wing from the side.",
+      "confidence": "low",
+      "sourceRefs": [
+        8,
+        22
+      ]
     }
   ],
   "types": {
@@ -560,7 +596,8 @@
         8,
         9,
         11,
-        12
+        12,
+        22
       ],
       "fuselage": {
         "areas": [
@@ -928,8 +965,74 @@
             8,
             11
           ]
+        },
+        {
+          "mark": "DLH/crane-sketch",
+          "side": "left",
+          "place": "fuselage",
+          "at": [
+            0.604,
+            0.28
+          ],
+          "height": 0.75,
+          "colors": [
+            "sketch"
+          ],
+          "description": "A huge faint grey drawing of the crane (no ring) on the white over the wing root, above and ahead of the grey '100', its lower part behind the wing from the side.",
+          "confidence": "low",
+          "sourceRefs": [
+            8,
+            22
+          ]
         }
-      ]
+      ],
+      "fin": {
+        "areas": [
+          {
+            "name": "the white leading edge, root to tip and round the tip's front corner (as on Lufthansa's other 747-8s)",
+            "color": "white",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.04,
+                0
+              ],
+              [
+                0.04,
+                0.955,
+                1
+              ],
+              [
+                0.22,
+                0.97,
+                1
+              ],
+              [
+                0.22,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "confidence": "medium",
+            "sourceRefs": [
+              22,
+              23,
+              8
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          22,
+          23
+        ]
+      }
     },
     "A359": {
       "note": "D-AIXL (A350-900), measured on its own photos fitted to shapes/A359.json: the neck starts square behind the flight deck (not pointed as on the 747) with a step in its top edge; the crown stays blue to the wing; the aft wedge's point is under the wing's trailing edge, its top edge reaching the crown well ahead of the fin. Where the wing hides the side (the crown blue's end, the sliver's aft end, the white's lower edge at the wing root) the 747's shapes were followed.",
@@ -1971,6 +2074,61 @@
           ]
         }
       ]
+    },
+    "B748": {
+      "note": "The 747-8's white fin leading edge (D-ABYN 2026-07-14; the same on D-ABYG in the older scheme). The rest is the scheme's own paint.",
+      "confidence": "medium",
+      "sourceRefs": [
+        22,
+        23
+      ],
+      "fin": {
+        "areas": [
+          {
+            "name": "the white leading edge, root to tip and round the tip's front corner (as on Lufthansa's other 747-8s)",
+            "color": "white",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.04,
+                0
+              ],
+              [
+                0.04,
+                0.955,
+                1
+              ],
+              [
+                0.22,
+                0.97,
+                1
+              ],
+              [
+                0.22,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "confidence": "medium",
+            "sourceRefs": [
+              22,
+              23,
+              8
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          22,
+          23
+        ]
+      }
     }
   }
 }

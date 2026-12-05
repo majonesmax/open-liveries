@@ -1,0 +1,753 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "80th-anniversary",
+  "airline": "SAS",
+  "name": "80th anniversary",
+  "kind": "special",
+  "from": "2026-03",
+  "confidence": "medium",
+  "drawnOn": "A333",
+  "description": "SAS's 80th-anniversary A330-300 (2026): SAS blue all over, the first time the airline has painted a whole aircraft blue. A huge silver italic 'SAS' across the forward fuselage between doors 1 and 2, from above the windows nearly to the belly. Over the wing root three groups of curved stripes reinterpret the Scandinavian flags of the 1980s livery: Norway's red, white, blue, white, red; Sweden's yellow on the blue; Denmark's red, white, red. The fin carries the anniversary emblem, a large '80' of white outlined circles running off its edges (inspired by the engines and the fuselage's section), with 'Celebrating 80 years' in white above it. Blue engines with silver lips and 'Scandinavian' in white, blue winglets with a white SAS.",
+  "sources": [
+    {
+      "url": "https://news.cision.com/sas/r/sas-marks-80-years-with-anniversary-aircraft,c4329380",
+      "title": "SAS: SAS marks 80 years with anniversary aircraft (press release, 2026-03-31)",
+      "accessed": "2026-12-05",
+      "note": "An A330-300 painted SAS blue all over for the first time, the Scandinavian flag reinterpreted after the classic 1980s livery, a new anniversary symbol inspired by the aircraft's engines and fuselage; its first service Copenhagen to New York, echoing SAS's first transatlantic flight (17 Sep 1946)."
+    },
+    {
+      "url": "https://news.cision.com/sas/i/sas-80-anniversary-livery---2,c3525048",
+      "title": "SAS press image 'SAS 80 Anniversary Livery - 2' (airline's own, with the press release, 2026-03-31; 8000 px)",
+      "accessed": "2026-12-05",
+      "note": "Airline press image (a rendering of LN-RKR), measured only, not copied. Left side, near side-on on the ground: the stripes read at three heights, positioned along the body between doors 1, 2 and 4 (5.80, 17.58, 50.94 m on shapes/A333.json; the image's perspective made a whole-body fit 0.7 m out at the nose, so positions are read locally); the 'SAS', 'Scandinavian' on the cowl and the fin's emblem and lettering (fin fitted within 8 px at its tip)."
+    },
+    {
+      "url": "https://news.cision.com/sas/i/sas-80-anniversary-livery---1,c3525050",
+      "title": "SAS press image 'SAS 80 Anniversary Livery - 1' (airline's own, 2026-03-31)",
+      "accessed": "2026-12-05",
+      "note": "Airline press image, measured only. Right side in flight from ahead: the same stripes in the same order nose to tail (Norway, Sweden, Denmark), so the design is symmetrical; the blue winglets with a white SAS."
+    },
+    {
+      "url": "https://news.cision.com/sas/i/sas-80-anniversary-livery---3,c3525049",
+      "title": "SAS press image 'SAS 80 Anniversary Livery - 3' (airline's own, 2026-03-31)",
+      "accessed": "2026-12-05",
+      "note": "Airline press image, measured only. Left rear three-quarter: the fin's emblem and 'Celebrating 80 years', the blue tail cone and stabilizer root."
+    },
+    {
+      "url": "https://scramble.nl/civil-news/sas-celebrates-80th-birthday",
+      "title": "Scramble: SAS celebrates 80th birthday (A330-300 LN-RKR, msn 1660)",
+      "accessed": "2026-12-05",
+      "note": "Evidence only (seen in a search summary; the page refused the fetch): LN-RKR repainted at Shannon between 14 and 30 March 2026."
+    },
+    {
+      "url": "https://www.flightradar24.com/blog/aviation-news/airline-news/sas-80th-anniversary-livery/",
+      "title": "Flightradar24 blog: SAS 80th anniversary livery",
+      "accessed": "2026-12-05",
+      "note": "Evidence only (search summary): A330-300 LN-RKR in a blue livery with large SAS titles and Scandinavian flags."
+    }
+  ],
+  "palette": {
+    "blue": {
+      "hex": "#233A8E",
+      "name": "SAS blue (all over)",
+      "official": false
+    },
+    "red": {
+      "hex": "#E2353C",
+      "official": false
+    },
+    "white": {
+      "hex": "#F4F4F6",
+      "official": false
+    },
+    "yellow": {
+      "hex": "#F2B33D",
+      "official": false
+    },
+    "silver": {
+      "hex": "#D7DADF",
+      "name": "the silver SAS",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC5",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "blue",
+    "radome": {
+      "color": "blue"
+    },
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "Norway's flag, first stripe: red",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.34,
+            1.0
+          ],
+          [
+            0.338,
+            0.753
+          ],
+          [
+            0.3224,
+            0.213
+          ],
+          [
+            0.3201,
+            -0.052
+          ],
+          [
+            0.3195,
+            -1.0
+          ],
+          [
+            0.3256,
+            -1.0
+          ],
+          [
+            0.3262,
+            -0.052
+          ],
+          [
+            0.3288,
+            0.213
+          ],
+          [
+            0.3461,
+            0.753
+          ],
+          [
+            0.3483,
+            1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Norway: white",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.3483,
+            1.0
+          ],
+          [
+            0.3461,
+            0.753
+          ],
+          [
+            0.3288,
+            0.213
+          ],
+          [
+            0.3262,
+            -0.052
+          ],
+          [
+            0.3256,
+            -1.0
+          ],
+          [
+            0.3288,
+            -1.0
+          ],
+          [
+            0.3295,
+            -0.052
+          ],
+          [
+            0.3332,
+            0.213
+          ],
+          [
+            0.3505,
+            0.753
+          ],
+          [
+            0.3527,
+            1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Norway: white (the blue between is the body's)",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.3579,
+            1.0
+          ],
+          [
+            0.3555,
+            0.753
+          ],
+          [
+            0.3364,
+            0.213
+          ],
+          [
+            0.3325,
+            -0.052
+          ],
+          [
+            0.3319,
+            -1.0
+          ],
+          [
+            0.3369,
+            -1.0
+          ],
+          [
+            0.3376,
+            -0.052
+          ],
+          [
+            0.3403,
+            0.213
+          ],
+          [
+            0.3599,
+            0.753
+          ],
+          [
+            0.3623,
+            1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Norway: the wide red",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.3623,
+            1.0
+          ],
+          [
+            0.3599,
+            0.753
+          ],
+          [
+            0.3403,
+            0.213
+          ],
+          [
+            0.3376,
+            -0.052
+          ],
+          [
+            0.3369,
+            -1.0
+          ],
+          [
+            0.3518,
+            -1.0
+          ],
+          [
+            0.3524,
+            -0.052
+          ],
+          [
+            0.3539,
+            0.213
+          ],
+          [
+            0.3759,
+            0.753
+          ],
+          [
+            0.3786,
+            1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Sweden's flag: yellow on the body's blue",
+        "color": "yellow",
+        "smooth": true,
+        "points": [
+          [
+            0.3823,
+            1.0
+          ],
+          [
+            0.3798,
+            0.753
+          ],
+          [
+            0.3599,
+            0.213
+          ],
+          [
+            0.3575,
+            -0.052
+          ],
+          [
+            0.3568,
+            -1.0
+          ],
+          [
+            0.3623,
+            -1.0
+          ],
+          [
+            0.363,
+            -0.052
+          ],
+          [
+            0.3662,
+            0.213
+          ],
+          [
+            0.3861,
+            0.753
+          ],
+          [
+            0.3886,
+            1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Denmark's flag: red",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.4081,
+            1.0
+          ],
+          [
+            0.406,
+            0.753
+          ],
+          [
+            0.3891,
+            0.213
+          ],
+          [
+            0.3869,
+            -0.052
+          ],
+          [
+            0.3862,
+            -1.0
+          ],
+          [
+            0.3917,
+            -1.0
+          ],
+          [
+            0.3924,
+            -0.052
+          ],
+          [
+            0.3946,
+            0.213
+          ],
+          [
+            0.4115,
+            0.753
+          ],
+          [
+            0.4136,
+            1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Denmark: white",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.4136,
+            1.0
+          ],
+          [
+            0.4115,
+            0.753
+          ],
+          [
+            0.3946,
+            0.213
+          ],
+          [
+            0.3924,
+            -0.052
+          ],
+          [
+            0.3917,
+            -1.0
+          ],
+          [
+            0.3974,
+            -1.0
+          ],
+          [
+            0.398,
+            -0.052
+          ],
+          [
+            0.4003,
+            0.213
+          ],
+          [
+            0.4171,
+            0.753
+          ],
+          [
+            0.4192,
+            1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Denmark: the wide red",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.4192,
+            1.0
+          ],
+          [
+            0.4171,
+            0.753
+          ],
+          [
+            0.4003,
+            0.213
+          ],
+          [
+            0.398,
+            -0.052
+          ],
+          [
+            0.3974,
+            -1.0
+          ],
+          [
+            0.4136,
+            -1.0
+          ],
+          [
+            0.4142,
+            -0.052
+          ],
+          [
+            0.4173,
+            0.213
+          ],
+          [
+            0.437,
+            0.753
+          ],
+          [
+            0.4395,
+            1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "blue",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "a light leading edge, root to tip",
+        "color": "silver",
+        "points": [
+          [
+            0,
+            0.05
+          ],
+          [
+            0.035,
+            0.05
+          ],
+          [
+            0.035,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1,
+          3
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      3
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "blue",
+    "inner": "blue",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "engines": {
+    "cowling": "blue",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "SAS/80-emblem",
+      "place": "fin",
+      "at": [
+        0.617,
+        0.404
+      ],
+      "height": 0.604,
+      "colors": [
+        "white"
+      ],
+      "description": "The anniversary emblem: a large white '80' of three rings of one stroke weight, the 8 two stacked circles (the upper smaller) linked at the waist, the 0 a larger ring aft of it passing behind the 8's lower circle. On the left the 8's upper ring runs off the leading edge and the 0 off the trailing edge. It reads '80' on the right side too, the 8 aft and cut by the trailing edge there. Position and size measured on press image 2 (box center, its height root to tip).",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mark": "SAS/logo",
+      "place": "winglets",
+      "at": [
+        0.5,
+        0.55
+      ],
+      "height": 0.25,
+      "colors": [
+        "white"
+      ],
+      "description": "The SAS logo in white on the blue winglet.",
+      "confidence": "low",
+      "sourceRefs": [
+        2
+      ]
+    },
+    {
+      "mark": "SAS/flags",
+      "place": "fuselage",
+      "at": [
+        0.075,
+        0.05
+      ],
+      "height": 0.05,
+      "colors": [
+        "#C8102E",
+        "#FFFFFF",
+        "#00205B",
+        "#006AA7",
+        "#FECC00"
+      ],
+      "description": "The three flags, tiny, under the cockpit windows above the aircraft's Viking name, as on the standard scheme.",
+      "confidence": "low",
+      "sourceRefs": [
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "SAS",
+      "place": "fuselage",
+      "at": [
+        0.09,
+        -0.667
+      ],
+      "height": 1.297,
+      "length": 0.2015,
+      "color": "silver",
+      "style": "The SAS logo enormous in silver across the forward fuselage between doors 1 and 2: heavy italic rounded capitals from above the windows nearly to the belly.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Futura Bold Oblique",
+          "Avenir Next Heavy Italic"
+        ],
+        "weight": 800,
+        "slantDeg": 12,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "Celebrating",
+      "place": "fin",
+      "at": [
+        0.106,
+        0.82
+      ],
+      "height": 0.049,
+      "length": 0.796,
+      "color": "white",
+      "style": "White humanist sans, mixed case, near the fin's top, above the emblem.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Frutiger",
+          "Myriad Pro"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.7
+      }
+    },
+    {
+      "text": "80 years",
+      "place": "fin",
+      "at": [
+        0.149,
+        0.753
+      ],
+      "height": 0.049,
+      "length": 0.525,
+      "color": "white",
+      "style": "The second line, the same lettering.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Frutiger",
+          "Myriad Pro"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.7
+      }
+    },
+    {
+      "text": "Scandinavian",
+      "place": "engines",
+      "at": [
+        0.21,
+        -0.14
+      ],
+      "height": 0.34,
+      "length": 0.49,
+      "color": "white",
+      "style": "White humanist sans, mixed case, along the blue cowl.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Frutiger",
+          "Myriad Pro"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.7
+      }
+    }
+  ],
+  "notes": "No openly licensed photo of LN-RKR in this scheme was found on Commons (searched 2026-12-05: its category, the A330-300s at Logan, SAS's A330s); drawn from SAS's own press images, which are renderings of LN-RKR, measured only. Check against a photo once one is on Commons. The stripes are curved, leaning aft toward the crown and nearly upright at the window line; their lower ends are behind the wing root in every image, so they're carried straight down to the belly (unseen). The widths are read at three heights; the aft-most red's lower part is taken from its width higher up. The right side matches in order (Norway forward, Denmark aft). The fin's light leading edge may be the render's shading (low confidence). Not drawn: the SkyTeam logo behind the cockpit, the aircraft's Viking name, the registration."
+}

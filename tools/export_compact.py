@@ -161,6 +161,9 @@ def compact_paint(livery: Livery) -> Compact:
     if fuselage.get("radome"):
         radome = fuselage["radome"]
         out["radome"] = {"c": resolve_color(livery, radome["color"]), "to": radome.get("to", 0.025)}
+    # Windows painted over on this jet (BA's BEA retro behind its forward door). Add-only: older readers draw them.
+    if fuselage.get("windowsCovered"):
+        out["winCovered"] = fuselage["windowsCovered"]
     if fin:
         out["fin"] = resolve_color(livery, fin.get("base")) or out["body"]
         out["finAreas"] = areas(livery, fin.get("areas"), 0, 1)

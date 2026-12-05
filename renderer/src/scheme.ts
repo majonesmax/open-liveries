@@ -81,6 +81,8 @@ export interface Fuselage extends Evidence {
   radome?: { color: Color; to?: number };
   cockpitWindows?: { mask?: Color };
   windows?: 'plain' | 'lined' | 'hidden';
+  /** Stretches of the cabin windows painted over on this jet (fuselage x from, to): a window whose middle is in one isn't drawn. */
+  windowsCovered?: [number, number][];
 }
 
 export interface Fin extends Evidence {

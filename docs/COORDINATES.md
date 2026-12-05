@@ -30,6 +30,10 @@ Some useful landmarks on a typical narrow-body follow. All are approximate. The 
 and y 0.2–0.45. The cabin windows are at y 0.05–0.2. The wing root is at x 0.38–0.52. The fin's leading edge meets the
 fuselage at about x 0.8.
 
+A window painted over on a jet (a plug under a solid panel, as on BA's BEA retro A319 just behind its forward door) is
+`fuselage.windowsCovered`: stretches of fuselage x, from and to. A cabin window whose middle falls in one isn't drawn,
+so the paint over it shows whole. It belongs to the scheme as painted on those jets, not to the shape.
+
 `below`/`above` lines are shorthands for the commonest shapes. `below: [[0, -0.3], [1, -0.1]]` paints everything under a
 line that rises from −0.3 at the nose to −0.1 at the tail (a swept belly split). A line paints only over its own
 x-range, so a band that starts behind the nose starts there. With both you get the band between them (a cheatline).

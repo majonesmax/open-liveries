@@ -1,0 +1,400 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "2025",
+  "airline": "LGL",
+  "name": "Modernised livery",
+  "kind": "standard",
+  "confidence": "low",
+  "drawnOn": "B38M",
+  "description": "Luxair's modernised livery, first on the E195-E2s (2025), on the 737-8s delivered in 2026 and on the 737-800s as they're repainted (LX-LBB, February 2026). White, with 'Luxair' huge in light blue lower case (a capital L) across the windows from behind the forward door to over the wing; 'Luxembourg Airlines' in small dark lettering above the rear windows, then the Luxembourg and EU flags and the registration. The light blue no longer runs over the rear fuselage from the crown: it sweeps up from the belly behind the wing past the aft door to the fin's root, leaving the crown white to the fin. The fin carries the flag as steep slanted bands: red over the upper part and down the leading edge, white, and light blue low at the rudder running down into the body's blue. The red lion under the cockpit; white engines with the Luxair mark in light blue.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:LX-LBD_B737_MAX_8,_Luxair,_Victorville_05-15-26.jpg",
+      "title": "LX-LBD B737 MAX 8, Luxair, Victorville 05-15-26 (CC BY 4.0, Duncan Kirk)",
+      "accessed": "2026-12-05",
+      "note": "LX-LBD before delivery, from above and to the left (25 degrees down): fitted to shapes/B38M.json with the camera above (doors within 12 px). The blue's front edge, the fin's bands, both titles probed on it. A steep, high view: heights on the fin and the body are approximate."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:TAP_Air_Portugal_CS-TJM_and_Luxembourg_Airlines_LX-LBB_photographed_at_Lisbon_Airport,_July_20,_2026.jpg",
+      "title": "TAP Air Portugal CS-TJM and Luxembourg Airlines LX-LBB photographed at Lisbon Airport, July 20, 2026 (CC BY 4.0, Abzeronow)",
+      "accessed": "2026-12-05",
+      "note": "737-800 LX-LBB at Lisbon in the modernised livery, left side from behind and far: the low blue sweep, the fin's steep bands and 'Luxembourg Airlines' with the flags over the rear windows (checked by eye; too distant to measure)."
+    },
+    {
+      "url": "https://www.aerotelegraph.com/airlines/luxair-zeigt-erste-boeing-737-800-in-neuer-lackierung/g39gn9f",
+      "title": "aeroTELEGRAPH: Luxair zeigt erste Boeing 737-800 in neuer Lackierung (2026-02-10)",
+      "accessed": "2026-12-05",
+      "note": "LX-LBB returned on 8 February 2026 in the new livery, the first of the existing fleet after the E195-E2 (LX-LEA)."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F2F3F3",
+      "official": false
+    },
+    "red": {
+      "hex": "#D03238",
+      "name": "flag red",
+      "official": false
+    },
+    "blue": {
+      "hex": "#34A2CF",
+      "name": "Luxair light blue",
+      "official": false
+    },
+    "title": {
+      "hex": "#3999C2",
+      "official": false
+    },
+    "ink": {
+      "hex": "#33363B",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "light blue low on the rear fuselage: its front edge sweeping up from the belly behind the wing past the aft door to the crown at the fin's root",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0.842,
+            1
+          ],
+          [
+            0.8265,
+            0.61
+          ],
+          [
+            0.82,
+            0.33
+          ],
+          [
+            0.816,
+            0.06
+          ],
+          [
+            0.809,
+            -0.23
+          ],
+          [
+            0.8,
+            -0.45
+          ],
+          [
+            0.787,
+            -0.72
+          ],
+          [
+            0.775,
+            -1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "low",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "red over the upper fin and down the leading edge",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0.54,
+            1
+          ],
+          [
+            0.893,
+            0.517
+          ],
+          [
+            0.607,
+            0.471
+          ],
+          [
+            0.366,
+            0.426
+          ],
+          [
+            0.198,
+            0.356
+          ],
+          [
+            0,
+            0.31,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "light blue low at the rudder, carried down into the body's blue",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0.12,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.26,
+            1
+          ],
+          [
+            0.985,
+            0.25
+          ],
+          [
+            0.724,
+            0.142
+          ],
+          [
+            0.457,
+            0.067
+          ],
+          [
+            0.177,
+            0.04
+          ],
+          [
+            0.12,
+            0,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "low",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "#B9BEC5",
+    "under": "#C9CDD2"
+  },
+  "winglets": {
+    "outer": "blue",
+    "inner": "white",
+    "confidence": "low",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "titles": [
+    {
+      "text": "Luxair",
+      "place": "fuselage",
+      "at": [
+        0.165,
+        -0.107
+      ],
+      "height": 0.75,
+      "length": 0.266,
+      "color": "title",
+      "style": "Light blue rounded lower case with a capital L, huge across the windows from behind the forward door to over the wing.",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Demi Bold",
+          "Nunito Sans Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.55
+      }
+    },
+    {
+      "text": "Luxembourg Airlines",
+      "place": "fuselage",
+      "at": [
+        0.599,
+        0.245
+      ],
+      "height": 0.1,
+      "length": 0.116,
+      "color": "ink",
+      "style": "Small dark sans above the rear windows, ahead of the flags and the registration.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next",
+          "Helvetica Neue"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.7
+      }
+    }
+  ],
+  "logos": [
+    {
+      "mark": "LGL/mark",
+      "place": "fin",
+      "at": [
+        0.531,
+        0.868
+      ],
+      "height": 0.13,
+      "colors": [
+        "white"
+      ],
+      "description": "Luxair's mark in white on the red: a circle holding a stylised swept 'L' like a wing.",
+      "reference": "https://commons.wikimedia.org/wiki/File:LX-LBD_B737_MAX_8,_Luxair,_Victorville_05-15-26.jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "LGL/lion",
+      "place": "fuselage",
+      "at": [
+        0.093,
+        0.06
+      ],
+      "height": 0.27,
+      "colors": [
+        "#C8102E"
+      ],
+      "description": "The red lion rampant of Luxembourg's arms, crowned, under the cockpit windows.",
+      "reference": "https://commons.wikimedia.org/wiki/File:LX-LBD_B737_MAX_8,_Luxair,_Victorville_05-15-26.jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "LGL/mark",
+      "place": "engines",
+      "at": [
+        0.45,
+        0.0
+      ],
+      "height": 0.7,
+      "colors": [
+        "blue"
+      ],
+      "description": "The Luxair mark in light blue (a ring round the swept L) on the white cowl.",
+      "reference": "https://commons.wikimedia.org/wiki/File:LX-LBD_B737_MAX_8,_Luxair,_Victorville_05-15-26.jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "LGL/flags",
+      "place": "fuselage",
+      "at": [
+        0.735,
+        0.33
+      ],
+      "height": 0.1,
+      "colors": [
+        "#ED2939",
+        "white",
+        "#00A1DE",
+        "#003399",
+        "#FFCC00"
+      ],
+      "description": "Small Luxembourg and EU flags above the rear windows, between 'Luxembourg Airlines' and the registration.",
+      "reference": "https://commons.wikimedia.org/wiki/File:LX-LBD_B737_MAX_8,_Luxair,_Victorville_05-15-26.jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "LGL/mark",
+      "place": "winglets",
+      "at": [
+        0.5,
+        0.6
+      ],
+      "height": 0.3,
+      "colors": [
+        "blue"
+      ],
+      "description": "The Luxair mark in light blue on the white inner face of the winglet.",
+      "reference": "https://commons.wikimedia.org/wiki/File:LX-LBD_B737_MAX_8,_Luxair,_Victorville_05-15-26.jpg",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "notes": "Measured on LX-LBD (737-8, May 2026, before delivery) from a high three-quarter view fitted to shapes/B38M.json with the camera 25 degrees above: low confidence for heights, better for positions along the body. The title's height is set so the windows cross the middle of its letters, as the photos show (the high view puts it too low read directly). The body's blue edge leaves the crown at the fin's root (x 0.84) and runs down just ahead of the aft door to the belly at about x 0.78; where it meets the belly isn't seen. The fin's red comes down the leading edge to about a third of its height and the blue rises at the rudder to a quarter, read off the same view and checked by eye on LX-LBB at Lisbon (July 2026). The outer face of the near winglet reads blue, the far one's inner face white with the mark. The E195-E2s wear this livery without the body's blue: drawn for now as the Flag tail scheme's `types.E295` (LGL/standard), the E2s untagged. Other 737s still in the Flag tail scheme stay LGL/standard.",
+  "from": "2025"
+}

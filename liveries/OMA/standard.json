@@ -1,0 +1,934 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "OMA",
+  "name": "Teal and gold swooshes",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "B789",
+  "description": "Oman Air's scheme: a white forward fuselage with 'OMAN AIR' in heavy grey italic capitals under the Arabic name in gold, just behind the first door. A teal swoosh rises from under the nose to a crest above the windows ahead of the wing and falls to the belly ahead of the aft door, with silver, teal, gold and white bands nested inside it and a teal belly at its core. Aft of a diagonal falling from the crown over the wing's trailing edge to the belly, the rear fuselage is teal, crossed by a thin gold diagonal and a wider silver one. A teal fin with the airline's emblem in white and gold, 'OMAN AIR' in white along the teal belly, white engines with the emblem on their cowls.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Oman_Air,_A4O-SF,_Boeing_787-9_Dreamliner_(43687231654).jpg",
+      "title": "Oman Air, A4O-SF, Boeing 787-9 Dreamliner (43687231654).jpg (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2026-12-05",
+      "note": "787-9 A4O-SF, left side, level, taxiing at Heathrow, 2018-07-17. Fitted to shapes/B789.json (doors pinned, within 5 px): every band's edges, the titles' ends and heights, the registration, the flag and the fin's emblem read off it with photo_trace probe."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A4O-SF_01072018LHR_(42662379854).jpg",
+      "title": "A4O-SF 01072018LHR (42662379854).jpg (CC BY-SA 2.0, John Taggart)",
+      "accessed": "2026-12-05",
+      "note": "A4O-SF, right side, on the stand at Heathrow, 2018-07-01: the same bands on the right, the titles behind the first door, white engines with the emblem."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A4O-SG,_London_Heathrow,_June_27th_2025_-_54904496073.jpg",
+      "title": "A4O-SG, London Heathrow, June 27th 2025 - 54904496073.jpg (CC BY-SA 4.0, Southsea_Matt)",
+      "accessed": "2026-12-05",
+      "note": "787-9 A4O-SG, right side from below, 2025-06-27: the scheme unchanged in 2025; the teal and gold tones in good light."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Oman_Air_Boeing_787-9_Dreamliner_(A40-SF)_MSN-39294.jpg",
+      "title": "Oman Air Boeing 787-9 Dreamliner (A40-SF) MSN-39294.jpg (CC BY-SA 4.0, Md Shaifuzzaman Ayon)",
+      "accessed": "2026-12-05",
+      "note": "A4O-SF from below, 2021-04-01: 'OMAN AIR' in white across the teal belly between the wings."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:OMAN_AIR_BOEING_787-9_A4O-SG_(53113709649).jpg",
+      "title": "OMAN AIR BOEING 787-9 A4O-SG (53113709649).jpg (CC BY 2.0, simon butler)",
+      "accessed": "2026-12-05",
+      "note": "A4O-SG, left side from below, 2023-08-02: the swoosh's nested bands under the nose and the rear diagonals, checked against the fit."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F6",
+      "official": false
+    },
+    "teal": {
+      "hex": "#0B7D96",
+      "official": false,
+      "name": "teal"
+    },
+    "gold": {
+      "hex": "#C9A560",
+      "official": false,
+      "name": "gold"
+    },
+    "silver": {
+      "hex": "#C9CCD1",
+      "official": false,
+      "name": "silver"
+    },
+    "titleGrey": {
+      "hex": "#9EA1A6",
+      "official": false,
+      "name": "grey"
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false,
+      "name": "bare metal"
+    },
+    "wingGray": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "teal swoosh rising from under the nose to a crest above the windows ahead of the wing, falling to the belly ahead of the aft door",
+        "color": "teal",
+        "points": [
+          [
+            0.128,
+            -1
+          ],
+          [
+            0.17,
+            -0.72
+          ],
+          [
+            0.21,
+            -0.42
+          ],
+          [
+            0.2491,
+            -0.1288
+          ],
+          [
+            0.2851,
+            -0.0534
+          ],
+          [
+            0.3211,
+            0.1179
+          ],
+          [
+            0.357,
+            0.2589
+          ],
+          [
+            0.393,
+            0.3568
+          ],
+          [
+            0.4289,
+            0.4185
+          ],
+          [
+            0.4648,
+            0.4529
+          ],
+          [
+            0.5008,
+            0.4563
+          ],
+          [
+            0.5367,
+            0.4133
+          ],
+          [
+            0.5726,
+            0.3439
+          ],
+          [
+            0.6085,
+            0.2526
+          ],
+          [
+            0.6445,
+            0.1541
+          ],
+          [
+            0.6804,
+            0.0111
+          ],
+          [
+            0.7163,
+            -0.1684
+          ],
+          [
+            0.7522,
+            -0.382
+          ],
+          [
+            0.79,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "silver band inside the swoosh",
+        "color": "silver",
+        "points": [
+          [
+            0.15,
+            -1
+          ],
+          [
+            0.2,
+            -0.6
+          ],
+          [
+            0.25,
+            -0.33
+          ],
+          [
+            0.2851,
+            -0.1261
+          ],
+          [
+            0.321,
+            0.0092
+          ],
+          [
+            0.357,
+            0.1574
+          ],
+          [
+            0.3929,
+            0.2229
+          ],
+          [
+            0.4289,
+            0.2777
+          ],
+          [
+            0.4648,
+            0.3074
+          ],
+          [
+            0.5008,
+            0.3104
+          ],
+          [
+            0.5367,
+            0.2731
+          ],
+          [
+            0.5726,
+            0.224
+          ],
+          [
+            0.6085,
+            0.1514
+          ],
+          [
+            0.6444,
+            0.0566
+          ],
+          [
+            0.6803,
+            -0.0852
+          ],
+          [
+            0.7162,
+            -0.2444
+          ],
+          [
+            0.7432,
+            -0.4145
+          ],
+          [
+            0.77,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "teal band inside the silver",
+        "color": "teal",
+        "points": [
+          [
+            0.17,
+            -1
+          ],
+          [
+            0.22,
+            -0.62
+          ],
+          [
+            0.28,
+            -0.36
+          ],
+          [
+            0.321,
+            -0.1481
+          ],
+          [
+            0.357,
+            -0.0002
+          ],
+          [
+            0.3929,
+            0.0867
+          ],
+          [
+            0.4289,
+            0.1381
+          ],
+          [
+            0.4648,
+            0.1655
+          ],
+          [
+            0.5007,
+            0.1806
+          ],
+          [
+            0.5726,
+            0.0635
+          ],
+          [
+            0.6085,
+            0.0179
+          ],
+          [
+            0.6444,
+            -0.0878
+          ],
+          [
+            0.6803,
+            -0.2087
+          ],
+          [
+            0.7162,
+            -0.3664
+          ],
+          [
+            0.75,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "thin gold band",
+        "color": "gold",
+        "points": [
+          [
+            0.2,
+            -1
+          ],
+          [
+            0.26,
+            -0.55
+          ],
+          [
+            0.31,
+            -0.3
+          ],
+          [
+            0.357,
+            -0.1
+          ],
+          [
+            0.393,
+            -0.07
+          ],
+          [
+            0.429,
+            -0.05
+          ],
+          [
+            0.465,
+            -0.05
+          ],
+          [
+            0.5,
+            -0.055
+          ],
+          [
+            0.5725,
+            -0.07
+          ],
+          [
+            0.6085,
+            -0.127
+          ],
+          [
+            0.6444,
+            -0.25
+          ],
+          [
+            0.6803,
+            -0.3273
+          ],
+          [
+            0.7072,
+            -0.4697
+          ],
+          [
+            0.73,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "white band under the gold, from under the nose to over the wing",
+        "color": "white",
+        "points": [
+          [
+            0.22,
+            -1
+          ],
+          [
+            0.28,
+            -0.55
+          ],
+          [
+            0.33,
+            -0.3
+          ],
+          [
+            0.375,
+            -0.17
+          ],
+          [
+            0.43,
+            -0.13
+          ],
+          [
+            0.5,
+            -0.13
+          ],
+          [
+            0.5725,
+            -0.16
+          ],
+          [
+            0.608,
+            -0.227
+          ],
+          [
+            0.644,
+            -0.33
+          ],
+          [
+            0.689,
+            -0.463
+          ],
+          [
+            0.71,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "teal core along the belly",
+        "color": "teal",
+        "points": [
+          [
+            0.25,
+            -1
+          ],
+          [
+            0.29,
+            -0.6
+          ],
+          [
+            0.321,
+            -0.45
+          ],
+          [
+            0.357,
+            -0.42
+          ],
+          [
+            0.43,
+            -0.41
+          ],
+          [
+            0.5,
+            -0.4
+          ],
+          [
+            0.54,
+            -0.33
+          ],
+          [
+            0.57,
+            -0.24
+          ],
+          [
+            0.608,
+            -0.27
+          ],
+          [
+            0.644,
+            -0.37
+          ],
+          [
+            0.68,
+            -0.476
+          ],
+          [
+            0.7,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "teal rear fuselage, aft of a diagonal falling from the crown over the wing's trailing edge to the belly behind the aft door",
+        "color": "teal",
+        "points": [
+          [
+            0.615,
+            1
+          ],
+          [
+            0.6445,
+            0.6168
+          ],
+          [
+            0.6804,
+            0.3964
+          ],
+          [
+            0.7163,
+            0.1969
+          ],
+          [
+            0.7522,
+            -0.03
+          ],
+          [
+            0.7881,
+            -0.2874
+          ],
+          [
+            0.824,
+            -0.6134
+          ],
+          [
+            0.85,
+            -1
+          ],
+          [
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "gold diagonal on the rear teal",
+        "color": "gold",
+        "points": [
+          [
+            0.638,
+            1
+          ],
+          [
+            0.6625,
+            0.6762
+          ],
+          [
+            0.6805,
+            0.5613
+          ],
+          [
+            0.7164,
+            0.3562
+          ],
+          [
+            0.7523,
+            0.1546
+          ],
+          [
+            0.7881,
+            -0.1085
+          ],
+          [
+            0.824,
+            -0.4246
+          ],
+          [
+            0.87,
+            -1
+          ],
+          [
+            0.86,
+            -1
+          ],
+          [
+            0.824,
+            -0.522
+          ],
+          [
+            0.7881,
+            -0.1755
+          ],
+          [
+            0.7522,
+            0.0801
+          ],
+          [
+            0.7163,
+            0.2875
+          ],
+          [
+            0.6805,
+            0.4904
+          ],
+          [
+            0.6625,
+            0.5882
+          ],
+          [
+            0.63,
+            1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "silver diagonal on the rear teal, widening toward the belly",
+        "color": "silver",
+        "points": [
+          [
+            0.685,
+            1
+          ],
+          [
+            0.7164,
+            0.672
+          ],
+          [
+            0.7523,
+            0.4447
+          ],
+          [
+            0.7882,
+            0.2371
+          ],
+          [
+            0.8241,
+            -0.0211
+          ],
+          [
+            0.86,
+            -0.3311
+          ],
+          [
+            0.887,
+            -1
+          ],
+          [
+            0.878,
+            -1
+          ],
+          [
+            0.86,
+            -0.7261
+          ],
+          [
+            0.8241,
+            -0.1962
+          ],
+          [
+            0.7882,
+            0.0882
+          ],
+          [
+            0.7523,
+            0.3258
+          ],
+          [
+            0.7164,
+            0.5286
+          ],
+          [
+            0.695,
+            1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  "fin": {
+    "base": "teal",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "titles": [
+    {
+      "text": "الطيران العماني",
+      "place": "fuselage",
+      "at": [
+        0.1118,
+        0.29
+      ],
+      "height": 0.25,
+      "length": 0.117,
+      "color": "gold",
+      "style": "The Arabic name in gold calligraphic lettering above the windows, over the English name and the same length.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Noto Naskh Arabic",
+          "Amiri",
+          "Scheherazade New"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "OMAN AIR",
+      "place": "fuselage",
+      "at": [
+        0.1117,
+        -0.1
+      ],
+      "height": 0.177,
+      "length": 0.117,
+      "color": "titleGrey",
+      "style": "Heavy slanted sans capitals in grey, just below the windows behind the first door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Extended",
+          "Microgramma",
+          "Helvetica Neue"
+        ],
+        "weight": 800,
+        "slantDeg": 12,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "OMAN AIR",
+      "place": "belly",
+      "at": [
+        0.33,
+        -1
+      ],
+      "height": 0.45,
+      "length": 0.23,
+      "color": "white",
+      "style": "The English name in big white slanted capitals along the teal belly between the wings, reading nose to tail from below.",
+      "confidence": "low",
+      "sourceRefs": [
+        3,
+        4
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Extended",
+          "Microgramma",
+          "Helvetica Neue"
+        ],
+        "weight": 800,
+        "slantDeg": 12,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "A4O-SF",
+      "place": "fuselage",
+      "registration": true,
+      "at": [
+        0.8115,
+        0.064
+      ],
+      "height": 0.1,
+      "length": 0.03,
+      "color": "white",
+      "style": "Small plain white capitals on the teal, just behind the aft door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "logos": [
+    {
+      "mark": "OMA/emblem",
+      "place": "fin",
+      "at": [
+        0.73,
+        0.286
+      ],
+      "height": 0.5,
+      "colors": [
+        "white",
+        "gold"
+      ],
+      "description": "Oman Air's emblem, big on the teal fin: a white curved blade-like form, outlined, sweeping down in an S, with a gold fan of feather-like strokes spreading forward from its top like a wing.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Oman_Air,_A4O-SF,_Boeing_787-9_Dreamliner_(43687231654).jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "OMA/emblem",
+      "place": "engines",
+      "at": [
+        0.3,
+        0.35
+      ],
+      "height": 0.35,
+      "colors": [
+        "silver",
+        "gold"
+      ],
+      "description": "The same emblem, small, on the outboard cowl near the inlet.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Oman_Air,_A4O-SF,_Boeing_787-9_Dreamliner_(43687231654).jpg",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "OMA/flag-oman",
+      "place": "fuselage",
+      "at": [
+        0.0434,
+        0.076
+      ],
+      "height": 0.11,
+      "colors": [
+        "#DB161B",
+        "white",
+        "#008000"
+      ],
+      "description": "A small flag of Oman (a red vertical band at the hoist with the national emblem in white, white over red over green horizontal bands) under the cockpit windows.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "notes": "Measured on A4O-SF at 1200 px wide, so the thin bands inside the swoosh (silver, teal, gold, white) are placed to within about 10 cm and their forward ends under the nose, which no level photo shows well, are estimated from the photos from below. The 'DREAMLINER' and 'BOEING 787-9' markings are Boeing's and left out."
+}

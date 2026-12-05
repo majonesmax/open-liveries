@@ -508,18 +508,27 @@ export function cabinWindow(canvas: Canvas, corners: readonly Point[], group: El
   });
 }
 
+/** A cabin window under paint that covers it (`windowsCovered`): its middle, in fuselage x, inside one of the stretches. */
+function covered(livery: Livery, pane: Point[]): boolean {
+  const xs = pane.map(([x]) => x);
+  const mid = (Math.min(...xs) + Math.max(...xs)) / 2;
+  return (livery.fuselage?.windowsCovered ?? []).some(([from, to]) => mid >= from && mid <= to);
+}
+
 export function paintGlass(livery: Livery, canvas: Canvas, geometry: Geometry, mapping: Mapping, group: Element): void {
   const { cabin, cockpit } = geometry.shape;
   const glass = geometry.measured?.glass;
   if (glass) {
     // Each window and pane where the drawing has it.
     if (livery.fuselage?.windows !== 'hidden') {
-      for (const pane of glass.cabin)
+      for (const pane of glass.cabin) {
+        if (covered(livery, pane)) continue;
         cabinWindow(
           canvas,
           pane.map(([x, y]) => mapping(x, y)),
           group,
         );
+      }
     }
     for (const pane of glass.cockpit) {
       canvas.polygon(
@@ -537,6 +546,13 @@ export function paintGlass(livery: Livery, canvas: Canvas, geometry: Geometry, m
     for (let m = cabin.from; m < cabin.to; m += cabin.pitch) {
       if (cabin.doors.some(([from, to]) => m > from && m < to)) continue;
       const x = geometry.share(m);
+      if (
+        covered(livery, [
+          [x, 0],
+          [x + pane, 0],
+        ])
+      )
+        continue;
       cabinWindow(
         canvas,
         rect(x, WINDOW_BAND[0], x + pane, WINDOW_BAND[1]).map(([px, py]) => mapping(px, py)),

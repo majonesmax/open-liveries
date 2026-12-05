@@ -4,22 +4,2317 @@
   "airline": "BAW",
   "name": "BEA 'Red Square' retro (BA100)",
   "kind": "retro",
+  "from": "2019-03",
   "confidence": "high",
-  "description": "Fuselage: White upper fuselage, light gray lower fuselage and belly. Cheatlines: A black band through the window line from the black nose anti-glare panel to the tail. Tail: White fin with a red square containing 'BEA' in white capitals; registration in black at the fin tip. Engines: Gray/silver. Winglets: Red wingtip fences. Titles: Small red 'BEA' squares on the forward and rear fuselage at window level; Union flag by the cockpit; 'British Airways' with Speedmarque and BA100 '1919-2019' logo on the aft fuselage. Artwork: none. Colors hex: approximate.",
+  "drawnOn": "A319",
+  "description": "BEA's 1959–68 'red square' scheme on A319 G-EUPJ for BA's centenary (BA100, 2019): white upper fuselage, light gray below the window line, a black band through the windows from a black nose (anti-glare panel and the nose down to the belly, its aft edge rounded under the cockpit) to the tail cone, sweeping up and thinning over the tail cone; small red 'BEA' squares on the band just aft of the forward and aft doors; a Union flag under the cockpit; 'BRITISH AIRWAYS' in two lines with the Speedmarque and the BA100 '100' and '1919–2019' ahead of the aft door; a white fin with a big red square lettered 'BEA' in white and a black cap carrying the registration in white; gray engines; red wingtip fences and red wing undersides.",
   "sources": [
     {
+      "url": "https://commons.wikimedia.org/wiki/File:(GBR-London)_British_Airways_Airbus_A319-131_G-EUPJ_@_EGLL_2025-06-17.jpg",
+      "title": "(GBR-London) British Airways Airbus A319-131 G-EUPJ @ EGLL 2025-06-17.jpg (CC BY 4.0, S5A-0043)",
+      "accessed": "2026-12-05",
+      "note": "Right side, side-on on the runway at Heathrow, 2025-06-17: flipped and fitted to shapes/A319.json (tools/photo_trace.py, doors within 18 px). The band's edges, the nose's black and its rounded aft edge, the squares, the flag and the fin square and cap read off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:G-EUPJ(BEA-Retro)A319-131.jpg",
+      "title": "G-EUPJ(BEA-Retro)A319-131.jpg (CC BY-SA 4.0, JCSigma2000)",
+      "accessed": "2026-12-05",
+      "note": "Right side in flight, 2026-08-12, the newest open photo (still in the scheme): flipped and fitted (within 12 px). The band's sweep up over the tail cone, the nose's black edge, the BA100 lockup on this side and the fin square checked on it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:20251011_British_Airways_G-EUPJ_EGLL.jpg",
+      "title": "20251011 British Airways G-EUPJ EGLL.jpg (CC0, Alex Noble)",
+      "accessed": "2026-12-05",
+      "note": "Left side from below, 2025-10-11: the order of the BA100 lockup on the left (title, then the '100' next to the aft door), placed by the aft door's frame. The radome was white that month (a replacement); it's black again by 2026-03."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A319-131_(c-n_1232,_G-EUPJ)_2026-03-06_Andre_Gerwing_Collection_ID_027994.jpg",
+      "title": "Airbus A319-131 (c-n 1232, G-EUPJ) 2026-03-06 Andre Gerwing Collection ID 027994.jpg (CC BY-SA 4.0, André Gerwing)",
+      "accessed": "2026-12-05",
+      "note": "Right side in flight, 2026-03-06: black radome, red wingtip fences, gray engines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:G-EUPJ,_London_Heathrow,_October_9th_2025.jpg",
+      "title": "G-EUPJ, London Heathrow, October 9th 2025.jpg (CC BY-SA 4.0, Southsea_Matt)",
+      "accessed": "2026-12-05",
+      "note": "Left side climbing, seen from below, 2025-10-09: the wings' red undersides with the registration across the left one."
+    },
+    {
       "url": "https://airlinegeeks.com/2019/03/05/british-airways-adds-bea-to-retro-livery-line-up/",
-      "accessed": "2026-11-12"
+      "accessed": "2026-11-12",
+      "note": "Evidence for the scheme and its 2019 launch; no image measured."
     },
     {
       "url": "https://www.aerotime.aero/articles/british-airways-a319-bea-livery-returns",
-      "accessed": "2026-11-12"
+      "accessed": "2026-11-12",
+      "note": "Evidence for the scheme and its 2019 launch; no image measured."
     },
     {
       "url": "https://commons.wikimedia.org/wiki/Category:G-EUPJ_(aircraft)",
-      "accessed": "2026-11-12"
+      "accessed": "2026-11-12",
+      "note": "Evidence for the scheme and its 2019 launch; no image measured."
     }
   ],
-  "notes": "The only BA100 retro still flying.",
-  "from": "2019-03"
+  "palette": {
+    "white": {
+      "hex": "#F3F4F5",
+      "official": false
+    },
+    "gray": {
+      "hex": "#C6CACD",
+      "official": false,
+      "name": "light gray lower fuselage"
+    },
+    "black": {
+      "hex": "#1B1F27",
+      "official": false,
+      "name": "black band and nose"
+    },
+    "red": {
+      "hex": "#E2231A",
+      "official": false,
+      "name": "BEA red"
+    },
+    "navy": {
+      "hex": "#1D2B5E",
+      "official": false,
+      "name": "midnight blue"
+    },
+    "silver": {
+      "hex": "#9EA4AB",
+      "official": false,
+      "name": "BA100 silver"
+    },
+    "engineGray": {
+      "hex": "#C9CDD1",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC5",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false,
+      "name": "bare metal inlet lip"
+    }
+  },
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "light gray under the window band, nose to tail",
+        "color": "gray",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1e-05,
+            1.0
+          ],
+          [
+            0.02412,
+            1.0
+          ],
+          [
+            0.02568,
+            0.84263
+          ],
+          [
+            0.02725,
+            0.77983
+          ],
+          [
+            0.02975,
+            0.71629
+          ],
+          [
+            0.03199,
+            0.67187
+          ],
+          [
+            0.03423,
+            0.63453
+          ],
+          [
+            0.03647,
+            0.60214
+          ],
+          [
+            0.03797,
+            0.57618
+          ],
+          [
+            0.03948,
+            0.55253
+          ],
+          [
+            0.04115,
+            0.51662
+          ],
+          [
+            0.04282,
+            0.48467
+          ],
+          [
+            0.04374,
+            0.46532
+          ],
+          [
+            0.04467,
+            0.44714
+          ],
+          [
+            0.04559,
+            0.43001
+          ],
+          [
+            0.04651,
+            0.41381
+          ],
+          [
+            0.04744,
+            0.39845
+          ],
+          [
+            0.04836,
+            0.38385
+          ],
+          [
+            0.04928,
+            0.36994
+          ],
+          [
+            0.05099,
+            0.34565
+          ],
+          [
+            0.05256,
+            0.32476
+          ],
+          [
+            0.05334,
+            0.31484
+          ],
+          [
+            0.05474,
+            0.30026
+          ],
+          [
+            0.05615,
+            0.2864
+          ],
+          [
+            0.05755,
+            0.2732
+          ],
+          [
+            0.05895,
+            0.26059
+          ],
+          [
+            0.06127,
+            0.24428
+          ],
+          [
+            0.06283,
+            0.23382
+          ],
+          [
+            0.06438,
+            0.22376
+          ],
+          [
+            0.06593,
+            0.21406
+          ],
+          [
+            0.06789,
+            0.20469
+          ],
+          [
+            0.07274,
+            0.1826
+          ],
+          [
+            0.07562,
+            0.17019
+          ],
+          [
+            0.07856,
+            0.16126
+          ],
+          [
+            0.08153,
+            0.15263
+          ],
+          [
+            0.08525,
+            0.1442
+          ],
+          [
+            0.08898,
+            0.13609
+          ],
+          [
+            0.09412,
+            0.12866
+          ],
+          [
+            0.10059,
+            0.11885
+          ],
+          [
+            0.10706,
+            0.10949
+          ],
+          [
+            0.11173,
+            0.10246
+          ],
+          [
+            0.1203,
+            0.09393
+          ],
+          [
+            0.12592,
+            0.08767
+          ],
+          [
+            0.13407,
+            0.08084
+          ],
+          [
+            0.14069,
+            0.07694
+          ],
+          [
+            0.14344,
+            0.075
+          ],
+          [
+            0.1552,
+            0.07026
+          ],
+          [
+            0.16167,
+            0.06975
+          ],
+          [
+            0.17411,
+            0.06768
+          ],
+          [
+            0.26924,
+            0.06552
+          ],
+          [
+            0.28667,
+            0.06668
+          ],
+          [
+            0.37683,
+            0.0638
+          ],
+          [
+            0.55263,
+            0.06092
+          ],
+          [
+            0.5659,
+            0.05974
+          ],
+          [
+            0.60136,
+            0.06056
+          ],
+          [
+            0.60851,
+            0.0596
+          ],
+          [
+            0.6315,
+            0.05469
+          ],
+          [
+            0.64178,
+            0.04913
+          ],
+          [
+            0.64693,
+            0.04512
+          ],
+          [
+            0.66288,
+            0.03396
+          ],
+          [
+            0.67884,
+            0.02236
+          ],
+          [
+            0.69527,
+            0.01309
+          ],
+          [
+            0.7117,
+            0.00334
+          ],
+          [
+            0.7245,
+            -0.00713
+          ],
+          [
+            0.73215,
+            -0.01575
+          ],
+          [
+            0.7398,
+            -0.02469
+          ],
+          [
+            0.74662,
+            -0.03391
+          ],
+          [
+            0.75343,
+            -0.04348
+          ],
+          [
+            0.75807,
+            -0.05193
+          ],
+          [
+            0.7656,
+            -0.06787
+          ],
+          [
+            0.77314,
+            -0.0843
+          ],
+          [
+            0.78014,
+            -0.09732
+          ],
+          [
+            0.79603,
+            -0.10045
+          ],
+          [
+            0.81191,
+            -0.10386
+          ],
+          [
+            0.82779,
+            -0.10759
+          ],
+          [
+            0.84368,
+            -0.11169
+          ],
+          [
+            0.85228,
+            -0.10979
+          ],
+          [
+            0.86107,
+            -0.10463
+          ],
+          [
+            0.86987,
+            -0.09901
+          ],
+          [
+            0.87867,
+            -0.09287
+          ],
+          [
+            0.89187,
+            -0.08249
+          ],
+          [
+            0.90067,
+            -0.07465
+          ],
+          [
+            0.90947,
+            -0.06594
+          ],
+          [
+            0.91827,
+            -0.05618
+          ],
+          [
+            0.92267,
+            -0.05085
+          ],
+          [
+            0.93207,
+            -0.04007
+          ],
+          [
+            0.94147,
+            -0.02773
+          ],
+          [
+            0.94618,
+            -0.02086
+          ],
+          [
+            0.95088,
+            -0.01345
+          ],
+          [
+            0.95558,
+            -0.00543
+          ],
+          [
+            0.96028,
+            0.00328
+          ],
+          [
+            0.96393,
+            0.01381
+          ],
+          [
+            0.96758,
+            0.02521
+          ],
+          [
+            0.9708,
+            0.03317
+          ],
+          [
+            0.9734,
+            0.04254
+          ],
+          [
+            0.976,
+            0.05269
+          ],
+          [
+            0.97787,
+            0.06411
+          ],
+          [
+            0.97973,
+            0.07641
+          ],
+          [
+            0.98206,
+            0.08955
+          ],
+          [
+            0.9844,
+            0.10428
+          ],
+          [
+            0.98673,
+            0.12093
+          ],
+          [
+            0.98907,
+            0.13991
+          ],
+          [
+            0.9919,
+            0.1564
+          ],
+          [
+            0.99332,
+            0.16615
+          ],
+          [
+            0.99474,
+            0.17719
+          ],
+          [
+            1.0,
+            0.18469
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "black band through the windows, from the nose to the tail cone (level along the cabin, sweeping up and thinning over the tail cone)",
+        "color": "black",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1e-05,
+            1.0
+          ],
+          [
+            0.05386,
+            1.0
+          ],
+          [
+            0.05513,
+            0.85038
+          ],
+          [
+            0.05641,
+            0.78976
+          ],
+          [
+            0.05768,
+            0.74414
+          ],
+          [
+            0.05895,
+            0.70639
+          ],
+          [
+            0.06127,
+            0.65835
+          ],
+          [
+            0.06283,
+            0.63049
+          ],
+          [
+            0.06438,
+            0.6052
+          ],
+          [
+            0.06593,
+            0.58198
+          ],
+          [
+            0.06789,
+            0.55979
+          ],
+          [
+            0.0713,
+            0.52487
+          ],
+          [
+            0.07418,
+            0.49811
+          ],
+          [
+            0.07562,
+            0.48558
+          ],
+          [
+            0.07856,
+            0.46692
+          ],
+          [
+            0.08153,
+            0.44927
+          ],
+          [
+            0.08525,
+            0.43245
+          ],
+          [
+            0.08898,
+            0.41656
+          ],
+          [
+            0.09736,
+            0.3917
+          ],
+          [
+            0.10383,
+            0.37361
+          ],
+          [
+            0.11173,
+            0.35265
+          ],
+          [
+            0.1203,
+            0.337
+          ],
+          [
+            0.12592,
+            0.32663
+          ],
+          [
+            0.13407,
+            0.31509
+          ],
+          [
+            0.14069,
+            0.30825
+          ],
+          [
+            0.14344,
+            0.30523
+          ],
+          [
+            0.1552,
+            0.29752
+          ],
+          [
+            0.16167,
+            0.29636
+          ],
+          [
+            0.17411,
+            0.29339
+          ],
+          [
+            0.26924,
+            0.29043
+          ],
+          [
+            0.28667,
+            0.29097
+          ],
+          [
+            0.37683,
+            0.28761
+          ],
+          [
+            0.55263,
+            0.28504
+          ],
+          [
+            0.5659,
+            0.28418
+          ],
+          [
+            0.60136,
+            0.28463
+          ],
+          [
+            0.60851,
+            0.28395
+          ],
+          [
+            0.6315,
+            0.2791
+          ],
+          [
+            0.64178,
+            0.27462
+          ],
+          [
+            0.64693,
+            0.27152
+          ],
+          [
+            0.66288,
+            0.26401
+          ],
+          [
+            0.67884,
+            0.25624
+          ],
+          [
+            0.7117,
+            0.24879
+          ],
+          [
+            0.7245,
+            0.24402
+          ],
+          [
+            0.73877,
+            0.23576
+          ],
+          [
+            0.75343,
+            0.23242
+          ],
+          [
+            0.75807,
+            0.2286
+          ],
+          [
+            0.7656,
+            0.21934
+          ],
+          [
+            0.77314,
+            0.20987
+          ],
+          [
+            0.78196,
+            0.20404
+          ],
+          [
+            0.79077,
+            0.19795
+          ],
+          [
+            0.79959,
+            0.1916
+          ],
+          [
+            0.80841,
+            0.18496
+          ],
+          [
+            0.81722,
+            0.178
+          ],
+          [
+            0.82604,
+            0.17072
+          ],
+          [
+            0.83486,
+            0.16308
+          ],
+          [
+            0.84368,
+            0.15505
+          ],
+          [
+            0.85228,
+            0.15332
+          ],
+          [
+            0.86987,
+            0.15902
+          ],
+          [
+            0.88747,
+            0.16589
+          ],
+          [
+            0.89627,
+            0.16987
+          ],
+          [
+            0.90507,
+            0.1743
+          ],
+          [
+            0.91387,
+            0.17926
+          ],
+          [
+            0.92267,
+            0.18485
+          ],
+          [
+            0.93207,
+            0.18909
+          ],
+          [
+            0.94147,
+            0.19397
+          ],
+          [
+            0.95088,
+            0.19962
+          ],
+          [
+            0.96028,
+            0.20627
+          ],
+          [
+            0.96758,
+            0.22164
+          ],
+          [
+            0.9708,
+            0.22717
+          ],
+          [
+            0.976,
+            0.24417
+          ],
+          [
+            0.97787,
+            0.25595
+          ],
+          [
+            0.97973,
+            0.2687
+          ],
+          [
+            0.98323,
+            0.29178
+          ],
+          [
+            0.98556,
+            0.30978
+          ],
+          [
+            0.9879,
+            0.33044
+          ],
+          [
+            0.98907,
+            0.34197
+          ],
+          [
+            0.99048,
+            0.35367
+          ],
+          [
+            0.9919,
+            0.36683
+          ],
+          [
+            0.99332,
+            0.38177
+          ],
+          [
+            0.99474,
+            0.39888
+          ],
+          [
+            0.99605,
+            0.41036
+          ],
+          [
+            0.99737,
+            0.42418
+          ],
+          [
+            0.99934,
+            0.4512
+          ],
+          [
+            1.0,
+            0.46254
+          ],
+          [
+            1.0,
+            0.18469
+          ],
+          [
+            0.99474,
+            0.17719
+          ],
+          [
+            0.99332,
+            0.16615
+          ],
+          [
+            0.9919,
+            0.1564
+          ],
+          [
+            0.98907,
+            0.13991
+          ],
+          [
+            0.98673,
+            0.12093
+          ],
+          [
+            0.9844,
+            0.10428
+          ],
+          [
+            0.98206,
+            0.08955
+          ],
+          [
+            0.97973,
+            0.07641
+          ],
+          [
+            0.97787,
+            0.06411
+          ],
+          [
+            0.976,
+            0.05269
+          ],
+          [
+            0.9734,
+            0.04254
+          ],
+          [
+            0.9708,
+            0.03317
+          ],
+          [
+            0.96758,
+            0.02521
+          ],
+          [
+            0.96393,
+            0.01381
+          ],
+          [
+            0.96028,
+            0.00328
+          ],
+          [
+            0.95558,
+            -0.00543
+          ],
+          [
+            0.95088,
+            -0.01345
+          ],
+          [
+            0.94618,
+            -0.02086
+          ],
+          [
+            0.94147,
+            -0.02773
+          ],
+          [
+            0.93207,
+            -0.04007
+          ],
+          [
+            0.92267,
+            -0.05085
+          ],
+          [
+            0.91827,
+            -0.05618
+          ],
+          [
+            0.90947,
+            -0.06594
+          ],
+          [
+            0.90067,
+            -0.07465
+          ],
+          [
+            0.89187,
+            -0.08249
+          ],
+          [
+            0.87867,
+            -0.09287
+          ],
+          [
+            0.86987,
+            -0.09901
+          ],
+          [
+            0.86107,
+            -0.10463
+          ],
+          [
+            0.85228,
+            -0.10979
+          ],
+          [
+            0.84368,
+            -0.11169
+          ],
+          [
+            0.82779,
+            -0.10759
+          ],
+          [
+            0.81191,
+            -0.10386
+          ],
+          [
+            0.79603,
+            -0.10045
+          ],
+          [
+            0.78014,
+            -0.09732
+          ],
+          [
+            0.77314,
+            -0.0843
+          ],
+          [
+            0.7656,
+            -0.06787
+          ],
+          [
+            0.75807,
+            -0.05193
+          ],
+          [
+            0.75343,
+            -0.04348
+          ],
+          [
+            0.74662,
+            -0.03391
+          ],
+          [
+            0.7398,
+            -0.02469
+          ],
+          [
+            0.73215,
+            -0.01575
+          ],
+          [
+            0.7245,
+            -0.00713
+          ],
+          [
+            0.7117,
+            0.00334
+          ],
+          [
+            0.69527,
+            0.01309
+          ],
+          [
+            0.67884,
+            0.02236
+          ],
+          [
+            0.66288,
+            0.03396
+          ],
+          [
+            0.64693,
+            0.04512
+          ],
+          [
+            0.64178,
+            0.04913
+          ],
+          [
+            0.6315,
+            0.05469
+          ],
+          [
+            0.60851,
+            0.0596
+          ],
+          [
+            0.60136,
+            0.06056
+          ],
+          [
+            0.5659,
+            0.05974
+          ],
+          [
+            0.55263,
+            0.06092
+          ],
+          [
+            0.37683,
+            0.0638
+          ],
+          [
+            0.28667,
+            0.06668
+          ],
+          [
+            0.26924,
+            0.06552
+          ],
+          [
+            0.17411,
+            0.06768
+          ],
+          [
+            0.16167,
+            0.06975
+          ],
+          [
+            0.1552,
+            0.07026
+          ],
+          [
+            0.14344,
+            0.075
+          ],
+          [
+            0.14069,
+            0.07694
+          ],
+          [
+            0.13407,
+            0.08084
+          ],
+          [
+            0.12592,
+            0.08767
+          ],
+          [
+            0.1203,
+            0.09393
+          ],
+          [
+            0.11173,
+            0.10246
+          ],
+          [
+            0.10706,
+            0.10949
+          ],
+          [
+            0.10059,
+            0.11885
+          ],
+          [
+            0.09412,
+            0.12866
+          ],
+          [
+            0.08898,
+            0.13609
+          ],
+          [
+            0.08525,
+            0.1442
+          ],
+          [
+            0.08153,
+            0.15263
+          ],
+          [
+            0.07856,
+            0.16126
+          ],
+          [
+            0.07562,
+            0.17019
+          ],
+          [
+            0.07274,
+            0.1826
+          ],
+          [
+            0.06789,
+            0.20469
+          ],
+          [
+            0.06593,
+            0.21406
+          ],
+          [
+            0.06438,
+            0.22376
+          ],
+          [
+            0.06283,
+            0.23382
+          ],
+          [
+            0.06127,
+            0.24428
+          ],
+          [
+            0.05895,
+            0.26059
+          ],
+          [
+            0.05755,
+            0.2732
+          ],
+          [
+            0.05615,
+            0.2864
+          ],
+          [
+            0.05474,
+            0.30026
+          ],
+          [
+            0.05334,
+            0.31484
+          ],
+          [
+            0.05256,
+            0.32476
+          ],
+          [
+            0.05099,
+            0.34565
+          ],
+          [
+            0.04928,
+            0.36994
+          ],
+          [
+            0.04836,
+            0.38385
+          ],
+          [
+            0.04744,
+            0.39845
+          ],
+          [
+            0.04651,
+            0.41381
+          ],
+          [
+            0.04559,
+            0.43001
+          ],
+          [
+            0.04467,
+            0.44714
+          ],
+          [
+            0.04374,
+            0.46532
+          ],
+          [
+            0.04282,
+            0.48467
+          ],
+          [
+            0.04115,
+            0.51662
+          ],
+          [
+            0.03948,
+            0.55253
+          ],
+          [
+            0.03797,
+            0.57618
+          ],
+          [
+            0.03647,
+            0.60214
+          ],
+          [
+            0.03423,
+            0.63453
+          ],
+          [
+            0.03199,
+            0.67187
+          ],
+          [
+            0.02975,
+            0.71629
+          ],
+          [
+            0.02725,
+            0.77983
+          ],
+          [
+            0.02568,
+            0.84263
+          ],
+          [
+            0.02412,
+            1.0
+          ],
+          [
+            1e-05,
+            1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "black nose, down to the belly; its aft edge rounds up under the cockpit into the band (from the crown at the tip, so it meets the band's curve under the windscreen with no gap)",
+        "color": "black",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            0.025,
+            1
+          ],
+          [
+            0.1,
+            0.2,
+            1
+          ],
+          [
+            0.095,
+            0.08
+          ],
+          [
+            0.082,
+            0.055
+          ],
+          [
+            0.074,
+            0.02
+          ],
+          [
+            0.068,
+            -0.07
+          ],
+          [
+            0.065,
+            -0.25
+          ],
+          [
+            0.066,
+            -0.45
+          ],
+          [
+            0.069,
+            -0.7
+          ],
+          [
+            0.073,
+            -1
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "red BEA square on the band, just aft of the forward door",
+        "color": "red",
+        "points": [
+          [
+            0.1743,
+            0.0615,
+            1
+          ],
+          [
+            0.1956,
+            0.061,
+            1
+          ],
+          [
+            0.1956,
+            0.2996,
+            1
+          ],
+          [
+            0.1743,
+            0.3003,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "red BEA square on the band, just aft of the aft door",
+        "color": "red",
+        "points": [
+          [
+            0.7905,
+            -0.1076,
+            1
+          ],
+          [
+            0.8112,
+            -0.1125,
+            1
+          ],
+          [
+            0.8112,
+            0.1919,
+            1
+          ],
+          [
+            0.7905,
+            0.2068,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "Union flag under the cockpit (simple geometry, drawn as paint; the red saltire centred, a simplification)",
+        "color": "navy",
+        "points": [
+          [
+            0.09315,
+            -0.25895,
+            1
+          ],
+          [
+            0.11845,
+            -0.26335,
+            1
+          ],
+          [
+            0.11845,
+            -0.11657,
+            1
+          ],
+          [
+            0.09315,
+            -0.10046,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Union flag under the cockpit (simple geometry, drawn as paint; the red saltire centred, a simplification)",
+        "color": "white",
+        "points": [
+          [
+            0.09315,
+            -0.25895,
+            1
+          ],
+          [
+            0.09315,
+            -0.24058,
+            1
+          ],
+          [
+            0.11562,
+            -0.1153,
+            1
+          ],
+          [
+            0.11845,
+            -0.11657,
+            1
+          ],
+          [
+            0.11845,
+            -0.13253,
+            1
+          ],
+          [
+            0.09598,
+            -0.25918,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Union flag under the cockpit (simple geometry, drawn as paint; the red saltire centred, a simplification)",
+        "color": "white",
+        "points": [
+          [
+            0.09315,
+            -0.10046,
+            1
+          ],
+          [
+            0.09598,
+            -0.10227,
+            1
+          ],
+          [
+            0.11845,
+            -0.24636,
+            1
+          ],
+          [
+            0.11845,
+            -0.26335,
+            1
+          ],
+          [
+            0.11562,
+            -0.26307,
+            1
+          ],
+          [
+            0.09315,
+            -0.11769,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Union flag under the cockpit (simple geometry, drawn as paint; the red saltire centred, a simplification)",
+        "color": "red",
+        "points": [
+          [
+            0.09315,
+            -0.25895,
+            1
+          ],
+          [
+            0.09315,
+            -0.2528,
+            1
+          ],
+          [
+            0.1175,
+            -0.11615,
+            1
+          ],
+          [
+            0.11845,
+            -0.11657,
+            1
+          ],
+          [
+            0.11845,
+            -0.12188,
+            1
+          ],
+          [
+            0.0941,
+            -0.25887,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Union flag under the cockpit (simple geometry, drawn as paint; the red saltire centred, a simplification)",
+        "color": "red",
+        "points": [
+          [
+            0.09315,
+            -0.10046,
+            1
+          ],
+          [
+            0.0941,
+            -0.10095,
+            1
+          ],
+          [
+            0.11845,
+            -0.25767,
+            1
+          ],
+          [
+            0.11845,
+            -0.26335,
+            1
+          ],
+          [
+            0.1175,
+            -0.26326,
+            1
+          ],
+          [
+            0.09315,
+            -0.1062,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Union flag under the cockpit (simple geometry, drawn as paint; the red saltire centred, a simplification)",
+        "color": "white",
+        "points": [
+          [
+            0.09315,
+            -0.1521,
+            1
+          ],
+          [
+            0.11845,
+            -0.16441,
+            1
+          ],
+          [
+            0.11845,
+            -0.21321,
+            1
+          ],
+          [
+            0.09315,
+            -0.20477,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Union flag under the cockpit (simple geometry, drawn as paint; the red saltire centred, a simplification)",
+        "color": "white",
+        "points": [
+          [
+            0.10369,
+            -0.26044,
+            1
+          ],
+          [
+            0.10369,
+            -0.10753,
+            1
+          ],
+          [
+            0.10791,
+            -0.11044,
+            1
+          ],
+          [
+            0.10791,
+            -0.26129,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Union flag under the cockpit (simple geometry, drawn as paint; the red saltire centred, a simplification)",
+        "color": "red",
+        "points": [
+          [
+            0.09315,
+            -0.16254,
+            1
+          ],
+          [
+            0.11845,
+            -0.17408,
+            1
+          ],
+          [
+            0.11845,
+            -0.20335,
+            1
+          ],
+          [
+            0.09315,
+            -0.19414,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Union flag under the cockpit (simple geometry, drawn as paint; the red saltire centred, a simplification)",
+        "color": "red",
+        "points": [
+          [
+            0.10454,
+            -0.26058,
+            1
+          ],
+          [
+            0.10454,
+            -0.10809,
+            1
+          ],
+          [
+            0.10706,
+            -0.10975,
+            1
+          ],
+          [
+            0.10706,
+            -0.26097,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "windowsCovered": [
+      [
+        0.172,
+        0.197
+      ]
+    ],
+    "radome": {
+      "color": "black"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "big red square: straight sides as built (points along the slanted sides keep them straight on the tapering fin)",
+        "color": "red",
+        "points": [
+          [
+            0.081,
+            0.638,
+            1
+          ],
+          [
+            0.758,
+            0.641,
+            1
+          ],
+          [
+            0.8044,
+            0.5802
+          ],
+          [
+            0.8449,
+            0.5193
+          ],
+          [
+            0.8805,
+            0.4585
+          ],
+          [
+            0.9122,
+            0.3977
+          ],
+          [
+            0.9405,
+            0.3368
+          ],
+          [
+            0.966,
+            0.276,
+            1
+          ],
+          [
+            0.492,
+            0.273,
+            1
+          ],
+          [
+            0.4416,
+            0.3338
+          ],
+          [
+            0.3857,
+            0.3947
+          ],
+          [
+            0.323,
+            0.4555
+          ],
+          [
+            0.2525,
+            0.5163
+          ],
+          [
+            0.1725,
+            0.5772
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "black cap at the tip, its lower edge level",
+        "color": "black",
+        "points": [
+          [
+            -0.1,
+            0.905
+          ],
+          [
+            1.1,
+            0.905
+          ],
+          [
+            1.1,
+            1.05
+          ],
+          [
+            -0.1,
+            1.05
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "red"
+  },
+  "winglets": {
+    "outer": "red",
+    "inner": "red",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "engineGray",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "BAW/speedmarque",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.6752,
+        -0.0234
+      ],
+      "height": 0.081,
+      "colors": [
+        "red",
+        "navy"
+      ],
+      "description": "The Speedmarque, small, over 'BRITISH AIRWAYS'; it points forward on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:British_Airways_Logo.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "BAW/ba100",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.7166,
+        -0.1397
+      ],
+      "height": 0.506,
+      "colors": [
+        "silver",
+        "navy"
+      ],
+      "description": "BA's centenary '100': a hand-drawn '1' and two looping '0's in silver with a dark outline, the size of the band's height and more.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "BAW/speedmarque",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.7137,
+        -0.0497
+      ],
+      "height": 0.081,
+      "colors": [
+        "red",
+        "navy"
+      ],
+      "description": "The Speedmarque, small, over 'BRITISH AIRWAYS'; it points forward on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:British_Airways_Logo.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "BAW/ba100",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.6619,
+        -0.0927
+      ],
+      "height": 0.506,
+      "colors": [
+        "silver",
+        "navy"
+      ],
+      "description": "BA's centenary '100': a hand-drawn '1' and two looping '0's in silver with a dark outline, the size of the band's height and more.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "BEA",
+      "place": "fin",
+      "at": [
+        0.458,
+        0.394
+      ],
+      "height": 0.13,
+      "length": 0.382,
+      "color": "white",
+      "style": "BEA's lettering: heavy slanted sans capitals in white filling the red square.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Italic",
+          "Arial Bold Italic"
+        ],
+        "weight": 800,
+        "slantDeg": 10,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "G-EUPJ",
+      "registration": true,
+      "place": "fin",
+      "at": [
+        0.143,
+        0.93
+      ],
+      "height": 0.05,
+      "length": 0.725,
+      "color": "white",
+      "style": "The registration in white capitals on the black cap.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "BEA",
+      "place": "fuselage",
+      "at": [
+        0.1761,
+        0.1143
+      ],
+      "height": 0.192,
+      "length": 0.0177,
+      "color": "white",
+      "style": "BEA's slanted capitals in white in the small red square.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Italic",
+          "Arial Bold Italic"
+        ],
+        "weight": 800,
+        "slantDeg": 10,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "BEA",
+      "place": "fuselage",
+      "at": [
+        0.7923,
+        -0.0252
+      ],
+      "height": 0.192,
+      "length": 0.0177,
+      "color": "white",
+      "style": "BEA's slanted capitals in white in the small red square.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Italic",
+          "Arial Bold Italic"
+        ],
+        "weight": 800,
+        "slantDeg": 10,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "BRITISH",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.6398,
+        -0.102
+      ],
+      "height": 0.091,
+      "length": 0.034,
+      "color": "navy",
+      "style": "Midnight-blue serif capitals (BA's Mylius Modern lettering), the first of two lines.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Mylius Modern",
+          "Optima",
+          "Trajan Pro"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "AIRWAYS",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.6398,
+        -0.1944
+      ],
+      "height": 0.091,
+      "length": 0.0355,
+      "color": "navy",
+      "style": "The second line, under 'BRITISH', the same lettering.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Mylius Modern",
+          "Optima",
+          "Trajan Pro"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "1919–2019",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.6678,
+        -0.337
+      ],
+      "height": 0.086,
+      "length": 0.0325,
+      "color": "navy",
+      "style": "Small thin dark lettering under the '100'.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Gill Sans Light",
+          "Helvetica Neue Light"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "BRITISH",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.7077,
+        -0.1624
+      ],
+      "height": 0.091,
+      "length": 0.034,
+      "color": "navy",
+      "style": "Midnight-blue serif capitals (BA's Mylius Modern lettering), the first of two lines.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Mylius Modern",
+          "Optima",
+          "Trajan Pro"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "AIRWAYS",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.7077,
+        -0.2668
+      ],
+      "height": 0.091,
+      "length": 0.0355,
+      "color": "navy",
+      "style": "The second line, under 'BRITISH', the same lettering.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Mylius Modern",
+          "Optima",
+          "Trajan Pro"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "1919–2019",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.6752,
+        -0.3471
+      ],
+      "height": 0.086,
+      "length": 0.0325,
+      "color": "navy",
+      "style": "Small thin dark lettering under the '100'.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Gill Sans Light",
+          "Helvetica Neue Light"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "The only BA100 retro still flying (Commons photos to 2026-08-12). Measured on two right-side photos flipped and fitted to shapes/A319.json; the layout is symmetric but for the BA100 lockup, which reads the same way on both sides (title then '100'), so it's placed per side. The band's black was measured a touch lighter than the nose's in sunlight (a very dark blue-black); drawn as one black. The registration under the left wing isn't drawn (no titles on the wings in the format). The radome was white in October 2025 photos and black again by March 2026."
 }

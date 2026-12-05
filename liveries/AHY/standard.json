@@ -1,0 +1,703 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "AHY",
+  "name": "Navy and sky-blue sweep",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "A20N",
+  "description": "Azerbaijan Airlines' scheme on its A320neo family: dark navy over the upper fuselage, its lower edge sweeping from low on the nose up to the window line over the wing and back down toward the belly aft, ending in a steep curve up the tail cone. Under it a thin white gap and a sky-blue stripe that follows the same sweep, thin at the nose, widest ahead of the wing and narrowing to a hairline that ends on the tail cone; white below. 'AZERBAIJAN' in widely spaced sky-blue serif capitals along the forward crown, just behind the first door. A navy fin crossed by seven pointed rays fanning out from just behind its leading edge low down to the trailing edge and tip, in mid blue, light blue and a pale cyan in the middle. Navy engines with bare-metal intake rings, navy sharklets.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:VP-BAK_Airbus_A320-251N_AZAL_Azerbaijan_Airlines_LGW_24_10.25_(54880715878).jpg",
+      "title": "VP-BAK Airbus A320-251N AZAL Azerbaijan Airlines LGW 24 10.25 (54880715878).jpg (CC BY-SA 4.0, Colin Cooke Photo)",
+      "accessed": "2026-12-05",
+      "note": "A320neo VP-BAK, left side, nearly level, landing at Gatwick, 2025-10-26. Fitted to shapes/A20N.json (doors pinned, within 4 px, camera 5° below): the navy's lower edge, the sky-blue stripe's edges, the title's ends and cap height, the registration, the web address, the flag and the fin's seven rays read off it with photo_trace probe; colors sampled off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:4K-AZ141_@_LGW,_2024-05-20.jpg",
+      "title": "4K-AZ141 @ LGW, 2024-05-20.jpg (CC BY-SA 2.0, Colin Cooke Photo)",
+      "accessed": "2026-12-05",
+      "note": "A320neo 4K-AZ141, right side, 2024-05-20: the same sweep, stripe and fin on the right, 'AZERBAIJAN' ending just behind the first door, the flag under the cockpit, navy engines and sharklets with the rays on their outer face."
+    }
+  ],
+  "palette": {
+    "navy": {
+      "hex": "#14205C",
+      "official": false,
+      "name": "navy"
+    },
+    "sky": {
+      "hex": "#5FCEFA",
+      "official": false,
+      "name": "sky blue"
+    },
+    "white": {
+      "hex": "#F6F6F3",
+      "official": false
+    },
+    "rayBlue": {
+      "hex": "#2F88CB",
+      "official": false,
+      "name": "mid blue"
+    },
+    "rayLight": {
+      "hex": "#66C9F2",
+      "official": false,
+      "name": "light blue"
+    },
+    "rayPale": {
+      "hex": "#C7F3F3",
+      "official": false,
+      "name": "pale cyan"
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false,
+      "name": "bare metal"
+    },
+    "wingGray": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "navy upper fuselage, its lower edge sweeping up to the window line over the wing and down again aft, curving up the tail cone at the end",
+        "color": "navy",
+        "points": [
+          [
+            0,
+            -0.27
+          ],
+          [
+            0.03,
+            -0.24
+          ],
+          [
+            0.066,
+            -0.265
+          ],
+          [
+            0.115,
+            -0.25
+          ],
+          [
+            0.142,
+            -0.211
+          ],
+          [
+            0.169,
+            -0.156
+          ],
+          [
+            0.196,
+            -0.093
+          ],
+          [
+            0.223,
+            -0.031
+          ],
+          [
+            0.25,
+            0.026
+          ],
+          [
+            0.277,
+            0.076
+          ],
+          [
+            0.304,
+            0.12
+          ],
+          [
+            0.331,
+            0.16
+          ],
+          [
+            0.358,
+            0.19
+          ],
+          [
+            0.41,
+            0.21
+          ],
+          [
+            0.47,
+            0.18
+          ],
+          [
+            0.52,
+            0.14
+          ],
+          [
+            0.575,
+            0.081
+          ],
+          [
+            0.63,
+            0.015
+          ],
+          [
+            0.684,
+            -0.053
+          ],
+          [
+            0.738,
+            -0.143
+          ],
+          [
+            0.792,
+            -0.235
+          ],
+          [
+            0.847,
+            -0.277
+          ],
+          [
+            0.874,
+            -0.262
+          ],
+          [
+            0.92,
+            -0.05
+          ],
+          [
+            0.954,
+            0.29
+          ],
+          [
+            0.986,
+            0.94
+          ],
+          [
+            0.99,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "sky-blue stripe under the navy, past a thin white gap: thin at the nose, widest ahead of the wing, a hairline on the tail cone",
+        "color": "sky",
+        "points": [
+          [
+            0.017,
+            -0.33,
+            1
+          ],
+          [
+            0.044,
+            -0.313
+          ],
+          [
+            0.066,
+            -0.36
+          ],
+          [
+            0.115,
+            -0.326
+          ],
+          [
+            0.142,
+            -0.282
+          ],
+          [
+            0.169,
+            -0.218
+          ],
+          [
+            0.196,
+            -0.154
+          ],
+          [
+            0.223,
+            -0.098
+          ],
+          [
+            0.25,
+            -0.042
+          ],
+          [
+            0.277,
+            0.009
+          ],
+          [
+            0.304,
+            0.053
+          ],
+          [
+            0.331,
+            0.085
+          ],
+          [
+            0.358,
+            0.117
+          ],
+          [
+            0.413,
+            0.138
+          ],
+          [
+            0.49,
+            0.09
+          ],
+          [
+            0.575,
+            0.007
+          ],
+          [
+            0.63,
+            -0.052
+          ],
+          [
+            0.684,
+            -0.121
+          ],
+          [
+            0.738,
+            -0.211
+          ],
+          [
+            0.792,
+            -0.313
+          ],
+          [
+            0.874,
+            -0.315
+          ],
+          [
+            0.944,
+            -0.097
+          ],
+          [
+            0.975,
+            0.171,
+            1
+          ],
+          [
+            0.944,
+            -0.161
+          ],
+          [
+            0.874,
+            -0.36
+          ],
+          [
+            0.792,
+            -0.363
+          ],
+          [
+            0.738,
+            -0.267
+          ],
+          [
+            0.684,
+            -0.197
+          ],
+          [
+            0.63,
+            -0.138
+          ],
+          [
+            0.575,
+            -0.097
+          ],
+          [
+            0.49,
+            -0.01
+          ],
+          [
+            0.413,
+            0.044
+          ],
+          [
+            0.358,
+            -0.019
+          ],
+          [
+            0.331,
+            -0.032
+          ],
+          [
+            0.304,
+            -0.057
+          ],
+          [
+            0.277,
+            -0.089
+          ],
+          [
+            0.25,
+            -0.133
+          ],
+          [
+            0.223,
+            -0.184
+          ],
+          [
+            0.196,
+            -0.236
+          ],
+          [
+            0.169,
+            -0.289
+          ],
+          [
+            0.142,
+            -0.342
+          ],
+          [
+            0.115,
+            -0.376
+          ],
+          [
+            0.088,
+            -0.389
+          ],
+          [
+            0.066,
+            -0.386
+          ],
+          [
+            0.044,
+            -0.346
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "navy",
+    "areas": [
+      {
+        "name": "top ray, to the tip",
+        "color": "rayBlue",
+        "points": [
+          [
+            0.02,
+            0.331,
+            1
+          ],
+          [
+            0.258,
+            1
+          ],
+          [
+            0.499,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "second ray",
+        "color": "rayBlue",
+        "points": [
+          [
+            0.02,
+            0.279,
+            1
+          ],
+          [
+            1,
+            0.91
+          ],
+          [
+            1,
+            0.8
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "third ray",
+        "color": "rayLight",
+        "points": [
+          [
+            0.02,
+            0.219,
+            1
+          ],
+          [
+            1,
+            0.696
+          ],
+          [
+            1,
+            0.61
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "middle ray, the palest",
+        "color": "rayPale",
+        "points": [
+          [
+            0.02,
+            0.163,
+            1
+          ],
+          [
+            1,
+            0.531
+          ],
+          [
+            1,
+            0.452
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "fifth ray",
+        "color": "rayLight",
+        "points": [
+          [
+            0.02,
+            0.125,
+            1
+          ],
+          [
+            1,
+            0.383
+          ],
+          [
+            1,
+            0.318
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "sixth ray",
+        "color": "rayBlue",
+        "points": [
+          [
+            0.02,
+            0.09,
+            1
+          ],
+          [
+            1,
+            0.249
+          ],
+          [
+            1,
+            0.187
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "bottom ray",
+        "color": "rayBlue",
+        "points": [
+          [
+            0.02,
+            0.058,
+            1
+          ],
+          [
+            1,
+            0.135
+          ],
+          [
+            1,
+            0.073
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "navy",
+    "inner": "wingGray",
+    "confidence": "low",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "engines": {
+    "cowling": "navy",
+    "inletLip": "lip",
+    "pylon": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "titles": [
+    {
+      "text": "AZERBAIJAN",
+      "place": "fuselage",
+      "at": [
+        0.164,
+        0.31
+      ],
+      "height": 0.18,
+      "length": 0.227,
+      "color": "sky",
+      "style": "Widely spaced serif capitals with fine serifs and modest stroke contrast, sky blue on the navy above the windows, from just behind the first door to about the overwing exits.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Trajan Pro",
+          "Cinzel",
+          "Times New Roman"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "VP-BAK",
+      "place": "fuselage",
+      "registration": true,
+      "at": [
+        0.701,
+        0.35
+      ],
+      "height": 0.1,
+      "length": 0.039,
+      "color": "sky",
+      "style": "Small plain sans capitals above the windows, a little ahead of the aft door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "DIN",
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "www.azal.az",
+      "place": "fuselage",
+      "at": [
+        0.8215,
+        -0.11
+      ],
+      "height": 0.065,
+      "length": 0.029,
+      "color": "sky",
+      "style": "Small lowercase web address behind the aft door, low on the navy.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.75
+      }
+    }
+  ],
+  "logos": [
+    {
+      "mark": "AHY/flag-azerbaijan",
+      "place": "fuselage",
+      "at": [
+        0.1056,
+        0.223
+      ],
+      "height": 0.1,
+      "colors": [
+        "#00B5E2",
+        "#EF3340",
+        "#509E2F"
+      ],
+      "description": "A small flag of Azerbaijan (blue, red and green horizontal bands, a white crescent and eight-pointed star on the red) behind the cockpit windows, ahead of the first door.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "notes": "Measured on the A320neo (no openly licensed photo of an AZAL A321neo was found on Commons); on the A321neo the paint is placed by landmarks. Each jet's name under the cockpit (VP-BAK's 'NAKHCHIVAN') and the 'AIRBUS A320neo' type marking are left out. The fin's dark bands between the rays alternate slightly between navy and a purple-tinged navy; drawn as one navy. The rays also cross the sharklets' outer face; drawn as plain navy there. When the scheme was introduced isn't known from the sources read."
+}

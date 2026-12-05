@@ -523,6 +523,16 @@
           ],
           "default": "plain"
         },
+        "windowsCovered": {
+          "description": "Stretches of the cabin window row painted over on this jet (plugged windows under a solid panel, as on BA's BEA retro A319 behind its forward door): fuselage x from and to. A window whose middle falls in one isn't drawn.",
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": { "type": "number" },
+            "minItems": 2,
+            "maxItems": 2
+          }
+        },
         "confidence": {
           "$ref": "#/$defs/confidence"
         },
