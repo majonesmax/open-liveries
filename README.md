@@ -65,31 +65,31 @@ goes. Then it draws the plane.
 ## What's in it
 
 <!-- stats:start -->
-*Counted by `tools/stats.py` on 2026-12-05.*
+*Counted by `tools/stats.py` on 2026-12-09.*
 
-- **428 schemes** from **208 airlines**: 292 standard, 99 special, 25 retro, 12 alliance.
-- **364 drawn** with colored areas you can reproduce. The other 64 are described in words only so far. 403 have their titles set out, 367 their logos placed.
+- **429 schemes** from **208 airlines**: 292 standard, 100 special, 25 retro, 12 alliance.
+- **365 drawn** with colored areas you can reproduce. The other 64 are described in words only so far. 404 have their titles set out, 368 their logos placed.
 - **208 airlines' everyday schemes** (292 with freighter and older variants), plus **94 operators** that fly in another airline's paint (regionals in their mainline's).
-- **1554 airframes tagged** (registration, usually its ICAO address, and the scheme it wears): 1544 current and 10 past. 193 have their own tail art.
+- **1555 airframes tagged** (registration, usually its ICAO address, and the scheme it wears): 1545 current and 10 past. 193 have their own tail art.
 - **89 leads**: special schemes seen on public lists, not yet researched.
 
 | Scheme confidence | Schemes |
 |---|--:|
 | medium | 305 |
 | high | 89 |
-| low | 34 |
+| low | 35 |
 
 | Airframe confidence | Airframes |
 |---|--:|
 | medium | 758 |
-| high | 443 |
+| high | 444 |
 | low | 353 |
 
 Evidence behind each airframe's tag, by its first source (most have more than one):
 
 | Evidence | Airframes |
 |---|--:|
-| dated photo (Wikimedia Commons) | 651 |
+| dated photo (Wikimedia Commons) | 652 |
 | aircraft database (adsbdb) | 249 |
 | where it flies (adsb.lol flight history) | 235 |
 | the airline or its press release | 162 |
@@ -103,10 +103,10 @@ Sources cited by the schemes:
 
 | Source | Citations |
 |---|--:|
-| dated photo (Wikimedia Commons) | 2059 |
+| dated photo (Wikimedia Commons) | 2064 |
 | aviation press and other | 276 |
 | Wikipedia | 171 |
-| the airline or its press release | 67 |
+| the airline or its press release | 69 |
 | aircraft database (hexdb) | 1 |
 
 | Most airframes tagged (airline) | Airframes |

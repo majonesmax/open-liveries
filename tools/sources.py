@@ -4,6 +4,8 @@ They're kept beside the repo, not in it ($OL_SOURCES, else open-liveries-sources
 documents are theirs, and nothing there can be published with the repo. manifest.json there lists each file with
 the URL the shapes cite, where it came from (the URL itself or an Internet Archive capture), its size and SHA-256.
 
+A photo or logo a scheme or mark is measured from (JPEG, PNG or SVG) is kept the same way, under its own extension.
+
 Usage: .venv/bin/python -I tools/sources.py add FILE --url URL [--title T] [--via V] [--name N]   keep a file
        .venv/bin/python -I tools/sources.py fetch [--dry-run]   every PDF the shapes cite and the store lacks: from
                                                                 its URL, else the Archive's latest PDF capture
@@ -60,15 +62,34 @@ def is_pdf(path: Path) -> bool:
         return b"%%EOF" in f.read()
 
 
-def place(url: str, digest: str, named: str = "") -> Path:
+IMAGES = {b"\xff\xd8\xff": ".jpg", b"\x89PNG\r\n\x1a\n": ".png"}
+
+
+def image_kind(path: Path) -> str:
+    """A photo or logo kept as measured from (a press image, a Commons file): its extension, else ''. JPEG and PNG by
+    their signatures, SVG by its root element near the start."""
+    with path.open("rb") as f:
+        head = f.read(4096)
+    for magic, ext in IMAGES.items():
+        if head.startswith(magic):
+            return ext
+    return ".svg" if b"<svg" in head else ""
+
+
+def is_whole(path: Path) -> bool:
+    """A document the store takes: a whole PDF or an image."""
+    return is_pdf(path) or bool(image_kind(path))
+
+
+def place(url: str, digest: str, named: str = "", ext: str = ".pdf") -> Path:
     """Where a document goes: its host, then its file name (or the one given; its digest's start added when that name
     is taken)."""
     parts = urllib.parse.urlsplit(url)
     host = parts.netloc.removeprefix("www.") or "local"
     name = named or urllib.parse.unquote(Path(parts.path).name) or "document"
     name = re.sub(r"[^A-Za-z0-9._()-]+", "_", name)
-    if not name.lower().endswith(".pdf"):
-        name += ".pdf"
+    if not name.lower().endswith(ext):
+        name += ext
     target = STORE / host / name
     taken = {e["file"]: e for e in load()}
     rel = str(target.relative_to(STORE))
@@ -79,8 +100,8 @@ def place(url: str, digest: str, named: str = "") -> Path:
 
 def keep(file: Path, url: str, title: str = "", via: str = "", name: str = "") -> dict:
     """Copy a downloaded document into the store and record it; a file already kept (same SHA-256) is left as is."""
-    if not is_pdf(file):
-        raise SystemExit(f"{file} isn't a whole PDF (a 404 page saved under the document's name, or cut off?)")
+    if not is_whole(file):
+        raise SystemExit(f"{file} isn't a whole PDF or an image (a 404 page saved under its name, or cut off?)")
     digest = sha256(file)
     entries = load()
     for e in entries:
@@ -90,7 +111,7 @@ def keep(file: Path, url: str, title: str = "", via: str = "", name: str = "") -
                 save(entries)
             print(f"already kept: {e['file']}")
             return e
-    target = place(url, digest, name)
+    target = place(url, digest, name, image_kind(file) or ".pdf")
     target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(file, target)
     entry = {
@@ -194,7 +215,7 @@ def main() -> int:
         for e in load():
             print(f"{e['file']}  {e['bytes'] / 1e6:.1f} MB  {e['title'][:70]}")
     elif args.cmd == "check":
-        bad = [e["file"] for e in load() if (STORE / e["file"]).exists() and not is_pdf(STORE / e["file"])]
+        bad = [e["file"] for e in load() if (STORE / e["file"]).exists() and not is_whole(STORE / e["file"])]
         bad += [
             e["file"] for e in load() if not (STORE / e["file"]).exists() or sha256(STORE / e["file"]) != e["sha256"]
         ]

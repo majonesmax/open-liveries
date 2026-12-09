@@ -11,6 +11,24 @@
   "description": "Yellow all over, belly and fin included; 'spirit' in huge black heavy lower case across the forward fuselage from the windows down past the engine; 'spirit' again in black on the fin, set diagonally up toward the tip; yellow engines with 'spirit.com' in black.",
   "sources": [
     {
+      "url": "https://www.prnewswire.com/news-releases/spirits-fit-fleet-flies-forward-with-200th-delivery-from-airbus-301799431.html",
+      "title": "Spirit Airlines press release: Spirit's Fit Fleet flies forward with 200th delivery from Airbus (April 2023), photo N973NK.jpg",
+      "accessed": "2026-12-06",
+      "note": "Spirit's own press photo of A320neo N973NK, left side, nearly level (3° below), landing: https://mma.prnewswire.com/media/2060457/N973NK.jpg (1440 px). Fitted to shapes/A20N.json (nose, tail, fin tip, both doors; within 9 px) with photo_trace.py. The fuselage and fin titles were measured by fitting the traced wordmark to the photo unrolled onto the fuselage's and fin's space (overlap 0.88 and 0.90); the flag and registration read off it with photo_trace probe."
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/spirit-airlines-fit-fleet-gets-even-fitter-with-its-first-ever-airbus-a321neo-delivery-301842372.html",
+      "title": "Spirit Airlines press release: Spirit's Fit Fleet gets even fitter with its first-ever Airbus A321neo delivery (June 2023), photo Spirit_Airlines_Airbus_A321neo.jpg",
+      "accessed": "2026-12-06",
+      "note": "Spirit's own press photo of A321neo N702NK, right side, three-quarter front, parked in even light at the Detroit hangar: https://mma.prnewswire.com/media/2092943/Spirit_Airlines_Airbus_A321neo.jpg (2700 px). The yellow sampled here (#EFC801 on the sunlit side); the scheme the same on the A321neo, the titles over the overwing exits as on the A320neo; the fin title reading down toward the tail on the right; 'spirit.com' on the cowl, a bare inlet lip."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Spirit_Airlines_logo.svg",
+      "title": "Spirit Airlines logo.svg (Wikimedia Commons, PD-textlogo)",
+      "accessed": "2026-12-06",
+      "note": "The wordmark as lettering only, public domain on Commons for being text; its letterforms match the titles in both press photos. The reference for the titles' mark (NKS/wordmark)."
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Spirit_Airlines",
       "title": "Wikipedia: Spirit Airlines",
       "accessed": "2026-11-13",
@@ -20,18 +38,18 @@
       "url": "https://commons.wikimedia.org/wiki/File:Spirit_Airbus_A320neo_N967NK_on_final_approach_to_Boston_Feb_2025.jpg",
       "title": "Spirit Airbus A320neo N967NK on final approach to Boston Feb 2025.jpg (CC BY 4.0)",
       "accessed": "2026-11-13",
-      "note": "N967NK left side, 2025-02-01: titles, fin title, engine title."
+      "note": "N967NK left side, 2025-02-01: titles, fin title, engine title. Evidence only for this scheme now (the maintainer's rule: spotter photos are leads); the measurements come from the press photos."
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:Spirit_Airbus_A321neo_N713NK_BWI_MD1.jpg",
       "title": "Spirit Airbus A321neo N713NK BWI MD1.jpg (CC BY-SA 4.0)",
       "accessed": "2026-11-13",
-      "note": "N713NK, 2025-10-22: the same scheme on an A321neo, among the last before the shutdown."
+      "note": "N713NK, 2025-10-22: the same scheme on an A321neo, among the last before the shutdown. Evidence only, as above."
     }
   ],
   "palette": {
     "yellow": {
-      "hex": "#F5D10C",
+      "hex": "#EFC801",
       "official": false,
       "name": "Spirit yellow"
     },
@@ -71,8 +89,8 @@
     "windows": "plain",
     "confidence": "high",
     "sourceRefs": [
-      1,
-      2
+      0,
+      1
     ]
   },
   "fin": {
@@ -81,8 +99,8 @@
     "mirrored": true,
     "confidence": "high",
     "sourceRefs": [
-      1,
-      2
+      0,
+      1
     ]
   },
   "wings": {
@@ -94,8 +112,8 @@
     "inner": "yellow",
     "confidence": "medium",
     "sourceRefs": [
-      1,
-      2
+      0,
+      1
     ]
   },
   "engines": {
@@ -103,8 +121,8 @@
     "inletLip": "lip",
     "confidence": "high",
     "sourceRefs": [
-      1,
-      2
+      0,
+      1
     ]
   },
   "logos": [
@@ -112,20 +130,19 @@
       "mark": "NKS/us-flag",
       "place": "fuselage",
       "at": [
-        0.823,
-        0.209
+        0.82,
+        0.118
       ],
-      "height": 0.13,
+      "height": 0.12,
       "colors": [
         "flagRed",
         "white",
         "flagNavy"
       ],
-      "description": "A small US flag under the registration on the rear fuselage.",
+      "description": "A small US flag under the registration, just aft of the rear door.",
       "confidence": "medium",
       "sourceRefs": [
-        1,
-        2
+        0
       ]
     }
   ],
@@ -134,43 +151,46 @@
       "text": "spirit",
       "place": "fuselage",
       "at": [
-        0.221,
-        -0.135
+        0.2151,
+        -0.0851
       ],
-      "height": 0.75,
+      "height": 0.8336,
       "color": "black",
-      "style": "Spirit's wordmark: ultra-heavy geometric lower case in black, enormous, its x-height filling the side from the windows down; the p's descender reaching toward the wing root.",
+      "style": "Spirit's wordmark: ultra-heavy lower case leaning forward, black on the yellow across the windows ahead of and over the wing, the p's descender toward the engine. Height to the i's dots (the tallest point); lowercase 0.74 of it.",
       "confidence": "high",
       "sourceRefs": [
+        0,
         1,
         2
       ],
-      "length": 0.329,
+      "length": 0.3401,
       "type": {
         "similar": [
           "Futura Extra Bold",
           "Avenir Next Heavy"
         ],
         "weight": 900,
-        "slantDeg": 0,
+        "slantDeg": 12,
         "width": "normal",
         "strokes": "uniform",
         "case": "mixed",
-        "xHeight": 0.87
-      }
+        "xHeight": 0.74
+      },
+      "mark": "NKS/wordmark"
     },
     {
       "text": "spirit",
       "place": "fin",
       "at": [
-        0.37,
-        0.044
+        0.4954,
+        -0.0205
       ],
-      "height": 0.155,
+      "height": 0.2346,
       "color": "black",
-      "style": "The wordmark again on the fin, rotated about 50° to read upward parallel to the leading edge, from the root's middle to near the tip's trailing corner.",
+      "style": "The wordmark again on the fin, turned 54° to read up toward the tip from the root's middle, the t near the tip's trailing corner; on the right it reads down toward the tail.",
       "confidence": "high",
       "sourceRefs": [
+        0,
         1,
         2
       ],
@@ -180,14 +200,15 @@
           "Avenir Next Heavy"
         ],
         "weight": 900,
-        "slantDeg": 0,
+        "slantDeg": 12,
         "width": "normal",
         "strokes": "uniform",
         "case": "mixed",
-        "xHeight": 0.87
+        "xHeight": 0.74
       },
-      "rotationDeg": 46,
-      "length": 0.95
+      "rotationDeg": 54.1,
+      "length": 1.094,
+      "mark": "NKS/wordmark"
     },
     {
       "text": "spirit.com",
@@ -201,8 +222,8 @@
       "style": "Heavy lower case with '.com', along the cowling's side.",
       "confidence": "high",
       "sourceRefs": [
-        1,
-        2
+        0,
+        1
       ],
       "type": {
         "similar": [
@@ -217,8 +238,36 @@
         "xHeight": 0.77
       },
       "length": 0.63
+    },
+    {
+      "text": "N973NK",
+      "registration": true,
+      "place": "fuselage",
+      "at": [
+        0.812,
+        0.217
+      ],
+      "height": 0.133,
+      "length": 0.029,
+      "color": "black",
+      "style": "The registration in small black capitals above the flag, aft of the rear door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
     }
   ],
-  "notes": "Drawn from N967NK (A320neo, Feb 2025), seen slightly from below. The fin title is rotated, which the title fields can't express: its start is given, the angle is in the style. No later scheme was introduced before Spirit stopped flying on 2 May 2026. Re-checked 2026-11-15 on N967NK fitted to the measured A320 shape (photo_trace.py probe): the fuselage title runs x 0.221 to 0.55 (its end under the wing), baseline y -0.135, lowercase y -0.135 to 0.52 (about 1.9 m tall; the t and the i-dots barely rise above it, so xHeight is high); the fin title starts at fin (0.37, 0.04) and runs about 4.9 m up at 46° (length is a share of the root chord, 0.95), lowercase about 0.8 m; the engine title runs 0.21 to 0.84 of the nacelle, seen a little foreshortened. The fin title is now a turned title (rotationDeg).",
+  "notes": "Measured on Spirit's own press photo of A320neo N973NK (April 2023, left side, fitted to the measured A20N shape) and checked on its photo of A321neo N702NK (June 2023, right side). Both titles name the wordmark (NKS/wordmark): Commons' public-domain text logo traced and fitted to the photo unrolled onto the part, so the lettering's own proportions set it. The fuselage title runs x 0.215 to 0.555 (8.1 to 20.9 m) with its baseline at y -0.085, the i's dots at y 0.75 near the crown; the fin title starts at the root's middle and runs 6.0 m up at 54° (earlier drawn at 46° by eye). The painted lettering is about 6% wider for its height than the logo file on the fuselage, 1% narrower on the fin; length carries each as painted. The engine title 'spirit.com' isn't in the logo and stays set as text. Some jets' sharklets carry a word in black on the outer face ('Howdy' on N702NK); which word on which jet isn't known, so they're left plain yellow. No later scheme was introduced before Spirit stopped flying on 2 May 2026.",
   "history": "Replaces Skyarium v1's approximate standard (a few colors from memory). The yellow 'Bare Fare' scheme replaced Spirit's previous scheme from 2014 and was the last; Spirit ceased scheduled flights on 2 May 2026."
 }
