@@ -31,6 +31,24 @@
    "title": "USCG HC-130J 2002 at Juneau, 2019-08-19, right side (CC BY-SA 4.0)",
    "accessed": "2026-11-22",
    "note": "A check only (only measurements are taken): flipped nose-left and fitted at the nose, tail cone, fin tip and the fuselage's height 5.9 m back (tools/photo_trace.py), the outline lands on the crown, belly, nose and the fin's root and trailing edge within about 0.1 m; the fin's leading edge near its top is up to 0.3 m forward of the shape's in the photo (taken a little from ahead)."
+  },
+  {
+   "url": "https://www.goodyearaviation.com/resources/pdf/databook-6-2018.pdf",
+   "title": "Goodyear Aviation, Military Aircraft Tire Applications (Data Book, 2018), p. 18",
+   "accessed": "2026-12-13",
+   "note": "C-130J Super Hercules (and C-130E/H): main tire 20.00-20 (26 ply), nose 12.50-16 (12 ply)."
+  },
+  {
+   "url": "https://www.goodyearaviation.com/resources/pdf/Data-Section-2022.pdf",
+   "title": "Goodyear Aviation, Aircraft Tire Data Section (2022): three-part tire specifications",
+   "accessed": "2026-12-13",
+   "note": "Inflated dimensions, maximum: 20.00-20 26 ply TL (461B-2598-TL) 56 in by 20.1 in, the gear's main tire [1.422, 0.511] m; 12.50-16 12 ply TL (461B-1876-TL, the C-130's nose tire) 38.45 in by 12.75 in, [0.977, 0.324] m."
+  },
+  {
+   "url": "https://buildingcriteria1.tpub.com/ufc_3_260_03/ufc_3_260_030019.htm",
+   "title": "DoD, UFC 3-260-03 Airfield Pavement Evaluation (15 April 2001), Table 2-2: Characteristics of Controlling Aircraft Landing Gear Assembly (public US government criteria, mirrored by tpub.com)",
+   "accessed": "2026-12-13",
+   "note": "C-130: single-tandem main gear, wheels 60 in (1.52 m) apart, the T.O.'s printed 5 ft."
   }
  ],
  "fuselage": {
@@ -672,6 +690,35 @@
    ]
   }
  ],
+ "gear": {
+  "ground": -2.59,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 3.56,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.56,
+    "tire": [0.977, 0.324]
+   },
+   {
+    "kind": "main",
+    "x": 12.5,
+    "y": 2.17,
+    "mount": "fuselage",
+    "wheels": 1,
+    "tire": [1.422, 0.511]
+   },
+   {
+    "kind": "main",
+    "x": 14.02,
+    "y": 2.17,
+    "mount": "fuselage",
+    "wheels": 1,
+    "tire": [1.422, 0.511]
+   }
+  ]
+ },
  "cabin": {
   "windows": {
    "z": [0.4, 0.8],

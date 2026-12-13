@@ -3,6 +3,86 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.13.2
+
+Compared with 2026.12.13. Totals: 448 schemes (427 drawn) from 218 airlines. 1684 tagged airframes. 83 shapes.
+
+### Schemes
+
+- Adds 20 schemes:
+  - `AMX/standard-2017` 2017 livery
+  - `CES/ciie` CIIE (China International Import Expo), 'Jinbo Hao'
+  - `CFG/retro-flugdienst` Condor-Flugdienst retro ('Hans')
+  - `CKS/dhl` Kalitta Air titles, DHL yellow tail (777F)
+  - `CLX/50-years` 50 Years (car50lux)
+  - `CLX/retro` 50th anniversary retro (1970s scheme)
+  - `DAH/world-cup-2026` El Fennec: One Two Three, Viva l'Algérie (World Cup 2026)
+  - `DAL/la28` LA28
+  - `EXS/classic` Jet2.com silver livery
+  - `GFA/golden-falcon` Golden Falcon retro (1976 colors)
+  - `GFA/standard` Gold falcon
+  - `RJA/2024` Dark green with gold pinstripe and red swoosh
+  - `RJA/standard` Charcoal with gold and red pinstripes
+  - `SVA/standard-2012` 2012 scheme (ivory, navy fin, gold emblem)
+  - `SXS/smurfs` Smurfing the Skies
+  - `UAE/courier-express` Emirates Courier Express
+  - `UAE/destination-dubai` Destination Dubai
+  - `UAE/grand-slam` Grand Slam Tennis (Proud Partner of Grand Slam Tennis)
+  - `UAL/the-future-is-saf` The Future Is SAF
+  - `WJA/planet-hollywood` Planet Hollywood Hotels & Resorts (ex-Sunwing special flown by WestJet)
+- Changes 12 schemes (the fields that differ):
+  - `AAL/oneworld` oneworld (2013 livery): sources, types
+  - `ACA/standard` 2017 livery: fin
+  - `AMX/standard` 2024 livery: name, from, description, sources, palette, fuselage, fin, winglets, engines, logos, titles, notes, history
+  - `BCS/standard` DHL (yellow and red): sources, notes, types
+  - `DAL/delta-100-years` Delta 100 Years (centennial): sources, types
+  - `DLH/retro` Retro (1970s scheme): name, confidence, drawnOn, description, sources, palette, finish, fuselage, fin, wings, engines, logos, titles, types, notes, history (now drawn)
+  - `EXS/standard` Jet2holidays sunburst livery: notes
+  - `JBU/standard` Blue/Blue Belly (2014 refresh): sources, tails
+  - `RYR/standard` Standard (blue belly, yellow line): fin
+  - `SVA/standard` 2023 scheme (green fin, three-color cheatline): name, notes, history, commonest
+  - `UAL/standard` 2019 livery (Evo Blue): sources, notes, types
+  - `WJA/royalton` Royalton Luxury Resorts (ex-Sunwing special flown by WestJet): to, history
+
+### Airframes
+
+- Tags 139 airframes. Moves 3 airframes to another scheme. Updates the records of 2 airframes. By airline:
+  - `AMX` Aeroméxico: tags 6 airframes (N377AR, N815AM, XA-ADU, XA-AMB, XA-DAI, XA-OOO).
+  - `CES` China Eastern Airlines: tags 1 airframe (B-2002).
+  - `CFG` Condor: tags 1 airframe (D-AICH).
+  - `CKS` Kalitta Air: tags 1 airframe (N772CK).
+  - `CLX` Cargolux: tags 2 airframes (LX-NCL, LX-VCC).
+  - `DAH` Air Algérie: tags 1 airframe (7T-VLB).
+  - `DLH` Lufthansa: updates the records of 1 airframe.
+  - `EXS` Jet2: tags 44 airframes (G-DRTE, G-DRTF, G-DRTI, G-DRTJ, G-DRTN, G-DRTR, G-DRTU, G-DRTW, G-DRTX, G-DRTY, G-DRTZ, G-GDFC and 32 more).
+  - `GFA` Gulf Air: tags 2 airframes (A9C-FG, A9C-NB).
+  - `JBU` JetBlue: tags 40 airframes (N505JB, N519JB, N520JB, N523JB, N527JL, N534JB, N535JB, N536JB, N562JB, N563JB, N564JB, N569JB and 28 more).
+  - `RJA` Royal Jordanian: tags 18 airframes (JY-AYQ, JY-AYR, JY-AYS, JY-AYT, JY-AYU, JY-AYW, JY-AYX, JY-AYZ, JY-BAA, JY-BAB, JY-BAC, JY-BAE and 6 more).
+  - `SVA` Saudia: tags 17 airframes (HZ-AR29, HZ-AR32, HZ-AR33, HZ-ASAC, HZ-ASAD, HZ-ASAE, HZ-ASAG, HZ-ASAJ, HZ-ASAK, HZ-ASAL, HZ-ASAM, HZ-ASAN and 5 more).
+  - `SXS` SunExpress: tags 1 airframe (TC-SPY).
+  - `UAE` Emirates: tags 3 airframes (A6-EET, A6-EEU, A6-EUH).
+  - `UAL` United Airlines: tags 1 airframe (N24988).
+  - `WJA` WestJet: tags 1 airframe (C-FAXD). Moves 3 airframes to another scheme (C-FMXG to `WJA/standard`, C-GFEH to `WJA/standard`, C-GMXB to `WJA/standard`). Updates the records of 1 airframe.
+
+### Shapes
+
+- Changes `C17` Boeing (McDonnell Douglas) C-17A Globemaster III: sources, gear.
+- Changes `C30J` Lockheed Martin C-130J Hercules: sources, gear.
+
+### Airlines and operators
+
+- Adds 2 airlines: `GFA` Gulf Air, `RJA` Royal Jordanian.
+
+### Format
+
+- Revises `schema/shape.schema.json` without adding or removing a field.
+- Changes the renderer (`renderer/src`): `measured.ts`.
+- Changes the viewer (`examples/svg-viewer/src`): `three/parts.ts`.
+
+### Docs and tools
+
+- Changes `tools/validate.py`.
+
 ## 2026.12.13
 
 Compared with 2026.12.12. Totals: 428 schemes (406 drawn) from 216 airlines. 1544 tagged airframes. 83 shapes.

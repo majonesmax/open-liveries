@@ -94,6 +94,9 @@ test("under the fin's root, where the crown falls away, the body's paint shows, 
     const point = [u * projection.width, (1 - v) * projection.height];
     const paint = drawnIn(svg, 'finfoot').filter(({ polygon }) => inside(point, polygon));
     assert.ok(paint.length > 0, `${type}: the body's paint is under the fin's root`);
-    assert.equal(paint.at(-1).fill.toUpperCase(), united.palette.white.hex, `${type}: in the body's white`);
+    // The A320 family's body under the fin is painted the fin's blue (types.A320: the real jets' tail is all blue);
+    // the 777's is the body's white.
+    const body = type === 'A320' ? united.palette.finBlue.hex : united.palette.white.hex;
+    assert.equal(paint.at(-1).fill.toUpperCase(), body, `${type}: in the body's own paint there`);
   }
 });

@@ -1,0 +1,409 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard-2012",
+  "airline": "SVA",
+  "name": "2012 scheme (ivory, navy fin, gold emblem)",
+  "kind": "standard",
+  "from": "2012",
+  "confidence": "medium",
+  "drawnOn": "B789",
+  "commonest": true,
+  "description": "Ivory all over with a thin gold pinstripe low along the fuselage, from under the cockpit almost to the tail; a navy fin with the gold palm-and-crossed-swords emblem inside a gold ring open at the top, and a thin light leading edge; 'SAUDIA' in navy flared capitals and 'السعودية' in navy Arabic side by side above the forward windows, a small Saudi flag ahead of them; ivory engines with the gold emblem.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HZ-ARH_(53851342106).jpg",
+      "title": "HZ-ARH (53851342106).jpg (CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "787-9 HZ-ARH, left side, taxiing, 2024-06-30: fitted to shapes/B789.json (photo_trace align, doors within ~18 px); titles, flag, pinstripe, fin emblem probed."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:SAUDIA_BOEING_787-9_HZ-AR22_(54531626062).jpg",
+      "title": "SAUDIA BOEING 787-9 HZ-AR22 (54531626062).jpg (CC BY 2.0)",
+      "accessed": "2026-12-13",
+      "note": "787-9 HZ-AR22, right side, 2025-05-18: flipped and fitted; on the right the Arabic is forward and SAUDIA aft (both read 'SAUDIA السعودية' left to right), flag ahead of them."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Saudi_Arabian_Airlines_B787-968,_HZ-ARC,_MSN_383_(01_2016),_as_SV_127_Jeddah_(JED)_-_Paris_(CDG),_Flight_time_5_37_(54510632627).jpg",
+      "title": "Saudi Arabian Airlines B787-968, HZ-ARC ... (54510632627).jpg (CC BY 2.0)",
+      "accessed": "2026-12-13",
+      "note": "HZ-ARC itself, left side at CDG, 2025-04-21: the same scheme (the jet the owner flagged at Heathrow 2026-12-05)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_Airport_Saudi_Arabian_Airlines_Cargo_Boeing_777-FFG_HZ-AK71_(DSC06705).jpg",
+      "title": "Liège Airport Saudi Arabian Airlines Cargo Boeing 777-FFG HZ-AK71 (DSC06705).jpg (CC BY-SA 4.0)",
+      "accessed": "2026-11-13",
+      "note": "Colors as sampled for SVA/cargo (in sun); the passenger photos above are overcast."
+    }
+  ],
+  "palette": {
+    "ivory": {
+      "hex": "#E9E7E1",
+      "official": false,
+      "name": "ivory"
+    },
+    "navy": {
+      "hex": "#25286B",
+      "official": false,
+      "name": "Saudia navy (2012)"
+    },
+    "gold": {
+      "hex": "#C9A063",
+      "official": false,
+      "name": "emblem and pinstripe gold"
+    },
+    "flagGreen": {
+      "hex": "#006C35",
+      "official": true,
+      "name": "Saudi flag green"
+    },
+    "white": {
+      "hex": "#F4F5F4",
+      "official": false
+    },
+    "cowl": {
+      "hex": "#E6E6E3",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC5",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "ivory",
+    "areas": [
+      {
+        "name": "gold pinstripe low along the fuselage, nose to just ahead of the tailplane",
+        "color": "gold",
+        "above": [
+          [
+            0.04,
+            0.115
+          ],
+          [
+            0.093,
+            -0.006
+          ],
+          [
+            0.208,
+            -0.022
+          ],
+          [
+            0.266,
+            -0.017
+          ],
+          [
+            0.509,
+            -0.044
+          ],
+          [
+            0.67,
+            -0.026
+          ],
+          [
+            0.728,
+            -0.041
+          ],
+          [
+            0.786,
+            -0.088
+          ],
+          [
+            0.865,
+            -0.2
+          ]
+        ],
+        "below": [
+          [
+            0.04,
+            0.139
+          ],
+          [
+            0.093,
+            0.018
+          ],
+          [
+            0.208,
+            0.002
+          ],
+          [
+            0.266,
+            0.007
+          ],
+          [
+            0.509,
+            -0.02
+          ],
+          [
+            0.67,
+            -0.002
+          ],
+          [
+            0.728,
+            -0.017
+          ],
+          [
+            0.786,
+            -0.064
+          ],
+          [
+            0.865,
+            -0.176
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "ivory"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "navy",
+    "areas": [
+      {
+        "name": "thin light leading edge",
+        "color": "white",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.03,
+            0
+          ],
+          [
+            0.03,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "cowl",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "SVA/emblem-2012",
+      "place": "fin",
+      "at": [
+        0.59,
+        0.3
+      ],
+      "height": 0.45,
+      "colors": [
+        "gold"
+      ],
+      "description": "The 2012 Saudia emblem in gold: the palm tree over two crossed curved swords, in a thin gold ring open at the top.",
+      "reference": "https://commons.wikimedia.org/wiki/File:HZ-ARH_(53851342106).jpg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "SVA/emblem-2012",
+      "place": "engines",
+      "at": [
+        0.45,
+        0.0
+      ],
+      "height": 0.4,
+      "colors": [
+        "gold"
+      ],
+      "description": "The gold emblem, smaller, on the side of each cowling.",
+      "reference": "https://commons.wikimedia.org/wiki/File:HZ-ARH_(53851342106).jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "SVA/flag-saudi",
+      "place": "fuselage",
+      "at": [
+        0.135,
+        0.45
+      ],
+      "height": 0.21,
+      "colors": [
+        "flagGreen",
+        "white"
+      ],
+      "description": "A small Saudi flag above the windows just behind the first door, ahead of the titles.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "SAUDIA",
+      "place": "fuselage",
+      "at": [
+        0.184,
+        0.33
+      ],
+      "height": 0.23,
+      "color": "navy",
+      "style": "'SAUDIA' in navy flared capitals (stroke contrast, wide), above the forward windows, forward of the Arabic.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Optima",
+          "Friz Quadrata"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      },
+      "length": 0.098,
+      "side": "left"
+    },
+    {
+      "text": "السعودية",
+      "place": "fuselage",
+      "at": [
+        0.291,
+        0.31
+      ],
+      "height": 0.25,
+      "color": "navy",
+      "style": "'Al-Saudia' in navy Arabic just behind 'SAUDIA', on the same line.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Noto Naskh Arabic Bold",
+          "Geeza Pro Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      },
+      "length": 0.104,
+      "side": "left"
+    },
+    {
+      "text": "السعودية",
+      "place": "fuselage",
+      "at": [
+        0.176,
+        0.31
+      ],
+      "height": 0.25,
+      "color": "navy",
+      "style": "On the right the Arabic is forward (reading 'SAUDIA السعودية' left to right from that side).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Noto Naskh Arabic Bold",
+          "Geeza Pro Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      },
+      "length": 0.103,
+      "side": "right"
+    },
+    {
+      "text": "SAUDIA",
+      "place": "fuselage",
+      "at": [
+        0.291,
+        0.33
+      ],
+      "height": 0.23,
+      "color": "navy",
+      "style": "'SAUDIA' aft of the Arabic on the right.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Optima",
+          "Friz Quadrata"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      },
+      "length": 0.098,
+      "side": "right"
+    }
+  ],
+  "notes": "Measured on the 787-9: HZ-ARH (left, 2024-06-30) and HZ-AR22 (right, 2025-05-18, flipped), both fitted with tools/photo_trace.py. Title ends probed: left SAUDIA x 0.184-0.282, Arabic 0.291-0.395; right Arabic 0.176-0.279, SAUDIA 0.291-0.389. The cap height reads 0.22-0.24 of y on both sides (baseline about 0.31-0.34). The pinstripe runs at a near-constant 0.05-0.2 m below the centerline, rising to the nose. Palette from SVA/cargo (sampled in sun); the 787 photos are overcast. SAUDIA is a flared (Optima-like) capital with stroke contrast; the stand-ins are close, not exact. The belly and wing undersides weren't checked. As of 2025-26 photos most of the widebody fleet (777-300ER, A330-300, most 787s) and the A320ceos still wear this; new A320neo/A321neo deliveries and a few repainted 787-10s wear the 2023 green scheme (SVA/standard). Some older 777s/A320s in older photos carry 'SAUDI ARABIAN' titles in the same colors (the pre-2012 name), not drawn here.",
+  "history": "New file (2026-12-13), after the owner's flag of HZ-ARC at Heathrow (2026-12-05, drawn in the 2023 green scheme, wearing this). The 2012 passenger scheme; SVA/cargo is the same scheme with 'CARGO'."
+}

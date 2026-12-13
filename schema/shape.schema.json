@@ -606,16 +606,17 @@
                 "$ref": "#/$defs/point"
               },
               "wheels": {
-                "description": "Wheels on the leg: 1, 2 side by side on one axle, 4 on a two-axle bogie (two a side), 6 on a three-axle bogie.",
+                "description": "Wheels on the leg: 1, 2 or 3 side by side on one axle (3: the C-17's, the middle one under the leg), 4 on a two-axle bogie (two a side), 6 on a three-axle bogie.",
                 "enum": [
                   1,
                   2,
+                  3,
                   4,
                   6
                 ]
               },
               "spacing": {
-                "description": "Between the tires' centers across an axle, meters. Needed with more than one wheel.",
+                "description": "Between the tires' centers across an axle, meters (neighbors', with 3). Needed with more than one wheel.",
                 "type": "number",
                 "exclusiveMinimum": 0
               },

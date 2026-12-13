@@ -255,8 +255,9 @@ export function gearLeg(
   const metal = gearPaint();
   const [diameter, width] = leg.tire;
   const axleY = ground + diameter / 2;
-  const spread = leg.wheels === 1 ? 0 : (leg.spacing ?? width * 1.2) / 2;
-  const axles = leg.wheels <= 2 ? 1 : leg.wheels / 2;
+  // Three abreast (the C-17's): one under the leg and one each side, `spacing` from it.
+  const spread = leg.wheels === 1 ? 0 : (leg.spacing ?? width * 1.2) / (leg.wheels === 3 ? 1 : 2);
+  const axles = leg.wheels <= 3 ? 1 : leg.wheels / 2;
   const tandem = axles > 1 ? (leg.tandem ?? diameter * 1.3) : 0;
   const alongs = Array.from(
     { length: axles },
@@ -264,7 +265,7 @@ export function gearLeg(
   );
   const hub = diameter * (leg.kind === 'nose' ? 0.045 : 0.055);
   for (const x of alongs) {
-    for (const a of spread ? [-spread, spread] : [0]) {
+    for (const a of !spread ? [0] : leg.wheels === 3 ? [-spread, 0, spread] : [-spread, spread]) {
       const w = wheel(diameter, width, metal);
       w.position.set(x, axleY, out + a);
       group.add(w);

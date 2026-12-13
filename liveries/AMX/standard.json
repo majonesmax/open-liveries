@@ -2,29 +2,42 @@
   "$schema": "../../schema/livery.schema.json",
   "id": "standard",
   "airline": "AMX",
-  "name": "2017 livery",
+  "name": "2024 livery",
   "kind": "standard",
-  "from": "2017",
+  "from": "2024-08",
   "confidence": "medium",
   "drawnOn": "B38M",
-  "description": "White fuselage; navy over the aft fuselage from the crown behind the wing sweeping down to the tail cone, edged with a mid-blue line; a red swoosh of two thin lines, meeting in a point behind the forward door, runs aft along the window line to over the wing; 'AEROMEXICO' in navy capitals over the forward windows with a small Mexican flag; the fin navy with the white Eagle Knight head and a red tip; navy engines and winglets.",
+  "description": "White fuselage, no red line; the aft body navy from behind the wing, its front a comb of white bars, navy lines and magenta dashes slanting down and forward to the belly; 'AEROMEXICO' in bold even capitals over the forward windows with a small Mexican flag after it; the fin navy with the redrawn white Eagle Knight, no red tip; engines white in front and navy behind, with the same comb between; navy winglets.",
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Aerom%C3%A9xico",
-      "title": "Wikipedia: Aeroméxico",
-      "accessed": "2026-11-13"
+      "url": "https://aviacionline.com/a-new-livery-in-the-barrio-aeromexico-presents-first-aircraft-with-restyled-logo",
+      "title": "Aviacionline: A New Livery in the Barrio: Aeromexico Presents First Aircraft with Restyled Logo",
+      "accessed": "2026-12-13",
+      "note": "Unveiled 2024-08-28 for the 90th anniversary on E190 XA-IAC; the red stripe dropped, the aft blue now descends with a gradient to violet, the same on the engines, the Eagle Knight redrawn (more detailed feathers, a sharper eye), the name in even bold capitals; more than 150 aircraft to follow gradually. Not used for geometry."
     },
     {
-      "url": "https://commons.wikimedia.org/wiki/File:Aeroméxico_Boeing_737-8_MAX_XA-DAE_on_final_approach_to_Boston_July_2025.jpg",
-      "title": "Aeroméxico Boeing 737-8 MAX XA-DAE on final approach to Boston July 2025.jpg (CC BY 4.0)",
-      "accessed": "2026-11-13",
-      "note": "XA-DAE right side, 2025-07-20: geometry, title, fin; mirrored for the left."
+      "url": "https://commons.wikimedia.org/wiki/File:Aeromexico_Boeing_737-8_MAX_XA-DAI_IAD_VA1.jpg",
+      "title": "Aeromexico Boeing 737-8 MAX XA-DAI IAD VA1.jpg (CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "XA-DAI left side from a little below, 2026-12-11: fitted to the measured 737-8 MAX shape (tools/photo_trace.py, doors and fin tip pinned, about 0.3 m off); the fringe's rows, fronts and ends, the title, flag, fin logo, engines."
     },
     {
-      "url": "https://commons.wikimedia.org/wiki/File:Aeromexico_Boeing_737-8_MAX_N110JS_IAD_VA1.jpg",
-      "title": "Aeromexico Boeing 737-8 MAX N110JS IAD VA1.jpg (CC BY-SA 4.0)",
-      "accessed": "2026-11-13",
-      "note": "N110JS left side from ahead and below, 2025-04-30: the same layout on the left, engines."
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-852_-_XA-ADU_-_Aeromexico_-_Guatemala_City_La_Aurora_-_MGGT,_Guatemala.jpg",
+      "title": "Boeing 737-852 - XA-ADU - Aeromexico - Guatemala City La Aurora - MGGT, Guatemala.jpg (CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "737-800 XA-ADU right side from above, level, 2025-10-02: fitted to the measured 737-800 shape (within 8 px); the same fringe on the right, the title's run, the fin's light leading edge."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:XA-OOO_B737-800,_Aeromexico,_Miami_02-20-26.jpg",
+      "title": "XA-OOO B737-800, Aeromexico, Miami 02-20-26.jpg (CC BY 4.0)",
+      "accessed": "2026-12-13",
+      "note": "A repainted 737-800 in this scheme, 2026-02-20 (also N377AR at CUN 2026-03-09 and XA-AMB at BOS 2026-06-17, CC BY 4.0). Not measured."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:(KOR-Incheon)_Aeromexico_Boeing_787-9_N815AM_@_RKSI_2026-06-04.jpg",
+      "title": "(KOR-Incheon) Aeromexico Boeing 787-9 N815AM @ RKSI 2026-06-04.jpg (CC BY 4.0)",
+      "accessed": "2026-12-13",
+      "note": "787-9 N815AM left side, 2026-06-04: the scheme on the 787. Checked against the render, not measured."
     }
   ],
   "palette": {
@@ -37,14 +50,10 @@
       "official": false,
       "name": "Aeroméxico navy"
     },
-    "blue": {
-      "hex": "#1F5FA8",
+    "magenta": {
+      "hex": "#D1236F",
       "official": false,
-      "name": "mid-blue edge"
-    },
-    "red": {
-      "hex": "#C8102E",
-      "official": false
+      "name": "fringe magenta"
     },
     "wingGray": {
       "hex": "#B9BEC6",
@@ -57,6 +66,11 @@
     "flagGreen": {
       "hex": "#006847",
       "official": false
+    },
+    "red": {
+      "hex": "#C8102E",
+      "official": false,
+      "name": "flag red"
     }
   },
   "finish": "gloss",
@@ -64,224 +78,897 @@
     "base": "white",
     "areas": [
       {
-        "name": "navy aft fuselage",
+        "name": "navy aft fuselage, its front at the tips of the fringe's navy lines",
         "color": "navy",
         "points": [
           [
-            0.664,
-            0.821
-          ],
-          [
-            0.706,
-            0.485
-          ],
-          [
-            0.763,
-            0.229
-          ],
-          [
-            0.819,
-            -0.107
-          ],
-          [
-            0.876,
-            -1.0
-          ],
-          [
-            0.918,
-            -1.0
-          ],
-          [
-            0.9323131253678635,
+            0.5763,
             -1
           ],
           [
-            1,
-            -1
-          ],
-          [
-            1,
-            1
-          ],
-          [
-            0.6497939964685109,
-            1
-          ]
-        ],
-        "sourceRefs": [
-          1,
-          2
-        ],
-        "smooth": true
-      },
-      {
-        "name": "mid-blue edge of the navy",
-        "color": "blue",
-        "points": [
-          [
-            0.657,
-            0.703
-          ],
-          [
-            0.699,
-            0.401
-          ],
-          [
-            0.756,
-            0.139
-          ],
-          [
-            0.812,
-            -0.189
-          ],
-          [
-            0.869,
+            0.5763,
             -1.0
           ],
           [
-            0.911,
-            -1.0
+            0.5807,
+            -0.8076
           ],
           [
-            0.9252501471453797,
-            -1
+            0.5851,
+            -0.7172
           ],
           [
-            0.935138316656857,
-            -1
+            0.5895,
+            -0.6484
           ],
           [
-            0.918,
-            -1.0
+            0.594,
+            -0.5915
           ],
           [
-            0.876,
-            -1.0
+            0.5984,
+            -0.5409
           ],
           [
-            0.819,
-            -0.107
+            0.6028,
+            -0.4945
           ],
           [
-            0.763,
-            0.229
+            0.6072,
+            -0.4513
           ],
           [
-            0.706,
-            0.485
+            0.6116,
+            -0.4104
           ],
           [
-            0.664,
-            0.821
-          ]
-        ],
-        "confidence": "low",
-        "sourceRefs": [
-          1,
-          2
-        ],
-        "smooth": true
-      },
-      {
-        "name": "red swoosh: one tapering line from a point behind the forward door, under the windows, rising across them to over the wing root and fading aft of it",
-        "color": "red",
-        "points": [
-          [
-            0.1553,
-            -0.077,
-            1
+            0.616,
+            -0.3714
           ],
           [
-            0.2086,
-            -0.109
+            0.6205,
+            -0.3338
           ],
           [
-            0.2559,
-            -0.12
+            0.6249,
+            -0.2974
           ],
           [
-            0.2914,
+            0.6293,
+            -0.2621
+          ],
+          [
+            0.6337,
+            -0.2277
+          ],
+          [
+            0.6367,
+            -0.1941
+          ],
+          [
+            0.6397,
+            -0.1611
+          ],
+          [
+            0.6427,
+            -0.1284
+          ],
+          [
+            0.6457,
             -0.096
           ],
           [
-            0.3266,
-            -0.016
+            0.6487,
+            -0.0639
           ],
           [
-            0.3617,
-            0.097
+            0.6517,
+            -0.0319
           ],
           [
-            0.3968,
-            0.225
+            0.6547,
+            0.0
           ],
           [
-            0.432,
-            0.326
+            0.6569,
+            0.0319
           ],
           [
-            0.4732,
-            0.414
+            0.6592,
+            0.0639
           ],
           [
-            0.5353,
-            0.403
+            0.6614,
+            0.0961
           ],
           [
-            0.5679,
-            0.356
+            0.6637,
+            0.1285
           ],
           [
-            0.6065,
-            0.265,
+            0.6659,
+            0.1612
+          ],
+          [
+            0.6682,
+            0.1944
+          ],
+          [
+            0.6704,
+            0.2282
+          ],
+          [
+            0.6727,
+            0.2626
+          ],
+          [
+            0.675,
+            0.2979
+          ],
+          [
+            0.6772,
+            0.3342
+          ],
+          [
+            0.6791,
+            0.3718
+          ],
+          [
+            0.6809,
+            0.4108
+          ],
+          [
+            0.6827,
+            0.4518
+          ],
+          [
+            0.6845,
+            0.4956
+          ],
+          [
+            0.6863,
+            0.543
+          ],
+          [
+            0.6881,
+            0.595
+          ],
+          [
+            0.6899,
+            0.6537
+          ],
+          [
+            0.6917,
+            0.7234
+          ],
+          [
+            0.6934,
+            0.8162
+          ],
+          [
+            0.6943,
+            1.0
+          ],
+          [
+            0.6943,
             1
           ],
           [
-            0.5679,
-            0.316
+            1,
+            1
           ],
           [
-            0.5353,
-            0.343
-          ],
-          [
-            0.4732,
-            0.344
-          ],
-          [
-            0.432,
-            0.246
-          ],
-          [
-            0.3968,
-            0.145
-          ],
-          [
-            0.3617,
-            0.017
-          ],
-          [
-            0.3266,
-            -0.086
-          ],
-          [
-            0.2914,
-            -0.156
-          ],
-          [
-            0.2559,
-            -0.17
-          ],
-          [
-            0.2086,
-            -0.139
+            1,
+            -1
           ]
         ],
+        "confidence": "medium",
         "sourceRefs": [
           1,
           2
+        ]
+      },
+      {
+        "name": "fringe: white bar 1",
+        "color": "white",
+        "points": [
+          [
+            0.5657,
+            -0.9604
+          ],
+          [
+            0.6104,
+            -1.0
+          ],
+          [
+            0.613,
+            -0.8618
+          ],
+          [
+            0.5683,
+            -0.8504
+          ]
         ],
-        "smooth": true
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: white bar 2",
+        "color": "white",
+        "points": [
+          [
+            0.5753,
+            -0.7116
+          ],
+          [
+            0.6201,
+            -0.7075
+          ],
+          [
+            0.6269,
+            -0.6098
+          ],
+          [
+            0.5822,
+            -0.6132
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 2",
+        "color": "magenta",
+        "points": [
+          [
+            0.5961,
+            -0.8612
+          ],
+          [
+            0.635,
+            -0.8589
+          ],
+          [
+            0.6398,
+            -0.7454
+          ],
+          [
+            0.601,
+            -0.7458
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: white bar 3",
+        "color": "white",
+        "points": [
+          [
+            0.5893,
+            -0.5292
+          ],
+          [
+            0.634,
+            -0.5283
+          ],
+          [
+            0.6408,
+            -0.4596
+          ],
+          [
+            0.5961,
+            -0.4597
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 3",
+        "color": "magenta",
+        "points": [
+          [
+            0.61,
+            -0.6107
+          ],
+          [
+            0.6489,
+            -0.6111
+          ],
+          [
+            0.6538,
+            -0.5536
+          ],
+          [
+            0.6149,
+            -0.5532
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: white bar 4",
+        "color": "white",
+        "points": [
+          [
+            0.6032,
+            -0.3946
+          ],
+          [
+            0.6479,
+            -0.3948
+          ],
+          [
+            0.6547,
+            -0.336
+          ],
+          [
+            0.61,
+            -0.3357
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 4",
+        "color": "magenta",
+        "points": [
+          [
+            0.624,
+            -0.4594
+          ],
+          [
+            0.6628,
+            -0.4601
+          ],
+          [
+            0.6677,
+            -0.4148
+          ],
+          [
+            0.6288,
+            -0.4138
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: white bar 5",
+        "color": "white",
+        "points": [
+          [
+            0.6171,
+            -0.2782
+          ],
+          [
+            0.6618,
+            -0.2784
+          ],
+          [
+            0.6685,
+            -0.2248
+          ],
+          [
+            0.6238,
+            -0.2245
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 5",
+        "color": "magenta",
+        "points": [
+          [
+            0.6379,
+            -0.3355
+          ],
+          [
+            0.6767,
+            -0.3361
+          ],
+          [
+            0.6816,
+            -0.2962
+          ],
+          [
+            0.6427,
+            -0.2959
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: white bar 6",
+        "color": "white",
+        "points": [
+          [
+            0.6286,
+            -0.1708
+          ],
+          [
+            0.6733,
+            -0.1712
+          ],
+          [
+            0.6779,
+            -0.1204
+          ],
+          [
+            0.6332,
+            -0.1201
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 6",
+        "color": "magenta",
+        "points": [
+          [
+            0.6516,
+            -0.2247
+          ],
+          [
+            0.6905,
+            -0.2259
+          ],
+          [
+            0.6938,
+            -0.1891
+          ],
+          [
+            0.6549,
+            -0.1877
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: white bar 7",
+        "color": "white",
+        "points": [
+          [
+            0.638,
+            -0.0686
+          ],
+          [
+            0.6827,
+            -0.0687
+          ],
+          [
+            0.6874,
+            -0.0192
+          ],
+          [
+            0.6426,
+            -0.0191
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 7",
+        "color": "magenta",
+        "points": [
+          [
+            0.6611,
+            -0.1203
+          ],
+          [
+            0.6999,
+            -0.1217
+          ],
+          [
+            0.7032,
+            -0.0859
+          ],
+          [
+            0.6644,
+            -0.0848
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: white bar 8",
+        "color": "white",
+        "points": [
+          [
+            0.6467,
+            0.0319
+          ],
+          [
+            0.6914,
+            0.0321
+          ],
+          [
+            0.6949,
+            0.0822
+          ],
+          [
+            0.6502,
+            0.0816
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 8",
+        "color": "magenta",
+        "points": [
+          [
+            0.6705,
+            -0.0191
+          ],
+          [
+            0.7093,
+            -0.0195
+          ],
+          [
+            0.7123,
+            0.0163
+          ],
+          [
+            0.6734,
+            0.016
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: white bar 9",
+        "color": "white",
+        "points": [
+          [
+            0.6538,
+            0.1333
+          ],
+          [
+            0.6985,
+            0.1348
+          ],
+          [
+            0.702,
+            0.1868
+          ],
+          [
+            0.6573,
+            0.1844
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 9",
+        "color": "magenta",
+        "points": [
+          [
+            0.678,
+            0.0816
+          ],
+          [
+            0.7169,
+            0.0836
+          ],
+          [
+            0.7194,
+            0.1204
+          ],
+          [
+            0.6805,
+            0.1171
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: white bar 10",
+        "color": "white",
+        "points": [
+          [
+            0.6609,
+            0.2384
+          ],
+          [
+            0.7056,
+            0.2422
+          ],
+          [
+            0.7091,
+            0.2981
+          ],
+          [
+            0.6644,
+            0.2925
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 10",
+        "color": "magenta",
+        "points": [
+          [
+            0.6851,
+            0.1847
+          ],
+          [
+            0.724,
+            0.1907
+          ],
+          [
+            0.7265,
+            0.2297
+          ],
+          [
+            0.6876,
+            0.222
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: white bar 11",
+        "color": "white",
+        "points": [
+          [
+            0.6679,
+            0.3509
+          ],
+          [
+            0.7126,
+            0.3591
+          ],
+          [
+            0.7154,
+            0.4221
+          ],
+          [
+            0.6707,
+            0.4108
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 11",
+        "color": "magenta",
+        "points": [
+          [
+            0.6923,
+            0.2944
+          ],
+          [
+            0.7311,
+            0.3054
+          ],
+          [
+            0.7336,
+            0.3483
+          ],
+          [
+            0.6947,
+            0.3351
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: white bar 12",
+        "color": "white",
+        "points": [
+          [
+            0.6735,
+            0.4774
+          ],
+          [
+            0.7183,
+            0.4932
+          ],
+          [
+            0.7211,
+            0.5711
+          ],
+          [
+            0.6763,
+            0.5489
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 12",
+        "color": "magenta",
+        "points": [
+          [
+            0.6985,
+            0.4157
+          ],
+          [
+            0.7374,
+            0.4339
+          ],
+          [
+            0.7394,
+            0.4844
+          ],
+          [
+            0.7005,
+            0.4623
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: white bar 13",
+        "color": "white",
+        "points": [
+          [
+            0.6792,
+            0.6344
+          ],
+          [
+            0.724,
+            0.6678
+          ],
+          [
+            0.7267,
+            0.7982
+          ],
+          [
+            0.682,
+            0.7392
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 13",
+        "color": "magenta",
+        "points": [
+          [
+            0.7042,
+            0.5594
+          ],
+          [
+            0.7431,
+            0.5919
+          ],
+          [
+            0.745,
+            0.6619
+          ],
+          [
+            0.7062,
+            0.6198
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 14",
+        "color": "magenta",
+        "points": [
+          [
+            0.7099,
+            0.7674
+          ],
+          [
+            0.7487,
+            0.8619
+          ],
+          [
+            0.7506,
+            1.0
+          ],
+          [
+            0.7117,
+            0.9185
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
       }
     ],
     "radome": {
@@ -298,19 +985,19 @@
     "base": "navy",
     "areas": [
       {
-        "name": "red tip",
-        "color": "red",
+        "name": "light leading edge",
+        "color": "lip",
         "points": [
           [
             0,
-            0.95
+            0
           ],
           [
-            1,
-            0.95
+            0.02,
+            0
           ],
           [
-            1,
+            0.02,
             1
           ],
           [
@@ -318,6 +1005,7 @@
             1
           ]
         ],
+        "confidence": "low",
         "sourceRefs": [
           1,
           2
@@ -338,37 +1026,1051 @@
   "winglets": {
     "outer": "navy",
     "inner": "navy",
-    "confidence": "medium",
+    "confidence": "low",
     "sourceRefs": [
-      1,
-      2
+      1
     ]
   },
   "engines": {
     "cowling": "navy",
     "inletLip": "lip",
+    "areas": [
+      {
+        "name": "white front of the cowling, to the tips of the fringe's navy lines",
+        "color": "white",
+        "points": [
+          [
+            0,
+            -1
+          ],
+          [
+            0.39,
+            -1
+          ],
+          [
+            0.43,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 1",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            -0.911
+          ],
+          [
+            0.43678,
+            -0.911
+          ],
+          [
+            0.4378,
+            -0.86
+          ],
+          [
+            0.4,
+            -0.86
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 1",
+        "color": "magenta",
+        "points": [
+          [
+            0.4307,
+            -0.965
+          ],
+          [
+            0.5457,
+            -0.965
+          ],
+          [
+            0.5464399999999999,
+            -0.928
+          ],
+          [
+            0.43144,
+            -0.928
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 2",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            -0.806
+          ],
+          [
+            0.43888,
+            -0.806
+          ],
+          [
+            0.4399,
+            -0.755
+          ],
+          [
+            0.4,
+            -0.755
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 2",
+        "color": "magenta",
+        "points": [
+          [
+            0.4328,
+            -0.86
+          ],
+          [
+            0.5478,
+            -0.86
+          ],
+          [
+            0.5485399999999999,
+            -0.823
+          ],
+          [
+            0.43354000000000004,
+            -0.823
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 3",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            -0.701
+          ],
+          [
+            0.44098000000000004,
+            -0.701
+          ],
+          [
+            0.442,
+            -0.65
+          ],
+          [
+            0.4,
+            -0.65
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 3",
+        "color": "magenta",
+        "points": [
+          [
+            0.4349,
+            -0.755
+          ],
+          [
+            0.5498999999999999,
+            -0.755
+          ],
+          [
+            0.5506399999999999,
+            -0.718
+          ],
+          [
+            0.43564,
+            -0.718
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 4",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            -0.596
+          ],
+          [
+            0.44308000000000003,
+            -0.596
+          ],
+          [
+            0.4441,
+            -0.545
+          ],
+          [
+            0.4,
+            -0.545
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 4",
+        "color": "magenta",
+        "points": [
+          [
+            0.437,
+            -0.65
+          ],
+          [
+            0.5519999999999999,
+            -0.65
+          ],
+          [
+            0.5527399999999999,
+            -0.613
+          ],
+          [
+            0.43774,
+            -0.613
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 5",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            -0.491
+          ],
+          [
+            0.44518,
+            -0.491
+          ],
+          [
+            0.44620000000000004,
+            -0.44
+          ],
+          [
+            0.4,
+            -0.44
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 5",
+        "color": "magenta",
+        "points": [
+          [
+            0.4391,
+            -0.545
+          ],
+          [
+            0.5540999999999999,
+            -0.545
+          ],
+          [
+            0.55484,
+            -0.508
+          ],
+          [
+            0.43984,
+            -0.508
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 6",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            -0.386
+          ],
+          [
+            0.44728,
+            -0.386
+          ],
+          [
+            0.44830000000000003,
+            -0.335
+          ],
+          [
+            0.4,
+            -0.335
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 6",
+        "color": "magenta",
+        "points": [
+          [
+            0.44120000000000004,
+            -0.44
+          ],
+          [
+            0.5561999999999999,
+            -0.44
+          ],
+          [
+            0.55694,
+            -0.403
+          ],
+          [
+            0.44194,
+            -0.403
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 7",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            -0.281
+          ],
+          [
+            0.44938,
+            -0.281
+          ],
+          [
+            0.4504,
+            -0.23
+          ],
+          [
+            0.4,
+            -0.23
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 7",
+        "color": "magenta",
+        "points": [
+          [
+            0.4433,
+            -0.335
+          ],
+          [
+            0.5582999999999999,
+            -0.335
+          ],
+          [
+            0.55904,
+            -0.298
+          ],
+          [
+            0.44404,
+            -0.298
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 8",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            -0.176
+          ],
+          [
+            0.45148,
+            -0.176
+          ],
+          [
+            0.4525,
+            -0.125
+          ],
+          [
+            0.4,
+            -0.125
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 8",
+        "color": "magenta",
+        "points": [
+          [
+            0.4454,
+            -0.23
+          ],
+          [
+            0.5603999999999999,
+            -0.23
+          ],
+          [
+            0.56114,
+            -0.193
+          ],
+          [
+            0.44614000000000004,
+            -0.193
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 9",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            -0.071
+          ],
+          [
+            0.45358000000000004,
+            -0.071
+          ],
+          [
+            0.4546,
+            -0.02
+          ],
+          [
+            0.4,
+            -0.02
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 9",
+        "color": "magenta",
+        "points": [
+          [
+            0.4475,
+            -0.125
+          ],
+          [
+            0.5625,
+            -0.125
+          ],
+          [
+            0.56324,
+            -0.088
+          ],
+          [
+            0.44824,
+            -0.088
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 10",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            0.034
+          ],
+          [
+            0.45568000000000003,
+            0.034
+          ],
+          [
+            0.4567,
+            0.085
+          ],
+          [
+            0.4,
+            0.085
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 10",
+        "color": "magenta",
+        "points": [
+          [
+            0.4496,
+            -0.02
+          ],
+          [
+            0.5646,
+            -0.02
+          ],
+          [
+            0.56534,
+            0.017
+          ],
+          [
+            0.45034,
+            0.017
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 11",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            0.139
+          ],
+          [
+            0.45778,
+            0.139
+          ],
+          [
+            0.45880000000000004,
+            0.19
+          ],
+          [
+            0.4,
+            0.19
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 11",
+        "color": "magenta",
+        "points": [
+          [
+            0.4517,
+            0.085
+          ],
+          [
+            0.5667,
+            0.085
+          ],
+          [
+            0.5674399999999999,
+            0.122
+          ],
+          [
+            0.45244,
+            0.122
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 12",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            0.244
+          ],
+          [
+            0.45988,
+            0.244
+          ],
+          [
+            0.46090000000000003,
+            0.295
+          ],
+          [
+            0.4,
+            0.295
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 12",
+        "color": "magenta",
+        "points": [
+          [
+            0.45380000000000004,
+            0.19
+          ],
+          [
+            0.5688,
+            0.19
+          ],
+          [
+            0.5695399999999999,
+            0.227
+          ],
+          [
+            0.45454,
+            0.227
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 13",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            0.349
+          ],
+          [
+            0.46198,
+            0.349
+          ],
+          [
+            0.463,
+            0.4
+          ],
+          [
+            0.4,
+            0.4
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 13",
+        "color": "magenta",
+        "points": [
+          [
+            0.4559,
+            0.295
+          ],
+          [
+            0.5709,
+            0.295
+          ],
+          [
+            0.5716399999999999,
+            0.332
+          ],
+          [
+            0.45664,
+            0.332
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 14",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            0.454
+          ],
+          [
+            0.46408,
+            0.454
+          ],
+          [
+            0.4651,
+            0.505
+          ],
+          [
+            0.4,
+            0.505
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 14",
+        "color": "magenta",
+        "points": [
+          [
+            0.458,
+            0.4
+          ],
+          [
+            0.573,
+            0.4
+          ],
+          [
+            0.5737399999999999,
+            0.437
+          ],
+          [
+            0.45874000000000004,
+            0.437
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 15",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            0.559
+          ],
+          [
+            0.46618000000000004,
+            0.559
+          ],
+          [
+            0.4672,
+            0.61
+          ],
+          [
+            0.4,
+            0.61
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 15",
+        "color": "magenta",
+        "points": [
+          [
+            0.4601,
+            0.505
+          ],
+          [
+            0.5751,
+            0.505
+          ],
+          [
+            0.5758399999999999,
+            0.542
+          ],
+          [
+            0.46084,
+            0.542
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 16",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            0.664
+          ],
+          [
+            0.46828000000000003,
+            0.664
+          ],
+          [
+            0.4693,
+            0.715
+          ],
+          [
+            0.4,
+            0.715
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 16",
+        "color": "magenta",
+        "points": [
+          [
+            0.4622,
+            0.61
+          ],
+          [
+            0.5771999999999999,
+            0.61
+          ],
+          [
+            0.5779399999999999,
+            0.647
+          ],
+          [
+            0.46294,
+            0.647
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 17",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            0.769
+          ],
+          [
+            0.47038,
+            0.769
+          ],
+          [
+            0.47140000000000004,
+            0.82
+          ],
+          [
+            0.4,
+            0.82
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 17",
+        "color": "magenta",
+        "points": [
+          [
+            0.4643,
+            0.715
+          ],
+          [
+            0.5792999999999999,
+            0.715
+          ],
+          [
+            0.58004,
+            0.752
+          ],
+          [
+            0.46504,
+            0.752
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 18",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            0.874
+          ],
+          [
+            0.47248,
+            0.874
+          ],
+          [
+            0.47350000000000003,
+            0.925
+          ],
+          [
+            0.4,
+            0.925
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 18",
+        "color": "magenta",
+        "points": [
+          [
+            0.46640000000000004,
+            0.82
+          ],
+          [
+            0.5813999999999999,
+            0.82
+          ],
+          [
+            0.58214,
+            0.857
+          ],
+          [
+            0.46714,
+            0.857
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: white bar 19",
+        "color": "white",
+        "points": [
+          [
+            0.4,
+            0.979
+          ],
+          [
+            0.47458,
+            0.979
+          ],
+          [
+            0.47500000000000003,
+            1
+          ],
+          [
+            0.4,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "fringe: magenta dash 19",
+        "color": "magenta",
+        "points": [
+          [
+            0.4685,
+            0.925
+          ],
+          [
+            0.5834999999999999,
+            0.925
+          ],
+          [
+            0.58424,
+            0.962
+          ],
+          [
+            0.46924,
+            0.962
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      }
+    ],
     "confidence": "medium",
     "sourceRefs": [
-      1,
-      2
+      1
     ]
   },
   "logos": [
     {
-      "mark": "AMX/eagle-knight",
+      "mark": "AMX/eagle-knight-2024",
       "place": "fin",
       "at": [
-        0.8,
-        0.225
+        0.54,
+        0.32
       ],
       "height": 0.38,
       "colors": [
         "white",
         "navy"
       ],
-      "description": "Aeroméxico's Eagle Knight: the head of an Aztec eagle warrior in profile, white on navy, facing forward, horizontal bands forming the helmet.",
-      "reference": "https://commons.wikimedia.org/wiki/File:Aeromexico_logo.svg",
-      "confidence": "high",
+      "description": "The Eagle Knight as redrawn in 2024: the eagle-warrior's head in profile, white on navy, facing forward, the eagle's beak and eye over the face, the headdress's feathers drawn as separate curved blades falling behind the head with navy lines between them. Needs drawing (not in marks/); AMX/eagle-knight is the 2017 head.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Aeromexico_Boeing_737-8_MAX_XA-DAI_IAD_VA1.jpg",
+      "confidence": "medium",
       "sourceRefs": [
         1,
         2
@@ -378,16 +2080,16 @@
       "mark": "AMX/mexico-flag",
       "place": "fuselage",
       "at": [
-        0.329,
-        0.276
+        0.362,
+        0.43
       ],
-      "height": 0.12,
+      "height": 0.14,
       "colors": [
         "flagGreen",
         "white",
         "red"
       ],
-      "description": "A small Mexican flag ahead of the title.",
+      "description": "A small Mexican flag just after the title.",
       "confidence": "medium",
       "sourceRefs": [
         1,
@@ -400,24 +2102,24 @@
       "text": "AEROMEXICO",
       "place": "fuselage",
       "at": [
-        0.154,
-        0.25
+        0.168,
+        0.3
       ],
-      "height": 0.26,
+      "height": 0.25,
+      "length": 0.174,
       "color": "navy",
-      "style": "Aeroméxico's wordmark: medium-weight capitals in navy, the A and M larger (small caps), over the forward windows.",
-      "confidence": "high",
+      "style": "Aeroméxico's 2024 wordmark: even medium-weight capitals (no larger initials), navy, over the forward windows.",
+      "confidence": "medium",
       "sourceRefs": [
         1,
         2
       ],
-      "length": 0.15962330782813425,
       "type": {
         "similar": [
           "Gotham Medium",
-          "Avenir Next Demi Bold"
+          "Montserrat Medium"
         ],
-        "weight": 600,
+        "weight": 500,
         "slantDeg": 0,
         "width": "extended",
         "strokes": "uniform",
@@ -425,6 +2127,6 @@
       }
     }
   ],
-  "notes": "Geometry from a right-side photo of XA-DAE (July 2025) mirrored; N110JS (Apr 2025) confirms the left side. The title is read as all-caps with larger initials; the red line's path is approximate. Re-checked 2026-11-15 on XA-DAE (flipped) fitted to the measured 737-800 shape (the fit puts the windows about 0.05 high in y, taken out): the red swoosh is one tapering line, not two: from a point about 1 m aft of the forward door (x 0.155) it runs just under the windows to x 0.29, rises across them to its top over the wing root (x 0.47 to 0.54, y 0.37) and fades aft at x 0.61; drawn as one smooth area. The title runs x 0.154 to 0.316, baseline about 0.26 m above the windows' middle, its big initials 0.86 m above it (height 0.26). The navy's front edge and its mid-blue edging are curves: smooth.",
-  "history": "Replaces Skyarium v1's approximate standard (a few colors from memory). The 2017 livery accompanied Aeroméxico's rebrand (navy replacing the earlier lighter blue)."
+  "notes": "Measured on XA-DAI (737-8 MAX, left side, 2026-12-11) fitted to the measured 737-8 MAX shape (the fit about 0.3 m off: the photo is a little yawed), checked on XA-ADU (737-800, right side, 2025-10-02). The fringe is drawn as it's painted, row by row: about every 0.315 m up the side a white bar reaching aft into the navy, a navy line below it whose tip is the navy's front, and a magenta dash in that line's lower part starting 0.69 m behind the tip and running 1.52 m; the white bars end 0.66 m behind the dash's start. The rows' fronts slant down and forward, more steeply toward the belly (the magenta's front from 27.8 m back at the crown to 23.3 m at the belly on the 737-8 MAX; the lowest rows are seen from below and least certain). The engines carry the same comb nearly upright, from about 0.41 of the nacelle (white ahead, navy behind); rows every 0.105 of its height, low confidence. Not drawn: the winglets' magenta (a comb on the upper blade and a magenta lower blade on the MAX), the fleet number at the fin tip, the registration, '737 MAX' under the cockpit. The fin's light leading edge is seen on both photos but may be bare metal (low confidence). The Eagle Knight is the 2024 drawing, a new mark (AMX/eagle-knight-2024). The 2017 scheme is AMX/standard-2017.",
+  "history": "Unveiled on 2024-08-28 for Aeroméxico's 90th anniversary (first on E190 XA-IAC) and applied gradually since, at repaints and on deliveries: by 2026 on new 737 MAX and 787 deliveries and on repainted 737-800s (XA-ADU, XA-OOO, N377AR, XA-AMB), while most photographed jets in 2026 still wear the 2017 scheme (AMX/standard-2017, marked commonest)."
 }

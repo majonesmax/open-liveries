@@ -169,7 +169,7 @@ export interface GearLeg {
     /** The strut's attachment, [x, z], where the drawing shows it. */
     top?: Point;
     /** 1, 2 side by side, 4 or 6 on a bogie of two or three axles. */
-    wheels: 1 | 2 | 4 | 6;
+    wheels: 1 | 2 | 3 | 4 | 6;
     /** Between the tires' centers across an axle. */
     spacing?: number;
     /** A bogie's first to last axle. */

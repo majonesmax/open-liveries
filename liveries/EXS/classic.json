@@ -1,0 +1,310 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "classic",
+  "airline": "EXS",
+  "name": "Jet2.com silver livery",
+  "kind": "standard",
+  "confidence": "high",
+  "drawnOn": "B738",
+  "description": "Silver metallic fuselage and belly. A huge 'Jet2' on the forward fuselage from just behind the cockpit, 'Jet' in red and the '2' in white, running from low on the side up over the window line (the forward door sits in the '2' on the right side). 'Friendly Low Fares' in red script over the windows ahead of and above the wing. A red fin, its red carried forward along the dorsal fillet, with 'jet2.com' in big white lowercase reading up the fin from the root toward the tip. Red engine cowlings with a white 'Jet2.com' and 'Friendly Low Fares' under it. Red winglets with a white 'jet2.com' along them.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:G-DRTZ_-_Boeing_737-8AS_-_Jet2_STN_180426.jpg",
+      "accessed": "2026-12-13",
+      "title": "G-DRTZ at STN, 2026-04-18, by kitmasterbloke (CC BY 4.0)",
+      "note": "Left side, side-on, on the ground: fitted to shapes/B738.json with photo_trace; titles, fin title and fillet measured off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-86N_(c-n_32243,_G-GDFS)_2026-11-26_Andre_Gerwing_Collection_ID_032286.jpg",
+      "accessed": "2026-12-13",
+      "title": "G-GDFS landing, 2026-11-26, by André Gerwing (CC BY-SA 4.0)",
+      "note": "Right side, side-on: the same paint mirrored, 'Jet2' reading with the white '2' nearest the nose, the forward door inside the '2'; the fin title reading down toward the root; the winglet's 'jet2.com'."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:G-DRTU_-_Boeing_737-86N_-_Jet2_STN_180426_close.jpg",
+      "accessed": "2026-12-13",
+      "title": "G-DRTU at STN, 2026-04-18, by kitmasterbloke (CC BY 4.0)",
+      "note": "Right side close: the engine's titles, the winglet title, the fin's red fillet."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:G-GDFS_Jet2_Boeing_737-86N_BHX_180124.jpg",
+      "accessed": "2026-12-13",
+      "title": "G-GDFS at BHX, 2024-01-18, by kitmasterbloke (CC BY 2.0)",
+      "note": "Right side parked: silver belly, cowling titles."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-86N_(c-n_32243,_G-GDFS)_2026-11-26_Andre_Gerwing_Collection_ID_032285.jpg",
+      "accessed": "2026-12-13",
+      "title": "G-GDFS landing, 2026-11-26, by André Gerwing (CC BY-SA 4.0)",
+      "note": "Right side from below and ahead: the silver belly; nothing else painted under the fuselage."
+    }
+  ],
+  "palette": {
+    "silver": {
+      "hex": "#C2C6CC",
+      "official": false,
+      "name": "Jet2 silver (metallic)"
+    },
+    "red": {
+      "hex": "#E0262B",
+      "official": false,
+      "name": "Jet2 red"
+    },
+    "white": {
+      "hex": "#F4F5F7",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false,
+      "name": "bare metal inlet lip"
+    },
+    "reg": {
+      "hex": "#3A3D42",
+      "official": false,
+      "name": "registration gray"
+    }
+  },
+  "finish": "metallic",
+  "fuselage": {
+    "base": "silver",
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      4
+    ]
+  },
+  "fin": {
+    "base": "red",
+    "fillet": "red",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "wings": {
+    "top": "#B9BEC5",
+    "under": "#C9CDD2"
+  },
+  "winglets": {
+    "outer": "red",
+    "inner": "red",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "engines": {
+    "cowling": "red",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      2,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "EXS/jet2com",
+      "place": "winglets",
+      "at": [
+        0.5,
+        0.55
+      ],
+      "height": 0.6,
+      "colors": [
+        "white"
+      ],
+      "description": "The 'jet2.com' wordmark in white lowercase, set along the winglet (reading up it toward the tip on the outer face), as on the fin: the mark is the fin's wordmark at its slant, traced off G-DRTZ.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "Jet2",
+      "place": "fuselage",
+      "at": [
+        0.113,
+        -0.64
+      ],
+      "height": 1.2,
+      "length": 0.232,
+      "color": "red",
+      "style": "Huge bold rounded sans; capital J with a small forward flick at its top, lowercase 'et' nearly as tall as the J, the '2' white and the same height. Runs from low on the side up over the windows, which show through it.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "VAG Rounded Bold",
+          "Arial Rounded MT Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.84
+      },
+      "parts": [
+        {
+          "text": "Jet",
+          "color": "red"
+        },
+        {
+          "text": "2",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "text": "Friendly Low Fares",
+      "place": "fuselage",
+      "at": [
+        0.449,
+        0.32
+      ],
+      "height": 0.34,
+      "length": 0.252,
+      "color": "red",
+      "style": "Red calligraphic script over the windows from ahead of the wing to above its trailing edge.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Lucida Calligraphy",
+          "Monotype Corsiva"
+        ],
+        "weight": 500,
+        "slantDeg": 6,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "G-DRTZ",
+      "place": "fuselage",
+      "at": [
+        0.766,
+        0.24
+      ],
+      "height": 0.12,
+      "length": 0.039,
+      "color": "reg",
+      "registration": true,
+      "style": "Small dark gray sans capitals above the aft windows, ahead of the aft door.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "jet2.com",
+      "place": "fin",
+      "at": [
+        0.29,
+        0.07
+      ],
+      "height": 0.2,
+      "length": 1.14,
+      "rotationDeg": 53,
+      "color": "white",
+      "style": "Big white bold rounded lowercase reading up the fin from the root toward the tip's trailing corner, as the fuselage's 'Jet2' (the j with the same flick).",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "VAG Rounded Bold",
+          "Arial Rounded MT Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower"
+      }
+    },
+    {
+      "text": "Jet2.com",
+      "place": "engines",
+      "at": [
+        0.13,
+        0.09
+      ],
+      "height": 0.3,
+      "length": 0.42,
+      "color": "white",
+      "style": "White bold rounded sans on the red cowling, the script strapline under it.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "VAG Rounded Bold",
+          "Arial Rounded MT Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "Friendly Low Fares",
+      "place": "engines",
+      "at": [
+        0.13,
+        -0.22
+      ],
+      "height": 0.2,
+      "length": 0.42,
+      "color": "white",
+      "style": "White script under the cowling's 'Jet2.com'.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Lucida Calligraphy",
+          "Monotype Corsiva"
+        ],
+        "weight": 500,
+        "slantDeg": 6,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      }
+    }
+  ],
+  "notes": "Measured on G-DRTZ's left side (2026-04-18, fitted to shapes/B738.json), checked against G-GDFS's and G-DRTU's right sides (2026). Each jet's name ('Jet2 Tenerife', 'Jet2 Lanzarote') is lettered small in red under the cockpit windows; it varies by jet and isn't drawn. The tailplane is the silver of the fuselage. The fin title's length runs past the chord because it's turned. The winglet title needs a mark (EXS/jet2com). Jet2's 737-800s are split between this scheme and the Jet2holidays scheme (EXS/standard): the airframes are tagged in airframes/EXS.json.",
+  "history": "Jet2.com's silver scheme, worn in the 2010s by its 737-300s and 757s as well (Commons photos of G-GDFG in 2015 and G-LSAB in 2019). In 2026 it's still on about half the 737-800s while repaints into the Jet2holidays sunburst scheme go on."
+}

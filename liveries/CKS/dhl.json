@@ -1,0 +1,440 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "dhl",
+  "airline": "CKS",
+  "name": "Kalitta Air titles, DHL yellow tail (777F)",
+  "kind": "standard",
+  "confidence": "high",
+  "drawnOn": "B77L",
+  "description": "Fuselage: white forward with Kalitta's black 'KALITTA AIR' titles and speed-bar emblems; DHL yellow from just behind the wing to the tail cone, its forward edge one slanting curve from the crown over the wing's trailing edge down to the belly by the wing fairing's aft end; a small red 'DHL' wordmark with its speed lines low on the yellow behind the wing. Tail: plain yellow fin, no lettering. Engines: white. No red belly.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kalitta_Air_N772CK_Boeing_777-F1H_Sydney_Kingsford_Smith_International_Airport_(SYD_YSSY)_(52285310415).jpg",
+      "title": "Kalitta Air N772CK Boeing 777-F1H Sydney Kingsford Smith International Airport (SYD YSSY) (52285310415).jpg (Mitchul Hope, CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "N772CK left side on the ground at Sydney, 2022-08-13: fitted to shapes/B77L.json (tools/photo_trace.py, nose, tail, fin tip and forward door; the door's top and sill land within 0.1 m). Every edge, title and emblem measured here."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N772CK_Boeing_777-F1H_Kalitta_Air_Liege_25.6.26.jpg",
+      "title": "N772CK Boeing 777-F1H Kalitta Air Liege 25.6.26.jpg (Colin Cooke Photo, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "N772CK right side at Liège, June 2026: the right side mirrors the left; fin plain yellow on this side too."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kalitta_Air_N772CK_run_D0223(Hong_Kong_International_Airport_to_United_States_Ted_Stevens_Anchorage_International_Airport)_14-12-2024.jpg",
+      "title": "Kalitta Air N772CK run D0223 (Hong Kong ... Anchorage) 14-12-2024.jpg (LN9267, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "N772CK left side from below climbing out of Hong Kong, 2024-12-14: the yellow carries under the aft belly; no red belly."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N772CK_(7_July_2020).jpg",
+      "title": "N772CK (7 July 2020).jpg (Dltl2010, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "N772CK right side from below, 2020-07-07: the earliest dated photo in this scheme."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F6",
+      "official": false
+    },
+    "yellow": {
+      "hex": "#FFCC00",
+      "official": false,
+      "name": "DHL yellow"
+    },
+    "red": {
+      "hex": "#D40511",
+      "official": false,
+      "name": "DHL red"
+    },
+    "black": {
+      "hex": "#1C1C1C",
+      "official": false
+    },
+    "gold": {
+      "hex": "#D9A23A",
+      "official": false,
+      "name": "Kalitta gold"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "DHL-yellow aft fuselage and tail cone, from the slanting edge behind the wing",
+        "color": "yellow",
+        "points": [
+          [
+            0.615,
+            -1
+          ],
+          [
+            0.618,
+            -0.93
+          ],
+          [
+            0.627,
+            -0.73
+          ],
+          [
+            0.633,
+            -0.59
+          ],
+          [
+            0.644,
+            -0.465
+          ],
+          [
+            0.657,
+            -0.29
+          ],
+          [
+            0.668,
+            -0.14
+          ],
+          [
+            0.676,
+            0.005
+          ],
+          [
+            0.685,
+            0.15
+          ],
+          [
+            0.6965,
+            0.49
+          ],
+          [
+            0.706,
+            1
+          ],
+          [
+            1.02,
+            1
+          ],
+          [
+            1.02,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "speed line before the D 1",
+        "color": "red",
+        "below": [
+          [
+            0.7077,
+            -0.067
+          ],
+          [
+            0.7222,
+            -0.067
+          ]
+        ],
+        "above": [
+          [
+            0.7077,
+            -0.085
+          ],
+          [
+            0.7222,
+            -0.085
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "speed line before the D 2",
+        "color": "red",
+        "below": [
+          [
+            0.7077,
+            -0.094
+          ],
+          [
+            0.7222,
+            -0.094
+          ]
+        ],
+        "above": [
+          [
+            0.7077,
+            -0.112
+          ],
+          [
+            0.7222,
+            -0.112
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "speed line before the D 3",
+        "color": "red",
+        "below": [
+          [
+            0.7077,
+            -0.121
+          ],
+          [
+            0.7222,
+            -0.121
+          ]
+        ],
+        "above": [
+          [
+            0.7077,
+            -0.139
+          ],
+          [
+            0.7222,
+            -0.139
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "speed line after the L 1",
+        "color": "red",
+        "below": [
+          [
+            0.7875,
+            -0.148
+          ],
+          [
+            0.803,
+            -0.148
+          ]
+        ],
+        "above": [
+          [
+            0.7875,
+            -0.168
+          ],
+          [
+            0.803,
+            -0.168
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "speed line after the L 2",
+        "color": "red",
+        "below": [
+          [
+            0.7875,
+            -0.183
+          ],
+          [
+            0.803,
+            -0.183
+          ]
+        ],
+        "above": [
+          [
+            0.7875,
+            -0.203
+          ],
+          [
+            0.803,
+            -0.203
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "speed line after the L 3",
+        "color": "red",
+        "below": [
+          [
+            0.7875,
+            -0.218
+          ],
+          [
+            0.803,
+            -0.218
+          ]
+        ],
+        "above": [
+          [
+            0.7875,
+            -0.238
+          ],
+          [
+            0.803,
+            -0.238
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "hidden",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "yellow",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "CKS/speed-bars",
+      "place": "fuselage",
+      "at": [
+        0.14,
+        0.28
+      ],
+      "height": 0.32,
+      "colors": [
+        "black",
+        "gold"
+      ],
+      "description": "Kalitta's emblem before 'KALITTA', as on CKS/standard.",
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "CKS/speed-bars",
+      "place": "fuselage",
+      "at": [
+        0.4155,
+        0.24
+      ],
+      "height": 0.32,
+      "colors": [
+        "black",
+        "gold"
+      ],
+      "description": "The same emblem after 'AIR', its slanted end facing aft, as on CKS/standard.",
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "KALITTA AIR",
+      "place": "fuselage",
+      "at": [
+        0.169,
+        0.1
+      ],
+      "height": 0.26,
+      "length": 0.218,
+      "color": "black",
+      "style": "'KALITTA AIR' in wide, heavy, slightly flared capitals (a wide space between the words), over the forward fuselage, as on CKS/standard.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Friz Quadrata Bold",
+          "Optima Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "DHL",
+      "place": "fuselage",
+      "at": [
+        0.7183,
+        -0.16
+      ],
+      "height": 0.18,
+      "length": 0.069,
+      "color": "red",
+      "style": "The DHL wordmark (heavy, wide, strongly slanted capitals cut through by horizontal yellow lines) in red, small and low on the yellow behind the wing, as on BCS/standard but about a fifth its size.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Delivery Bold Italic",
+          "Eurostile Extended Black Italic"
+        ],
+        "weight": 900,
+        "slantDeg": 18,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on N772CK's left side at Sydney (2022-08-13), fitted to shapes/B77L.json; the right side (Liège, 2026) and two photos from below (2020, 2024) agree. The yellow's forward edge is hidden by the wing between the crown and about y 0.3; it was read where it shows above and below. The edge under the belly isn't seen square on: carried round to the centerline. The DHL wordmark is a title with its speed lines as areas, as in BCS/standard. Left out: the registration 'N772CK' in small black capitals above the DHL (x 0.706-0.742, about y 0.2-0.33), 'BOEING 777F' and the small print by the nose, and the stabilizer (pale gray in the photos, not described). The Kalitta titles and emblems here sit lower (title y 0.1-0.36) than on CKS/standard (0.26-0.66): the fit's door lands within 0.1 m of the shape's, so CKS/standard's may want re-checking.",
+  "history": "N772CK (777-F1H) has flown with Kalitta titles and a DHL tail since at least July 2020 (Commons), operating for DHL; Kalitta's other DHL 777Fs (N773CK-N776CK) wear DHL's full scheme (BCS/standard)."
+}

@@ -1,0 +1,828 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "golden-falcon",
+  "airline": "GFA",
+  "name": "Golden Falcon retro (1976 colors)",
+  "kind": "retro",
+  "from": "2019-10",
+  "confidence": "medium",
+  "drawnOn": "B789",
+  "description": "Gulf Air's 1976 colors brought back: a white fuselage with three bands from the nose, gold over green over red with thin white lines between, wrapping the nose cone and running back under the windows. The red stops ahead of the wing, the green a little further aft and the gold, highest and thinnest, at the second door, each with a slanted end. 'GULF AIR' in heavy extended gold capitals outlined in dark brown above the windows between the first and second doors, the Arabic name in gold calligraphy aft of the second door, 'Golden Falcon' in gold script near the tail. A white fin whose upper part carries diagonal bands of gold, green and red with thin white lines between, and a gold falcon with raised wings outlined in white below them. White engines.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A9C-FG_Boeing_787-9_Gulf_Air_(Retro)_LHR_17.1.22_(51835148412).jpg",
+      "title": "A9C-FG Boeing 787-9 Gulf Air (Retro) LHR 17.1.22 (51835148412).jpg (CC BY-SA 2.0, Colin Cooke Photo)",
+      "accessed": "2026-12-13",
+      "note": "787-9 A9C-FG, left side from slightly below, on approach to Heathrow, 2022-01-17. Fitted to shapes/B789.json (nose, tail, fin tip, doors 1 and 4; within 13 px at 3840 px wide): the three cheatline bands' edges read column by column and probed, the fin's bands, both titles, 'Golden Falcon', the registration, the flag and the falcon read off it with photo_trace probe."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A9C-FG_-_Boeing_787-9_Dreamliner_-_Gulf_Air_(Retro_Livery)_-_39986_-_VGHS.jpg",
+      "title": "A9C-FG - Boeing 787-9 Dreamliner - Gulf Air (Retro Livery) - 39986 - VGHS.jpg (CC BY-SA 4.0, Md Shaifuzzaman Ayon)",
+      "accessed": "2026-12-13",
+      "note": "A9C-FG, right side, landing at Dhaka, 2021-12-28: the same bands, titles and fin on the right."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Gulf_Air_Boeing_787_A9C-FG_Bangkok_Suvarnabhumi_2024_(01).jpg",
+      "title": "Gulf Air Boeing 787 A9C-FG Bangkok Suvarnabhumi 2024 (01).jpg (CC BY-SA 4.0, Bahnfrend)",
+      "accessed": "2026-12-13",
+      "note": "A9C-FG, right side, Bangkok, 2024-08-17: the scheme unchanged in 2024."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A9C-FG_-_Gulf_Air_-_Boeing_787-9_Dreamliner_-_39986_-_VGHS.jpg",
+      "title": "A9C-FG - Gulf Air - Boeing 787-9 Dreamliner - 39986 - VGHS.jpg (CC BY-SA 4.0, Md Shaifuzzaman Ayon)",
+      "accessed": "2026-12-13",
+      "note": "A9C-FG, left side three-quarter front, Dhaka, 2022-10-08: the bands wrapping the nose cone (gold over green over red, thin white lines between)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Gulf_Air_(Retro_1976_Livery),_A9C-NB,_Airbus_A321-253NX_(51956919789).jpg",
+      "title": "Gulf Air (Retro 1976 Livery), A9C-NB, Airbus A321-253NX (51956919789).jpg (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2026-12-13",
+      "note": "A321neo A9C-NB in the same scheme, 2022-02-28: checks it on the A21N."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F5F6F8",
+      "official": false
+    },
+    "gold": {
+      "hex": "#C4A35A",
+      "official": false,
+      "name": "gold"
+    },
+    "green": {
+      "hex": "#008A50",
+      "official": false,
+      "name": "green"
+    },
+    "red": {
+      "hex": "#CC0A0A",
+      "official": false,
+      "name": "red"
+    },
+    "outline": {
+      "hex": "#4A3A1E",
+      "official": false,
+      "name": "dark brown"
+    },
+    "black": {
+      "hex": "#1E1E1E",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false,
+      "name": "bare metal"
+    },
+    "wingGray": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "gold band, highest of the three: over the nose cone and back under the windows to the second door, its aft end slanted",
+        "color": "gold",
+        "points": [
+          [
+            0,
+            0.6
+          ],
+          [
+            0.0144,
+            0.566
+          ],
+          [
+            0.0186,
+            0.407
+          ],
+          [
+            0.027,
+            0.24
+          ],
+          [
+            0.0383,
+            0.121
+          ],
+          [
+            0.0663,
+            0.007
+          ],
+          [
+            0.0943,
+            -0.025
+          ],
+          [
+            0.1224,
+            -0.036
+          ],
+          [
+            0.1504,
+            -0.039
+          ],
+          [
+            0.1783,
+            -0.041
+          ],
+          [
+            0.2063,
+            -0.038
+          ],
+          [
+            0.2343,
+            -0.036
+          ],
+          [
+            0.2623,
+            -0.033
+          ],
+          [
+            0.2902,
+            -0.031
+          ],
+          [
+            0.3182,
+            -0.028
+          ],
+          [
+            0.3418,
+            -0.016,
+            1
+          ],
+          [
+            0.3379,
+            -0.088,
+            1
+          ],
+          [
+            0.318,
+            -0.092
+          ],
+          [
+            0.2901,
+            -0.095
+          ],
+          [
+            0.2621,
+            -0.097
+          ],
+          [
+            0.2341,
+            -0.1
+          ],
+          [
+            0.2061,
+            -0.102
+          ],
+          [
+            0.1781,
+            -0.112
+          ],
+          [
+            0.1501,
+            -0.125
+          ],
+          [
+            0.1221,
+            -0.133
+          ],
+          [
+            0.094,
+            -0.144
+          ],
+          [
+            0.08,
+            -0.154
+          ],
+          [
+            0.0659,
+            -0.164
+          ],
+          [
+            0.0518,
+            -0.168
+          ],
+          [
+            0.0377,
+            -0.167
+          ],
+          [
+            0.0265,
+            -0.152
+          ],
+          [
+            0.018,
+            -0.16
+          ],
+          [
+            0.0095,
+            -0.18
+          ],
+          [
+            0,
+            -0.21
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "name": "green band under a thin white line, from the nose cone's lower half to just behind the wing's leading edge root",
+        "color": "green",
+        "points": [
+          [
+            0,
+            -0.31
+          ],
+          [
+            0.0094,
+            -0.284
+          ],
+          [
+            0.0179,
+            -0.231
+          ],
+          [
+            0.0264,
+            -0.209
+          ],
+          [
+            0.0377,
+            -0.21
+          ],
+          [
+            0.0518,
+            -0.204
+          ],
+          [
+            0.0658,
+            -0.191
+          ],
+          [
+            0.0799,
+            -0.179
+          ],
+          [
+            0.0939,
+            -0.168
+          ],
+          [
+            0.122,
+            -0.152
+          ],
+          [
+            0.15,
+            -0.144
+          ],
+          [
+            0.1781,
+            -0.131
+          ],
+          [
+            0.2061,
+            -0.121
+          ],
+          [
+            0.234,
+            -0.118
+          ],
+          [
+            0.262,
+            -0.116
+          ],
+          [
+            0.29,
+            -0.117
+          ],
+          [
+            0.306,
+            -0.11,
+            1
+          ],
+          [
+            0.3018,
+            -0.174,
+            1
+          ],
+          [
+            0.2898,
+            -0.18
+          ],
+          [
+            0.2618,
+            -0.187
+          ],
+          [
+            0.2338,
+            -0.197
+          ],
+          [
+            0.2058,
+            -0.207
+          ],
+          [
+            0.1778,
+            -0.228
+          ],
+          [
+            0.1497,
+            -0.254
+          ],
+          [
+            0.1216,
+            -0.28
+          ],
+          [
+            0.0935,
+            -0.331
+          ],
+          [
+            0.0794,
+            -0.365
+          ],
+          [
+            0.0653,
+            -0.407
+          ],
+          [
+            0.0512,
+            -0.469
+          ],
+          [
+            0.0371,
+            -0.567
+          ],
+          [
+            0.0257,
+            -0.751
+          ],
+          [
+            0.0177,
+            -1
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "name": "red band under a thin white line, sweeping up from the chin to end ahead of the wing",
+        "color": "red",
+        "points": [
+          [
+            0.0199,
+            -1
+          ],
+          [
+            0.0256,
+            -0.863
+          ],
+          [
+            0.037,
+            -0.642
+          ],
+          [
+            0.0511,
+            -0.518
+          ],
+          [
+            0.0652,
+            -0.443
+          ],
+          [
+            0.0793,
+            -0.397
+          ],
+          [
+            0.0934,
+            -0.357
+          ],
+          [
+            0.1216,
+            -0.308
+          ],
+          [
+            0.1497,
+            -0.273
+          ],
+          [
+            0.1777,
+            -0.247
+          ],
+          [
+            0.2057,
+            -0.225
+          ],
+          [
+            0.2337,
+            -0.215
+          ],
+          [
+            0.2617,
+            -0.213
+          ],
+          [
+            0.2693,
+            -0.215,
+            1
+          ],
+          [
+            0.2655,
+            -0.265,
+            1
+          ],
+          [
+            0.2616,
+            -0.27
+          ],
+          [
+            0.2336,
+            -0.268
+          ],
+          [
+            0.2056,
+            -0.278
+          ],
+          [
+            0.1776,
+            -0.3
+          ],
+          [
+            0.1495,
+            -0.339
+          ],
+          [
+            0.1213,
+            -0.407
+          ],
+          [
+            0.093,
+            -0.539
+          ],
+          [
+            0.0789,
+            -0.616
+          ],
+          [
+            0.0648,
+            -0.661
+          ],
+          [
+            0.0507,
+            -0.824
+          ],
+          [
+            0.0366,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "gold band along the leading edge, upper fin",
+        "color": "gold",
+        "points": [
+          [
+            0,
+            0.41
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0.34,
+            1
+          ],
+          [
+            0.3395,
+            0.945
+          ],
+          [
+            0.36,
+            0.8
+          ],
+          [
+            0.343,
+            0.593
+          ],
+          [
+            0.336,
+            0.411
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "green band behind a thin white line",
+        "color": "green",
+        "points": [
+          [
+            0.371,
+            0.411
+          ],
+          [
+            0.3855,
+            0.594
+          ],
+          [
+            0.416,
+            0.8
+          ],
+          [
+            0.42,
+            0.945
+          ],
+          [
+            0.42,
+            1
+          ],
+          [
+            0.73,
+            1
+          ],
+          [
+            0.73,
+            0.947
+          ],
+          [
+            0.712,
+            0.8025
+          ],
+          [
+            0.672,
+            0.596
+          ],
+          [
+            0.65,
+            0.414
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "red band to the trailing edge behind a thin white line",
+        "color": "red",
+        "points": [
+          [
+            0.7,
+            0.405
+          ],
+          [
+            0.726,
+            0.5965
+          ],
+          [
+            0.774,
+            0.803
+          ],
+          [
+            0.805,
+            0.947
+          ],
+          [
+            0.8,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0.405
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "titles": [
+    {
+      "text": "GULF AIR",
+      "place": "fuselage",
+      "at": [
+        0.1352,
+        0.2646
+      ],
+      "height": 0.251,
+      "length": 0.1442,
+      "color": "gold",
+      "style": "Heavy extended sans capitals in gold with a thin dark brown outline, above the windows between the first and second doors.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Black Extended",
+          "Univers 93 Extra Black Extended",
+          "Eurostile Extended Black"
+        ],
+        "weight": 900,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "طيران الخليج",
+      "mark": "GFA/arabic-1976",
+      "place": "fuselage",
+      "at": [
+        0.3442,
+        0.272
+      ],
+      "height": 0.435,
+      "length": 0.104,
+      "color": "gold",
+      "style": "The Arabic name in flowing gold calligraphy outlined in dark brown, above the windows just aft of the second door, about three quarters the English title's length.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Aref Ruqaa",
+          "Amiri"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "Golden Falcon",
+      "place": "fuselage",
+      "at": [
+        0.8195,
+        0.2762
+      ],
+      "height": 0.17,
+      "length": 0.0607,
+      "color": "gold",
+      "style": "Bold italic script in gold with a thin dark outline, above the windows just aft of the last door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Brush Script MT",
+          "Kaushan Script"
+        ],
+        "weight": 700,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "A9C-FG",
+      "place": "fuselage",
+      "registration": true,
+      "at": [
+        0.7232,
+        0.2648
+      ],
+      "height": 0.082,
+      "length": 0.0235,
+      "color": "black",
+      "style": "Small plain black capitals above the windows, ahead of the flag.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "logos": [
+    {
+      "mark": "GFA/falcon-1976",
+      "place": "fin",
+      "at": [
+        0.617,
+        0.264
+      ],
+      "height": 0.508,
+      "colors": [
+        "gold",
+        "outline",
+        "white"
+      ],
+      "description": "Gulf Air's 1970s golden falcon: a realistic falcon in gold with dark brown feather lines, seen from the side swooping down toward the nose with its wings raised behind and talons reaching forward, outlined in white where it overlaps the bands. Its raised wing tips reach up into the green and red bands.",
+      "reference": "https://commons.wikimedia.org/wiki/File:A9C-FG_Boeing_787-9_Gulf_Air_(Retro)_LHR_17.1.22_(51835148412).jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "GFA/flag-bahrain",
+      "place": "fuselage",
+      "at": [
+        0.7604,
+        0.36
+      ],
+      "height": 0.2,
+      "colors": [
+        "white",
+        "#CE1126"
+      ],
+      "description": "A small flag of Bahrain (white at the hoist, red to the fly, divided by a serrated line of five white points) above the windows ahead of the last door.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "notes": "The bands were read column by column off a 3840 px photo (the boundary between each colour and the thin white lines), so their edges are good to about 5 cm along the side. Their run across the nose cone is from the three-quarter-front photo and less certain. The fin bands' lower ends are a straight line across the fin at about 0.41 of its height. Left out: the '70th Anniversary' decal (on the jets 2020 to 2024, gone from A9C-FG's 2026 photos), the Formula 1 Bahrain Grand Prix sticker and the Bahrain International Circuit badge near the aft door, and Boeing's '787-9' markings. Gulf Air's own name for the scheme in press material isn't confirmed; spotter sites call it the '1976 Retro' livery and the jets carry 'Golden Falcon'."
+}

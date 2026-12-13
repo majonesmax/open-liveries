@@ -1,0 +1,638 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "smurfs",
+  "airline": "SXS",
+  "name": "Smurfing the Skies",
+  "kind": "special",
+  "from": "2025",
+  "confidence": "medium",
+  "drawnOn": "B738",
+  "description": "A promotion for the 2025 Smurfs film on one 737-800. The forward fuselage stays white with 'SunExpress' in blue and the sun roundel on the nose; behind the wing's leading edge a straight diagonal opens onto a painted Smurf forest that runs to the tail cone over the side, a white strip left along the lower fuselage until it reaches the belly aft. The forest is near-black at its front edge and turns green aft, with a large red berry shape, flowers, mushrooms and Smurfs; 'ONLY IN CINEMAS' in white over the wing and the film's 'SMURFS' logo low aft. The whole fin is the forest, sunlit yellow-green toward the tip, with Smurfette standing on it. White engines and winglets. The left side is lettered in German.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:TC-SPY_ZRH_06.04.25_(54433786597).jpg",
+      "title": "TC-SPY ZRH 06.04.25 (CC BY-SA 2.0, Michael Steffen)",
+      "accessed": "2026-12-13",
+      "note": "Right side, level, on approach to Zurich, 2025-04-06. Flipped nose-left and fitted to shapes/B738.json (doors, crown and belly within 11 px): the forest's diagonal front edge, its lower edge, titles, logos and fin art read off it with photo_trace probe."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:SunExpress_(The_Smurfs_Livery),_TC-SPY,_Boeing_737-8EH_(54481779571).jpg",
+      "title": "SunExpress (The Smurfs Livery), TC-SPY, Boeing 737-8EH (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2026-12-13",
+      "note": "Left side from ahead, at night, 2025-04-22: the left side's German lettering ('Die Schlümpfe heben ab', 'NUR IM KINO', 'DIE SCHLÜMPFE'), the same diagonal and forest."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:SunExpress_(The_Smurfs_Livery),_TC-SPY,_Boeing_737-8EH_(54482064118).jpg",
+      "title": "SunExpress (The Smurfs Livery), TC-SPY, Boeing 737-8EH (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2026-12-13",
+      "note": "Right side, level, at night, 2025-04-22: a second look at the right side's art and the white engines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-8EH_(c-n_35842,_TC-SPY)_2025-04-14_Andre_Gerwing_Collection_ID_023472.jpg",
+      "title": "Boeing 737-8EH (c/n 35842, TC-SPY) 2025-04-14 (CC BY-SA 4.0, André Gerwing)",
+      "accessed": "2026-12-13",
+      "note": "Right side from ahead on approach to Berlin, 2025-04-14: the English lettering, 'SMURFS' logo, registration panel and fin."
+    },
+    {
+      "url": "https://airlinegeeks.com/2025/09/05/livery-of-the-week-sunexpress-smurfing-the-skies/",
+      "title": "AirlineGeeks: Livery of the Week, SunExpress 'Smurfing the Skies' (2025-09-05)",
+      "accessed": "2026-12-13",
+      "note": "TC-SPY, a 737-8EH; the livery promotes the 2025 Smurfs film."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1E3A8C",
+      "name": "SunExpress blue",
+      "official": false
+    },
+    "orange": {
+      "hex": "#F26A2E",
+      "official": false
+    },
+    "forestDark": {
+      "hex": "#22291F",
+      "name": "dark forest at the art's front edge",
+      "official": false
+    },
+    "forest": {
+      "hex": "#3F6438",
+      "name": "forest green",
+      "official": false
+    },
+    "grass": {
+      "hex": "#5E8F3E",
+      "name": "sunlit grass",
+      "official": false
+    },
+    "sunlit": {
+      "hex": "#B2B47A",
+      "name": "sunlit yellow-green high on the fin",
+      "official": false
+    },
+    "berry": {
+      "hex": "#C9392F",
+      "name": "red berry",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B4B9C0",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "the Smurf forest: a straight diagonal from the lower side ahead of the engine up to the crown over the wing's leading edge, then aft to the tail cone, a white strip left under it until it reaches the belly aft",
+        "color": "forest",
+        "points": [
+          [
+            0.3102,
+            -0.4972,
+            1
+          ],
+          [
+            0.4073,
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            0.88,
+            -1
+          ],
+          [
+            0.8345,
+            -0.7653
+          ],
+          [
+            0.7214,
+            -0.4948
+          ],
+          [
+            0.6083,
+            -0.4431
+          ],
+          [
+            0.3481,
+            -0.4934
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.38,
+            0
+          ],
+          "to": [
+            0.62,
+            0
+          ],
+          "stops": [
+            [
+              0,
+              "forestDark"
+            ],
+            [
+              0.45,
+              "forestDark"
+            ],
+            [
+              1,
+              "forest"
+            ]
+          ]
+        },
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "forest",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "the forest on the fin, dark at the root and sunlit yellow-green toward the tip",
+        "color": "grass",
+        "points": [
+          [
+            -0.05,
+            0
+          ],
+          [
+            1.05,
+            0
+          ],
+          [
+            1.05,
+            1.0
+          ],
+          [
+            -0.05,
+            1.0
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.5,
+            0
+          ],
+          "to": [
+            0.5,
+            1
+          ],
+          "stops": [
+            [
+              0,
+              "forest"
+            ],
+            [
+              0.45,
+              "grass"
+            ],
+            [
+              1,
+              "sunlit"
+            ]
+          ]
+        }
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2,
+      3
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "titles": [
+    {
+      "text": "SunExpress",
+      "place": "fuselage",
+      "at": [
+        0.1714,
+        0.34
+      ],
+      "height": 0.334,
+      "length": 0.184,
+      "color": "navy",
+      "style": "The airline's bold blue mixed-case name above the forward windows, as on the standard scheme.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Frutiger Bold",
+          "Myriad Pro Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.65
+      }
+    },
+    {
+      "text": "Smurfing the Skies",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.2192,
+        -0.2307
+      ],
+      "height": 0.112,
+      "length": 0.106,
+      "color": "navy",
+      "style": "Small dark-blue humanist sans under the windows, below 'SunExpress'.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Frutiger",
+          "Myriad Pro"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.68
+      }
+    },
+    {
+      "text": "Die Schlümpfe heben ab",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.2192,
+        -0.2307
+      ],
+      "height": 0.112,
+      "color": "navy",
+      "style": "The same small dark-blue line in German on the left; placed as the right side's English, its length not measured.",
+      "confidence": "low",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Frutiger",
+          "Myriad Pro"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.68
+      }
+    },
+    {
+      "text": "ONLY",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.5049,
+        0.5179
+      ],
+      "height": 0.154,
+      "length": 0.04,
+      "color": "white",
+      "style": "White heavy italic capitals on the dark forest over the wing, above 'IN CINEMAS'.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Frutiger Bold",
+          "Myriad Pro Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 8,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "IN CINEMAS",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.4786,
+        0.2988
+      ],
+      "height": 0.16,
+      "length": 0.096,
+      "color": "white",
+      "style": "White heavy italic capitals just above the windows, under 'ONLY'.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Frutiger Bold",
+          "Myriad Pro Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 8,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "NUR",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.5049,
+        0.5179
+      ],
+      "height": 0.154,
+      "color": "white",
+      "style": "German on the left: 'NUR / IM KINO' in the same white capitals, placed as the right side's English; not measured.",
+      "confidence": "low",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Frutiger Bold",
+          "Myriad Pro Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 8,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "IM KINO",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.4786,
+        0.2988
+      ],
+      "height": 0.16,
+      "color": "white",
+      "style": "White capitals under 'NUR' on the left; not measured.",
+      "confidence": "low",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Frutiger Bold",
+          "Myriad Pro Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 8,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "TC-SPY",
+      "registration": true,
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.7491,
+        -0.1158
+      ],
+      "height": 0.11,
+      "length": 0.04,
+      "color": "#111111",
+      "style": "Black capitals on a small white panel in the art, just after the 'SMURFS' logo.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Frutiger Bold",
+          "Myriad Pro Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "logos": [
+    {
+      "mark": "SXS/sun-roundel",
+      "place": "fuselage",
+      "at": [
+        0.0705,
+        -0.19
+      ],
+      "height": 0.42,
+      "colors": [
+        "navy",
+        "orange",
+        "white"
+      ],
+      "description": "The full sun roundel on the nose below the cockpit, as on the standard scheme.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "SXS/smurfette",
+      "licensed": "Peyo",
+      "place": "fin",
+      "at": [
+        0.57,
+        0.4
+      ],
+      "height": 0.72,
+      "colors": [
+        "#4A9AD8",
+        "white",
+        "#D8C69A"
+      ],
+      "description": "Smurfette standing full height on the fin, facing out, arms folded: blue skin, long blond hair, white Smurf hat, white dress and white shoes. Her hat nearly reaches the top third of the fin; her feet are at its root. Seen on the right (2025); the left fin's character looks the same at night but isn't confirmed.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "mark": "SXS/smurf-aft-door",
+      "licensed": "Peyo",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.8166,
+        0.08
+      ],
+      "height": 1.5,
+      "colors": [
+        "#4A9AD8",
+        "white"
+      ],
+      "description": "A smiling Smurf in a white hat and white trousers, as tall as the aft door, leaning out of a painted door around the real one and waving forward.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "mark": "SXS/smurfs-film-logo",
+      "licensed": "Peyo",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.6925,
+        -0.06
+      ],
+      "height": 0.32,
+      "colors": [
+        "white",
+        "#3B7BC8"
+      ],
+      "description": "The 2025 film's 'SMURFS' wordmark: chunky white capitals with a blue outline and drop shadow, low on the art ahead of the aft door, behind the wing's trailing edge.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "mark": "SXS/schluempfe-film-logo",
+      "licensed": "Peyo",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.6925,
+        -0.06
+      ],
+      "height": 0.32,
+      "colors": [
+        "white",
+        "#3B7BC8"
+      ],
+      "description": "The film's German wordmark 'DIE SCHLÜMPFE' in the same style on the left, roughly where the right side has 'SMURFS'; placed as the right side's, not measured.",
+      "confidence": "low",
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "mark": "SXS/smurfs-berry",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.4,
+        0.55
+      ],
+      "height": 0.9,
+      "colors": [
+        "berry",
+        "forestDark"
+      ],
+      "description": "A large round red berry shape (red rim, dark middle) at the art's front edge near the crown, over the wing's leading edge, with small white flowers and a yellow butterfly around it.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "SXS/flag-turkey",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.7765,
+        0.4689
+      ],
+      "height": 0.15,
+      "colors": [
+        "#E30A17",
+        "white"
+      ],
+      "description": "A small Turkish flag above the windows ahead of the aft door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "notes": "One 737-800, TC-SPY (ex-GOL), painted by early April 2025 for the film 'Smurfs' (German 'Die Schlümpfe: Der große Kinofilm'). Measured on the right side (Zurich, 2025-04-06); the left side was seen only at night from ahead (2025-04-22): the diagonal and forest match, the lettering is German. The left side's titles and film logo are placed as the right side's and not measured. The forest is painted art: drawn as one area fading from near-black at its front to green aft; mushrooms, flowers, a butterfly, a small Smurf near the flag and a Smurf in a red hat over the wing aren't drawn. The forest's lower edge aft of the engine is clear of the belly by about a meter until it sweeps down to the belly near the aft door; under the wing it's hidden and drawn straight. Each registration ending is repeated in black on the fin tip and nose-gear door; not drawn.",
+  "history": "Painted in spring 2025 for the release of the Smurfs film (the first dated photos are of 2025-04-06; a spotter listing gives March 2025). SunExpress Deutschland's D-ASXB wore an earlier Smurfs scheme in 2017 for 'The Lost Village'."
+}

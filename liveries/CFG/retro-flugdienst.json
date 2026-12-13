@@ -1,0 +1,610 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "retro-flugdienst",
+  "airline": "CFG",
+  "name": "Condor-Flugdienst retro ('Hans')",
+  "kind": "retro",
+  "from": "2019-04",
+  "confidence": "high",
+  "drawnOn": "A320",
+  "finish": "metallic",
+  "description": "Condor's early-1960s Condor-Flugdienst look on an A320: white upper fuselage over silver, split by a blue window band from under the windscreen to the tail cone with a thin white line under it, and a black nose. 'Condor' in blue script and '- FLUGDIENST' in blue serif italic capitals above the windows; the old Condor bird (a blue open triangle with a stroke through it) on the nose and mid-fin; two pairs of thin blue lines across the white fin above and below it. Silver engines.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-212_(c-n_971,_D-AICH)_2026-10-06_Andre_Gerwing_Collection_ID_031255.jpg",
+      "title": "Airbus A320-212 (c/n 971, D-AICH) 2026-10-06 (CC BY-SA 4.0, André Gerwing)",
+      "accessed": "2026-12-13",
+      "note": "Right side, level, taxiing at Berlin Brandenburg, 2026-10-06. Flipped nose-left and fitted to shapes/A320.json (doors and fin tip within 18 px, camera 1° above): band, white line, white top, radome, titles, registration, fin lines and both bird marks read off it with photo_trace probe."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Condor_(Retro_Livery),_D-AICH,_Airbus_A320-212_(53547955692).jpg",
+      "title": "Condor (Retro Livery), D-AICH, Airbus A320-212 (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2026-12-13",
+      "note": "Left side at Munich, 2024-02-17: the left side's order of 'Condor - FLUGDIENST' (script forward), the white top over the silver, fin and nose marks."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-212_(c-n_971,_D-AICH)_2026-10-05_Andre_Gerwing_Collection_ID_031253.jpg",
+      "title": "Airbus A320-212 (c/n 971, D-AICH) 2026-10-05 (CC BY-SA 4.0, André Gerwing)",
+      "accessed": "2026-12-13",
+      "note": "Left side from below on approach to Berlin, 2026-10-05: the scheme still worn; the band, fin lines and aft 'Condor' on the left."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-212_(c-n_971,_D-AICH)_2026-10-06_Andre_Gerwing_Collection_ID_031256.jpg",
+      "title": "Airbus A320-212 (c/n 971, D-AICH) 2026-10-06 (CC BY-SA 4.0, André Gerwing)",
+      "accessed": "2026-12-13",
+      "note": "Head-on, 2026-10-06: the black nose, the band wrapping under the windscreen, the nose bird."
+    },
+    {
+      "url": "https://www.aerotelegraph.com/airlines/hans-wird-der-d-aica-untreu/l43whks",
+      "title": "aeroTELEGRAPH: Hans wird der D-AICA untreu (2019-04-17)",
+      "accessed": "2026-12-13",
+      "note": "The early-1960s grey-blue design and the name 'Hans' moved from D-AICA (retro since 2011) to D-AICH in April 2019; D-AICA's paint couldn't be renewed."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#EEF0F2",
+      "official": false
+    },
+    "silver": {
+      "hex": "#AEB4BC",
+      "name": "silver lower fuselage",
+      "official": false
+    },
+    "blue": {
+      "hex": "#0B4C9A",
+      "name": "Condor-Flugdienst blue",
+      "official": false
+    },
+    "nose": {
+      "hex": "#141A2A",
+      "name": "black nose",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "silver",
+    "windows": "plain",
+    "radome": {
+      "color": "nose",
+      "to": 0.034
+    },
+    "areas": [
+      {
+        "name": "white upper fuselage, down to the bottom of the white line under the band",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.025,
+            1
+          ],
+          [
+            0.026,
+            0.72
+          ],
+          [
+            0.0423,
+            0.418
+          ],
+          [
+            0.1001,
+            0.111
+          ],
+          [
+            0.3605,
+            0.0855
+          ],
+          [
+            0.6499,
+            0.0958
+          ],
+          [
+            0.8235,
+            -0.0789
+          ],
+          [
+            0.9391,
+            -0.4088
+          ],
+          [
+            0.98,
+            -0.99
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "blue window band from under the windscreen to the tail cone",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0.034,
+            0.75,
+            1
+          ],
+          [
+            0.0765,
+            0.388
+          ],
+          [
+            0.0997,
+            0.315
+          ],
+          [
+            0.36,
+            0.27
+          ],
+          [
+            0.6494,
+            0.282
+          ],
+          [
+            0.823,
+            0.181
+          ],
+          [
+            0.9387,
+            0.0187
+          ],
+          [
+            0.9792,
+            -0.121
+          ],
+          [
+            0.9936,
+            -0.22
+          ],
+          [
+            1,
+            -0.25
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            0.9938,
+            -0.965
+          ],
+          [
+            0.9795,
+            -0.59
+          ],
+          [
+            0.939,
+            -0.313
+          ],
+          [
+            0.8234,
+            -0.027
+          ],
+          [
+            0.6498,
+            0.135
+          ],
+          [
+            0.3604,
+            0.124
+          ],
+          [
+            0.1,
+            0.153
+          ],
+          [
+            0.0769,
+            0.203
+          ],
+          [
+            0.0422,
+            0.507
+          ],
+          [
+            0.034,
+            0.6,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "upper pair of blue lines: the upper",
+        "color": "blue",
+        "points": [
+          [
+            -0.05,
+            0.776
+          ],
+          [
+            1.05,
+            0.776
+          ],
+          [
+            1.05,
+            0.797
+          ],
+          [
+            -0.05,
+            0.797
+          ]
+        ]
+      },
+      {
+        "name": "upper pair of blue lines: the lower",
+        "color": "blue",
+        "points": [
+          [
+            -0.05,
+            0.751
+          ],
+          [
+            1.05,
+            0.751
+          ],
+          [
+            1.05,
+            0.768
+          ],
+          [
+            -0.05,
+            0.768
+          ]
+        ]
+      },
+      {
+        "name": "lower pair of blue lines: the upper",
+        "color": "blue",
+        "points": [
+          [
+            -0.05,
+            0.318
+          ],
+          [
+            1.05,
+            0.318
+          ],
+          [
+            1.05,
+            0.331
+          ],
+          [
+            -0.05,
+            0.331
+          ]
+        ]
+      },
+      {
+        "name": "lower pair of blue lines: the lower",
+        "color": "blue",
+        "points": [
+          [
+            -0.05,
+            0.279
+          ],
+          [
+            1.05,
+            0.279
+          ],
+          [
+            1.05,
+            0.307
+          ],
+          [
+            -0.05,
+            0.307
+          ]
+        ]
+      }
+    ],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "wings": {
+    "top": "#B9BEC5",
+    "under": "#C9CDD2"
+  },
+  "stabilizer": {
+    "top": "silver",
+    "under": "silver"
+  },
+  "winglets": {
+    "outer": "silver",
+    "inner": "silver",
+    "confidence": "low",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "silver",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "CFG/bird-1960s",
+      "place": "fin",
+      "at": [
+        0.597,
+        0.549
+      ],
+      "height": 0.22,
+      "colors": [
+        "blue"
+      ],
+      "description": "The old Condor-Flugdienst bird: an open blue triangle, point down, its top edge a long horizontal stroke, crossed by a second stroke from the top-left corner down to the point, so it reads like a stylised bird gliding. Blue outline only, no fill. Mid-fin between the two pairs of lines.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "CFG/bird-1960s",
+      "place": "fuselage",
+      "at": [
+        0.072,
+        -0.09
+      ],
+      "height": 0.34,
+      "colors": [
+        "blue"
+      ],
+      "description": "The same blue bird on the silver below the cockpit, ahead of the forward door.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        3
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "Condor",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.2463,
+        0.41
+      ],
+      "height": 0.145,
+      "length": 0.1215,
+      "color": "blue",
+      "style": "Blue upright script with a big swashed C, ahead of '- FLUGDIENST' above the windows.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Kuenstler Script",
+          "Palace Script"
+        ],
+        "weight": 400,
+        "slantDeg": 10,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed",
+        "xHeight": 0.5
+      }
+    },
+    {
+      "text": "- FLUGDIENST",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.3707,
+        0.402
+      ],
+      "height": 0.097,
+      "length": 0.2494,
+      "color": "blue",
+      "style": "Blue serif italic capitals, widely spaced, after a dash.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Times New Roman Bold Italic",
+          "Bodoni Bold Italic"
+        ],
+        "weight": 700,
+        "slantDeg": 12,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "- FLUGDIENST",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.2463,
+        0.388
+      ],
+      "height": 0.097,
+      "length": 0.2494,
+      "color": "blue",
+      "style": "Blue serif italic capitals, widely spaced, the dash aft; on the right the script 'Condor' is aft of it.",
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Times New Roman Bold Italic",
+          "Bodoni Bold Italic"
+        ],
+        "weight": 700,
+        "slantDeg": 12,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "Condor",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.4986,
+        0.408
+      ],
+      "height": 0.145,
+      "length": 0.1215,
+      "color": "blue",
+      "style": "Blue upright script with a big swashed C, aft of the capitals on the right.",
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Kuenstler Script",
+          "Palace Script"
+        ],
+        "weight": 400,
+        "slantDeg": 10,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed",
+        "xHeight": 0.5
+      }
+    },
+    {
+      "text": "Condor",
+      "place": "fuselage",
+      "at": [
+        0.7937,
+        0.09
+      ],
+      "height": 0.1,
+      "length": 0.047,
+      "color": "white",
+      "style": "Small white script in the blue band just behind the aft door, beside a small white pictogram (not drawn).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Kuenstler Script",
+          "Palace Script"
+        ],
+        "weight": 400,
+        "slantDeg": 10,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed",
+        "xHeight": 0.5
+      }
+    },
+    {
+      "text": "D-AICH",
+      "registration": true,
+      "place": "fuselage",
+      "at": [
+        0.6943,
+        0.349
+      ],
+      "height": 0.08,
+      "length": 0.036,
+      "color": "#1A1F2A",
+      "style": "Small black sans capitals above the band, ahead of the aft door.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "Airbus A320",
+      "place": "fuselage",
+      "at": [
+        0.6619,
+        -0.087
+      ],
+      "height": 0.11,
+      "length": 0.072,
+      "color": "blue",
+      "style": "'Airbus' in white italic inside a small blue oval, then 'A320' in blue italic, below the band ahead of the aft door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Futura Bold Oblique"
+        ],
+        "weight": 700,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    }
+  ],
+  "notes": "Worn by one A320, D-AICH, named 'Hans' after the tourism pioneer Hans Geisler. It recalls the Condor-Flugdienst scheme of the early 1960s, not the 1970s-80s yellow-tail look. The same design flew on A320 D-AICA from 2011 to 2019 and a 1960s-style scheme on 767 D-ABUM (since retired); Reddit and Commons photos of both at Palma are of those earlier jets. Measured on the right side (2026-10-06) and checked on the left (2024-02-17): the band, white line and fin lines match on both. The aft white pictograms on the band by each door and the small flag and 'CH' at the fin tip aren't drawn. The script 'Condor' and the serif capitals are two titles per side so each side keeps its own order.",
+  "history": "Condor first repainted A320 D-AICA in its early-1960s Condor-Flugdienst colors in 2011; the design and the name 'Hans' moved to D-AICH in April 2019."
+}

@@ -1,0 +1,723 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "50-years",
+  "airline": "CLX",
+  "name": "50 Years (car50lux)",
+  "kind": "special",
+  "confidence": "high",
+  "drawnOn": "B748",
+  "description": "The cube-tail scheme with its title reworked for the 50th anniversary: 'car50lux', a tall red '5' and a red 'o' in place of 'go', 'YEARS' in small red capitals under them; since about 2024 '1 MILLION TONS' in red and '10 YEARS' in light blue over the title (the Air Silk Road to Zhengzhou). Stripes, fin and engines as the standard scheme.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:LX-VCC_Boeing_747-8R7F_Cargolux_STN_29.11.24_(54172546108).jpg",
+      "title": "LX-VCC Boeing 747-8R7F Cargolux STN 29.11.24 (54172546108).jpg (Colin Cooke Photo, CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "Left side, near level, 2024-11-29: fitted to shapes/B748.json (photo_trace.py; nose, tail, fin tip, door 1, crown and belly at 52 m). Every title's ends and heights probed on it, measured from the 'cargolux' baseline; the standard's stripes overlaid on it fit."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cargolux_747-8F_landing_at_PANC.jpg",
+      "title": "Cargolux 747-8F landing at PANC.jpg (Quintin Soloviev, CC BY 4.0)",
+      "accessed": "2026-12-13",
+      "note": "LX-VCC landing at Anchorage, right side, 2026-05-15: still in this scheme, the same titles on the right."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:LX-VCC@PEK_(20201231152616).jpg",
+      "title": "LX-VCC@PEK (20201231152616).jpg (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "2020-12-31: the scheme as first painted, without '1 MILLION TONS', '10 YEARS' or the Air Silk Road badge."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cargolux_LX-VCC(50th_Anniversary_livery)_run_CV4755(United_Arab_Emirates_Dubai_Al_Maktoum_International_Airport_to_Hong_Kong_International_Airport)_06-07-2025.jpg",
+      "title": "Cargolux LX-VCC (50th Anniversary livery) ... 06-07-2025.jpg (LN9267, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "Right side from below at Hong Kong, 2025-07-06: the belly's 'cargolux' and the right side's titles."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cargolux",
+      "title": "Wikipedia: Cargolux",
+      "accessed": "2026-11-13",
+      "note": "Standard scheme source: Fleet (747-8F, 747-400F) and the livery."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cargolux_LX-VCA_run_CV5327(Hong_Kong_International_Airport_to_United_States_Ted_Stevens_Anchorage_International_Airport)_16-03-2025.jpg",
+      "title": "Cargolux LX-VCA run CV5327(Hong Kong International Airport to United States Ted Stevens Anchorage International Airport) 16-03-2025.jpg (CC BY-SA 4.0)",
+      "accessed": "2026-11-13",
+      "note": "Standard scheme source: LX-VCA (747-8F) left side climbing, 2025-03-16: geometry, stripes, titles, fin."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:LX-VCD_-_Boeing_747-8R7F_-_Cargolux_\"City_of_Luxembourg\"_STN_2024-11-18.jpg",
+      "title": "LX-VCD - Boeing 747-8R7F - Cargolux \"City of Luxembourg\" STN 2024-11-18.jpg (CC BY 2.0)",
+      "accessed": "2026-11-13",
+      "note": "Standard scheme source: LX-VCD (747-8F) left front from below, 2024-11-18: stripes start, nose titles, engines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:LX-VCJ@PEK_(20261030164014).jpg",
+      "title": "LX-VCJ@PEK (20261030164014).jpg (CC BY-SA 4.0, N509FZ)",
+      "accessed": "2026-11-15",
+      "note": "Standard scheme source: LX-VCJ (747-8F) left side near level on approach, 2026-10-30: the title's ends and heights against the stripes; it carries a City of Zhengzhou badge by the door (not drawn)."
+    }
+  ],
+  "palette": {
+    "gray": {
+      "hex": "#E3E5E8",
+      "official": false,
+      "name": "fuselage light gray"
+    },
+    "red": {
+      "hex": "#D2232A",
+      "official": false,
+      "name": "Cargolux red"
+    },
+    "blue": {
+      "hex": "#5B9BD5",
+      "official": false,
+      "name": "Cargolux light blue"
+    },
+    "titleGray": {
+      "hex": "#2B3440",
+      "official": false,
+      "name": "title dark gray"
+    },
+    "white": {
+      "hex": "#FFFFFF",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "gray",
+    "areas": [
+      {
+        "name": "red stripe",
+        "color": "red",
+        "below": [
+          [
+            0.355,
+            0.29
+          ],
+          [
+            0.6,
+            0.23
+          ],
+          [
+            0.8,
+            0.15
+          ],
+          [
+            0.95,
+            0.07
+          ]
+        ],
+        "above": [
+          [
+            0.355,
+            0.2
+          ],
+          [
+            0.6,
+            0.14
+          ],
+          [
+            0.8,
+            0.06
+          ],
+          [
+            0.95,
+            -0.02
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          5,
+          6
+        ]
+      },
+      {
+        "name": "light blue stripe",
+        "color": "blue",
+        "below": [
+          [
+            0.355,
+            0.2
+          ],
+          [
+            0.6,
+            0.14
+          ],
+          [
+            0.8,
+            0.06
+          ],
+          [
+            0.95,
+            -0.02
+          ]
+        ],
+        "above": [
+          [
+            0.355,
+            0.12
+          ],
+          [
+            0.6,
+            0.06
+          ],
+          [
+            0.8,
+            -0.02
+          ],
+          [
+            0.95,
+            -0.1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          5,
+          6
+        ]
+      },
+      {
+        "name": "red aft fuselage under the fin",
+        "color": "red",
+        "points": [
+          [
+            0.71,
+            0.19
+          ],
+          [
+            0.79,
+            1
+          ],
+          [
+            0.95,
+            1
+          ],
+          [
+            0.95,
+            0.07
+          ],
+          [
+            0.8,
+            0.15
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          5
+        ]
+      }
+    ],
+    "radome": {
+      "color": "gray"
+    },
+    "windows": "hidden",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      5,
+      6
+    ]
+  },
+  "fin": {
+    "base": "red",
+    "mirrored": false,
+    "confidence": "high",
+    "sourceRefs": [
+      5,
+      6
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "gray",
+    "inner": "gray",
+    "confidence": "low",
+    "sourceRefs": [
+      5
+    ]
+  },
+  "engines": {
+    "cowling": "gray",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      5,
+      6
+    ]
+  },
+  "logos": [
+    {
+      "mark": "CLX/cubes",
+      "place": "fin",
+      "at": [
+        0.42,
+        0.42
+      ],
+      "height": 0.42,
+      "colors": [
+        "white"
+      ],
+      "description": "Cargolux's mark: three cubes stacked into a pyramid (one on two), drawn isometrically in white outline on the red fin.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Cargolux_Logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        5,
+        6
+      ]
+    },
+    {
+      "mark": "CLX/luxembourg-flag",
+      "place": "fin",
+      "at": [
+        0.86,
+        0.92
+      ],
+      "height": 0.06,
+      "colors": [
+        "#EF3340",
+        "#FFFFFF",
+        "#00A3E0"
+      ],
+      "description": "The Luxembourg flag (red, white, light blue horizontal bands), small, at the top of the fin by the trailing edge.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        5
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "car",
+      "place": "fuselage",
+      "at": [
+        0.138,
+        0.03
+      ],
+      "height": 0.514,
+      "length": 0.0793,
+      "color": "titleGray",
+      "style": "'car' of 'cargolux' in the standard's bold lower-case dark gray.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.8
+      },
+      "side": "left"
+    },
+    {
+      "text": "car",
+      "place": "fuselage",
+      "at": [
+        0.2744,
+        0.03
+      ],
+      "height": 0.514,
+      "length": 0.0793,
+      "color": "titleGray",
+      "style": "'car' of 'cargolux' in the standard's bold lower-case dark gray.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.8
+      },
+      "side": "right"
+    },
+    {
+      "text": "5",
+      "place": "fuselage",
+      "at": [
+        0.2206,
+        -0.257
+      ],
+      "height": 0.673,
+      "length": 0.0303,
+      "color": "red",
+      "style": "A tall red '5' standing in for the 'g': its top level with the lower-case letters' tops, its tail dropping 1.6 m under the baseline.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      },
+      "side": "left"
+    },
+    {
+      "text": "5",
+      "place": "fuselage",
+      "at": [
+        0.2408,
+        -0.257
+      ],
+      "height": 0.673,
+      "length": 0.0303,
+      "color": "red",
+      "style": "A tall red '5' standing in for the 'g': its top level with the lower-case letters' tops, its tail dropping 1.6 m under the baseline.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      },
+      "side": "right"
+    },
+    {
+      "text": "o",
+      "place": "fuselage",
+      "at": [
+        0.2519,
+        0.03
+      ],
+      "height": 0.498,
+      "length": 0.0275,
+      "color": "red",
+      "style": "The 'o' in red, the same lower-case as 'car' and 'lux': with the '5' it reads '50'.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.8
+      },
+      "side": "left"
+    },
+    {
+      "text": "o",
+      "place": "fuselage",
+      "at": [
+        0.2123,
+        0.03
+      ],
+      "height": 0.498,
+      "length": 0.0275,
+      "color": "red",
+      "style": "The 'o' in red, the same lower-case as 'car' and 'lux': with the '5' it reads '50'.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.8
+      },
+      "side": "right"
+    },
+    {
+      "text": "lux",
+      "place": "fuselage",
+      "at": [
+        0.2844,
+        0.03
+      ],
+      "height": 0.499,
+      "length": 0.0693,
+      "color": "titleGray",
+      "style": "'lux' as in the standard title.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.8
+      },
+      "side": "left"
+    },
+    {
+      "text": "lux",
+      "place": "fuselage",
+      "at": [
+        0.138,
+        0.03
+      ],
+      "height": 0.499,
+      "length": 0.0693,
+      "color": "titleGray",
+      "style": "'lux' as in the standard title.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.8
+      },
+      "side": "right"
+    },
+    {
+      "text": "YEARS",
+      "place": "fuselage",
+      "at": [
+        0.2564,
+        -0.136
+      ],
+      "height": 0.113,
+      "length": 0.0335,
+      "color": "red",
+      "style": "Small red capitals under the 'o' and 'l', below the baseline.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "side": "left"
+    },
+    {
+      "text": "YEARS",
+      "place": "fuselage",
+      "at": [
+        0.2018,
+        -0.136
+      ],
+      "height": 0.113,
+      "length": 0.0335,
+      "color": "red",
+      "style": "Small red capitals under the 'o' and 'l', below the baseline.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "side": "right"
+    },
+    {
+      "text": "1 MILLION TONS",
+      "place": "fuselage",
+      "at": [
+        0.2001,
+        0.464
+      ],
+      "height": 0.131,
+      "length": 0.0803,
+      "color": "red",
+      "style": "Small red capitals over 'r5o', added with the Air Silk Road badge (not on the 2020 photos).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "side": "left"
+    },
+    {
+      "text": "1 MILLION TONS",
+      "place": "fuselage",
+      "at": [
+        0.2113,
+        0.464
+      ],
+      "height": 0.131,
+      "length": 0.0803,
+      "color": "red",
+      "style": "Small red capitals over 'r5o', added with the Air Silk Road badge (not on the 2020 photos).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "side": "right"
+    },
+    {
+      "text": "10 YEARS",
+      "place": "fuselage",
+      "at": [
+        0.2969,
+        0.474
+      ],
+      "height": 0.134,
+      "length": 0.0468,
+      "color": "blue",
+      "style": "Small light-blue capitals over 'lux', beside '1 MILLION TONS'.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "side": "left"
+    },
+    {
+      "text": "10 YEARS",
+      "place": "fuselage",
+      "at": [
+        0.148,
+        0.474
+      ],
+      "height": 0.134,
+      "length": 0.0468,
+      "color": "blue",
+      "style": "Small light-blue capitals over 'lux', beside '1 MILLION TONS'.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Black"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "side": "right"
+    }
+  ],
+  "notes": "Drawn 2026-12-13 on LX-VCC. Everything but the title is the standard scheme's (CLX/standard, its stripes, aft red, fin, engines and nose marks copied as they stand, source refs shifted by 4): a fix there should be copied here. The titles were measured on the 2024-11-29 left side relative to the standard title's baseline (y 0.03, from LX-VCJ), since that fit tilts about 0.4 m nose-down along the title; 'car' and 'lux' start and end where 'cargolux' does (x 0.138 and 0.354). Each word is its own title, given per side with its stretch mirrored within the title's (x 0.138-0.354), so the right side also reads 'car50lux' with 'car' aft (as at Anchorage, 2026-05-15). The red '5' is a separate title so it can drop under the baseline: its top meets the x-height, about 3.6 m tall. Left out from the standard: its small 'cargolux' and red cubes low on the nose (low confidence there; not seen on LX-VCC's nose, where the badge text sits). Not drawn: the 'cargolux' and red cubes under the belly behind the nose gear (seen from below in 2025; the standard doesn't draw them either), the Air Silk Road badge and 'Spirit of Cargolux / you name it, we fly it!' and 'LUXEMBOURG' by the forward door, the EU flag, the registration. LX-VCC is 'City of Ettelbruck'.",
+  "history": "Rolled out on LX-VCC in 2020 for Cargolux's 50th year; '1 MILLION TONS' and '10 YEARS' with the Air Silk Road badge were added later (not on 2020 photos, present by 2024-11). Still worn 2026-05-15 (Anchorage, Commons) and on a newer planespotters upload.",
+  "from": "2020",
+  "commemorates": "Cargolux's 50th anniversary (founded 1970, 50 years in 2020)."
+}

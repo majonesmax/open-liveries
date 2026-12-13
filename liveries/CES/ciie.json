@@ -1,0 +1,897 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "ciie",
+  "airline": "CES",
+  "name": "CIIE (China International Import Expo), 'Jinbo Hao'",
+  "kind": "special",
+  "from": "2020-07",
+  "confidence": "medium",
+  "drawnOn": "B77W",
+  "description": "The world's first China International Import Expo jet: sky blue all over, the fin too, with the 2014 swallow on it. The nose and lower forward fuselage are a deeper blue with fine white pinstripes; above a wavy line the forward body fades from blue through aqua to a light green over the wing root. Behind the wing a broad sweep of cream and gold runs down and aft to a point low on the rear fuselage, with deep blue pinstriped belly behind it. The CIIE mascot Jinbao (a panda holding a four-leaf clover, a sash across him) stands tall aft of the wing beside big white 'CIIE' letters, and a small Jinbao waves by the nose. '中國東方航空' in red and 'CHINA EASTERN' in navy over the forward windows, the Expo slogan '新时代 共享未来 / NEW ERA SHARED FUTURE' in white under them, and the CIIE emblem with '中国国际进口博览会 / CHINA INTERNATIONAL IMPORT EXPO' above the wing.",
+  "sources": [
+    {
+      "url": "https://www.ciie.org/zbh/en/news/exhibition/News/20200703/22493.html",
+      "title": "CIIE-themed airplane takes to the sky (CIIE Bureau news, 3 July 2020)",
+      "accessed": "2026-12-13",
+      "note": "China Eastern's Boeing 777-300ER, the world's first CIIE-themed airplane, decorated with Expo elements and the mascot holding a four-leaf clover; first flight Shanghai Hongqiao to Chengdu on Thursday 2 July 2020. CGTN and China Daily (2020-07-02/03) carry the same story and name B-2002; China Daily (2024-11-06) has it on MU5115 for the 7th Expo."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B-2002_Boeing_777-39PER_China_Eastern_LGW_8.3.25_(54376049594).jpg",
+      "title": "B-2002 Boeing 777-39PER China Eastern LGW 8.3.25 (CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "Right side, level, on approach to Gatwick 2025-03-09 (the newest open photo): flipped nose-left and fitted to shapes/B77W.json (nose, tail, fin tip, doors 1 and 5; within 1 px). All areas, titles and marks measured on it; the lower fuselage is in shade."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B-2002@PEK_(20210430173732).jpg",
+      "title": "B-2002@PEK (20210430173732) (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "Left side in sunlight, from ahead and below, 2021-04-30 (and its burst 173733-35): the colours, the cream and gold sweep behind the wing, and the left side's lettering order; the fit is loose (about 1.5 m), so only the CIIE emblem's place was read off it, corrected by the titles' offset from the Gatwick photo."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B-2002@PEK_(20201012100831).jpg",
+      "title": "B-2002@PEK (20201012100831) (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "Right side, level, 2020-10-12 (burst 100829-34): the same layout as at Gatwick five years later."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:China_Eastern_B-2002_777-39PER_HND_26-09-2024.jpg",
+      "title": "China Eastern B-2002 777-39PER HND 26-09-2024 (CC BY 4.0)",
+      "accessed": "2026-12-13",
+      "note": "Right side from above at Haneda, 2024-09-26: still in the scheme; the crown is sky blue."
+    }
+  ],
+  "palette": {
+    "sky": {
+      "hex": "#2EB3E6",
+      "name": "the jet's sky blue",
+      "official": false
+    },
+    "noseBlue": {
+      "hex": "#1D86BA",
+      "name": "the nose's deeper blue",
+      "official": false
+    },
+    "aqua": {
+      "hex": "#5FCFCB",
+      "official": false
+    },
+    "green": {
+      "hex": "#A8D97E",
+      "name": "light green over the wing root",
+      "official": false
+    },
+    "aquaGreen": {
+      "hex": "#7DD5A8",
+      "name": "between aqua and green (the fade's middle)",
+      "official": false
+    },
+    "deep": {
+      "hex": "#145F8A",
+      "name": "the pinstriped belly's deep blue",
+      "official": false
+    },
+    "cream": {
+      "hex": "#F7F0DE",
+      "official": false
+    },
+    "gold": {
+      "hex": "#EEA750",
+      "official": false
+    },
+    "brown": {
+      "hex": "#B97E4C",
+      "name": "the gold's darker lower edge",
+      "official": false
+    },
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "red": {
+      "hex": "#E2231A",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1F2F7A",
+      "official": false
+    },
+    "cowl": {
+      "hex": "#E6E8EB",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "sky",
+    "areas": [
+      {
+        "name": "nose and forward body: deeper blue at the nose fading through aqua to light green over the wing root, above a wavy lower edge",
+        "color": "aqua",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            0.62,
+            1
+          ],
+          [
+            0.071,
+            0.62
+          ],
+          [
+            0.209,
+            0.6
+          ],
+          [
+            0.319,
+            0.72
+          ],
+          [
+            0.397,
+            0.74
+          ],
+          [
+            0.463,
+            0.58
+          ],
+          [
+            0.535,
+            0.3
+          ],
+          [
+            0.58,
+            -0.1,
+            1
+          ],
+          [
+            0.47,
+            0.03,
+            1
+          ],
+          [
+            0.429,
+            0.035
+          ],
+          [
+            0.363,
+            0.014
+          ],
+          [
+            0.322,
+            -0.095
+          ],
+          [
+            0.272,
+            -0.171
+          ],
+          [
+            0.221,
+            -0.286
+          ],
+          [
+            0.171,
+            -0.439
+          ],
+          [
+            0.071,
+            -0.576
+          ],
+          [
+            0,
+            -0.6,
+            1
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.04,
+            0
+          ],
+          "to": [
+            0.5,
+            0
+          ],
+          "stops": [
+            [
+              0,
+              "noseBlue"
+            ],
+            [
+              0.18,
+              "noseBlue"
+            ],
+            [
+              0.45,
+              "aqua"
+            ],
+            [
+              0.72,
+              "aquaGreen"
+            ],
+            [
+              0.9,
+              "green"
+            ],
+            [
+              1,
+              "green"
+            ]
+          ]
+        },
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "deep blue under the wavy line, nose to the wing (fine white pinstripes in it not drawn)",
+        "color": "noseBlue",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            -0.6,
+            1
+          ],
+          [
+            0.071,
+            -0.576
+          ],
+          [
+            0.171,
+            -0.439
+          ],
+          [
+            0.221,
+            -0.286
+          ],
+          [
+            0.272,
+            -0.171
+          ],
+          [
+            0.322,
+            -0.095
+          ],
+          [
+            0.363,
+            0.014
+          ],
+          [
+            0.429,
+            0.035
+          ],
+          [
+            0.47,
+            0.03,
+            1
+          ],
+          [
+            0.47,
+            -1,
+            1
+          ],
+          [
+            0,
+            -1,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "deep blue pinstriped belly behind the gold, to the tail",
+        "color": "deep",
+        "smooth": true,
+        "points": [
+          [
+            0.7,
+            -1,
+            1
+          ],
+          [
+            0.76,
+            -0.82
+          ],
+          [
+            0.843,
+            -0.616
+          ],
+          [
+            0.925,
+            -0.52
+          ],
+          [
+            0.98,
+            -0.42
+          ],
+          [
+            1,
+            -0.35,
+            1
+          ],
+          [
+            1,
+            -1,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "gold sweep from the wing root's top down and aft to a point low on the rear fuselage, darker at its foot",
+        "color": "gold",
+        "smooth": true,
+        "points": [
+          [
+            0.45,
+            0.3,
+            1
+          ],
+          [
+            0.51,
+            0.09
+          ],
+          [
+            0.572,
+            -0.084
+          ],
+          [
+            0.614,
+            -0.21
+          ],
+          [
+            0.652,
+            -0.278
+          ],
+          [
+            0.715,
+            -0.322
+          ],
+          [
+            0.765,
+            -0.385
+          ],
+          [
+            0.815,
+            -0.8,
+            1
+          ],
+          [
+            0.79,
+            -0.755
+          ],
+          [
+            0.74,
+            -0.733
+          ],
+          [
+            0.7,
+            -1,
+            1
+          ],
+          [
+            0.47,
+            -1,
+            1
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.65,
+            -0.3
+          ],
+          "to": [
+            0.65,
+            -0.95
+          ],
+          "stops": [
+            [
+              0,
+              "gold"
+            ],
+            [
+              0.6,
+              "gold"
+            ],
+            [
+              1,
+              "brown"
+            ]
+          ]
+        },
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "cream sweep under the gold behind the wing, over the wing-to-body fairing, ending in a point aft",
+        "color": "cream",
+        "smooth": true,
+        "points": [
+          [
+            0.44,
+            -0.05,
+            1
+          ],
+          [
+            0.505,
+            -0.1
+          ],
+          [
+            0.554,
+            -0.25
+          ],
+          [
+            0.63,
+            -0.55,
+            1
+          ],
+          [
+            0.58,
+            -0.72
+          ],
+          [
+            0.52,
+            -0.86
+          ],
+          [
+            0.44,
+            -0.9,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      }
+    ],
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "sky",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "wings": {
+    "top": "#BCC1C7",
+    "under": "#C9CDD2",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "engines": {
+    "cowling": "cowl",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "CES/swallow",
+      "place": "fin",
+      "at": [
+        0.51,
+        0.36
+      ],
+      "height": 0.5,
+      "colors": [
+        "red",
+        "navy"
+      ],
+      "description": "The 2014 swallow, red over navy, on the sky-blue fin, flying forward on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:China_Eastern_Airlines_logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "CES/ciie-jinbao",
+      "licensed": "CIIE Bureau (China International Import Expo)",
+      "place": "fuselage",
+      "at": [
+        0.694,
+        -0.03
+      ],
+      "height": 1.55,
+      "colors": [
+        "white",
+        "#16181B",
+        "#2DA84A",
+        "#F2C230",
+        "red"
+      ],
+      "description": "Jinbao, the CIIE's mascot: a standing giant panda drawn in a cartoon style, black ears, eye patches, arms and legs, white face and body, a red open-mouthed smile; he holds a green four-leaf clover up in his right hand and gives a thumbs-up with his left, a blue-and-yellow sash with the CIIE emblem across his chest. Nearly the fuselage's full height aft of the wing, just ahead of the big 'CIIE' letters, facing the viewer on both sides.",
+      "reference": "https://www.ciie.org/zbh/en/news/exhibition/News/20200703/22493.html",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "CES/ciie-jinbao-small",
+      "licensed": "CIIE Bureau (China International Import Expo)",
+      "place": "fuselage",
+      "at": [
+        0.112,
+        -0.21
+      ],
+      "height": 0.77,
+      "colors": [
+        "white",
+        "#16181B",
+        "#2DA84A",
+        "#F2C230"
+      ],
+      "description": "A smaller Jinbao just behind the forward door, leaping toward the nose with one arm raised in a wave and a clover in the other hand, beside the slogan.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "CES/ciie-emblem",
+      "licensed": "CIIE Bureau (China International Import Expo)",
+      "place": "fuselage",
+      "at": [
+        0.497,
+        0.5
+      ],
+      "height": 0.3,
+      "side": "left",
+      "colors": [
+        "white",
+        "#1F4E9C",
+        "#2DA84A"
+      ],
+      "description": "The CIIE emblem: a round globe-like badge with 'CIIE' across it, blue and green, ahead of the Expo's name in two lines, above the wing's trailing edge.",
+      "confidence": "low",
+      "sourceRefs": [
+        2
+      ]
+    },
+    {
+      "mark": "CES/ciie-emblem",
+      "licensed": "CIIE Bureau (China International Import Expo)",
+      "place": "fuselage",
+      "at": [
+        0.57,
+        0.5
+      ],
+      "height": 0.3,
+      "side": "right",
+      "colors": [
+        "white",
+        "#1F4E9C",
+        "#2DA84A"
+      ],
+      "description": "The CIIE emblem, taken to sit aft of the Expo's name on the right so that it reads first there; the wing hides it in the open photos.",
+      "confidence": "low",
+      "sourceRefs": [
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "中國東方航空",
+      "place": "fuselage",
+      "at": [
+        0.106,
+        0.2225
+      ],
+      "height": 0.22,
+      "length": 0.113,
+      "color": "red",
+      "style": "Traditional characters in a bold sans over the forward windows, as in the 2014 scheme but further forward. On the right they still run from the nose aft.",
+      "type": {
+        "similar": [
+          "Noto Sans TC Bold",
+          "PingFang TC Semibold",
+          "Microsoft JhengHei Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "CHINA EASTERN",
+      "place": "fuselage",
+      "at": [
+        0.249,
+        0.2295
+      ],
+      "height": 0.215,
+      "length": 0.147,
+      "color": "navy",
+      "style": "Bold grotesque capitals, upright, a little wide, aft of the Chinese name.",
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "新时代 共享未来",
+      "place": "fuselage",
+      "at": [
+        0.127,
+        -0.138
+      ],
+      "height": 0.165,
+      "length": 0.092,
+      "color": "white",
+      "style": "The Expo slogan ('New Era, Shared Future') in simplified characters, bold sans, white, under the main deck's windows behind the small panda.",
+      "type": {
+        "similar": [
+          "Noto Sans SC Bold",
+          "PingFang SC Semibold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "NEW ERA  SHARED FUTURE",
+      "place": "fuselage",
+      "at": [
+        0.127,
+        -0.235
+      ],
+      "height": 0.062,
+      "length": 0.092,
+      "color": "white",
+      "style": "Small bold sans capitals under the Chinese slogan, set to its width.",
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "CIIE",
+      "place": "fuselage",
+      "at": [
+        0.7235,
+        -0.3376
+      ],
+      "height": 0.336,
+      "length": 0.063,
+      "color": "white",
+      "style": "Big white geometric sans capitals with rounded strokes, the Expo's initials as in its logo, aft of the big panda and across the window line.",
+      "type": {
+        "similar": [
+          "Futura Medium",
+          "Avenir Next Medium"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "中国国际进口博览会",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.515,
+        0.47
+      ],
+      "height": 0.12,
+      "length": 0.082,
+      "color": "white",
+      "style": "The Expo's Chinese name, small white bold sans, above the wing.",
+      "type": {
+        "similar": [
+          "Noto Sans SC Bold",
+          "PingFang SC Semibold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform"
+      },
+      "confidence": "low",
+      "sourceRefs": [
+        2
+      ]
+    },
+    {
+      "text": "CHINA INTERNATIONAL IMPORT EXPO",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.515,
+        0.39
+      ],
+      "height": 0.04,
+      "length": 0.082,
+      "color": "white",
+      "style": "Tiny white capitals under the Chinese name.",
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "low",
+      "sourceRefs": [
+        2
+      ]
+    },
+    {
+      "text": "中国国际进口博览会",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.463,
+        0.47
+      ],
+      "height": 0.12,
+      "length": 0.082,
+      "color": "white",
+      "style": "The Expo's Chinese name; on the right only its last character is seen past the wing (at x 0.463).",
+      "type": {
+        "similar": [
+          "Noto Sans SC Bold",
+          "PingFang SC Semibold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform"
+      },
+      "confidence": "low",
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "text": "CHINA INTERNATIONAL IMPORT EXPO",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.463,
+        0.39
+      ],
+      "height": 0.04,
+      "length": 0.082,
+      "color": "white",
+      "style": "Tiny white capitals under the Chinese name.",
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "low",
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "text": "B-2002",
+      "registration": true,
+      "place": "fuselage",
+      "at": [
+        0.76,
+        0.1954
+      ],
+      "height": 0.088,
+      "length": 0.029,
+      "color": "navy",
+      "style": "The registration in small italic dark capitals above the aft windows.",
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Italic",
+          "Arial Bold Italic"
+        ],
+        "weight": 700,
+        "slantDeg": 10,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    }
+  ],
+  "notes": "Measured on the right side at Gatwick (2025-03-09, flipped, fitted within 1 px); the left side in Beijing (2021-04-30) shows the same layout at the same places (titles, both pandas, CIIE letters), read off a looser fit. The colour fields are drawn at the scale of the big masses: the fine white pinstripes on the nose and belly, the thin light streaks through the green and over the gold, and the gradients' exact stops are not drawn; the boundary of the cream sweep under the wing is partly hidden in every photo (low). The CIIE emblem and the Expo's name above the wing are seen only on the left (the wing hides them on the right except the name's last character, which puts the right's text forward: the emblem is assumed aft of it there). The small type name and logo near the nose (a SkyTeam badge?) aren't drawn. Jinbao, the emblem and the slogan are the CIIE Bureau's (China Eastern was the Expo's partner airline): Jinbao is described with `licensed`, as artwork not simple shapes; the panda marks are proposed (CES/ciie-jinbao, CES/ciie-jinbao-small, CES/ciie-emblem), not drawn. Status: newest open photo 2025-03-09 (Gatwick); the owner saw it from Griffith Observatory on 2026-12-10 (CES586 LAX-PVG, photo lead) still in this scheme; no repaint reported.",
+  "history": "Painted on B-2002 (777-39P/ER) for the 3rd China International Import Expo and flown from 2 July 2020 (Hongqiao to Chengdu), then on a world tour of Expo markets; China Eastern calls it the world's first CIIE-themed aircraft ('进博号', Jinbo Hao). It replaced the 2014 swallow scheme on that jet and still flies in it in late 2026."
+}

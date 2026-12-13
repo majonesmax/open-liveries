@@ -322,7 +322,7 @@ def gear_problems(shape: dict[str, Any], where: str) -> list[str]:
             problems.append(f"{where}: gear.legs[{k}] at y {leg['y']} isn't under the wing it hangs from")
         if leg["wheels"] > 1 and "spacing" not in leg:
             problems.append(f"{where}: gear.legs[{k}] has {leg['wheels']} wheels: give their spacing")
-        if leg["wheels"] > 2 and "tandem" not in leg:
+        if leg["wheels"] in (4, 6) and "tandem" not in leg:
             problems.append(f"{where}: gear.legs[{k}] is a bogie: give its tandem (axles apart)")
         if leg.get("spacing", 1) <= leg["tire"][1]:
             problems.append(f"{where}: gear.legs[{k}]'s tires overlap (spacing under their width)")

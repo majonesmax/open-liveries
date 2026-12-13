@@ -1,0 +1,1301 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "destination-dubai",
+  "airline": "UAE",
+  "name": "Destination Dubai",
+  "kind": "special",
+  "from": "2022-09",
+  "confidence": "medium",
+  "drawnOn": "A388",
+  "description": "Royal blue all over, with big bright patches between the decks (magenta and orange-red discs, a green leaf, a red rounded square on the right) and the rear fuselage yellow up to the fin; 'BE PART OF THE MAGIC' in large white capitals along the left side and 'DESTINATION DUBAI' along the right. Behind the cockpit an Emirates cabin crew member holds up a white sign lettered 'SEE YOU THERE'. The fin is blue with pale-blue ring outlines, its trailing half orange with a pattern of yellow rings; 'FLY BETTER' in red on the white cowlings. It is the Expo 2020 Dubai paint of 2021 with new lettering.",
+  "sources": [
+    {
+      "url": "https://www.airlineratings.com/articles/emirates-lifts-the-uae-flag-higher-than-ever-before",
+      "title": "AirlineRatings: Emirates lifts the UAE flag higher than ever before (2026)",
+      "accessed": "2026-12-13",
+      "note": "Its list of Emirates' special liveries: Destination Dubai, September 2022, on four A380s (A6-EES, A6-EEU, A6-EEW, A6-EOT), 'Destination Dubai' on one side and 'Be Part of the Magic' on the other."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A6-EEU_JFK_Roll_Out_31R_EK_A380_861_Destination_Dubai_Small_(52641329565).png",
+      "title": "A6-EEU JFK Roll Out 31R EK A380 861 Destination Dubai (Mark Bess, CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "Left side, level, at JFK on 2023-01-21: fitted to shapes/A388.json (nose, fin tip, the first and last main-deck doors, crown, belly; within 6 px). The patches, the lettering, the sign and the fin's orange measured on it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Emirates_A6-EEU_(Destination_Dubai_Livery)_Airbus_A380-861_Melbourne_International_Airport_(MEL_YMML)_(52553277242).jpg",
+      "title": "Emirates A6-EEU (Destination Dubai Livery) at Melbourne (Mitchul Hope, CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "Right side, a little from above, 2022-12-10, flipped and fitted the same way (within 5 px): the right side's patches, 'DESTINATION DUBAI', the sign and the fin."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Emirates_A6-EEU_(Destination_Dubai_Livery)_Airbus_A380-861_Melbourne_International_Airport_(MEL_YMML)_(52554208645).jpg",
+      "title": "Emirates A6-EEU (Destination Dubai Livery) at Melbourne (Mitchul Hope, CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "Left side, 2022-12-10: the same layout as at JFK."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A6-EEU_Airbus_A380-800_Emirates_(Expo)_LGW_20.3.22_(51951232705).jpg",
+      "title": "A6-EEU Airbus A380-800 Emirates (Expo) LGW 20.3.22 (CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "Right side, 2022-03-20, still titled for Expo 2020 Dubai: the same patches, crew member and sign, with 'DUBAI EXPO' and the dates on the engines. The paint is the Expo livery's."
+    },
+    {
+      "url": "https://www.emirates.com/media-centre/emirates-takes-expo-2020-dubais-message-to-the-skies-with-its-first-ever-full-aircraft-livery/",
+      "title": "Emirates takes Expo 2020 Dubai's message to the skies with its first ever full aircraft livery (press release, 2021)",
+      "accessed": "2026-12-13",
+      "note": "The paint: a complete repaint designed and applied in-house. Read through the Dubai Media Office's copy."
+    }
+  ],
+  "palette": {
+    "blue": {
+      "hex": "#2F5BC0",
+      "name": "royal blue",
+      "official": false
+    },
+    "magenta": {
+      "hex": "#C2337A",
+      "name": "magenta",
+      "official": false
+    },
+    "orange": {
+      "hex": "#D85A2E",
+      "name": "orange-red",
+      "official": false
+    },
+    "red": {
+      "hex": "#E0303A",
+      "name": "red (the right side's square)",
+      "official": false
+    },
+    "green": {
+      "hex": "#66B85A",
+      "name": "green",
+      "official": false
+    },
+    "amber": {
+      "hex": "#E38A2A",
+      "name": "orange",
+      "official": false
+    },
+    "yellow": {
+      "hex": "#EBC43E",
+      "name": "yellow",
+      "official": false
+    },
+    "white": {
+      "hex": "#F4F5F6",
+      "official": false
+    },
+    "ink": {
+      "hex": "#1D1F24",
+      "name": "marker black",
+      "official": false
+    },
+    "flyRed": {
+      "hex": "#B5373A",
+      "name": "engine lettering red",
+      "official": false
+    },
+    "gold": {
+      "hex": "#A98C4E",
+      "name": "Emirates gold",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#C3C7CC",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C6CACF",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "blue",
+    "areas": [
+      {
+        "name": "magenta disc behind 'BE' (left side)",
+        "color": "magenta",
+        "smooth": true,
+        "points": [
+          [
+            0.2827,
+            0.045
+          ],
+          [
+            0.2807,
+            0.179
+          ],
+          [
+            0.2741,
+            0.306
+          ],
+          [
+            0.2639,
+            0.394
+          ],
+          [
+            0.2518,
+            0.425
+          ],
+          [
+            0.2396,
+            0.393
+          ],
+          [
+            0.2289,
+            0.305
+          ],
+          [
+            0.2216,
+            0.177
+          ],
+          [
+            0.2189,
+            0.043
+          ],
+          [
+            0.2209,
+            -0.088
+          ],
+          [
+            0.2275,
+            -0.21
+          ],
+          [
+            0.2377,
+            -0.291
+          ],
+          [
+            0.2498,
+            -0.318
+          ],
+          [
+            0.262,
+            -0.29
+          ],
+          [
+            0.2727,
+            -0.208
+          ],
+          [
+            0.28,
+            -0.086
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "orange-red disc behind 'PA', running over the crown (left side)",
+        "color": "orange",
+        "smooth": true,
+        "points": [
+          [
+            0.386,
+            0.354
+          ],
+          [
+            0.383,
+            0.582
+          ],
+          [
+            0.3742,
+            1
+          ],
+          [
+            0.36,
+            1
+          ],
+          [
+            0.3433,
+            1
+          ],
+          [
+            0.3264,
+            1
+          ],
+          [
+            0.3116,
+            1
+          ],
+          [
+            0.3019,
+            0.578
+          ],
+          [
+            0.298,
+            0.35
+          ],
+          [
+            0.301,
+            0.167
+          ],
+          [
+            0.3098,
+            0.028
+          ],
+          [
+            0.324,
+            -0.072
+          ],
+          [
+            0.3407,
+            -0.103
+          ],
+          [
+            0.3576,
+            -0.071
+          ],
+          [
+            0.3724,
+            0.03
+          ],
+          [
+            0.3821,
+            0.169
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "small orange point hanging from the crown (left side)",
+        "color": "amber",
+        "smooth": true,
+        "points": [
+          [
+            0.3703,
+            1
+          ],
+          [
+            0.3874,
+            0.797
+          ],
+          [
+            0.401,
+            0.573
+          ],
+          [
+            0.4152,
+            0.8
+          ],
+          [
+            0.4328,
+            1
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "green blob behind 'OF TH', its top just under the crown (left side)",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.408,
+            -0.063
+          ],
+          [
+            0.4093,
+            0.17
+          ],
+          [
+            0.4169,
+            0.416
+          ],
+          [
+            0.4306,
+            0.617
+          ],
+          [
+            0.451,
+            0.718
+          ],
+          [
+            0.4858,
+            0.736
+          ],
+          [
+            0.5176,
+            0.695
+          ],
+          [
+            0.5319,
+            0.55
+          ],
+          [
+            0.5324,
+            0.274
+          ],
+          [
+            0.5218,
+            0.016
+          ],
+          [
+            0.5011,
+            -0.142
+          ],
+          [
+            0.4546,
+            -0.189
+          ],
+          [
+            0.4199,
+            -0.164
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "magenta disc behind 'E MA', on down past the wing (left side)",
+        "color": "magenta",
+        "smooth": true,
+        "points": [
+          [
+            0.6241,
+            -0.057
+          ],
+          [
+            0.6219,
+            0.164
+          ],
+          [
+            0.6132,
+            0.37
+          ],
+          [
+            0.6002,
+            0.535
+          ],
+          [
+            0.5841,
+            0.604
+          ],
+          [
+            0.5677,
+            0.533
+          ],
+          [
+            0.5541,
+            0.368
+          ],
+          [
+            0.5442,
+            0.162
+          ],
+          [
+            0.5407,
+            -0.058
+          ],
+          [
+            0.543,
+            -0.286
+          ],
+          [
+            0.5517,
+            -0.519
+          ],
+          [
+            0.5647,
+            -0.75
+          ],
+          [
+            0.5807,
+            -0.917
+          ],
+          [
+            0.5971,
+            -0.747
+          ],
+          [
+            0.6108,
+            -0.516
+          ],
+          [
+            0.6206,
+            -0.284
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "amber drop hanging from the crown over 'GI' (left side)",
+        "color": "amber",
+        "smooth": true,
+        "points": [
+          [
+            0.6078,
+            1
+          ],
+          [
+            0.6132,
+            0.663
+          ],
+          [
+            0.6243,
+            0.424
+          ],
+          [
+            0.6441,
+            0.227
+          ],
+          [
+            0.6543,
+            0.381
+          ],
+          [
+            0.663,
+            0.661
+          ],
+          [
+            0.6658,
+            1
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "yellow over the rear fuselage, its forward edge curving from the belly up to the crown, under the fin's blue (left side)",
+        "color": "yellow",
+        "smooth": true,
+        "points": [
+          [
+            0.6413,
+            -1
+          ],
+          [
+            0.6449,
+            -0.56
+          ],
+          [
+            0.6543,
+            -0.252
+          ],
+          [
+            0.6638,
+            0.034
+          ],
+          [
+            0.6792,
+            0.346
+          ],
+          [
+            0.7058,
+            0.618
+          ],
+          [
+            0.735,
+            1
+          ],
+          [
+            0.7584,
+            1
+          ],
+          [
+            0.7733,
+            1
+          ],
+          [
+            0.8109,
+            0.499
+          ],
+          [
+            0.8424,
+            0.257
+          ],
+          [
+            0.8774,
+            0.025
+          ],
+          [
+            0.9188,
+            -0.37
+          ],
+          [
+            0.965,
+            -1
+          ],
+          [
+            0.969,
+            -1
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "magenta disc behind 'AI' (right side)",
+        "color": "magenta",
+        "smooth": true,
+        "points": [
+          [
+            0.2681,
+            0.048
+          ],
+          [
+            0.2659,
+            0.178
+          ],
+          [
+            0.26,
+            0.288
+          ],
+          [
+            0.2509,
+            0.372
+          ],
+          [
+            0.2401,
+            0.399
+          ],
+          [
+            0.2293,
+            0.371
+          ],
+          [
+            0.2201,
+            0.286
+          ],
+          [
+            0.2142,
+            0.176
+          ],
+          [
+            0.212,
+            0.046
+          ],
+          [
+            0.2141,
+            -0.085
+          ],
+          [
+            0.22,
+            -0.196
+          ],
+          [
+            0.2291,
+            -0.281
+          ],
+          [
+            0.2399,
+            -0.307
+          ],
+          [
+            0.2507,
+            -0.279
+          ],
+          [
+            0.2599,
+            -0.194
+          ],
+          [
+            0.2659,
+            -0.082
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          2
+        ]
+      },
+      {
+        "name": "red rounded square behind 'UB', running over the crown (right side)",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.2919,
+            0.51
+          ],
+          [
+            0.2941,
+            0.789
+          ],
+          [
+            0.3039,
+            1
+          ],
+          [
+            0.3713,
+            1
+          ],
+          [
+            0.3804,
+            0.798
+          ],
+          [
+            0.3825,
+            0.515
+          ],
+          [
+            0.3824,
+            0.006
+          ],
+          [
+            0.3764,
+            -0.102
+          ],
+          [
+            0.3629,
+            -0.127
+          ],
+          [
+            0.309,
+            -0.129
+          ],
+          [
+            0.2955,
+            -0.087
+          ],
+          [
+            0.2918,
+            0.002
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          2
+        ]
+      },
+      {
+        "name": "small orange piece on the crown (right side)",
+        "color": "amber",
+        "smooth": true,
+        "points": [
+          [
+            0.3848,
+            1
+          ],
+          [
+            0.3874,
+            0.744
+          ],
+          [
+            0.4009,
+            0.637
+          ],
+          [
+            0.4149,
+            0.747
+          ],
+          [
+            0.4171,
+            1
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          2
+        ]
+      },
+      {
+        "name": "green leaf behind 'ATIO', its point forward-up (right side as seen nose-left)",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.4115,
+            0.214
+          ],
+          [
+            0.4197,
+            0.517
+          ],
+          [
+            0.444,
+            0.702
+          ],
+          [
+            0.4872,
+            0.753
+          ],
+          [
+            0.5357,
+            0.815
+          ],
+          [
+            0.5114,
+            0.412
+          ],
+          [
+            0.4978,
+            0.099
+          ],
+          [
+            0.4708,
+            -0.11
+          ],
+          [
+            0.433,
+            -0.063
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          2
+        ]
+      },
+      {
+        "name": "magenta disc behind 'TINA', on down past the wing (right side)",
+        "color": "magenta",
+        "smooth": true,
+        "points": [
+          [
+            0.6304,
+            -0.015
+          ],
+          [
+            0.6267,
+            0.192
+          ],
+          [
+            0.6154,
+            0.383
+          ],
+          [
+            0.5988,
+            0.527
+          ],
+          [
+            0.5788,
+            0.584
+          ],
+          [
+            0.5589,
+            0.525
+          ],
+          [
+            0.5421,
+            0.379
+          ],
+          [
+            0.5307,
+            0.189
+          ],
+          [
+            0.5269,
+            -0.018
+          ],
+          [
+            0.5306,
+            -0.233
+          ],
+          [
+            0.5418,
+            -0.451
+          ],
+          [
+            0.5585,
+            -0.654
+          ],
+          [
+            0.5785,
+            -0.766
+          ],
+          [
+            0.5984,
+            -0.65
+          ],
+          [
+            0.6152,
+            -0.447
+          ],
+          [
+            0.6266,
+            -0.231
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          2
+        ]
+      },
+      {
+        "name": "orange along the crown over the rear deck (right side)",
+        "color": "amber",
+        "smooth": true,
+        "points": [
+          [
+            0.5961,
+            1
+          ],
+          [
+            0.5961,
+            0.763
+          ],
+          [
+            0.6112,
+            0.671
+          ],
+          [
+            0.6867,
+            0.623
+          ],
+          [
+            0.7137,
+            0.664
+          ],
+          [
+            0.7137,
+            1
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          2
+        ]
+      },
+      {
+        "name": "yellow over the rear fuselage (right side)",
+        "color": "yellow",
+        "smooth": true,
+        "points": [
+          [
+            0.6458,
+            -0.944
+          ],
+          [
+            0.6486,
+            -0.559
+          ],
+          [
+            0.652,
+            -0.115
+          ],
+          [
+            0.6569,
+            0.246
+          ],
+          [
+            0.6662,
+            0.482
+          ],
+          [
+            0.6813,
+            0.605
+          ],
+          [
+            0.7136,
+            0.6
+          ],
+          [
+            0.7681,
+            0.604
+          ],
+          [
+            0.8112,
+            0.433
+          ],
+          [
+            0.8333,
+            0.235
+          ],
+          [
+            0.8618,
+            -0.078
+          ],
+          [
+            0.9022,
+            -0.406
+          ],
+          [
+            0.9561,
+            -0.944
+          ],
+          [
+            0.9613,
+            -0.944
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          2
+        ]
+      },
+      {
+        "name": "orange on the upper tail cone behind the fin, under the tailplane",
+        "color": "amber",
+        "points": [
+          [
+            0.905,
+            1
+          ],
+          [
+            0.905,
+            -0.25
+          ],
+          [
+            1,
+            -0.25
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "white sign held by the crew member, low between the doors, its top across the main deck's windows (both sides)",
+        "color": "white",
+        "points": [
+          [
+            0.1145,
+            0.077
+          ],
+          [
+            0.2003,
+            0.044
+          ],
+          [
+            0.1994,
+            -0.566
+          ],
+          [
+            0.1137,
+            -0.59
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      }
+    ],
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "blue",
+    "areas": [
+      {
+        "name": "orange over the trailing half, its forward edge running from the root to the trailing edge about half way up",
+        "color": "amber",
+        "points": [
+          [
+            1.0,
+            0.52
+          ],
+          [
+            0.76,
+            0.395
+          ],
+          [
+            0.61,
+            0.25
+          ],
+          [
+            0.51,
+            0.12
+          ],
+          [
+            0.427,
+            0.03
+          ],
+          [
+            0.42,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      }
+    ],
+    "mirrored": true,
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "confidence": "low",
+    "sourceRefs": [
+      1
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "UAE/expo-rings-blue",
+      "place": "fin",
+      "at": [
+        0.45,
+        0.55
+      ],
+      "height": 0.5,
+      "colors": [
+        "#8FC3F0"
+      ],
+      "description": "A loose cluster of pale-blue ring outlines (overlapping circles, like bubbles) over the fin's blue, from its middle up toward the tip, ahead of the orange.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "UAE/expo-rings-gold",
+      "place": "fin",
+      "at": [
+        0.75,
+        0.22
+      ],
+      "height": 0.4,
+      "colors": [
+        "#F2C230"
+      ],
+      "description": "A dense pattern of yellow ring outlines, irregular and touching like a net, filling the fin's orange.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "UAE/destination-dubai-crew",
+      "place": "fuselage",
+      "at": [
+        0.159,
+        0.26
+      ],
+      "height": 0.42,
+      "colors": [
+        "white",
+        "#C8102E"
+      ],
+      "description": "A photograph of an Emirates cabin crew member in uniform (the red hat with its white veil), head and shoulders, smiling, standing behind the sign and holding it up; above the sign, at the main deck's windows. On both sides. Drawn as she is, never caricatured.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "UAE/calligraphy",
+      "place": "winglets",
+      "at": [
+        0.45,
+        0.5
+      ],
+      "height": 0.25,
+      "colors": [
+        "gold"
+      ],
+      "description": "The calligraphy logo in gold on the white wingtip fence.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Emirates_logo.svg",
+      "confidence": "low",
+      "sourceRefs": [
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "BE PART OF THE MAGIC",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.2136,
+        0.012
+      ],
+      "height": 0.314,
+      "length": 0.508,
+      "color": "white",
+      "style": "Large white geometric sans-serif capitals between the decks, from behind the sign to the yellow.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Montserrat SemiBold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "DESTINATION DUBAI",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.2173,
+        -0.001
+      ],
+      "height": 0.35,
+      "length": 0.4665,
+      "color": "white",
+      "style": "The same lettering on the right side, reading from the yellow forward to the sign.",
+      "confidence": "high",
+      "sourceRefs": [
+        2
+      ],
+      "type": {
+        "similar": [
+          "Montserrat SemiBold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "SEE YOU",
+      "place": "fuselage",
+      "at": [
+        0.13,
+        -0.257
+      ],
+      "height": 0.104,
+      "length": 0.0533,
+      "color": "ink",
+      "style": "Hand lettering in black marker on the sign, the first line.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Permanent Marker"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "THERE",
+      "place": "fuselage",
+      "at": [
+        0.1353,
+        -0.4513
+      ],
+      "height": 0.12,
+      "length": 0.0417,
+      "color": "ink",
+      "style": "The second line.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Permanent Marker"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "FLY BETTER",
+      "place": "engines",
+      "at": [
+        0.22,
+        -0.2
+      ],
+      "height": 0.4,
+      "length": 0.6,
+      "color": "flyRed",
+      "style": "Emirates' slogan in condensed red italic capitals along each white cowling (placed by eye, not measured).",
+      "confidence": "low",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Bebas Neue",
+          "Oswald"
+        ],
+        "weight": 500,
+        "slantDeg": 12,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Both sides measured, the left on JFK (2023-01-21), the right on Melbourne (2022-12-10, flipped); the two sides' patches differ and are given per side. Each patch is drawn as a smooth outline through 5-16 points read off the photo; where the wing hides the lower body (the magenta discs run on down past it) the outline is completed as a disc. Not drawn: the belly (not seen), the patches' lower edges under the wing, the small registration and calligraphy by the aft door, the tail cone's lower part and the blue patch under the tailplane (the orange there is low). The sign's lettering has been seen in other languages (a Chinese one at Shanghai in August 2023): 'SEE YOU THERE' is what the JFK and Melbourne photos show. The fin's rings and the crew member are described as marks (UAE/expo-rings-blue, UAE/expo-rings-gold, UAE/destination-dubai-crew); the crew member is Emirates' own campaign image.",
+  "history": "Painted on A6-EEU in September 2021 as Emirates' first full-aircraft livery, for Expo 2020 Dubai ('DUBAI EXPO', 'SEE YOU THERE', the dates on the engines); in September 2022 retitled 'Destination Dubai' / 'Be Part of the Magic' with 'FLY BETTER' on the engines, one of four A380s in the campaign (with A6-EES, A6-EEW and A6-EOT, whose patches may differ)."
+}

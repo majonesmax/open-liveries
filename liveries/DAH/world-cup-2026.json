@@ -1,0 +1,811 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "world-cup-2026",
+  "airline": "DAH",
+  "name": "El Fennec: One Two Three, Viva l'Algérie (World Cup 2026)",
+  "kind": "special",
+  "from": "2026-05",
+  "confidence": "medium",
+  "drawnOn": "A339",
+  "description": "Air Algérie's 2026 FIFA World Cup jet, an A330-900. A dark-green field sweeps up from the belly behind the nose gear to the crown ahead of the wing, with a big red crescent and star of the Algerian flag on it and a thin red ribbon along the crown behind; a lime-to-yellow brush stroke with a small flag runs above the forward windows. 'One two three' and 'viva l'Algérie' in a large handwritten script across the green's front edge. The rest is white, with green brush-stroke grass rising from the belly behind the wing. A green watercolor fennec fox fills the fin. 'AIR ALGÉRIE' and the Arabic name in red over the wing; red engines and wingtips.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A330neo_-_7T-VLB_from_Air_Alg%C3%A9rie_at_LFBT_airport.jpg",
+      "title": "Airbus A330neo - 7T-VLB from Air Algérie at LFBT airport (CC BY-SA 4.0, Hugo LUC)",
+      "accessed": "2026-12-13",
+      "note": "Right side from ahead, taxiing at Tarbes-Lourdes on delivery, 2026-06-01. Flipped nose-left, rectified to the side plane on doors 1, 2 and 4 (within 5 px), then fitted to shapes/A339.json (doors, crown, belly and fin tip within 7 px): the green field, brush stroke, ribbon, grass strokes, titles and marks read off it with photo_trace probe."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:7T-VLB@PEK_(20261106092400).jpg",
+      "title": "7T-VLB@PEK (20261106092400) (CC BY-SA 4.0, N509FZ)",
+      "accessed": "2026-12-13",
+      "note": "Right side from below, climbing out of Beijing, 2026-11-06: the scheme still worn; the green's lower edge under the wing, red engines and wingtips, the grass strokes aft."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:7T-VLB@PEK_(20261106092349).jpg",
+      "title": "7T-VLB@PEK (20261106092349) (CC BY-SA 4.0, N509FZ)",
+      "accessed": "2026-12-13",
+      "note": "Right side from below and behind, 2026-11-06: the fennec on the fin and the belly."
+    },
+    {
+      "url": "https://www.flightradar24.com/blog/flight-tracking-news/special-aircraft-tracking/airlines-add-special-world-cup-liveries/",
+      "title": "Flightradar24 blog: Airlines add special World Cup liveries",
+      "accessed": "2026-12-13",
+      "note": "7T-VLB's World Cup livery: the slogan 'One Two Three Viva l'Algérie' and a fennec, the national animal, on the tail; Algeria's first World Cup in 12 years."
+    },
+    {
+      "url": "https://www.dzair-tube.dz/en/air-algerie-charters-special-aircraft-as-algeria-depart-for-united-states-world-cup-campaign/",
+      "title": "DZair Tube: Air Algérie charters special aircraft as Algeria depart for United States World Cup campaign (2026-06-07)",
+      "accessed": "2026-12-13",
+      "note": "The A330neo, named El-Fennec, flew the national team to the United States."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F2F2F0",
+      "official": false
+    },
+    "green": {
+      "hex": "#0A7A45",
+      "name": "flag green",
+      "official": false
+    },
+    "darkGreen": {
+      "hex": "#062A1C",
+      "name": "near-black green low on the field",
+      "official": false
+    },
+    "grass": {
+      "hex": "#1E9A3A",
+      "name": "brush-stroke grass",
+      "official": false
+    },
+    "red": {
+      "hex": "#E0202A",
+      "name": "flag red",
+      "official": false
+    },
+    "lime": {
+      "hex": "#C9DD55",
+      "name": "lime brush stroke",
+      "official": false
+    },
+    "yellow": {
+      "hex": "#EEEA9A",
+      "name": "pale yellow end of the brush stroke",
+      "official": false
+    },
+    "ink": {
+      "hex": "#1C1F1C",
+      "name": "script ink",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "dark-green field: a straight diagonal from the belly behind the nose gear to the crown ahead of the wing, aft to the flag's star, under the wing to the belly",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.0954,
+            -0.644,
+            1
+          ],
+          [
+            0.246,
+            1,
+            1
+          ],
+          [
+            0.4019,
+            1
+          ],
+          [
+            0.4025,
+            0.0527
+          ],
+          [
+            0.3786,
+            -0.0988
+          ],
+          [
+            0.4098,
+            -0.3704
+          ],
+          [
+            0.4438,
+            -1.0
+          ],
+          [
+            0.0793,
+            -1.0
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.3,
+            0.4
+          ],
+          "to": [
+            0.3,
+            -0.9
+          ],
+          "stops": [
+            [
+              0,
+              "green"
+            ],
+            [
+              0.55,
+              "green"
+            ],
+            [
+              1,
+              "darkGreen"
+            ]
+          ]
+        },
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the flag's red crescent: a red field from the crown to below the windows",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.3245,
+            1
+          ],
+          [
+            0.3985,
+            1
+          ],
+          [
+            0.402,
+            0.595
+          ],
+          [
+            0.4025,
+            0.0527
+          ],
+          [
+            0.387,
+            -0.0609
+          ],
+          [
+            0.3713,
+            -0.0789
+          ],
+          [
+            0.3534,
+            -0.1161
+          ],
+          [
+            0.3337,
+            -0.0564
+          ],
+          [
+            0.3184,
+            0.06
+          ],
+          [
+            0.312,
+            0.2592
+          ],
+          [
+            0.318,
+            0.4639
+          ],
+          [
+            0.3274,
+            0.6593
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "the dark-green disc inside the crescent, cut straight on its aft side",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.3495,
+            0.2978
+          ],
+          [
+            0.3527,
+            0.4598
+          ],
+          [
+            0.3616,
+            0.5852
+          ],
+          [
+            0.3806,
+            0.632
+          ],
+          [
+            0.402,
+            0.6114,
+            1
+          ],
+          [
+            0.4025,
+            0.0527,
+            1
+          ],
+          [
+            0.3926,
+            -0.0326
+          ],
+          [
+            0.3758,
+            -0.06
+          ],
+          [
+            0.3588,
+            0.0373
+          ],
+          [
+            0.3514,
+            0.1544
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "thin red ribbon from the crescent's top along the crown, sweeping down toward the Arabic title",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.3985,
+            1
+          ],
+          [
+            0.4479,
+            0.92
+          ],
+          [
+            0.4733,
+            0.51
+          ],
+          [
+            0.4593,
+            0.4857
+          ],
+          [
+            0.4255,
+            0.59
+          ],
+          [
+            0.4019,
+            0.65
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "lime-to-yellow brush stroke above the forward windows",
+        "color": "lime",
+        "smooth": true,
+        "points": [
+          [
+            0.1025,
+            0.6849
+          ],
+          [
+            0.1507,
+            0.6683
+          ],
+          [
+            0.2012,
+            0.7006
+          ],
+          [
+            0.2348,
+            0.6965
+          ],
+          [
+            0.2489,
+            0.5408
+          ],
+          [
+            0.2351,
+            0.3311
+          ],
+          [
+            0.2015,
+            0.2683
+          ],
+          [
+            0.1511,
+            0.262
+          ],
+          [
+            0.1028,
+            0.2956
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.1,
+            0.5
+          ],
+          "to": [
+            0.25,
+            0.5
+          ],
+          "stops": [
+            [
+              0,
+              "lime"
+            ],
+            [
+              0.6,
+              "lime"
+            ],
+            [
+              1,
+              "yellow"
+            ]
+          ]
+        },
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "grass strokes behind the wing (1)",
+        "color": "grass",
+        "smooth": true,
+        "points": [
+          [
+            0.6064,
+            -1.0
+          ],
+          [
+            0.6117,
+            -0.4486
+          ],
+          [
+            0.6228,
+            -0.2999
+          ],
+          [
+            0.6366,
+            -0.1583
+          ],
+          [
+            0.6563,
+            -0.1813
+          ],
+          [
+            0.6743,
+            -0.2046
+          ],
+          [
+            0.6793,
+            -1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "grass strokes (2)",
+        "color": "grass",
+        "smooth": true,
+        "points": [
+          [
+            0.6877,
+            -1.0
+          ],
+          [
+            0.6957,
+            -0.3558
+          ],
+          [
+            0.7125,
+            -0.2938
+          ],
+          [
+            0.7291,
+            -0.1753
+          ],
+          [
+            0.743,
+            -0.0182
+          ],
+          [
+            0.7514,
+            -0.051
+          ],
+          [
+            0.755,
+            -1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "grass strokes (3)",
+        "color": "grass",
+        "smooth": true,
+        "points": [
+          [
+            0.7634,
+            -1.0
+          ],
+          [
+            0.7686,
+            -0.5067
+          ],
+          [
+            0.7797,
+            -0.3104
+          ],
+          [
+            0.7964,
+            -0.2624
+          ],
+          [
+            0.8076,
+            -0.3568
+          ],
+          [
+            0.8111,
+            -1.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "grass strokes (4), the tallest, under the wing's trailing edge",
+        "color": "grass",
+        "smooth": true,
+        "points": [
+          [
+            0.8223,
+            -1.0
+          ],
+          [
+            0.83,
+            -0.3982
+          ],
+          [
+            0.8409,
+            -0.0144
+          ],
+          [
+            0.8575,
+            0.153
+          ],
+          [
+            0.8688,
+            0.0424
+          ],
+          [
+            0.8776,
+            -0.5488
+          ],
+          [
+            0.8812,
+            -1.0
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "mirrored": true,
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "wings": {
+    "top": "#B9BEC5",
+    "under": "#C9CDD2"
+  },
+  "winglets": {
+    "outer": "red",
+    "inner": "red",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "engines": {
+    "cowling": "red",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "titles": [
+    {
+      "text": "AIR ALGÉRIE",
+      "place": "fuselage",
+      "at": [
+        0.6086,
+        0.3163
+      ],
+      "height": 0.153,
+      "length": 0.0987,
+      "color": "red",
+      "style": "Red italic capitals, wide and heavy, as on the standard scheme, over the wing; on the right they're aft of the Arabic name.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Bold Extended Oblique",
+          "Microgramma Bold Extended"
+        ],
+        "weight": 700,
+        "slantDeg": 12,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "الخطوط الجوية الجزائرية",
+      "place": "fuselage",
+      "at": [
+        0.451,
+        0.331
+      ],
+      "height": 0.2,
+      "length": 0.143,
+      "color": "red",
+      "style": "The Arabic name in red, ahead of 'AIR ALGÉRIE' on the right, across the ribbon's end.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "text": "7T-VLB",
+      "registration": true,
+      "place": "fuselage",
+      "at": [
+        0.7118,
+        0.2977
+      ],
+      "height": 0.167,
+      "length": 0.0364,
+      "color": "ink",
+      "style": "Black italic capitals just aft of 'AIR ALGÉRIE'.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Oblique"
+        ],
+        "weight": 500,
+        "slantDeg": 12,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "One two three",
+      "side": "right",
+      "place": "fuselage",
+      "at": [
+        0.1286,
+        0.31
+      ],
+      "height": 0.5,
+      "length": 0.124,
+      "rotationDeg": -17.6,
+      "color": "white",
+      "parts": [
+        {
+          "text": "One ",
+          "color": "white"
+        },
+        {
+          "text": "two three",
+          "color": "ink"
+        }
+      ],
+      "style": "A large handwritten script rising toward the nose across the green's front edge: white where it's on the green, black where it's on the white and the brush stroke (the color changes at the paint edge; drawn as 'One' white, 'two three' black).",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Mrs Saint Delafield",
+          "Allura"
+        ],
+        "weight": 400,
+        "slantDeg": 15,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.4
+      }
+    },
+    {
+      "text": "viva l'Algérie",
+      "side": "right",
+      "place": "fuselage",
+      "at": [
+        0.1235,
+        -0.1601
+      ],
+      "height": 0.4,
+      "length": 0.094,
+      "rotationDeg": -9.8,
+      "color": "white",
+      "parts": [
+        {
+          "text": "viva ",
+          "color": "white"
+        },
+        {
+          "text": "l'Algérie",
+          "color": "ink"
+        }
+      ],
+      "style": "The second line of the script under the first, 'viva' white on the green and 'l'Algérie' mostly black on the white.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Mrs Saint Delafield",
+          "Allura"
+        ],
+        "weight": 400,
+        "slantDeg": 15,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.4
+      }
+    }
+  ],
+  "logos": [
+    {
+      "mark": "DAH/fennec",
+      "place": "fin",
+      "at": [
+        0.62,
+        0.5
+      ],
+      "height": 1.0,
+      "colors": [
+        "#5CBF3A",
+        "#2E8B3A",
+        "white"
+      ],
+      "description": "A fennec fox's head in loose green watercolor filling the fin: big pointed ears up to the tip, pale green-white face with green eyes and a dark nose just above the root, brush strokes trailing off toward the leading edge. White behind it.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "DAH/bird",
+      "place": "fin",
+      "at": [
+        0.4,
+        0.727
+      ],
+      "height": 0.24,
+      "colors": [
+        "white",
+        "#2E8B3A"
+      ],
+      "description": "The Air Algérie bird in a thin ring, drawn in white over the fox's ear high on the fin (green outline).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "DAH/star-large",
+      "place": "fuselage",
+      "at": [
+        0.4254,
+        0.2075
+      ],
+      "height": 0.63,
+      "colors": [
+        "red"
+      ],
+      "description": "The flag's red five-pointed star on the white just aft of the crescent, across the window line (about 1.8 m tall); its tips read irregularly in the only photo, so it's left to the mark rather than drawn as an area.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "DAH/flag",
+      "place": "fuselage",
+      "at": [
+        0.1145,
+        0.4164
+      ],
+      "height": 0.19,
+      "colors": [
+        "#006233",
+        "white",
+        "#D21034"
+      ],
+      "description": "Small Algerian flag at the front of the lime brush stroke.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "notes": "One A330-900, 7T-VLB, delivered at the end of May 2026 already in this scheme for Algeria's return to the World Cup (USA/Canada/Mexico 2026). Every Commons photo found is of the right side (Tarbes 2026-06-01, Beijing 2026-11-06); the left side isn't drawn from a photo: its areas are assumed the same, the script slogans are right side only, and the titles are placed as on the right. The green's lower aft edge is hidden by the engine and drawn to the belly under the wing root (from the Beijing photos, low confidence). Small lettering not drawn: 'The Fennec' by the nose and 'Official carrier of the national team' by the aft door. The ribbon's fade into the white behind the star is drawn as a thin band.",
+  "history": "New 2026-12-13 (a Reddit sighting). Air Algérie's first World Cup livery."
+}

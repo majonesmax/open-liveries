@@ -1,0 +1,1100 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "courier-express",
+  "airline": "UAE",
+  "name": "Emirates Courier Express",
+  "kind": "special",
+  "from": "2025-05",
+  "confidence": "low",
+  "drawnOn": "A388",
+  "description": "An A380 wrapped as a parcel: kraft paper over the nose, the rear half of the fuselage, the tail cone and the top of the fin, its edges torn open with a white fringe. Through the tears the white fuselage carries the Emirates Courier Express logo between the decks (a slanted red box with 'Emirates' in white, 'COURIER' and 'EXPRESS' in heavy red italics and a red swoosh), and the tail shows the 2023 scheme's rippled UAE flag and red sweep. Parcel handling symbols on the nose, a 'WORLDWIDE' postmark and a big 'SPECIAL DELIVERY' stamp on the paper, a barcode by the aft door; white cowlings with the logo; red winglets and a red belly panel.",
+  "sources": [
+    {
+      "url": "https://www.emirates.com/media-centre/unboxing-the-emirates-courier-express-livery/",
+      "title": "Emirates: Unboxing the Emirates Courier Express livery (press release, 16 May 2025)",
+      "accessed": "2026-12-13",
+      "note": "A bespoke A380 livery for Emirates Courier Express: kraft paper wrapped over the nose and fuselage, torn to show the UAE flag on the tail and the Courier Express logo on each side and on each engine; red belly branding; a large 'special delivery' stamp and handling stamps; a full repaint by Emirates Engineering. Read through Emirates SkyCargo's copy. A6-EET named by AirlineGeeks (2025-10-17) and AirlineRatings."
+    },
+    {
+      "url": "https://content.presspage.com/uploads/2459/dbb6c30f-e0ff-4e25-aff8-03f42576f221/emiratescourierexpresslivery-1.jpg",
+      "title": "Emirates Courier Express livery, image 1 (Emirates press image, with the release)",
+      "accessed": "2026-12-13",
+      "note": "Left side, level, nose to just behind the wing (the tail is out of frame); a rendering or retouched image. Fitted to shapes/A388.json on the nose, the forward door, the crown and belly and four main-deck windows (within 23 px, about 0.6 m): the nose's torn edge, the red box, the lettering, the swoosh, the middle torn edge, the stamps and the handling symbols measured on it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A6-EET_ZRH_22.06.25_(54606836533).jpg",
+      "title": "A6-EET ZRH 22.06.25 (Michael Steffen, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "Right side from well below, climbing out of Zurich, 2025-06-22: the only open photo. Too oblique to fit well (flipped; 30-70 px off): the aft torn edges, the fin's paper and the right side's barcode and stamp placed by the window rows and doors near them."
+    },
+    {
+      "url": "https://content.presspage.com/uploads/2459/e9158903-8196-44a5-a258-47ce8ad768ac/emiratescourierexpresslivery-2.jpg",
+      "title": "Emirates Courier Express livery, image 2 (Emirates press image, with the release)",
+      "accessed": "2026-12-13",
+      "note": "Right side, three-quarter from ahead, taking off: the whole layout of that side, the fin and tail cone; not fitted."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F5",
+      "official": false
+    },
+    "red": {
+      "hex": "#D71921",
+      "name": "Emirates red",
+      "official": false
+    },
+    "green": {
+      "hex": "#00843D",
+      "name": "flag green",
+      "official": false
+    },
+    "black": {
+      "hex": "#16181B",
+      "name": "flag black",
+      "official": false
+    },
+    "flagWhite": {
+      "hex": "#D9DCDF",
+      "name": "the flag's white, read through its fine black ripple lines",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#C3C7CC",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C6CACF",
+      "name": "bare metal inlet lip",
+      "official": false
+    },
+    "paper": {
+      "hex": "#B7A07B",
+      "name": "kraft paper (light and darker tan stripes, drawn as one)",
+      "official": false
+    },
+    "stampGray": {
+      "hex": "#4A5563",
+      "name": "stamp ink, dark gray-blue",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "red sweep from the fin down the rear fuselage, as on the A380s in the 2023 scheme",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.765,
+            1
+          ],
+          [
+            0.76,
+            0.66
+          ],
+          [
+            0.745,
+            0.43
+          ],
+          [
+            0.722,
+            0.13
+          ],
+          [
+            0.7,
+            -0.28
+          ],
+          [
+            0.677,
+            -0.43,
+            1
+          ],
+          [
+            0.72,
+            -0.37
+          ],
+          [
+            0.752,
+            -0.21
+          ],
+          [
+            0.793,
+            0.09
+          ],
+          [
+            0.809,
+            0.49
+          ],
+          [
+            0.815,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "kraft paper over the nose, back to a torn edge just aft of the forward door",
+        "color": "paper",
+        "points": [
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0.1079,
+            1
+          ],
+          [
+            0.1111,
+            0.5169
+          ],
+          [
+            0.1086,
+            0.3143
+          ],
+          [
+            0.113,
+            0.2284
+          ],
+          [
+            0.1151,
+            0.1139
+          ],
+          [
+            0.1174,
+            0.0397
+          ],
+          [
+            0.1189,
+            -0.0508
+          ],
+          [
+            0.1189,
+            -0.1597
+          ],
+          [
+            0.1196,
+            -0.2738
+          ],
+          [
+            0.1204,
+            -0.3762
+          ],
+          [
+            0.1226,
+            -0.4901
+          ],
+          [
+            0.1259,
+            -0.6962
+          ],
+          [
+            0.127,
+            -0.8444
+          ],
+          [
+            0.128,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "kraft paper over the middle and rear fuselage, from a torn edge behind the lettering back to one over the red sweep's front (just ahead of the aft main-deck door)",
+        "color": "paper",
+        "points": [
+          [
+            0.3991,
+            1
+          ],
+          [
+            0.4043,
+            0.5917
+          ],
+          [
+            0.4013,
+            0.3583
+          ],
+          [
+            0.4088,
+            0.173
+          ],
+          [
+            0.4132,
+            0.0473
+          ],
+          [
+            0.4087,
+            -0.0822
+          ],
+          [
+            0.41,
+            -1
+          ],
+          [
+            0.7443,
+            -1
+          ],
+          [
+            0.7415,
+            -0.71
+          ],
+          [
+            0.7358,
+            -0.29
+          ],
+          [
+            0.7308,
+            -0.04
+          ],
+          [
+            0.7244,
+            0.34
+          ],
+          [
+            0.7074,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "kraft paper over the tail cone, behind a torn edge under the fin",
+        "color": "paper",
+        "points": [
+          [
+            0.862,
+            1
+          ],
+          [
+            0.866,
+            -0.2
+          ],
+          [
+            0.873,
+            -0.41
+          ],
+          [
+            0.88,
+            -0.79
+          ],
+          [
+            0.882,
+            -1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "the red 'Emirates' box, slanted like italic, starting at the nose's torn edge",
+        "color": "red",
+        "side": "left",
+        "points": [
+          [
+            0.1329,
+            0.4867
+          ],
+          [
+            0.2488,
+            0.4424
+          ],
+          [
+            0.2366,
+            -0.0171
+          ],
+          [
+            0.1151,
+            0.0141
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "the red 'Emirates' box on the right side, at the aft end of the lettering (the lockup reads normally from this side)",
+        "color": "red",
+        "side": "right",
+        "points": [
+          [
+            0.3898,
+            0.4867
+          ],
+          [
+            0.2739,
+            0.4424
+          ],
+          [
+            0.2861,
+            -0.0171
+          ],
+          [
+            0.4076,
+            0.0141
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "red belly panel between the wings",
+        "color": "red",
+        "points": [
+          [
+            0.37,
+            -1
+          ],
+          [
+            0.37,
+            -0.86
+          ],
+          [
+            0.39,
+            -0.8
+          ],
+          [
+            0.58,
+            -0.8
+          ],
+          [
+            0.6,
+            -0.86
+          ],
+          [
+            0.6,
+            -1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          2
+        ]
+      }
+    ],
+    "windows": "plain",
+    "confidence": "low",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "flag green, along the top of the trailing half",
+        "color": "green",
+        "points": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.9,
+            1.0
+          ],
+          [
+            0.62,
+            0.88
+          ],
+          [
+            0.53,
+            0.7
+          ],
+          [
+            0.3,
+            0.585
+          ],
+          [
+            0.44,
+            0.44
+          ],
+          [
+            0.62,
+            0.53
+          ],
+          [
+            0.81,
+            0.69
+          ],
+          [
+            1.0,
+            0.73
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3
+        ],
+        "smooth": true
+      },
+      {
+        "name": "flag white (rippled), under the green",
+        "color": "flagWhite",
+        "points": [
+          [
+            1.0,
+            0.73
+          ],
+          [
+            0.81,
+            0.69
+          ],
+          [
+            0.62,
+            0.53
+          ],
+          [
+            0.44,
+            0.44
+          ],
+          [
+            0.33,
+            0.43
+          ],
+          [
+            0.36,
+            0.1
+          ],
+          [
+            0.43,
+            0.086
+          ],
+          [
+            0.55,
+            0.2
+          ],
+          [
+            0.79,
+            0.4
+          ],
+          [
+            1.0,
+            0.44
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3
+        ],
+        "smooth": true
+      },
+      {
+        "name": "flag black (rippled)",
+        "color": "black",
+        "points": [
+          [
+            1.0,
+            0.44
+          ],
+          [
+            0.79,
+            0.4
+          ],
+          [
+            0.55,
+            0.2
+          ],
+          [
+            0.43,
+            0.086
+          ],
+          [
+            0.4,
+            -0.05
+          ],
+          [
+            0.65,
+            -0.05
+          ],
+          [
+            0.81,
+            0.155
+          ],
+          [
+            1.0,
+            0.19
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3
+        ],
+        "smooth": true
+      },
+      {
+        "name": "red band, the flag's hoist, running off the root onto the fuselage",
+        "color": "red",
+        "points": [
+          [
+            0.29,
+            0.585
+          ],
+          [
+            0.216,
+            0.44
+          ],
+          [
+            0.15,
+            0.32
+          ],
+          [
+            0.13,
+            0.155
+          ],
+          [
+            0.07,
+            -0.05
+          ],
+          [
+            0.35,
+            -0.05
+          ],
+          [
+            0.353,
+            0.155
+          ],
+          [
+            0.33,
+            0.32
+          ],
+          [
+            0.33,
+            0.44
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3
+        ],
+        "smooth": true
+      },
+      {
+        "name": "kraft paper over the fin's top and the upper leading edge, behind a torn edge rising from the leading edge to the tip",
+        "color": "paper",
+        "points": [
+          [
+            0,
+            0.58
+          ],
+          [
+            0.104,
+            0.579
+          ],
+          [
+            0.181,
+            0.692
+          ],
+          [
+            0.289,
+            0.741
+          ],
+          [
+            0.361,
+            0.815
+          ],
+          [
+            0.489,
+            0.867
+          ],
+          [
+            0.611,
+            0.932
+          ],
+          [
+            0.778,
+            1.0
+          ],
+          [
+            0,
+            1.0
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          2,
+          3
+        ]
+      }
+    ],
+    "mirrored": true,
+    "confidence": "medium",
+    "sourceRefs": [
+      2,
+      3
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "red",
+    "inner": "green",
+    "confidence": "low",
+    "sourceRefs": [
+      2,
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "UAE/courier-swoosh",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.385,
+        0.335
+      ],
+      "height": 0.29,
+      "colors": [
+        "red"
+      ],
+      "description": "Emirates Courier Express's swoosh: a fan of thin red lines tapering to a point, like an arrowhead, running aft from the end of 'COURIER EXPRESS' to the torn edge behind it.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "mark": "UAE/courier-swoosh",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.1377,
+        0.335
+      ],
+      "height": 0.29,
+      "colors": [
+        "red"
+      ],
+      "description": "The swoosh on the right side, forward of the lettering and pointing forward to the nose's torn edge (placed by mirroring the left's).",
+      "confidence": "low",
+      "sourceRefs": [
+        2,
+        3
+      ]
+    },
+    {
+      "mark": "UAE/courier-worldwide-stamp",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.4194,
+        0.3865
+      ],
+      "height": 0.95,
+      "colors": [
+        "stampGray"
+      ],
+      "description": "A round postmark-style stamp in dark gray-blue on the paper just behind the middle torn edge: a globe with 'WORLDWIDE' round its rim.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "mark": "UAE/courier-special-delivery",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.5509,
+        0.2621
+      ],
+      "height": 0.71,
+      "colors": [
+        "stampGray"
+      ],
+      "description": "A big rubber-stamp 'SPECIAL DELIVERY' in dark gray-blue distressed capitals in a rectangular frame, tilted a little clockwise, over the wing between the decks.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "mark": "UAE/courier-special-delivery",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.6,
+        0.3
+      ],
+      "height": 0.7,
+      "colors": [
+        "stampGray"
+      ],
+      "description": "The same stamp on the right side, about 42 m back (placed by the window rows on the Zurich photo, roughly).",
+      "confidence": "low",
+      "sourceRefs": [
+        2
+      ]
+    },
+    {
+      "mark": "UAE/courier-barcode",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.699,
+        -0.05
+      ],
+      "height": 0.75,
+      "colors": [
+        "stampGray"
+      ],
+      "description": "A shipping-label barcode, upright dark gray bars across the main deck's windows about 47-51 m back, with '1 2345 678 90' under it, just ahead of the aft torn edge. Seen on the right side; the left's aft half isn't in any reference.",
+      "confidence": "low",
+      "sourceRefs": [
+        2
+      ]
+    },
+    {
+      "mark": "UAE/handling-this-way-up",
+      "place": "fuselage",
+      "at": [
+        0.0626,
+        -0.345
+      ],
+      "height": 0.3,
+      "colors": [
+        "stampGray"
+      ],
+      "description": "A parcel handling symbol in a square frame low on the nose paper: two upward arrows over a bar (this way up). First of three in a row, both sides.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "UAE/handling-recycle",
+      "place": "fuselage",
+      "at": [
+        0.0833,
+        -0.354
+      ],
+      "height": 0.3,
+      "colors": [
+        "stampGray"
+      ],
+      "description": "The second handling symbol: three chasing arrows (recyclable) in a square frame.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "UAE/handling-fragile",
+      "place": "fuselage",
+      "at": [
+        0.1046,
+        -0.364
+      ],
+      "height": 0.3,
+      "colors": [
+        "stampGray"
+      ],
+      "description": "The third handling symbol: a broken wine glass (fragile) in a square frame.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "UAE/courier-express-lockup",
+      "place": "engines",
+      "at": [
+        0.45,
+        0.05
+      ],
+      "height": 0.6,
+      "colors": [
+        "red",
+        "white"
+      ],
+      "description": "The Emirates Courier Express logo on each white cowling: the red 'Emirates' box over 'COURIER' and 'EXPRESS' in red italic capitals with the swoosh beside them.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mark": "UAE/calligraphy",
+      "place": "winglets",
+      "at": [
+        0.45,
+        0.55
+      ],
+      "height": 0.25,
+      "colors": [
+        "white"
+      ],
+      "description": "The calligraphy logo, small, in white on the red winglet's outer face.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Emirates_logo.svg",
+      "confidence": "low",
+      "sourceRefs": [
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "Emirates",
+      "place": "fuselage",
+      "at": [
+        0.1293,
+        0.1212
+      ],
+      "height": 0.267,
+      "length": 0.1,
+      "color": "white",
+      "style": "The Emirates wordmark in white on the red box.",
+      "side": "left",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Minion Pro Bold",
+          "Times New Roman Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed",
+        "xHeight": 0.8
+      }
+    },
+    {
+      "text": "COURIER",
+      "place": "fuselage",
+      "at": [
+        0.2503,
+        0.2394
+      ],
+      "height": 0.204,
+      "length": 0.111,
+      "color": "red",
+      "style": "Heavy red italic capitals, the top line, its tops level with the box's.",
+      "side": "left",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Heavy Italic",
+          "Arial Black Italic"
+        ],
+        "weight": 800,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "EXPRESS",
+      "place": "fuselage",
+      "at": [
+        0.2408,
+        -0.0164
+      ],
+      "height": 0.193,
+      "length": 0.117,
+      "color": "red",
+      "style": "The same capitals, the second line, cut through by thin white horizontal speed lines (drawn solid), its foot level with the box's.",
+      "side": "left",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Heavy Italic",
+          "Arial Black Italic"
+        ],
+        "weight": 800,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "Emirates",
+      "place": "fuselage",
+      "at": [
+        0.2934,
+        0.1212
+      ],
+      "height": 0.267,
+      "length": 0.1,
+      "color": "white",
+      "style": "The Emirates wordmark in white on the red box. Right side: placed by mirroring the left's lockup (ZRH and the takeoff image show the same order from aft: box, COURIER EXPRESS, swoosh).",
+      "side": "right",
+      "confidence": "low",
+      "sourceRefs": [
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Minion Pro Bold",
+          "Times New Roman Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed",
+        "xHeight": 0.8
+      }
+    },
+    {
+      "text": "COURIER",
+      "place": "fuselage",
+      "at": [
+        0.1614,
+        0.2394
+      ],
+      "height": 0.204,
+      "length": 0.111,
+      "color": "red",
+      "style": "Heavy red italic capitals, the top line, its tops level with the box's. Right side: placed by mirroring the left's lockup (ZRH and the takeoff image show the same order from aft: box, COURIER EXPRESS, swoosh).",
+      "side": "right",
+      "confidence": "low",
+      "sourceRefs": [
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Heavy Italic",
+          "Arial Black Italic"
+        ],
+        "weight": 800,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "EXPRESS",
+      "place": "fuselage",
+      "at": [
+        0.1649,
+        -0.0164
+      ],
+      "height": 0.193,
+      "length": 0.117,
+      "color": "red",
+      "style": "The same capitals, the second line, cut through by thin white horizontal speed lines (drawn solid), its foot level with the box's. Right side: placed by mirroring the left's lockup (ZRH and the takeoff image show the same order from aft: box, COURIER EXPRESS, swoosh).",
+      "side": "right",
+      "confidence": "low",
+      "sourceRefs": [
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Heavy Italic",
+          "Arial Black Italic"
+        ],
+        "weight": 800,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "Emirates",
+      "place": "belly",
+      "at": [
+        0.4,
+        -1
+      ],
+      "height": 0.3,
+      "length": 0.17,
+      "color": "white",
+      "style": "The wordmark in white on the red belly panel, reading along the fuselage.",
+      "confidence": "low",
+      "sourceRefs": [
+        2
+      ],
+      "type": {
+        "similar": [
+          "Minion Pro Bold",
+          "Times New Roman Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      }
+    }
+  ],
+  "notes": "The left side forward of about 40 m is measured on Emirates' press image (a rendering or retouched photo; fitted within about 0.6 m). The only open photo (Zurich, 2025-06-22) is of the right side from well below: too oblique to fit, so the right side's aft torn edges (over the red sweep's front, about 50-52 m back, and under the fin, about 61-62 m), the fin's paper and the barcode are placed by the windows and doors near them (low). The right side's logo reads normally from that side: its box, lettering and swoosh are the left's mirrored about the white stretch's middle, which matches both right-side views. The middle torn edge is measured on the left down to the wing and taken straight on to the belly; on the right it is taken to be in the same place. The paper's two-tone stripes, the white fringe and shadow along every torn edge, the small stickers on the doors, 'A6-EET' under the fin and the Airbus A380-800 badge aren't drawn. The red sweep, the flag on the fin, the red winglets and the belly panel are the 2023 A380 scheme's (as on the Wimbledon jet); the belly isn't seen well. No open photo of the left side's rear half: its stamps and barcode there aren't known.",
+  "history": "Unveiled on 16 May 2025 for the launch of Emirates Courier Express, Emirates' door-to-door parcel service: a full repaint of A6-EET by Emirates Engineering, its first cargo-inspired livery on a passenger aircraft. First flight to Johannesburg."
+}
