@@ -12,7 +12,7 @@
       "url": "https://en.wikipedia.org/wiki/Nippon_Cargo_Airlines",
       "title": "Wikipedia: Nippon Cargo Airlines",
       "accessed": "2026-11-13",
-      "note": "All-747-8F fleet (JA11KZ–JA18KZ) and the livery."
+      "note": "All-747-8F fleet (JA11KZ\u2013JA18KZ) and the livery."
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:Nippon_Cargo_Airlines_JA16KZ_run_KZ202(Hong_Kong_International_Airport_to_Japan_Tokyo_Narita_International_Airport)_13-12-2024.jpg",
@@ -37,6 +37,12 @@
       "title": "JA14KZ AIRCRAFT Boeing 747-8KZF -1c.jpg (CC BY-SA 4.0, Sg1959)",
       "accessed": "2026-11-15",
       "note": "JA14KZ left side taxiing, near level, 2026-03-20: the title's ends and heights."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:JA13KZ.jpg",
+      "title": "JA13KZ.jpg (CC BY-SA 4.0, Liam Thompson)",
+      "accessed": "2026-12-13",
+      "note": "747-8F JA13KZ, left side, level, taxiing at Narita, 2026-06-11. Fitted to shapes/B748.json (nose, tail cone, fin tip, door 1, crown and belly 48 m back; residuals under 16 px of 3480): the fin's navy edge, the white line and light-blue stripe, the fin title's baseline start and end, its turn and cap height."
     }
   ],
   "palette": {
@@ -220,7 +226,7 @@
     "base": "white",
     "areas": [
       {
-        "name": "blue",
+        "name": "blue: all but the lower trailing part, its lower edge a straight diagonal from the root to the trailing edge",
         "color": "blue",
         "points": [
           [
@@ -228,12 +234,20 @@
             0
           ],
           [
-            0.38,
+            0.52,
             0
           ],
           [
+            0.5218,
+            0.017
+          ],
+          [
+            0.6882,
+            0.3625
+          ],
+          [
             1,
-            0.6
+            0.708
           ],
           [
             1,
@@ -243,34 +257,51 @@
             0,
             1
           ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          5
         ]
       },
       {
-        "name": "light blue stripe",
+        "name": "light blue stripe, parallel to the blue's edge behind a thin white line",
         "color": "lightBlue",
         "points": [
           [
-            0.45,
+            0.563,
             0
           ],
           [
-            1,
-            0.54
+            0.7259,
+            0.346
           ],
           [
             1,
-            0.46
+            0.668
           ],
           [
-            0.53,
+            1,
+            0.648
+          ],
+          [
+            0.7858,
+            0.3257
+          ],
+          [
+            0.669,
             0
           ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          5
         ]
       }
     ],
     "mirrored": true,
-    "confidence": "medium",
+    "confidence": "high",
     "sourceRefs": [
+      5,
       1,
       2
     ]
@@ -324,18 +355,19 @@
       "text": "NCA",
       "place": "fin",
       "at": [
-        0.2,
-        0.52
+        0.477,
+        0.083
       ],
-      "height": 0.28,
+      "height": 0.29,
       "color": "white",
-      "style": "'NCA' in heavy slanted white capitals, the letters run together, across the blue fin.",
+      "style": "'NCA' in heavy white capitals, big, turned up along the fin's sweep: its baseline rises from low by the leading edge to high by the trailing edge, the letters filling the blue.",
       "confidence": "high",
       "sourceRefs": [
+        5,
         1,
         2
       ],
-      "length": 0.55,
+      "length": 0.72,
       "type": {
         "similar": [
           "Eurostile Black Extended Oblique",
@@ -346,7 +378,8 @@
         "width": "extended",
         "strokes": "uniform",
         "case": "upper"
-      }
+      },
+      "rotationDeg": 39
     },
     {
       "text": "NCA",
@@ -374,6 +407,6 @@
       }
     }
   ],
-  "notes": "Drawn from 747-8Fs JA16KZ (2024), JA18KZ (2025) and JA14KZ (2026). In 2025–2026 several aircraft carry a small 40th anniversary badge on the aft fuselage (not drawn). The red pinstripe ends at a small red block by the wing; the belly isn't fully seen. Re-checked 2026-11-15 on JA14KZ (left, near level, 2026-03-20): 'Nippon Cargo' starts just behind the forward door at x 0.163 (not 0.13), runs 0.256, and its capitals reach y ~0.33 of the main deck's side, not 0.6 (cap 0.42; it had been ~40% too tall); lowercase 0.72 of the capitals. The 747's upper-deck hump is above it and isn't in the shapes.",
+  "notes": "Drawn from 747-8Fs JA16KZ (2024), JA18KZ (2025) and JA14KZ (2026). In 2025\u20132026 several aircraft carry a small 40th anniversary badge on the aft fuselage (not drawn). The red pinstripe ends at a small red block by the wing; the belly isn't fully seen. Re-checked 2026-11-15 on JA14KZ (left, near level, 2026-03-20): 'Nippon Cargo' starts just behind the forward door at x 0.163 (not 0.13), runs 0.256, and its capitals reach y ~0.33 of the main deck's side, not 0.6 (cap 0.42; it had been ~40% too tall); lowercase 0.72 of the capitals. The 747's upper-deck hump is above it and isn't in the shapes. Re-checked 2026-12-13 on JA13KZ (left, level, 2026-06-11, fitted): the fin was wrong. 'NCA' is big and turned about 39 degrees up along the sweep (its baseline from fin x 0.48, y 0.08 to 0.80, 0.62, caps 0.29 of the fin's height), not level near the top; the blue's edge runs from the root at 0.52 to the trailing edge at 0.71 (not 0.38 to 0.60), with a thin white line, then the light-blue stripe (0.56-0.67 at the root, 0.65-0.67 at the trailing edge). The fin's title length (0.72 along its turn) was set so the render's 'A' ends where the photo's does (1.0, read at the chord near its middle, ran it to the tip). The body was compared by eye only (the red pinstripe, the blue belly and the light-blue aft stripe sit within about 0.05 of the photo): not changed. All eight 747-8Fs (JA11KZ-JA18KZ) wear this scheme in 2025-26 photos (Commons and planespotters); the '40th anniversary' badge is on some, not all.",
   "history": "Replaces Skyarium v1's approximate standard (a few colors from memory). NCA's blue 'NCA' scheme dates from its 747-8F era; earlier 747-200/400Fs wore an older blue-and-white scheme."
 }

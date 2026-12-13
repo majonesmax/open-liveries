@@ -1,0 +1,931 @@
+{
+ "$schema": "../../schema/livery.schema.json",
+ "id": "blue-rear",
+ "airline": "NCR",
+ "name": "National (blue rear body)",
+ "kind": "standard",
+ "confidence": "medium",
+ "drawnOn": "B744",
+ "description": "The third version of National's scheme, on the 747-400BCFs N952CA and N919CA: silver-white forward with 'NATIONAL' in big royal-blue heavy italic capitals over the forward main deck and a blue italic block (ahead of it on the left, aft of it on the right), 'www.nationalairlines.aero' small underneath. From the wing root a red stripe sweeps up and back to the crown, and just behind it, past a thin silver gap, the whole rear body is royal blue to the tail. Two white swept bands start in points over the wing, sag along the lower side and sweep up into the fin's root, with 'We Deliver The World' in white above them. The fin is white with a broad blue band along its leading edge and tip, two blue swooshes curving up to the trailing edge and a blue lower trailing corner. Blue engines (N919CA has flown with silver ones at times), no logo after the title.",
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:N952CA_JFK_Landing_13L_N8_B747_428_BCF_Ed_Small_(52314733537).png",
+   "title": "N952CA JFK Landing 13L N8 B747 428 BCF Ed Small (52314733537).png (CC BY-SA 2.0, Mark Bess)",
+   "accessed": "2026-12-13",
+   "note": "747-400BCF N952CA, right side from a little below, landing at JFK, 2022-08-27. Flipped and fitted to shapes/B744-passenger.json (nose, tail cone, fin tip, crown and belly 44 m back, a plugged window; residuals under 20 px of 2930, camera about 10 degrees below): the red stripe's and the blue's front edges, the two white bands' edges, the fin's blue bands (probed point by point, not auto-traced: the edges are thin and the tracer jumped between them), the right-side title, block, small titles and 'We Deliver The World'."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:N919CA_B747_NATIONAL_(52281496293).jpg",
+   "title": "N919CA B747 NATIONAL (52281496293).jpg (CC BY-SA 2.0, Jonathan Payne)",
+   "accessed": "2026-12-13",
+   "note": "747-400BCF N919CA, left side, level, taking off at Prestwick, 2022-08-12: the same scheme from the left, the block ahead of the title, the lower white band's long point forward over the wing, silver engines. A three-quarter view the fit couldn't hold (residuals over 60 px), so read by eye, not measured."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:N919CA_(52775753994).jpg",
+   "title": "N919CA (52775753994).jpg (CC BY-SA 2.0, Alec Wilson)",
+   "accessed": "2026-12-13",
+   "note": "N919CA, right side from a little above at Birmingham, 2023-03-27: the same scheme, silver engines, the red stripe meeting the crown a few meters behind the upper deck. Three-quarter view, not fitted."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:451_7-3-20_N952CA_Los_Angeles_(52619538534).jpg",
+   "title": "451 7-3-20 N952CA Los Angeles (52619538534).jpg (CC BY 2.0, Pete Macklin)",
+   "accessed": "2026-12-13",
+   "note": "N952CA from below climbing out of LAX, 2020-03-08: the blue belly from about the wing's trailing edge aft, blue engines, white winglets with blue stripes."
+  }
+ ],
+ "palette": {
+  "white": {
+   "hex": "#E9EDF0",
+   "official": false
+  },
+  "blue": {
+   "hex": "#1A3DB0",
+   "official": false
+  },
+  "red": {
+   "hex": "#E0283A",
+   "official": false
+  },
+  "grey": {
+   "hex": "#3A3D42",
+   "official": false
+  },
+  "lip": {
+   "hex": "#C4C8CC",
+   "official": false
+  }
+ },
+ "fuselage": {
+  "base": "white",
+  "windows": "hidden",
+  "areas": [
+   {
+    "name": "the blue rear body: from a sweeping front edge (wing root to the crown) to the tail, belly included",
+    "color": "blue",
+    "points": [
+     [
+      0.43,
+      -1,
+      1
+     ],
+     [
+      0.4435,
+      -0.55
+     ],
+     [
+      0.446,
+      -0.25
+     ],
+     [
+      0.4494,
+      0.0308
+     ],
+     [
+      0.4723,
+      0.1135
+     ],
+     [
+      0.4877,
+      0.188
+     ],
+     [
+      0.4996,
+      0.2559
+     ],
+     [
+      0.5184,
+      0.366
+     ],
+     [
+      0.5321,
+      0.4406
+     ],
+     [
+      0.5475,
+      0.5368
+     ],
+     [
+      0.565,
+      0.72
+     ],
+     [
+      0.582,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      -1,
+      1
+     ]
+    ],
+    "smooth": true,
+    "confidence": "medium",
+    "sourceRefs": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "name": "red stripe ahead of the blue, from the wing root up and back to the crown",
+    "color": "red",
+    "points": [
+     [
+      0.432,
+      -0.55,
+      1
+     ],
+     [
+      0.435,
+      -0.25
+     ],
+     [
+      0.44,
+      0.019
+     ],
+     [
+      0.4605,
+      0.1576
+     ],
+     [
+      0.4776,
+      0.275
+     ],
+     [
+      0.4916,
+      0.3909
+     ],
+     [
+      0.5084,
+      0.4847
+     ],
+     [
+      0.5203,
+      0.5465
+     ],
+     [
+      0.5356,
+      0.6244
+     ],
+     [
+      0.5459,
+      0.6964
+     ],
+     [
+      0.565,
+      1,
+      1
+     ],
+     [
+      0.574,
+      1,
+      1
+     ],
+     [
+      0.5458,
+      0.5955
+     ],
+     [
+      0.5322,
+      0.5094
+     ],
+     [
+      0.5185,
+      0.4511
+     ],
+     [
+      0.4997,
+      0.3499
+     ],
+     [
+      0.4878,
+      0.2955
+     ],
+     [
+      0.4724,
+      0.1998
+     ],
+     [
+      0.4451,
+      0.03
+     ],
+     [
+      0.4405,
+      -0.25
+     ],
+     [
+      0.4385,
+      -0.55,
+      1
+     ]
+    ],
+    "smooth": true,
+    "confidence": "medium",
+    "sourceRefs": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "upper white band: a point over the wing's trailing edge, sagging along the side and sweeping up into the fin's root",
+    "color": "white",
+    "points": [
+     [
+      0.5947,
+      0.2366,
+      1
+     ],
+     [
+      0.6134,
+      0.2072
+     ],
+     [
+      0.6439,
+      0.1516
+     ],
+     [
+      0.6778,
+      0.1122
+     ],
+     [
+      0.7083,
+      0.0771
+     ],
+     [
+      0.7356,
+      0.0915
+     ],
+     [
+      0.7628,
+      0.1413
+     ],
+     [
+      0.7764,
+      0.1705
+     ],
+     [
+      0.7901,
+      0.2319
+     ],
+     [
+      0.8038,
+      0.3407
+     ],
+     [
+      0.8175,
+      0.481
+     ],
+     [
+      0.8243,
+      0.5937
+     ],
+     [
+      0.831,
+      0.8
+     ],
+     [
+      0.836,
+      1,
+      1
+     ],
+     [
+      0.856,
+      1,
+      1
+     ],
+     [
+      0.846,
+      0.7
+     ],
+     [
+      0.831,
+      0.4178
+     ],
+     [
+      0.8105,
+      0.1982
+     ],
+     [
+      0.7899,
+      0.0572
+     ],
+     [
+      0.7627,
+      -0.0005
+     ],
+     [
+      0.7354,
+      -0.0335
+     ],
+     [
+      0.6947,
+      0.0207
+     ],
+     [
+      0.6607,
+      0.0661
+     ],
+     [
+      0.6268,
+      0.1255
+     ]
+    ],
+    "smooth": true,
+    "confidence": "medium",
+    "sourceRefs": [
+     0,
+     1
+    ]
+   },
+   {
+    "name": "lower white band: a long point forward over the wing, under the upper band, up into the fin's root",
+    "color": "white",
+    "points": [
+     [
+      0.535,
+      -0.1,
+      1
+     ],
+     [
+      0.575,
+      0.02
+     ],
+     [
+      0.6132,
+      0.0616
+     ],
+     [
+      0.6437,
+      0.0491
+     ],
+     [
+      0.6777,
+      0.0181
+     ],
+     [
+      0.7116,
+      -0.033
+     ],
+     [
+      0.7354,
+      -0.0531
+     ],
+     [
+      0.7762,
+      -0.0526
+     ],
+     [
+      0.8035,
+      0.0289
+     ],
+     [
+      0.8309,
+      0.2161
+     ],
+     [
+      0.8514,
+      0.414
+     ],
+     [
+      0.862,
+      0.7
+     ],
+     [
+      0.866,
+      1,
+      1
+     ],
+     [
+      0.884,
+      1,
+      1
+     ],
+     [
+      0.8786,
+      0.3868
+     ],
+     [
+      0.8512,
+      0.1105
+     ],
+     [
+      0.8307,
+      -0.0112
+     ],
+     [
+      0.8033,
+      -0.1388
+     ],
+     [
+      0.776,
+      -0.219
+     ],
+     [
+      0.7352,
+      -0.1994
+     ],
+     [
+      0.708,
+      -0.1539
+     ],
+     [
+      0.6775,
+      -0.1076
+     ],
+     [
+      0.6436,
+      -0.0662
+     ],
+     [
+      0.6175,
+      -0.0266
+     ],
+     [
+      0.575,
+      -0.075
+     ]
+    ],
+    "smooth": true,
+    "confidence": "low",
+    "sourceRefs": [
+     0,
+     1
+    ]
+   },
+   {
+    "name": "the blue italic block ahead of the title (left)",
+    "color": "blue",
+    "points": [
+     [
+      0.075,
+      -0.09,
+      1
+     ],
+     [
+      0.123,
+      -0.09,
+      1
+     ],
+     [
+      0.147,
+      0.41,
+      1
+     ],
+     [
+      0.099,
+      0.41,
+      1
+     ]
+    ],
+    "side": "left",
+    "confidence": "low",
+    "sourceRefs": [
+     1
+    ]
+   },
+   {
+    "name": "the blue italic block aft of the title (right)",
+    "color": "blue",
+    "points": [
+     [
+      0.344,
+      -0.041,
+      1
+     ],
+     [
+      0.3892,
+      -0.025,
+      1
+     ],
+     [
+      0.3715,
+      0.449,
+      1
+     ],
+     [
+      0.331,
+      0.424,
+      1
+     ]
+    ],
+    "side": "right",
+    "confidence": "high",
+    "sourceRefs": [
+     0
+    ]
+   }
+  ],
+  "confidence": "medium",
+  "sourceRefs": [
+   0,
+   1,
+   2
+  ]
+ },
+ "fin": {
+  "base": "white",
+  "areas": [
+   {
+    "name": "blue band along the leading edge, widening at the root and running along the tip to the trailing corner",
+    "color": "blue",
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0.7966,
+      0.995
+     ],
+     [
+      0.5629,
+      0.9557
+     ],
+     [
+      0.3668,
+      0.902
+     ],
+     [
+      0.238,
+      0.832
+     ],
+     [
+      0.1747,
+      0.7387
+     ],
+     [
+      0.1325,
+      0.6188
+     ],
+     [
+      0.103,
+      0.4771
+     ],
+     [
+      0.1163,
+      0.305
+     ],
+     [
+      0.1447,
+      0.1579
+     ],
+     [
+      0.168,
+      0
+     ]
+    ],
+    "smooth": true,
+    "confidence": "high",
+    "sourceRefs": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "upper blue swoosh: a point low by the leading edge band, curving up to the trailing edge",
+    "color": "blue",
+    "points": [
+     [
+      0.2613,
+      0.1042,
+      1
+     ],
+     [
+      0.2434,
+      0.2076
+     ],
+     [
+      0.2498,
+      0.3555
+     ],
+     [
+      0.3095,
+      0.4758
+     ],
+     [
+      0.4306,
+      0.5539
+     ],
+     [
+      0.6089,
+      0.597
+     ],
+     [
+      0.8209,
+      0.619
+     ],
+     [
+      1,
+      0.623
+     ],
+     [
+      1,
+      0.569
+     ],
+     [
+      0.7306,
+      0.5452
+     ],
+     [
+      0.5601,
+      0.495
+     ],
+     [
+      0.3921,
+      0.3987
+     ],
+     [
+      0.354,
+      0.313
+     ],
+     [
+      0.3033,
+      0.188
+     ]
+    ],
+    "smooth": true,
+    "confidence": "high",
+    "sourceRefs": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "lower blue swoosh: from the root between the white bands, curving up to the trailing edge",
+    "color": "blue",
+    "points": [
+     [
+      0.31,
+      0
+     ],
+     [
+      0.3136,
+      0.0241
+     ],
+     [
+      0.3322,
+      0.1553
+     ],
+     [
+      0.4031,
+      0.2593
+     ],
+     [
+      0.5315,
+      0.3093
+     ],
+     [
+      0.6843,
+      0.3407
+     ],
+     [
+      0.8573,
+      0.3558
+     ],
+     [
+      1,
+      0.357
+     ],
+     [
+      1,
+      0.312
+     ],
+     [
+      0.7748,
+      0.2935
+     ],
+     [
+      0.6199,
+      0.2668
+     ],
+     [
+      0.4965,
+      0.212
+     ],
+     [
+      0.4104,
+      0.1245
+     ],
+     [
+      0.3702,
+      0.0144
+     ],
+     [
+      0.368,
+      0
+     ]
+    ],
+    "smooth": true,
+    "confidence": "high",
+    "sourceRefs": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "blue lower trailing corner",
+    "color": "blue",
+    "points": [
+     [
+      0.45,
+      0
+     ],
+     [
+      0.4497,
+      0.0057
+     ],
+     [
+      0.5476,
+      0.0722
+     ],
+     [
+      0.6707,
+      0.1106
+     ],
+     [
+      0.8082,
+      0.1326
+     ],
+     [
+      0.9083,
+      0.1364
+     ],
+     [
+      1,
+      0.133
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "smooth": true,
+    "confidence": "high",
+    "sourceRefs": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "confidence": "high",
+  "sourceRefs": [
+   0,
+   1,
+   2
+  ]
+ },
+ "winglets": {
+  "outer": "white",
+  "inner": "white",
+  "confidence": "low",
+  "sourceRefs": [
+   0,
+   3
+  ]
+ },
+ "engines": {
+  "cowling": "blue",
+  "inletLip": "lip",
+  "confidence": "high",
+  "sourceRefs": [
+   0,
+   3
+  ]
+ },
+ "titles": [
+  {
+   "text": "NATIONAL",
+   "place": "fuselage",
+   "side": "left",
+   "at": [
+    0.152,
+    -0.09
+   ],
+   "height": 0.5,
+   "length": 0.228,
+   "color": "blue",
+   "style": "Big heavy italic capitals over the forward main deck behind the block.",
+   "confidence": "low",
+   "sourceRefs": [
+    1
+   ],
+   "type": {
+    "similar": [
+     "Futura Extra Bold Oblique",
+     "Helvetica Neue Black Italic"
+    ],
+    "weight": 800,
+    "slantDeg": 14,
+    "width": "normal",
+    "strokes": "uniform",
+    "case": "upper"
+   }
+  },
+  {
+   "text": "NATIONAL",
+   "place": "fuselage",
+   "side": "right",
+   "at": [
+    0.0896,
+    -0.09
+   ],
+   "height": 0.5,
+   "length": 0.228,
+   "color": "blue",
+   "style": "As on the left, reading from its aft end, the block aft of it.",
+   "confidence": "high",
+   "sourceRefs": [
+    0
+   ],
+   "type": {
+    "similar": [
+     "Futura Extra Bold Oblique",
+     "Helvetica Neue Black Italic"
+    ],
+    "weight": 800,
+    "slantDeg": 14,
+    "width": "normal",
+    "strokes": "uniform",
+    "case": "upper"
+   }
+  },
+  {
+   "text": "www.nationalairlines.aero",
+   "place": "fuselage",
+   "at": [
+    0.089,
+    -0.53
+   ],
+   "height": 0.16,
+   "length": 0.14,
+   "color": "blue",
+   "style": "Small plain sans under the title's front half.",
+   "confidence": "medium",
+   "sourceRefs": [
+    0,
+    1
+   ],
+   "type": {
+    "similar": [
+     "Arial",
+     "Helvetica"
+    ],
+    "weight": 400,
+    "slantDeg": 0,
+    "width": "normal",
+    "strokes": "uniform",
+    "case": "mixed"
+   }
+  },
+  {
+   "text": "We Deliver The World",
+   "place": "fuselage",
+   "at": [
+    0.618,
+    0.2
+   ],
+   "height": 0.17,
+   "length": 0.124,
+   "color": "white",
+   "style": "Plain sans in white on the blue, above the upper white band.",
+   "confidence": "medium",
+   "sourceRefs": [
+    0,
+    1
+   ],
+   "type": {
+    "similar": [
+     "Arial",
+     "Helvetica"
+    ],
+    "weight": 400,
+    "slantDeg": 0,
+    "width": "normal",
+    "strokes": "uniform",
+    "case": "mixed"
+   }
+  }
+ ],
+ "logos": [],
+ "notes": "Measured on the right side of N952CA (2022-08-27, fitted to shapes/B744-passenger.json, the 747-400BCF's body); the fit's residuals are about 0.4 m, and door 3 sits about 1 m further aft in the photo than the fit puts it, so positions over the wing may be up to 0.015 forward. The camera is below, so the crown isn't seen: where the red stripe, the blue's front edge and the white bands meet the crown is extrapolated from their slope (red at x 0.565-0.574, blue at 0.582; the white bands where the fin's own bands start, about 0.83-0.88). The blue's front edge below the wing root, and where it reaches the belly (about 0.43), are hidden by the wing and read from a photo from below (N952CA, 2020): low confidence. The red stripe and the blue's edge run on down behind the wing from the right; on N919CA's left (level) the red ends at the wing root, about y -0.55, just ahead of door 3: drawn so. The lower white band's forward point (x about 0.535) is hidden by the flaps on the right and read by eye on N919CA's left side. The left side's title and block are N952CA's right-side sizes in the left's order (block ahead), placed by eye on N919CA: not measured. Here 'NATIONAL' runs about 6 times its cap height (0.228 long, caps 0.50), shorter than NCR/standard's 0.29 on the -400F: worth a check there. The winglets are white with blue stripes like the fin's (stripes not drawn). The fin is mirrored (N919CA's right face matches N952CA's left-flipped). N952CA has blue engines (2017-2022). N919CA's engines change with engine swaps: blue in 2018-02 and 2022-05, silver (unpainted) in 2022-08 and 2023-03, and planespotters' newest N919CA photo (undated, at night) looks to show blue ones: engines drawn blue. Colours as NCR/standard's (the blue and red match by eye in sunlit photos). The registration on the aft body isn't drawn.",
+ "history": "New in pack 13 (2026-12-13). The scheme has flown on N952CA since at least 2017 and on N919CA since at least 2018-02 (Commons photos; in 2018-09 N919CA also wore NAVITRANS titles on the nose for a customer, not seen in 2022 photos)."
+}

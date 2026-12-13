@@ -1,0 +1,158 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "white-titles",
+  "airline": "CKS",
+  "name": "All white with small titles",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "B77L",
+  "description": "An all-white 777F, fin and engines white too, with only small black 'KALITTA AIR' titles and the bar emblems at each end, over the forward fuselage behind the first door. No red and gold bands. Seen on N793CK and N794CK.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kalitta_Air_N794CK_run_K4237(Hong_Kong_International_Airport_to_United_States_Ted_Stevens_Anchorage_International_Airport)_06-08-2025(2).jpg",
+      "title": "Kalitta Air N794CK run K4237(...) 06-08-2025(2).jpg (CC BY-SA 4.0, LN9267)",
+      "accessed": "2026-12-13",
+      "note": "777F N794CK, right side, level, at Hong Kong, 2025-08-06: the white fin and engines, the small title and bars. Read off the photo against the nose and the fin's root (47 px/m, near side-on), not fitted."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kalitta_Air_N794CK_run_K4201(Hong_Kong_International_Airport_to_United_States_Ted_Stevens_Anchorage_International_Airport)_31-05-2026(1).jpg",
+      "title": "Kalitta Air N794CK run K4201(...) 31-05-2026(1).jpg (CC BY-SA 4.0, LN9267)",
+      "accessed": "2026-12-13",
+      "note": "N794CK climbing at Hong Kong, 2026-05-31: still all white with the small titles."
+    },
+    {
+      "url": "https://www.planespotters.net/photo/2011052/",
+      "title": "planespotters.net photo 2011052 of N793CK (reference photo, not openly licensed)",
+      "accessed": "2026-12-13",
+      "note": "N793CK, a 777F, landing: all white, white fin, the same small titles. Undated (the newest planespotters photo of it). Evidence only."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F6",
+      "official": false
+    },
+    "red": {
+      "hex": "#C8102E",
+      "official": false,
+      "name": "Kalitta red"
+    },
+    "gold": {
+      "hex": "#D9A23A",
+      "official": false,
+      "name": "Kalitta gold"
+    },
+    "black": {
+      "hex": "#1C1C1C",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "hidden",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "titles": [
+    {
+      "text": "KALITTA AIR",
+      "place": "fuselage",
+      "at": [
+        0.167,
+        0.03
+      ],
+      "height": 0.22,
+      "length": 0.146,
+      "color": "black",
+      "style": "Kalitta's wide flared capitals, small, just above the window line behind the first door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Friz Quadrata Bold",
+          "Optima Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    }
+  ],
+  "logos": [
+    {
+      "mark": "CKS/speed-bars",
+      "place": "fuselage",
+      "at": [
+        0.147,
+        0.14
+      ],
+      "height": 0.25,
+      "colors": [
+        "black",
+        "gold"
+      ],
+      "description": "The bar emblem ahead of 'KALITTA'.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "CKS/speed-bars",
+      "place": "fuselage",
+      "at": [
+        0.33,
+        0.14
+      ],
+      "height": 0.25,
+      "colors": [
+        "black",
+        "gold"
+      ],
+      "description": "The bar emblem after 'AIR', facing aft.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "notes": "Measured by eye on N794CK's right side (a near side-on photo; scale from the nose to the fin's root): letters x 0.167-0.313, caps about 0.7 m, the bars centred at 0.147 and 0.33. N793CK's place is from a spotter photo (evidence only). The registration N793CK flew on a 747-200F (747-222B(SF)) until about 2017 (Commons 2015-17); now on a 777F.",
+  "history": "New in pack 13 (2026-12-13)."
+}

@@ -1,0 +1,135 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "white",
+  "airline": "ABX",
+  "name": "All white",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "B762",
+  "description": "An all-white freighter with no titles: a white fin with a small US flag high up near the leading edge, white nacelles, the registration small over the aft fuselage. How ABX flies a jet that isn't in its own colors (some 767-200s, a 767-300).",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N744AX_B767-200F,_ABX_Air,_Phoenix_02-15-24_(55206382476).jpg",
+      "title": "N744AX B767-200F, ABX Air, Phoenix 02-15-24 (55206382476).jpg (CC BY 4.0)",
+      "accessed": "2026-12-13",
+      "note": "N744AX from the right, side-on, 2024-02-15: fitted to the 767-200's shape with tools/photo_trace.py (flipped nose-left; within 4 px); the flag and registration probed."
+    },
+    {
+      "url": "https://www.planespotters.net/photo/1826396/n745ax-abx-air-boeing-767-232-bdsf",
+      "title": "Planespotters photo 1826396 (N745AX), evidence only",
+      "accessed": "2026-12-13",
+      "note": "N745AX all white with the flag on the fin (the 420 px preview)."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "black": {
+      "hex": "#1C1B22",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    },
+    "flagRed": {
+      "hex": "#B22234"
+    },
+    "flagWhite": {
+      "hex": "#FFFFFF"
+    },
+    "flagBlue": {
+      "hex": "#3C3B6E"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "radome": {
+      "color": "white"
+    },
+    "windows": "hidden",
+    "confidence": "high",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "logos": [
+    {
+      "mark": "UAL/us-flag",
+      "place": "fin",
+      "at": [
+        0.3769,
+        0.6585
+      ],
+      "height": 0.0624,
+      "colors": [
+        "flagRed",
+        "flagWhite",
+        "flagBlue"
+      ],
+      "description": "A small US flag high on the fin, a little ahead of mid-chord, its canton forward.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "N744AX",
+      "place": "fuselage",
+      "registration": true,
+      "at": [
+        0.7836,
+        0.4153
+      ],
+      "height": 0.09,
+      "length": 0.032,
+      "color": "black",
+      "style": "The registration in small black capitals high on the aft fuselage, ahead of the fin.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on N744AX (767-200, 2024). The conversion's plugged windows show as faint outlines on the photo and are hidden here; door 1's outline is red on N744AX (a marking, not drawn). The private layer's ABX/white (2026-12-13, one spotter's photo of N227CY, drawn on the 767-300F) is the same scheme: this measured one can replace it.",
+  "history": "ABX Air flies some jets in plain white between customers' liveries."
+}

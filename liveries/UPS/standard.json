@@ -32,6 +32,18 @@
       "title": "UPS A300 N158UP at Boston Nov 2024 2.jpg (CC BY 4.0, 4300streetcar)",
       "accessed": "2026-11-25",
       "note": "N158UP (A300-600F) left front quarter, 2024-11-05: the sweep still leaves the crown over the wing's root. Looked at, not measured."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N466UP_B757,_UPS,_Boeing_Field_07-15-26_(55440838469).jpg",
+      "title": "N466UP B757, UPS, Boeing Field 07-15-26 (55440838469).jpg (CC BY 4.0, Duncan Kirk)",
+      "accessed": "2026-12-13",
+      "note": "N466UP (757-200PF) right side, near level, 2026-07-15, flipped and fitted to shapes/B752: the gold line's and brown's edges and the title."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N464UP_B757-200F,_UPS,_Boeing_Field_07-14-26.jpg",
+      "title": "N464UP B757-200F, UPS, Boeing Field 07-14-26 (CC BY 4.0, Duncan Kirk)",
+      "accessed": "2026-12-13",
+      "note": "N464UP (757-200PF) left side climbing out, 2026-07-14: the same layout on the left, one 'Worldwide Services' line, no slogan. Looked at, not measured (the fit from below wasn't good)."
     }
   ],
   "palette": {
@@ -276,7 +288,7 @@
       "length": 0.192
     }
   ],
-  "notes": "Drawn from N339UP (767-300F, July 2026). Freighters have no windows. The brown starts as a thin wedge on the crown over the wing. Re-checked 2026-11-15 on N339UP: 'Worldwide Services' runs x 0.153 to 0.345, lowercase 0.77 of the capitals; the gold edge and the brown are curves (smooth), and the brown's outline, which crossed itself, now follows the gold's aft edge only.",
+  "notes": "Drawn from N339UP (767-300F, July 2026). Freighters have no windows. The brown starts as a thin wedge on the crown over the wing. Re-checked 2026-11-15 on N339UP: 'Worldwide Services' runs x 0.153 to 0.345, lowercase 0.77 of the capitals; the gold edge and the brown are curves (smooth), and the brown's outline, which crossed itself, now follows the gold's aft edge only. Checked 2026-12-13 on the 757 (N466UP, 2026-07-15): its sweep and title differ from the 767's fitted by landmarks, so it has a `types.B752` entry.",
   "history": "Replaces Skyarium v1's approximate standard (a few colors from memory). The 2003 livery came with the shield redesign, replacing the 1961 bow-tie shield scheme.",
   "types": {
     "A306": {
@@ -450,6 +462,193 @@
           }
         ]
       }
+    },
+    "B752": {
+      "note": "On the 757 the sweep starts further forward and ends further aft than the 767's fitted by landmarks: the brown leaves the crown at x 0.33 as a thin wedge (the gold shows from 0.39), and the gold line reaches the belly at 0.81-0.84, about 1.5 m further aft than fitted (N466UP, 2026-07-15, right side, fitted to the shape; N464UP's left side alike). 'Worldwide Services' is lower and smaller than the 767's (x 0.126-0.33, cap height 0.25 about y -0.10; the baseline read -0.20 to 0.00 along the run, averaged). Upper edges near the crown are the least certain (seen from 10° below).",
+      "confidence": "medium",
+      "sourceRefs": [
+        4,
+        5
+      ],
+      "fuselage": {
+        "areas": [
+          {
+            "name": "gold edge of the brown sweep",
+            "color": "gold",
+            "points": [
+              [
+                0.329,
+                1
+              ],
+              [
+                0.3875,
+                0.643
+              ],
+              [
+                0.4705,
+                0.6285
+              ],
+              [
+                0.5233,
+                0.5315
+              ],
+              [
+                0.6231,
+                0.3141
+              ],
+              [
+                0.7082,
+                0.0766
+              ],
+              [
+                0.7586,
+                -0.2002
+              ],
+              [
+                0.7951,
+                -0.5196
+              ],
+              [
+                0.8127,
+                -1
+              ],
+              [
+                0.8387,
+                -1
+              ],
+              [
+                0.8281,
+                -0.7275
+              ],
+              [
+                0.8077,
+                -0.344
+              ],
+              [
+                0.7672,
+                -0.021
+              ],
+              [
+                0.7177,
+                0.194
+              ],
+              [
+                0.62,
+                0.43
+              ],
+              [
+                0.5231,
+                0.663
+              ],
+              [
+                0.4704,
+                0.77
+              ],
+              [
+                0.3873,
+                0.78
+              ],
+              [
+                0.345,
+                1
+              ]
+            ],
+            "sourceRefs": [
+              4
+            ],
+            "smooth": true
+          },
+          {
+            "name": "brown sweep: aft fuselage from the crown ahead of the wing down to the belly ahead of the tail",
+            "color": "brown",
+            "points": [
+              [
+                0.345,
+                1
+              ],
+              [
+                0.3873,
+                0.78
+              ],
+              [
+                0.4704,
+                0.77
+              ],
+              [
+                0.5231,
+                0.663
+              ],
+              [
+                0.62,
+                0.43
+              ],
+              [
+                0.7177,
+                0.194
+              ],
+              [
+                0.7672,
+                -0.021
+              ],
+              [
+                0.8077,
+                -0.344
+              ],
+              [
+                0.8281,
+                -0.7275
+              ],
+              [
+                0.8387,
+                -1
+              ],
+              [
+                1,
+                -1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "sourceRefs": [
+              4
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "titles": [
+        {
+          "text": "Worldwide Services",
+          "place": "fuselage",
+          "at": [
+            0.126,
+            -0.1
+          ],
+          "height": 0.25,
+          "color": "brown",
+          "style": "Upright medium sans in brown over the forward fuselage.",
+          "confidence": "medium",
+          "sourceRefs": [
+            4,
+            5
+          ],
+          "type": {
+            "similar": [
+              "Myriad Pro Semibold",
+              "Frutiger Bold"
+            ],
+            "weight": 600,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.77
+          },
+          "length": 0.204
+        }
+      ]
     }
   }
 }

@@ -1,0 +1,80 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "white",
+  "airline": "CKS",
+  "name": "All white (no titles)",
+  "kind": "standard",
+  "confidence": "high",
+  "drawnOn": "B744",
+  "description": "An all-white 747: fuselage, fin and engines white, no titles, no bar emblems, no tail bands. How Kalitta flies its ex-passenger 747-400BCFs N740CK and N741CK (2026).",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N740CK_(55049235219).jpg",
+      "title": "N740CK (55049235219).jpg (CC BY-SA 4.0, Liam Thompson)",
+      "accessed": "2026-12-13",
+      "note": "747-400BCF N740CK climbing out of LAX, 2026-01-17: all white, no titles; the registration on the aft body."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kalitta_Air_747-400(BCF)_N741CK_@_LAX.jpg",
+      "title": "Kalitta Air 747-400(BCF) N741CK @ LAX.jpg (CC BY-SA 4.0, Liam Thompson)",
+      "accessed": "2026-12-13",
+      "note": "N741CK at LAX, 2026-05-03: all white, no titles."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N741CK_(55048074512).jpg",
+      "title": "N741CK (55048074512).jpg (CC BY-SA 4.0, Liam Thompson)",
+      "accessed": "2026-12-13",
+      "note": "N741CK climbing out of LAX, 2026-01-17: all white, fin included."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F6",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "hidden",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "titles": [],
+  "logos": [],
+  "notes": "Only the registration (aft body, small black) is painted; not drawn. Both are ex-passenger 747-400BCFs (the passenger body, its windows plugged); Kalitta may paint them later: re-check each pack.",
+  "history": "New in pack 13 (2026-12-13)."
+}

@@ -1,0 +1,422 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "CVK",
+  "name": "Cavok navy and orange",
+  "kind": "standard",
+  "from": "2013",
+  "confidence": "medium",
+  "drawnOn": "AN12",
+  "description": "A navy body with an orange crown over the flight deck and the wing, an orange nose and chin sweeping back under a navy band through the windows to the belly ahead of the main gear, and an orange underside on the upswept rear fuselage. A navy fin with a white strip along its leading edge and the CAVOK mark (a yellow sun crossed by a white tick over the white name). Orange wings; the nacelles orange at the front, navy behind. 'ANTONOV-12B' (or -12BK, -12BP, each its own) in white italics under the flight deck and the registration on the aft fuselage.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:CVK_Cavok_Air_Antonov_An-12-B_UR-CJN_(28704649841).jpg",
+      "title": "Cavok Air UR-CJN, Antonov An-12B, on approach, 2016-08-05, left side from below (Riik@mctr, CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "The measuring photo (only measurements are taken): fitted to shapes/AN12.json at the nose, tail turret, fin's top and the fuselage's top and bottom 6.6 m back (tools/photo_trace.py; the camera about 20 degrees below). The band's edges, the aft orange's edge, the fin's strip and mark, the titles and the wings and nacelles from below."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cavok_Air,_UR-CKL,_Antonov_An-12BK_(21895844585).jpg",
+      "title": "Cavok Air UR-CKL, Antonov An-12BK, at Tallinn, 2015-10-02, right side (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "A check (flipped nose-left and fitted): the same band and orange, the crown's orange ending over the wing's trailing edge, 'ANTONOV-12BK' under the flight deck and 'UR-CKL' aft; the colors sampled here in sun."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Antonov_An-12B_Cavok_Air_UR-CJN_@_LUX,_2018-06-16-102.jpg",
+      "title": "Antonov An-12B Cavok Air UR-CJN at Luxembourg, 2018-06-16, right front quarter (Jwh, CC BY-SA 3.0 LU)",
+      "accessed": "2026-12-13",
+      "note": "A check: the scheme unchanged in 2018; the orange wing's top and the nacelles' orange fronts."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cavok_Air,_UR-CEZ,_Antonov_An-12B_(52887459628).jpg",
+      "title": "Cavok Air UR-CEZ, Antonov An-12B, 2023-05-04, right side (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "A check: a third airframe in the same scheme in 2023."
+    }
+  ],
+  "palette": {
+    "navy": {
+      "hex": "#16224A",
+      "official": false,
+      "name": "Cavok navy (sampled: #101B3C in sun on the crown, #434862 lit from below)"
+    },
+    "orange": {
+      "hex": "#F25A24",
+      "official": false,
+      "name": "Cavok orange (sampled: #FE572B in sun, #C53311 in shade)"
+    },
+    "white": {
+      "hex": "#F6F6F4"
+    },
+    "sun": {
+      "hex": "#F2C230",
+      "official": false,
+      "name": "the mark's sun (sampled #A18539 in the fin's shade)"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "navy",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "the orange crown: from the nose over the flight deck and back along the top to the wing's trailing edge, above the navy band (its top about 0.5 m above the centerline under the flight deck, rising to the wing's fairing)",
+        "color": "orange",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            -0.04
+          ],
+          [
+            0.0061,
+            0.0918
+          ],
+          [
+            0.0248,
+            0.5056
+          ],
+          [
+            0.0563,
+            0.5515
+          ],
+          [
+            0.1135,
+            0.1773
+          ],
+          [
+            0.1772,
+            0.1452
+          ],
+          [
+            0.241,
+            0.1661
+          ],
+          [
+            0.3366,
+            0.2268
+          ],
+          [
+            0.4322,
+            0.283
+          ],
+          [
+            0.5278,
+            0.3453
+          ],
+          [
+            0.582,
+            0.4069,
+            1
+          ],
+          [
+            0.6,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the orange nose and chin: under the navy band, its lower edge sweeping down from the nose to the belly ahead of the main gear's fairing",
+        "color": "orange",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            -0.04
+          ],
+          [
+            0.0062,
+            -0.1676
+          ],
+          [
+            0.0384,
+            -0.2992
+          ],
+          [
+            0.1152,
+            -0.4868
+          ],
+          [
+            0.2113,
+            -0.6083
+          ],
+          [
+            0.2947,
+            -0.8028
+          ],
+          [
+            0.3333,
+            -0.9482
+          ],
+          [
+            0.3654,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the orange underside of the rear fuselage: from the belly behind the main gear's fairing up the upswept tail to the turret",
+        "color": "orange",
+        "smooth": true,
+        "points": [
+          [
+            0.565,
+            -1
+          ],
+          [
+            0.5705,
+            -0.8165
+          ],
+          [
+            0.5939,
+            -0.4856
+          ],
+          [
+            0.6252,
+            -0.3358
+          ],
+          [
+            0.6886,
+            -0.3042
+          ],
+          [
+            0.7521,
+            -0.2657
+          ],
+          [
+            0.8155,
+            -0.2324
+          ],
+          [
+            0.879,
+            -0.2077
+          ],
+          [
+            0.9426,
+            -0.1694
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "navy",
+    "rudder": "navy",
+    "areas": [
+      {
+        "name": "the white strip along the leading edge, from the dorsal fin's knee to the top",
+        "color": "white",
+        "points": [
+          [
+            0,
+            0.35
+          ],
+          [
+            0.07,
+            0.35
+          ],
+          [
+            0.07,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "orange",
+    "under": "orange",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "stabilizer": {
+    "top": "navy",
+    "under": "navy",
+    "confidence": "low",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "navy",
+    "inletLip": "orange",
+    "areas": [
+      {
+        "name": "the nacelle's orange front, running back along its top half",
+        "color": "orange",
+        "points": [
+          [
+            0,
+            -1
+          ],
+          [
+            0.1,
+            -1
+          ],
+          [
+            0.14,
+            0.1
+          ],
+          [
+            0.42,
+            0.2
+          ],
+          [
+            0.46,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      }
+    ],
+    "confidence": "low",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "CVK/logo",
+      "place": "fin",
+      "at": [
+        0.5,
+        0.53
+      ],
+      "height": 0.3,
+      "colors": [
+        "sun",
+        "white"
+      ],
+      "description": "Cavok's mark: a yellow sun disc crossed by a white tick (the V of the name) over 'CAVOK' in white bold capitals. Not drawn yet (no mark in the set).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "ANTONOV-12B",
+      "place": "fuselage",
+      "at": [
+        0.06,
+        -0.05
+      ],
+      "height": 0.2,
+      "length": 0.06,
+      "color": "white",
+      "style": "The type's name in white italic capitals on the navy band under the flight deck, about 2.0 to 4.0 m back, 0.27 m caps; each airframe letters its own variant (UR-CJN 'ANTONOV-12B', UR-CKL 'ANTONOV-12BK').",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Italic",
+          "Arial Bold Italic"
+        ],
+        "weight": 700,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "UR-CJN",
+      "registration": true,
+      "place": "fuselage",
+      "at": [
+        0.61,
+        0.07
+      ],
+      "height": 0.17,
+      "length": 0.05,
+      "color": "white",
+      "style": "The registration in white italic capitals on the navy aft fuselage just behind the last window, about 0.3 m caps (UR-CJN's left side from 19.9 m back, UR-CKL's right from 21.6 m: placed between).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Italic",
+          "Arial Bold Italic"
+        ],
+        "weight": 700,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured off the UR-CJN approach photo (left side, from about 20 degrees below) fitted to shapes/AN12.json, checked on UR-CKL's right side at Tallinn. The navy band's top runs about 0.45-0.55 m above the centerline from under the flight deck to the wing, rising to 1.2 m at the wing's fairing where the orange crown ends (19.3 m back; its aft edge up to the crown is placed, not measured: the wing hides it). The band's bottom sweeps from 0.3 m below the centerline at the nose to the belly 12.1 m back. The aft orange's edge rises from the belly 18.9 m back to the tail turret's middle, about 0.25 m below the centerline at 23 m. The fin's white strip is about 7% of the chord at the leading edge from 0.35 of its height (the dorsal fin's knee) to the top. UR-CJN's approach photo shows an orange-red cap on the fin's top and red tailplane leading edges that UR-CKL's photo doesn't: left out. The titles' heights are UR-CKL's (the ground photo), their places along the body UR-CJN's. The spinners are white or silver on the photos and the propeller blades blue; neither can be said here (a spinner wears the cowling's navy). The navigator's glazed nose and the tail turret's glazing aren't drawn (the shape has neither as glass). Small serial numbers on the fin's root (01348006 on UR-CJN) aren't drawn.",
+  "commonest": true
+}

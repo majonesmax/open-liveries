@@ -1,0 +1,880 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "parabola",
+  "airline": "DLH",
+  "name": "Parabola retro (1950s Super Star)",
+  "kind": "retro",
+  "from": "2026-02",
+  "commemorates": "Lufthansa's centenary (1926-2026): the 1950s 'parabola' scheme of its L-1649 Super Star.",
+  "confidence": "medium",
+  "drawnOn": "A321",
+  "description": "Cream upper body over silver-grey, divided by a blue window band with thin orange pinstripes above and below, nose to tail. At the front the band sweeps down round the nose into a blue parabola edged in orange, holding a yellow crescent and a silver center with a small blue crane. A black radome. Spaced blue serif capitals 'LUFTHANSA' over the windows, a gold and blue star across the band aft, and 'SUPER STAR' in red italic capitals under it. Cream fin with a blue band across its upper third and a yellow disc carrying the crane, the German flag and the registration below.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A321-231_(c-n_4085,_D-AISZ)_2026-04-06_Andre_Gerwing_Collection_ID_028219.jpg",
+      "title": "Airbus A321-231 (c-n 4085, D-AISZ) 2026-04-06 Andre Gerwing Collection ID 028219.jpg (André Gerwing, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "Left side on approach, 2026-04-06, nearly level (camera 8° below): the measuring photo. Fitted to shapes/A321.json (tools/photo_trace.py: nose, tail cone, fin tip, doors 1 and 4; within 3 px of 1920). Band, pinstripes, parabola, crescent, titles and the fin's band and disc read off pixel columns and probed. Overcast and backlit: the black radome reflects the sky and reads white here."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:D-AISZ_AIRCRAFT_Airbus_A321-231_-1c.jpg",
+      "title": "D-AISZ AIRCRAFT Airbus A321-231 -1c.jpg (Sg1959, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "Left side, three-quarter front, in sun, 2026-06-20 (with -1a, -1b, -1d from the same approach): the black radome, the star, the colours."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A321-231_(c-n_4085,_D-AISZ)_2026-03-06_Andre_Gerwing_Collection_ID_027984.jpg",
+      "title": "Airbus A321-231 (c-n 4085, D-AISZ) 2026-03-06 Andre Gerwing Collection ID 027984.jpg (André Gerwing, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "Right side, 2026-03-06: the same layout mirrored ('LUFTHANSA' over the wing, the star and 'SUPER STAR' aft, the parabola at the nose)."
+    },
+    {
+      "url": "https://business.lufthansagroup.com/gb/en/program/experts/news/lufthansa-flies-in-historic-parabola-design",
+      "title": "Lufthansa flies in historic parabola design (Lufthansa, 2026)",
+      "accessed": "2026-12-13",
+      "note": "Lufthansa's own note: the A321 in the 1950s 'parabola' design for the centenary. Text only, nothing measured."
+    }
+  ],
+  "palette": {
+    "cream": {
+      "hex": "#F4F1E4",
+      "official": false
+    },
+    "silver": {
+      "hex": "#A9B0B7",
+      "name": "silver-grey lower body",
+      "official": false
+    },
+    "blue": {
+      "hex": "#0A2A6B",
+      "name": "retro blue",
+      "official": false
+    },
+    "yellow": {
+      "hex": "#F2A900",
+      "official": false
+    },
+    "orange": {
+      "hex": "#E08A1E",
+      "name": "orange pinstripes",
+      "official": false
+    },
+    "red": {
+      "hex": "#C0202E",
+      "official": false
+    },
+    "black": {
+      "hex": "#15181D",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#BFC4C9",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    },
+    "white": {
+      "hex": "#FFFFFF",
+      "name": "the star's thin outline",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "cream",
+    "radome": {
+      "color": "black",
+      "to": 0.0205
+    },
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "silver-grey: the lower body under the band, and round the nose behind the radome below the cockpit",
+        "color": "silver",
+        "points": [
+          [
+            0.0205,
+            -1.0,
+            1
+          ],
+          [
+            0.0208,
+            0.3616,
+            1
+          ],
+          [
+            0.051,
+            0.0422
+          ],
+          [
+            0.1646,
+            0.0064
+          ],
+          [
+            0.3102,
+            0.095
+          ],
+          [
+            0.4265,
+            0.1187
+          ],
+          [
+            0.6884,
+            0.1433
+          ],
+          [
+            0.8047,
+            0.0497
+          ],
+          [
+            0.8746,
+            -0.0483
+          ],
+          [
+            0.9991,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "the orange pinstripe on the band's top edge and the orange outline round the parabola, to its lower arm's end on the belly",
+        "color": "orange",
+        "points": [
+          [
+            0.9993,
+            0.4525
+          ],
+          [
+            0.8748,
+            0.2397
+          ],
+          [
+            0.805,
+            0.296
+          ],
+          [
+            0.6653,
+            0.3515
+          ],
+          [
+            0.4268,
+            0.3308
+          ],
+          [
+            0.3104,
+            0.3026
+          ],
+          [
+            0.2173,
+            0.2938
+          ],
+          [
+            0.13,
+            0.2636
+          ],
+          [
+            0.1067,
+            0.2344
+          ],
+          [
+            0.088,
+            0.2048
+          ],
+          [
+            0.0757,
+            0.1738
+          ],
+          [
+            0.064,
+            0.1189
+          ],
+          [
+            0.0539,
+            0.032
+          ],
+          [
+            0.0462,
+            -0.0983
+          ],
+          [
+            0.0438,
+            -0.2583
+          ],
+          [
+            0.0454,
+            -0.4196
+          ],
+          [
+            0.0516,
+            -0.5846
+          ],
+          [
+            0.0626,
+            -0.7198
+          ],
+          [
+            0.0811,
+            -0.8098
+          ],
+          [
+            0.1114,
+            -0.8627
+          ],
+          [
+            0.1114,
+            -1.0,
+            1
+          ],
+          [
+            1.0,
+            -1.0,
+            1
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the blue window band from the tail cone, sweeping down at door 1 into the parabola round the nose and back along the belly",
+        "color": "blue",
+        "points": [
+          [
+            0.9992,
+            0.2069
+          ],
+          [
+            0.8748,
+            0.201
+          ],
+          [
+            0.805,
+            0.2638
+          ],
+          [
+            0.6653,
+            0.3218
+          ],
+          [
+            0.4268,
+            0.3019
+          ],
+          [
+            0.3104,
+            0.2746
+          ],
+          [
+            0.2173,
+            0.266
+          ],
+          [
+            0.13,
+            0.2363
+          ],
+          [
+            0.1066,
+            0.2072
+          ],
+          [
+            0.0891,
+            0.175
+          ],
+          [
+            0.0774,
+            0.1418
+          ],
+          [
+            0.0657,
+            0.0852
+          ],
+          [
+            0.0557,
+            0.0057
+          ],
+          [
+            0.048,
+            -0.115
+          ],
+          [
+            0.0455,
+            -0.263
+          ],
+          [
+            0.0471,
+            -0.4071
+          ],
+          [
+            0.0534,
+            -0.5516
+          ],
+          [
+            0.0638,
+            -0.6681
+          ],
+          [
+            0.0823,
+            -0.7522
+          ],
+          [
+            0.1114,
+            -0.8016
+          ],
+          [
+            0.1114,
+            -1.0,
+            1
+          ],
+          [
+            1.0,
+            -1.0,
+            1
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the yellow crescent inside the parabola: thickest at the front, its upper arm running aft under the band and thinning into the lower pinstripe by door 2's aft edge, its lower arm along the belly",
+        "color": "yellow",
+        "points": [
+          [
+            0.3102,
+            0.1112,
+            1
+          ],
+          [
+            0.2578,
+            0.1095
+          ],
+          [
+            0.1938,
+            0.0876
+          ],
+          [
+            0.1647,
+            0.0617
+          ],
+          [
+            0.1472,
+            0.0334
+          ],
+          [
+            0.1297,
+            -0.0046
+          ],
+          [
+            0.1121,
+            -0.0631
+          ],
+          [
+            0.1004,
+            -0.1307
+          ],
+          [
+            0.0933,
+            -0.2186
+          ],
+          [
+            0.0914,
+            -0.3215
+          ],
+          [
+            0.0942,
+            -0.4226
+          ],
+          [
+            0.1011,
+            -0.5203
+          ],
+          [
+            0.1127,
+            -0.6158
+          ],
+          [
+            0.1289,
+            -0.6973
+          ],
+          [
+            0.1434,
+            -0.7623,
+            1
+          ],
+          [
+            0.1319,
+            -0.6208
+          ],
+          [
+            0.1163,
+            -0.5067
+          ],
+          [
+            0.11,
+            -0.4121
+          ],
+          [
+            0.1095,
+            -0.3066
+          ],
+          [
+            0.1166,
+            -0.1999
+          ],
+          [
+            0.1266,
+            -0.114
+          ],
+          [
+            0.1413,
+            -0.0459
+          ],
+          [
+            0.1646,
+            0.0064
+          ],
+          [
+            0.1937,
+            0.0397
+          ],
+          [
+            0.2578,
+            0.0772
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the parabola's silver center inside a thin blue crescent, and the silver lower body aft of it",
+        "color": "silver",
+        "points": [
+          [
+            0.9991,
+            -1.0
+          ],
+          [
+            0.8746,
+            -0.0483
+          ],
+          [
+            0.8047,
+            0.0497
+          ],
+          [
+            0.6884,
+            0.1433
+          ],
+          [
+            0.4265,
+            0.1187
+          ],
+          [
+            0.3102,
+            0.095
+          ],
+          [
+            0.3102,
+            0.091,
+            1
+          ],
+          [
+            0.2578,
+            0.0692
+          ],
+          [
+            0.2228,
+            0.0534
+          ],
+          [
+            0.1646,
+            -0.0092
+          ],
+          [
+            0.1412,
+            -0.0693
+          ],
+          [
+            0.1283,
+            -0.1458
+          ],
+          [
+            0.1195,
+            -0.2488
+          ],
+          [
+            0.1164,
+            -0.3495
+          ],
+          [
+            0.1192,
+            -0.4576
+          ],
+          [
+            0.1278,
+            -0.5662
+          ],
+          [
+            0.1394,
+            -0.654
+          ],
+          [
+            0.151,
+            -0.7576
+          ],
+          [
+            0.151,
+            -1.0,
+            1
+          ],
+          [
+            1.0,
+            -1.0,
+            1
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the orange pinstripe under the band, from the crescent's upper arm to the tail cone",
+        "color": "orange",
+        "points": [
+          [
+            0.3102,
+            0.1194
+          ],
+          [
+            0.4266,
+            0.1434
+          ],
+          [
+            0.6884,
+            0.1685
+          ],
+          [
+            0.8048,
+            0.0774
+          ],
+          [
+            0.8746,
+            -0.014
+          ],
+          [
+            0.9991,
+            -1.0
+          ],
+          [
+            0.9991,
+            -1.0
+          ],
+          [
+            0.8746,
+            -0.0483
+          ],
+          [
+            0.8047,
+            0.0497
+          ],
+          [
+            0.6884,
+            0.1433
+          ],
+          [
+            0.4265,
+            0.1187
+          ],
+          [
+            0.3102,
+            0.095
+          ]
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "cream",
+    "areas": [
+      {
+        "name": "the blue band across the fin's upper third, its top a little below the tip",
+        "color": "blue",
+        "points": [
+          [
+            -0.05,
+            0.5082
+          ],
+          [
+            1.05,
+            0.5049
+          ],
+          [
+            1.05,
+            0.8586
+          ],
+          [
+            -0.05,
+            0.8531
+          ]
+        ]
+      },
+      {
+        "name": "the yellow disc in the band, cut off by the trailing edge (an oval from the side, its forward edge about 40% back)",
+        "color": "yellow",
+        "points": [
+          [
+            0.2071,
+            0.7291
+          ],
+          [
+            0.2604,
+            0.7566
+          ],
+          [
+            0.324,
+            0.7797
+          ],
+          [
+            0.4037,
+            0.794
+          ],
+          [
+            0.4867,
+            0.8083
+          ],
+          [
+            0.583,
+            0.8138
+          ],
+          [
+            0.6766,
+            0.8237
+          ],
+          [
+            0.7767,
+            0.8292
+          ],
+          [
+            0.8785,
+            0.8347
+          ],
+          [
+            1.05,
+            0.8363
+          ],
+          [
+            1.05,
+            0.519
+          ],
+          [
+            1.05,
+            0.5262
+          ],
+          [
+            0.9459,
+            0.5339
+          ],
+          [
+            0.8692,
+            0.5417
+          ],
+          [
+            0.7887,
+            0.5538
+          ],
+          [
+            0.709,
+            0.5615
+          ],
+          [
+            0.6247,
+            0.5737
+          ],
+          [
+            0.5381,
+            0.5858
+          ],
+          [
+            0.4448,
+            0.6024
+          ],
+          [
+            0.3381,
+            0.6277
+          ],
+          [
+            0.2599,
+            0.6715
+          ]
+        ],
+        "smooth": true
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "silver",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "DLH/crane",
+      "place": "fin",
+      "at": [
+        0.7006,
+        0.686
+      ],
+      "height": 0.106,
+      "colors": [
+        "blue"
+      ],
+      "description": "The blue crane (wings raised, neck forward) on the yellow disc, without a ring: DLH/crane, the retro crane as Lufthansa paints it (traced off D-ABYT's disc; the same artwork as D-AIDV's 2010s retro fin).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "CFG/flag-germany",
+      "place": "fin",
+      "at": [
+        0.4993,
+        0.4335
+      ],
+      "height": 0.071,
+      "colors": [
+        "#000000",
+        "#DD0000",
+        "#FFCE00"
+      ],
+      "description": "The German flag under the band.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "DLH/crane",
+      "place": "fuselage",
+      "at": [
+        0.1788,
+        -0.2306
+      ],
+      "height": 0.175,
+      "colors": [
+        "blue"
+      ],
+      "description": "A small blue crane flying forward in the parabola's silver center, behind the crescent (DLH/crane).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "DLH/super-star",
+      "place": "fuselage",
+      "at": [
+        0.716,
+        0.1992
+      ],
+      "height": 0.63,
+      "colors": [
+        "white",
+        "yellow",
+        "blue",
+        "red"
+      ],
+      "description": "The 'Super Star' group over the wing's trailing edge: a five-pointed star across the band, a thin white outline, each point split gold and blue as a pinwheel, over 'SUPER STAR' in red italic capitals with tall initials (the lettering reads forwards on both sides; the star is mirrored on the right, as painted). Mark slots: outline, gold, blue, red. Sized so the lettering runs the 4.14 m the title did, its foot on the title's baseline.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "LUFTHANSA",
+      "place": "fuselage",
+      "at": [
+        0.2854,
+        0.3509
+      ],
+      "height": 0.186,
+      "length": 0.3358,
+      "color": "blue",
+      "style": "Widely spaced blue serif capitals over the windows from door 2 to over the wing, as on the 1950s Constellations.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Trajan Pro",
+          "Times New Roman Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "D-AISZ",
+      "registration": true,
+      "place": "fin",
+      "at": [
+        0.406,
+        0.3201
+      ],
+      "height": 0.04,
+      "length": 0.2601,
+      "color": "blue",
+      "style": "The registration in small blue capitals under the flag.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "One jet, D-AISZ (from February 2026). Measured on the 2026-04-06 left-side photo; the right side matches it mirrored in the 2026-03-06 photo. The lower arm of the parabola and the crescent run into the belly's shadow in every photo: their ends on the belly are drawn where the light runs out, not seen. Not measured: the cream/silver split ahead of the parabola under the cockpit (drawn level at the band's front), the small markings on the nacelles. Marks needed: DLH/crane (the crane alone), DLH/super-star.",
+  "history": "Lufthansa's 1950s scheme for its Super Constellations and L-1649A Super Stars, named for the parabola at the nose."
+}

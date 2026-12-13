@@ -3,6 +3,77 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.13.3
+
+Compared with 2026.12.13.2. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 88 shapes.
+
+### Schemes
+
+- Adds 17 schemes:
+  - `ABX/swoosh` ABX Air (swoosh A, white fin)
+  - `ABX/white` All white
+  - `CKS/white` All white (no titles)
+  - `CKS/white-titles` All white with small titles
+  - `CPA/spirit-of-hong-kong-80` Spirit of Hong Kong (80th Anniversary Edition)
+  - `CVK/standard` Cavok navy and orange
+  - `DLH/parabola` Parabola retro (1950s Super Star)
+  - `FDX/feeder` FedEx Feeder
+  - `GNQ/standard` Government of Equatorial Guinea (P4-SKN, navy and gold)
+  - `GXA/global-crossing-retro` Global Crossing retro
+  - `GXA/topflight` Top Flight Air Charters
+  - `GXA/white-blue-fin` White with a light blue fin
+  - `KSZ/globalx-body` Sunrise Airways on GlobalX's body
+  - `KSZ/standard` Sunrise Airways
+  - `NCR/blue-rear` National (blue rear body)
+  - `TSU/standard` IFL Group
+  - `WJA/sunwing-flysunwing` Sunwing (flysunwing.com titles)
+- Changes 10 schemes (the fields that differ):
+  - `AAY/raider-nation` Raider Nation: description, sources, palette, fuselage, logos, notes
+  - `CKS/standard` Kalitta Air (red and gold tail): sources, notes, types
+  - `DLH/retro` Retro (1970s scheme): description, logos, titles, types
+  - `FDX/standard` FedEx Express (1994 livery): sources, notes, types
+  - `GTI/standard` Atlas Air (globe tail): confidence, sources, fuselage, titles, notes
+  - `JBU/peacock` This Peacock Can Fly (Peacock): logos
+  - `NCA/standard` Nippon Cargo Airlines (blue): sources, fin, titles, notes
+  - `NCR/standard` National: notes
+  - `RZN/standard` Gridiron Air 777 scheme: drawnOn, sources, notes, history
+  - `UPS/standard` 2003 livery: sources, notes, types
+
+### Airframes
+
+- Tags 69 airframes. Untags 2 airframes. Moves 1 airframe to another scheme. Updates the records of 4 airframes. By airline:
+  - `ABX` ABX Air: tags 9 airframes (N740AX, N744AX, N745AX, N749AX, N750AX, N767AX, N774AX, N783AX, N797AX).
+  - `CKS` Kalitta Air: tags 7 airframes (N708CK, N712CK, N740CK, N741CK, N745CK, N793CK, N794CK).
+  - `CPA` Cathay Pacific: tags 1 airframe (B-KQU).
+  - `CSB` CSB: tags 5 airframes (N283CM, N751CS, N753CS, N754CS, N761CK). Updates the records of 1 airframe.
+  - `CVK` Cavok Air: tags 3 airframes (UR-CEZ, UR-CJN, UR-CKL).
+  - `DLH` Lufthansa: tags 1 airframe (D-AISZ).
+  - `GNQ` Government of Equatorial Guinea: tags 1 airframe (P4-SKN).
+  - `GTI` Atlas Air: untags 2 airframes (N5147A, N5153A).
+  - `GXA` GlobalX: tags 4 airframes (N289GX, N291GX, N628VA, N837VA). Moves 1 airframe to another scheme (N630VA to `GXA/topflight`). Updates the records of 1 airframe.
+  - `NCR` National Airlines: tags 4 airframes (N702CA, N756CA, N919CA, N952CA).
+  - `RZN` Gridiron Air: tags 3 airframes (N860DA, N865DA, N866DA).
+  - `SCX` Sun Country Airlines: tags 14 airframes (N5113A, N5147A, N5153A, N5167A, N5209A, N5227A, N5237A, N5261A, N5479A, N5683A, N7907A, N7919A and 2 more). Updates the records of 2 airframes.
+  - `TSU` IFL Group: tags 4 airframes (N811FL, N821FL, N831FL, N841FL).
+  - `WJA` WestJet: tags 13 airframes (C-FFPH, C-FMXA, C-FPRP, C-FTXE, C-FTXF, C-FYJD, C-FYXC, C-FZXI, C-GBZS, C-GLRN, C-GMXH, C-GNCH and 1 more).
+
+### Shapes
+
+- Adds `A400` Airbus A400M Atlas.
+- Adds `AN12` Antonov An-12.
+- Adds `AT43` ATR 42-300 (42-200/-300/-320).
+- Adds `AT73` ATR 72-200 (72-201/-202, 72-211/-212).
+- Adds `B762` Boeing 767-200 (passenger), plain wingtips.
+
+### Airlines and operators
+
+- Adds 4 airlines: `CVK` Cavok Air, `GNQ` Government of Equatorial Guinea, `KSZ` Sunrise Airways, `TSU` IFL Group.
+- Adds 1 operator: `MTN` wears `FDX/feeder`.
+
+### Docs and tools
+
+- Changes `tools/trace/b762/front.anchors.json`, `tools/trace/b762/plan.anchors.json`, `tools/trace/b762/recipe.json`, `tools/trace/b762/side.anchors.json`.
+
 ## 2026.12.13.2
 
 Compared with 2026.12.13. Totals: 448 schemes (427 drawn) from 218 airlines. 1684 tagged airframes. 83 shapes.

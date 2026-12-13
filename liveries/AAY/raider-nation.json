@@ -7,7 +7,7 @@
   "from": "2021-09-08",
   "confidence": "medium",
   "drawnOn": "A319",
-  "description": "Allegiant's A319 N328NV for the Las Vegas Raiders, in the team's silver and black: the forward fuselage metallic silver with 'allegiant' in black and the orange-and-yellow sun; Allegiant's ribbon behind the wing as a narrow lighter silver band rising from the belly behind the wing toward the crown; everything aft of it black, carrying the Raiders' shield over the rear windows ahead of the aft door and the registration in white under the door; Allegiant's sunburst tail in silver on black; black engines lettered 'RAIDER NATION' in white; silver wingtip fences.",
+  "description": "Allegiant's A319 N328NV for the Las Vegas Raiders, in the team's silver and black: the forward fuselage metallic silver with 'allegiant' in black and the orange-and-yellow sun; Allegiant's ribbon behind the wing as a near-white band rising from the belly behind the wing to the crown over it, a darker gray strip along its front edge below the windows; everything aft of it black, carrying the Raiders' shield over the rear windows ahead of the aft door and the registration in white under the door; Allegiant's sunburst tail in silver on black; black engines lettered 'RAIDER NATION' in white; silver wingtip fences.",
   "sources": [
     {
       "url": "https://commons.wikimedia.org/wiki/File:N328NV_Allegiant_Air_2006_Airbus_A319-112_C_N_2821_%22Raider_Nation%22_(52072623230).jpg",
@@ -28,10 +28,10 @@
       "note": "Allegiant's standard A319 tail (N320NV, 2026-05-07): the seven rays and the halftone toward the lower aft corner, as measured for the standard scheme; reused here and checked by eye against this scheme's photos."
     },
     {
-      "url": "https://raiders.com/news/allegiant-kicks-off-football-season-with-raider-nation-nfl-aircraft-2021",
-      "title": "Las Vegas Raiders: Allegiant kicks off football season with Raider Nation NFL aircraft (2021-09-08)",
-      "accessed": "2026-12-03",
-      "note": "The team's article on the unveiling: Allegiant's 'flowing ribbon encircling the fuselage, prominent logo and sunburst tail' washed in silver and black; 'the silver metallic paint was carefully matched to the team's distinctive helmets'; 'the engine cowlings call out Raider Nation'; named 'The Autumn Wind'. Evidence only (no image measured)."
+      "url": "https://www.raiders.com/news/allegiant-kicks-off-football-season-with-raider-nation-nfl-aircraft-2021",
+      "title": "Raiders.com: Allegiant kicks off football season with Raider Nation NFL aircraft (2021), the team's article and unveiling photo gallery (team press images)",
+      "accessed": "2026-12-13",
+      "note": "The team's article and its gallery from the unveiling at Las Vegas, 2021-09-08: the left side close up over the shield and aft door, the left side three-quarter from ahead, the forward fuselage and engine side-on, the right side at night, and the team's own shield artwork. The ribbon's two tones (a near-white band with a darker gray strip along its front edge below the windows), the shield's colors (white outline, lettering and swords on the black, the figure in silver) and the engine lettering read off them; the right side matches the left. The silver was 'carefully matched to the team's distinctive helmets'; the engines 'call out Raider Nation'."
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:N302NV_FLL_Landing_28R_G4_A319_112_Vegas_Golden_Knights_Small_(54418257538).png",
@@ -47,9 +47,9 @@
       "name": "Raiders silver (metallic)"
     },
     "ribbon": {
-      "hex": "#CDCFD2",
+      "hex": "#E2E4E7",
       "official": false,
-      "name": "lighter silver ribbon"
+      "name": "near-white silver ribbon"
     },
     "black": {
       "hex": "#1B1C21",
@@ -121,6 +121,11 @@
     "lip": {
       "hex": "#C9CDD2",
       "official": false
+    },
+    "strip": {
+      "hex": "#7A7D82",
+      "official": false,
+      "name": "darker gray strip along the ribbon's front edge"
     }
   },
   "finish": "metallic",
@@ -128,7 +133,82 @@
     "base": "silver",
     "areas": [
       {
-        "name": "lighter silver ribbon and everything aft of it (the black paints over its rear)",
+        "name": "darker gray strip along the ribbon's front edge, from the window line (where it starts as a point) down round the belly, and everything aft of it",
+        "color": "strip",
+        "points": [
+          [
+            0.4835,
+            1.0
+          ],
+          [
+            0.51807,
+            0.47707
+          ],
+          [
+            0.55263,
+            0.23584
+          ],
+          [
+            0.5659,
+            0.15311
+          ],
+          [
+            0.584,
+            0.0
+          ],
+          [
+            0.6,
+            -0.15
+          ],
+          [
+            0.611,
+            -0.25
+          ],
+          [
+            0.62,
+            -0.33
+          ],
+          [
+            0.628,
+            -0.42
+          ],
+          [
+            0.635,
+            -0.5
+          ],
+          [
+            0.641,
+            -0.6
+          ],
+          [
+            0.646,
+            -0.7
+          ],
+          [
+            0.651,
+            -0.85
+          ],
+          [
+            0.655,
+            -1.0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          3
+        ]
+      },
+      {
+        "name": "near-white ribbon and everything aft of it (the black paints over its rear)",
         "color": "ribbon",
         "points": [
           [
@@ -148,67 +228,35 @@
             0.15311
           ],
           [
-            0.58363,
-            0.04788
+            0.584,
+            0.0
           ],
           [
-            0.60136,
-            -0.05583
+            0.6025,
+            -0.13
           ],
           [
-            0.60851,
-            -0.09932
+            0.6224,
+            -0.272
           ],
           [
-            0.6315,
-            -0.24566
+            0.6355,
+            -0.37
           ],
           [
-            0.63664,
-            -0.28298
+            0.6475,
+            -0.47
           ],
           [
-            0.64178,
-            -0.32164
+            0.664,
+            -0.63
           ],
           [
-            0.65092,
-            -0.39886
+            0.672,
+            -0.78
           ],
           [
-            0.65491,
-            -0.4352
-          ],
-          [
-            0.65889,
-            -0.47369
-          ],
-          [
-            0.66288,
-            -0.51488
-          ],
-          [
-            0.66687,
-            -0.55953
-          ],
-          [
-            0.67086,
-            -0.60884
-          ],
-          [
-            0.67485,
-            -0.6649
-          ],
-          [
-            0.67884,
-            -0.73192
-          ],
-          [
-            0.68242,
-            -0.81062
-          ],
-          [
-            0.686,
+            0.68,
             -1.0
           ],
           [
@@ -223,7 +271,7 @@
         "confidence": "low",
         "sourceRefs": [
           0,
-          4
+          3
         ]
       },
       {
@@ -2200,17 +2248,17 @@
       "mark": "AAY/raiders-shield",
       "place": "fuselage",
       "at": [
-        0.697,
-        -0.05
+        0.714,
+        0.12
       ],
-      "height": 1.4,
+      "height": 1.38,
       "colors": [
         "black",
         "silver",
         "white"
       ],
-      "description": "The Las Vegas Raiders' shield, big over the rear windows ahead of the aft door: a black shield outlined in white and silver, 'RAIDERS' in white capitals across its top, a silver pirate in a football helmet with an eye patch over two crossed swords. The cabin windows show through it. Facing forward on both sides as the team's mark is drawn (right side not seen in an open photo).",
-      "reference": "https://en.wikipedia.org/wiki/Las_Vegas_Raiders",
+      "description": "The Las Vegas Raiders' shield, big over the rear windows ahead of the aft door: a black shield outlined in white, 'RAIDERS' in white capitals across its top and two crossed swords in white, their hilts above and blade tips below; the team's figure between them (silver on the aircraft) is drawn as plain black field. The cabin windows show through it. Facing the same way on both sides as the team's mark is drawn (the right side matches in the team's night photo).",
+      "reference": "https://www.raiders.com/news/allegiant-kicks-off-football-season-with-raider-nation-nfl-aircraft-2021",
       "confidence": "medium",
       "sourceRefs": [
         0,
@@ -2332,5 +2380,5 @@
       }
     }
   ],
-  "notes": "Drawn on the only open side view, N328NV's left side from below (2022-05-13), fitted to the measured A319 shape; a head-on photo (2024-11-02) shows the silver forward fuselage and black fin still on. No open photo shows the right side: it's drawn the same. The fit is about 0.6 m off at the tail (the camera is 17° below and the tail farther), so the black's edge is taken from the Golden Knights A319's (N302NV), which wears the same Allegiant ribbon and meets the windows at the same cabin window; the ribbon's width is measured here (about 0.5 m at the windows, 1 m at the belly). The wing hides the ribbon above the windows: it's drawn on to the crown at the window line's width, as the team's release describes a ribbon 'encircling the fuselage' (low confidence). No edging strips are seen; if the standard's are painted in the forward silver they don't show. The tail is Allegiant's standard sunburst (measured on N320NV) in silver on black, its halftone lightening toward the lower aft corner as the photo shows. 'RAIDER NATION' is measured on the left engine's outboard face; the right's is taken to match. The belly isn't seen clearly (wing and gear in the way): left as the body's colors. Finish metallic: the forward silver is the base, so a renderer's metal sheen lands on it and not on the black. Not drawn: the door outlines (white on the aft door), the nose-gear door's '328'."
+  "notes": "Drawn on the only open side view, N328NV's left side from below (2022-05-13), fitted to the measured A319 shape; a head-on photo (2024-11-02) shows the silver forward fuselage and black fin still on. No open photo shows the right side: it's drawn the same. The fit is about 0.6 m off at the tail (the camera is 17° below and the tail farther), so the black's edge is taken from the Golden Knights A319's (N302NV), which wears the same Allegiant ribbon and meets the windows at the same cabin window; the ribbon's front edge is retraced here (about 0.5 m forward of the old line below the windows) and it is near white, not light silver, as the team's photos (day and night) show. The darker gray strip along its front edge below the windows is Allegiant's standard edging (as the Golden Knights' red strip); its width at the belly (about 0.8 m) is read off the team's three-quarter photo, low confidence. No strip shows along the aft edge above the windows. The wing hides the ribbon above the windows: it's drawn on to the crown at the window line's width, as the team's release describes a ribbon 'encircling the fuselage' (low confidence). No edging strips are seen; if the standard's are painted in the forward silver they don't show. The tail is Allegiant's standard sunburst (measured on N320NV) in silver on black, its halftone lightening toward the lower aft corner as the photo shows. 'RAIDER NATION' is measured on the left engine's outboard face; the right's is taken to match. The belly isn't seen clearly (wing and gear in the way): left as the body's colors. Finish metallic: the forward silver is the base, so a renderer's metal sheen lands on it and not on the black. Not drawn: the door outlines (white on the aft door), the nose-gear door's '328'. The shield is placed and sized off the Commons photo's fit (about 2.9 m tall, centered just under the window line) and checked on the team's close-up; its figure is drawn as plain field (Skyarium's rule for character figures). Last open evidence the jet still wears the scheme: the head-on photo of 2024-11-02."
 }

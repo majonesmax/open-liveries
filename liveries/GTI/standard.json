@@ -4,7 +4,7 @@
   "airline": "GTI",
   "name": "Atlas Air (globe tail)",
   "kind": "standard",
-  "confidence": "low",
+  "confidence": "medium",
   "drawnOn": "B744",
   "description": "White forward and upper fuselage; navy lower aft fuselage from behind the wing, rising along the window line to the fin and taking in the tail cone; 'ATLAS' in navy and 'AIR' in gold, very large, over the forward fuselage, and again under the belly; the fin navy with the gold globe (latitude and longitude lines) held up by the Titan Atlas; navy engines.",
   "sources": [
@@ -30,6 +30,18 @@
       "title": "N476MC Boeing 747-47UF Atlas Cargo Airlines Liege 25.6.26.jpg (CC BY-SA 4.0, Colin Cooke Photo)",
       "accessed": "2026-11-15",
       "note": "N476MC (747-400F) right side from ahead, 2026-06-24: the title's size against the fuselage (about 2.4 m cap height, about 17 m long); the navy only aft of a near-vertical line under the fin's leading edge."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N322SG_-_Boeing_747-481_-_Atlas_Air_STN_060624.jpg",
+      "title": "N322SG - Boeing 747-481 - Atlas Air STN 060624.jpg (CC BY 2.0, kitmasterbloke)",
+      "accessed": "2026-12-13",
+      "note": "747-400 N322SG, left side from a little below, landing at Stansted, 2024-06-06. Fitted to shapes/B744-passenger.json (nose, tail cone, fin tip, doors 1 and 5; residuals about 30 px of 2760, 0.75 m: a slight three-quarter view). The navy's front edge read column by column (white to navy) and normalised by the photo's own crown and belly; the title's ends and cap height at its middle."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N438GT_Boeing_747-4909F_Atlas_Air_Liege_18.3.26_(55191063210).jpg",
+      "title": "N438GT Boeing 747-4909F Atlas Air Liege 18.3.26 (55191063210).jpg (CC BY-SA 4.0, Colin Cooke Photo)",
+      "accessed": "2026-12-13",
+      "note": "747-400F N438GT, right side, three-quarter front, at Li\u00e8ge, 2026-03-18: the same navy edge and title on the -400F (checked by eye: a fit with four landmarks didn't hold its outline)."
     }
   ],
   "palette": {
@@ -61,31 +73,47 @@
     "base": "white",
     "areas": [
       {
-        "name": "navy lower aft fuselage rising along the window line to the fin, with the tail cone",
+        "name": "navy lower aft fuselage: a front edge sweeping straight up from the belly behind the wing to the crown just behind the fin's root, with the tail cone",
         "color": "navy",
         "points": [
           [
-            0.6,
+            0.645,
             -1
           ],
           [
-            0.62,
-            -0.3
+            0.6761,
+            -0.4
           ],
           [
-            0.68,
+            0.6949,
+            -0.22
+          ],
+          [
+            0.7138,
             -0.05
           ],
           [
-            0.78,
-            0.0
+            0.7327,
+            0.1
           ],
           [
-            0.82,
-            0.4
+            0.7516,
+            0.28
           ],
           [
-            0.84,
+            0.7704,
+            0.45
+          ],
+          [
+            0.7891,
+            0.62
+          ],
+          [
+            0.8078,
+            0.85
+          ],
+          [
+            0.815,
             1
           ],
           [
@@ -97,11 +125,12 @@
             -1
           ]
         ],
-        "confidence": "low",
+        "confidence": "medium",
         "sourceRefs": [
-          1,
-          2
-        ]
+          4,
+          5
+        ],
+        "smooth": true
       }
     ],
     "radome": {
@@ -164,10 +193,10 @@
       "text": "ATLAS AIR",
       "place": "fuselage",
       "at": [
-        0.17,
-        0.12
+        0.16,
+        -0.02
       ],
-      "height": 0.75,
+      "height": 0.62,
       "color": "navy",
       "parts": [
         {
@@ -180,10 +209,10 @@
         }
       ],
       "style": "Heavy, slightly slanted capitals in navy, very large over the forward fuselage.",
-      "confidence": "low",
+      "confidence": "medium",
       "sourceRefs": [
-        1,
-        2
+        4,
+        5
       ],
       "type": {
         "similar": [
@@ -196,7 +225,7 @@
         "strokes": "uniform",
         "case": "upper"
       },
-      "length": 0.22
+      "length": 0.39
     },
     {
       "text": "ATLAS AIR",
@@ -235,6 +264,6 @@
       "length": 0.25
     }
   ],
-  "notes": "Drawn only from right-side photos taken from below during climb-out (747-400s in 2024 and 2026), so positions are approximate and the left side is assumed to mirror it. Atlas also flies aircraft for Amazon (Prime Air), DHL and others in their customers' liveries; those aren't this scheme. Re-checked 2026-11-15: no side-on photo of an Atlas 747 in this scheme is on Commons (all from below or well ahead), so the titles and the navy's edge are left as drawn. On N476MC (2026) the title's cap height is about 2.4 m and it runs about 17 m (0.24 of the fuselage, close to the drawn 0.22); the belly title's length (0.25) is an estimate from N322SG seen from below. N476MC suggests the navy may start further aft near the crown than drawn (a near-vertical edge under the fin's leading edge); not changed without a side-on photo. The tail mark redrawn 2026-11-27 from N476MC's left side (2026-06-24): the figure stands under the globe's lower-left with the globe running up the fin along its sweep and off the tip; the fin now mirrored, as right-side photos (N722GT, N431GT) show the globe running the same way along the sweep.",
+  "notes": "Drawn only from right-side photos taken from below during climb-out (747-400s in 2024 and 2026), so positions are approximate and the left side is assumed to mirror it. Atlas also flies aircraft for Amazon (Prime Air), DHL and others in their customers' liveries; those aren't this scheme. Re-checked 2026-11-15: no side-on photo of an Atlas 747 in this scheme is on Commons (all from below or well ahead), so the titles and the navy's edge are left as drawn. On N476MC (2026) the title's cap height is about 2.4 m and it runs about 17 m (0.24 of the fuselage, close to the drawn 0.22); the belly title's length (0.25) is an estimate from N322SG seen from below. N476MC suggests the navy may start further aft near the crown than drawn (a near-vertical edge under the fin's leading edge); not changed without a side-on photo. The tail mark redrawn 2026-11-27 from N476MC's left side (2026-06-24): the figure stands under the globe's lower-left with the globe running up the fin along its sweep and off the tip; the fin now mirrored, as right-side photos (N722GT, N431GT) show the globe running the same way along the sweep. Re-measured 2026-12-13 on N322SG (fitted, left side) and checked on the -400F N438GT (2026-03-18): the navy's front edge runs straight up and back from the belly behind the wing (x about 0.645) to the crown just behind the fin's root (0.815), not along the window line as drawn before; 'ATLAS' alone runs x 0.16-0.405 and 'AIR' follows from 0.42 over the inboard engine (hidden there; its end estimated from its letters), so the title is about 0.39 long with caps about 0.62 (some 2.7 m), much longer than the 0.22 drawn before. Heights read at the title's middle: the fit leans (its baseline -0.18 at the front, +0.07 at the back), so they're good to about 0.1. Where the navy's edge meets the belly is behind the gear and flaps: estimated.",
   "history": "Replaces Skyarium v1's approximate standard (a few colors from memory)."
 }

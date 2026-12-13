@@ -1,0 +1,86 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "white-blue-fin",
+  "airline": "GXA",
+  "name": "White with a light blue fin",
+  "kind": "special",
+  "confidence": "medium",
+  "drawnOn": "A320",
+  "description": "All white with no titles and a plain light blue fin; white engines. A jet between liveries.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:GlobalX_Airbus_A320_N289GX_BWI_MD1.jpg",
+      "title": "GlobalX Airbus A320 N289GX BWI MD1.jpg (CC BY-SA 4.0, Acroterion)",
+      "accessed": "2026-12-13",
+      "note": "N289GX, left side, landing at Baltimore, 2025-12-11: white body and engines, the fin light blue from its root, no titles; the registration and a small US flag over the aft windows."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N289GX.jpg",
+      "title": "N289GX.jpg (CC BY-SA 4.0, Liam Thompson)",
+      "accessed": "2026-12-13",
+      "note": "N289GX, left side from below, 2026-07-11: the same."
+    },
+    {
+      "url": "https://www.jetphotos.com/photo/12223050",
+      "title": "JetPhotos 12223050: Wen W, Seattle Boeing Field, 2026-08-11 (reference photo, not openly licensed)",
+      "accessed": "2026-12-13",
+      "note": "N289GX, left side: the same, the newest photo."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F1F2F3",
+      "official": false
+    },
+    "finBlue": {
+      "hex": "#67A5DF",
+      "name": "light blue",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "finBlue",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ],
+    "fillet": "finBlue"
+  },
+  "wings": {
+    "top": "#B9BEC5",
+    "under": "#C9CDD2"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "confidence": "low",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "notes": "N289GX only. The fin's blue is sampled from the 2025-12-11 photo in sun (#67A5DF); it is lighter than GlobalX's blue. The dorsal fillet is blue with the fin (the scheme's fillet follows the fin). The wingtip fences look white or light grey (low confidence). Not drawn: the registration and the small US flag above the aft windows.",
+  "history": "New 2026-12-13. Photos 2025-11 to 2026-08 show it unchanged."
+}

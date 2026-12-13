@@ -1,0 +1,638 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "globalx-body",
+  "airline": "KSZ",
+  "name": "Sunrise Airways on GlobalX's body",
+  "kind": "special",
+  "confidence": "medium",
+  "drawnOn": "A320",
+  "description": "Sunrise's titles and fin on GlobalX's blue body, recoloured: GlobalX's thin green line from the nose and its band behind the wing are red, the band carried back as a broad red sweep that covers the rear fuselage above a blue belly; the blue strip under the tail and round the tail cone stays. 'SUNRISE AIRWAYS' over the forward windows with 'sunriseairways.net' under it, 'ONE CARIBBEAN' in white on the red; blue engines.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N628VA_A320,_Sunrise_Airways_(leased_from_GlobalX),_Miami_02-19-26_(55116630247).jpg",
+      "title": "N628VA A320, Sunrise Airways (leased from GlobalX), Miami 02-19-26 (55116630247).jpg (CC BY 4.0, Duncan Kirk)",
+      "accessed": "2026-12-13",
+      "note": "N628VA, left side, taxiing at Miami, 2026-02-19: fitted to shapes/A320.json (within 13 px); the fin's titles and bird measured here."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N291GX_A320,_Sunrise_Airways_(leased_from_GlobalX),_Miami_02-20-26_(55147092622).jpg",
+      "title": "N291GX A320, Sunrise Airways (leased from GlobalX), Miami 02-20-26 (55147092622).jpg (CC BY 4.0, Duncan Kirk)",
+      "accessed": "2026-12-13",
+      "note": "N291GX, right side, landing at Miami, 2026-02-20: flipped and fitted to shapes/A320.json (nose, tail, fin tip, both doors, within 11 px); the titles measured here."
+    },
+    {
+      "url": "https://www.jetphotos.com/photo/12281990",
+      "title": "JetPhotos 12281990: Carlos Alberto Rubio Herrera, Guatemala City, 2026-10-27 (reference photo, not openly licensed)",
+      "accessed": "2026-12-13",
+      "note": "N628VA, left side: the same paint."
+    },
+    {
+      "url": "https://www.jetphotos.com/photo/12275942",
+      "title": "JetPhotos 12275942: chalymtz, Guatemala City, 2026-10-25 (reference photo, not openly licensed)",
+      "accessed": "2026-12-13",
+      "note": "N628VA, right side: the red sweep over the blue belly on this side too; the web address under the forward title."
+    },
+    {
+      "url": "https://www.globenewswire.com/news-release/2025/10/15/3166977/0/en/GlobalX-Secures-Contract-with-Sunrise-Airways-to-Provide-Two-Dedicated-A320-Aircraft.html",
+      "title": "GlobalX Secures Contract with Sunrise Airways to Provide Two Dedicated A320 Aircraft (GlobalX press release, 2025-10-15)",
+      "accessed": "2026-12-13",
+      "note": "Two A320s wet-leased (GlobalX's crews and certificate) to Sunrise from November 2025."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-214_-_N276GX_-_Global_X_-_Guatemala_-_La_Aurora_(GUA_-_MGGT).jpg",
+      "title": "Airbus A320-214 - N276GX - Global X - Guatemala - La Aurora (GUA - MGGT) (GFDL 1.2, Oscar Josué Elvir Vasquez)",
+      "accessed": "2026-11-22",
+      "note": "A320 N276GX taking off at Guatemala City, left side, near level, 2026-03-17. Fitted to shapes/A320.json (doors pinned, within 19 px: a little yawed): the green line's and band's edges, the title's ends and height, the fin's G and title, the engine's G."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N276GX_-_KHPN_-_24-11-22.jpg",
+      "title": "N276GX - KHPN - 24-11-22 (CC BY-SA 4.0, Dave Montiverdi)",
+      "accessed": "2026-11-22",
+      "note": "Right side, three-quarter from ahead, at White Plains, 2022-11-24: the green band whole above the wing (wide at the crown, narrowing down to the thin line under the windows), the title reading GLOBAL X with the X by the forward door, the fences' green and blue, the colours in sunlight."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-214_(N276GX,_cn_2695)_(11-22-2022).jpg",
+      "title": "Airbus A320-214 (N276GX, cn 2695) (11-22-2022) (CC BY-SA 4.0, ZLEA)",
+      "accessed": "2026-11-22",
+      "note": "Right side at Daytona Beach, 2022-11-22: the same layout; not measured."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F5",
+      "official": false
+    },
+    "red": {
+      "hex": "#E0442D",
+      "name": "Sunrise red",
+      "official": false
+    },
+    "darkRed": {
+      "hex": "#9D3A39",
+      "official": false
+    },
+    "orange": {
+      "hex": "#ED5F1D",
+      "official": false
+    },
+    "finRed": {
+      "hex": "#F3412B",
+      "official": false
+    },
+    "amber": {
+      "hex": "#EB9C29",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    },
+    "blue": {
+      "hex": "#0A9AD2",
+      "name": "GlobalX blue",
+      "official": false
+    },
+    "sweepRed": {
+      "hex": "#D8261A",
+      "name": "red (body)",
+      "official": false
+    },
+    "green": {
+      "hex": "#6DC43F",
+      "name": "GlobalX green",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "red: GlobalX's thin line under the windows from the nose and its band behind the wing, repainted red",
+        "color": "sweepRed",
+        "smooth": true,
+        "points": [
+          [
+            0.025,
+            -1,
+            1
+          ],
+          [
+            0.04,
+            -0.6
+          ],
+          [
+            0.083,
+            -0.52
+          ],
+          [
+            0.155,
+            -0.45
+          ],
+          [
+            0.245,
+            -0.39
+          ],
+          [
+            0.317,
+            -0.34
+          ],
+          [
+            0.45,
+            -0.26
+          ],
+          [
+            0.567,
+            -0.19
+          ],
+          [
+            0.615,
+            -0.08
+          ],
+          [
+            0.648,
+            0.2
+          ],
+          [
+            0.678,
+            0.55
+          ],
+          [
+            0.7,
+            0.82
+          ],
+          [
+            0.712,
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          5
+        ]
+      },
+      {
+        "name": "GlobalX's blue lower fuselage, kept",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0.028,
+            -1,
+            1
+          ],
+          [
+            0.045,
+            -0.65
+          ],
+          [
+            0.083,
+            -0.57
+          ],
+          [
+            0.155,
+            -0.5
+          ],
+          [
+            0.245,
+            -0.44
+          ],
+          [
+            0.317,
+            -0.39
+          ],
+          [
+            0.45,
+            -0.32
+          ],
+          [
+            0.567,
+            -0.26
+          ],
+          [
+            0.63,
+            -0.13
+          ],
+          [
+            0.672,
+            0.1
+          ],
+          [
+            0.705,
+            0.42
+          ],
+          [
+            0.733,
+            0.78
+          ],
+          [
+            0.752,
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          5
+        ]
+      },
+      {
+        "name": "the red sweep over the blue behind the wing: its lower edge a straight diagonal from under the wing up to the crown under the fin's trailing edge",
+        "color": "sweepRed",
+        "smooth": true,
+        "points": [
+          [
+            0.5,
+            -0.28,
+            1
+          ],
+          [
+            0.5205,
+            -0.7104
+          ],
+          [
+            0.6187,
+            -0.6385
+          ],
+          [
+            0.7386,
+            -0.4378
+          ],
+          [
+            0.8202,
+            -0.3544
+          ],
+          [
+            0.8746,
+            -0.2165
+          ],
+          [
+            0.9073,
+            -0.0507
+          ],
+          [
+            0.9289,
+            0.4225
+          ],
+          [
+            0.9408,
+            1,
+            1
+          ],
+          [
+            0.752,
+            1,
+            1
+          ],
+          [
+            0.733,
+            0.78
+          ],
+          [
+            0.705,
+            0.42
+          ],
+          [
+            0.672,
+            0.1
+          ],
+          [
+            0.63,
+            -0.13
+          ],
+          [
+            0.567,
+            -0.26
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "fin": {
+    "base": "orange",
+    "areas": [
+      {
+        "name": "the fin's fade, red-orange at the root to amber at the tip",
+        "color": "orange",
+        "points": [
+          [
+            -0.2,
+            -0.05
+          ],
+          [
+            1.2,
+            -0.05
+          ],
+          [
+            1.2,
+            1.05
+          ],
+          [
+            -0.2,
+            1.05
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.5,
+            0.0
+          ],
+          "to": [
+            0.5,
+            1.0
+          ],
+          "stops": [
+            [
+              0,
+              "finRed"
+            ],
+            [
+              0.55,
+              "orange"
+            ],
+            [
+              1,
+              "amber"
+            ]
+          ]
+        },
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "#B9BEC5",
+    "under": "#C9CDD2"
+  },
+  "winglets": {
+    "outer": "green",
+    "inner": "green",
+    "areas": [
+      {
+        "name": "the fence's lower half, under the wing",
+        "color": "blue",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.45
+          ],
+          [
+            0,
+            0.45
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "blue",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "titles": [
+    {
+      "text": "SUNRISE AIRWAYS",
+      "place": "fuselage",
+      "at": [
+        0.16,
+        0.326
+      ],
+      "height": 0.2,
+      "length": 0.232,
+      "color": "red",
+      "style": "Bold red capitals over the forward windows from just behind door 1.",
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Bold",
+          "Gotham Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "sunriseairways.net",
+      "place": "fuselage",
+      "at": [
+        0.161,
+        -0.091
+      ],
+      "height": 0.15,
+      "length": 0.171,
+      "color": "red",
+      "style": "Red lower case under the forward windows, under SUNRISE AIRWAYS.",
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Montserrat SemiBold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      }
+    },
+    {
+      "text": "ONE",
+      "mark": "KSZ/one-caribbean",
+      "place": "fuselage",
+      "at": [
+        0.678,
+        -0.14
+      ],
+      "height": 0.17,
+      "length": 0.07,
+      "color": "white",
+      "style": "The ONE Caribbean mark: heavy italic capitals, the O a ring crossed by a swoosh that runs off to the left.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Black Italic"
+        ],
+        "weight": 900,
+        "slantDeg": 12,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "CARIBBEAN",
+      "place": "fuselage",
+      "at": [
+        0.684,
+        -0.256
+      ],
+      "height": 0.09,
+      "length": 0.063,
+      "color": "white",
+      "style": "Small bold dark red capitals under ONE.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Bold",
+          "Gotham Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "SUNRISE",
+      "place": "fin",
+      "at": [
+        0.2,
+        0.145
+      ],
+      "height": 0.115,
+      "length": 0.72,
+      "color": "white",
+      "style": "Bold white capitals across the fin's lower middle.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Bold",
+          "Gotham Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "airways",
+      "place": "fin",
+      "at": [
+        0.405,
+        0.043
+      ],
+      "height": 0.09,
+      "length": 0.43,
+      "color": "white",
+      "style": "Light white lower case, spaced out, under SUNRISE toward the trailing edge.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Light"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      }
+    }
+  ],
+  "logos": [
+    {
+      "mark": "KSZ/bird",
+      "place": "fin",
+      "at": [
+        0.47,
+        0.56
+      ],
+      "height": 0.39,
+      "colors": [
+        "white"
+      ],
+      "description": "Sunrise's bird: a bird's head and swept wing drawn in a few white strokes, facing aft, running off the fin's leading edge above SUNRISE.",
+      "reference": "https://commons.wikimedia.org/wiki/File:N628VA_A320,_Sunrise_Airways_(leased_from_GlobalX),_Miami_02-19-26_(55116630247).jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "notes": "N628VA only, measured on its left side (2026-02-19) over GXA/standard's geometry (measured on N276GX): the green line, the green band and the blue fall where GlobalX's do, so those areas are GXA/standard's with the green repainted red. The red sweep's lower edge runs straight on the aircraft from about 1.9 m below the centerline under the wing's trailing edge (x 0.52) to the crown at x 0.94; where it starts under the wing is hidden (drawn from GlobalX's band at x 0.50). The wingtip fences keep GlobalX's green over blue. The red reads more orange near the fin (one red drawn). ONE CARIBBEAN is white on the red, low behind the wing (x 0.68-0.75). Not drawn: the registration and US flag over the aft windows, a small white mark by the aft door.",
+  "history": "New 2026-12-13. N628VA was in GlobalX's standard scheme before the lease; in this paint from 2026-02 to 2026-10 photos."
+}

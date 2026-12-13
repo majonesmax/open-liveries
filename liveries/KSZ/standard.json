@@ -1,0 +1,347 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "KSZ",
+  "name": "Sunrise Airways",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "A320",
+  "description": "All white with 'SUNRISE AIRWAYS' in red capitals over the forward windows, 'ONE CARIBBEAN' (red ONE, dark red CARIBBEAN) over the windows aft of the wing, 'sunriseairways.net' in red under them; a fin fading from red-orange at the root to amber at the tip with Sunrise's white bird and 'SUNRISE airways' in white; white engines.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N291GX_A320,_Sunrise_Airways_(leased_from_GlobalX),_Miami_02-20-26_(55147092622).jpg",
+      "title": "N291GX A320, Sunrise Airways (leased from GlobalX), Miami 02-20-26 (55147092622).jpg (CC BY 4.0, Duncan Kirk)",
+      "accessed": "2026-12-13",
+      "note": "N291GX, right side, landing at Miami, 2026-02-20: flipped and fitted to shapes/A320.json (nose, tail, fin tip, both doors, within 11 px); the titles measured here."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N628VA_A320,_Sunrise_Airways_(leased_from_GlobalX),_Miami_02-19-26_(55116630247).jpg",
+      "title": "N628VA A320, Sunrise Airways (leased from GlobalX), Miami 02-19-26 (55116630247).jpg (CC BY 4.0, Duncan Kirk)",
+      "accessed": "2026-12-13",
+      "note": "N628VA, left side, taxiing at Miami, 2026-02-19: fitted to shapes/A320.json (within 13 px); the fin's titles and bird measured here."
+    },
+    {
+      "url": "https://www.jetphotos.com/photo/12167763",
+      "title": "JetPhotos 12167763: JTPAviation, Fort Lauderdale, 2026-07-17 (reference photo, not openly licensed)",
+      "accessed": "2026-12-13",
+      "note": "N291GX, left side: the same layout as the right (ONE CARIBBEAN and the web address aft)."
+    },
+    {
+      "url": "https://www.globenewswire.com/news-release/2025/10/15/3166977/0/en/GlobalX-Secures-Contract-with-Sunrise-Airways-to-Provide-Two-Dedicated-A320-Aircraft.html",
+      "title": "GlobalX Secures Contract with Sunrise Airways to Provide Two Dedicated A320 Aircraft (GlobalX press release, 2025-10-15)",
+      "accessed": "2026-12-13",
+      "note": "Two A320s wet-leased (GlobalX's crews and certificate) to Sunrise from November 2025."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F5",
+      "official": false
+    },
+    "red": {
+      "hex": "#E0442D",
+      "name": "Sunrise red",
+      "official": false
+    },
+    "darkRed": {
+      "hex": "#9D3A39",
+      "official": false
+    },
+    "orange": {
+      "hex": "#ED5F1D",
+      "official": false
+    },
+    "finRed": {
+      "hex": "#F3412B",
+      "official": false
+    },
+    "amber": {
+      "hex": "#EB9C29",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "fin": {
+    "base": "orange",
+    "areas": [
+      {
+        "name": "the fin's fade, red-orange at the root to amber at the tip",
+        "color": "orange",
+        "points": [
+          [
+            -0.2,
+            -0.05
+          ],
+          [
+            1.2,
+            -0.05
+          ],
+          [
+            1.2,
+            1.05
+          ],
+          [
+            -0.2,
+            1.05
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.5,
+            0.0
+          ],
+          "to": [
+            0.5,
+            1.0
+          ],
+          "stops": [
+            [
+              0,
+              "finRed"
+            ],
+            [
+              0.55,
+              "orange"
+            ],
+            [
+              1,
+              "amber"
+            ]
+          ]
+        },
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "#B9BEC5",
+    "under": "#C9CDD2"
+  },
+  "winglets": {
+    "outer": "#45B3E6",
+    "inner": "#45B3E6",
+    "confidence": "low",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "titles": [
+    {
+      "text": "SUNRISE AIRWAYS",
+      "place": "fuselage",
+      "at": [
+        0.159,
+        0.33
+      ],
+      "height": 0.2,
+      "length": 0.235,
+      "color": "red",
+      "style": "Bold red capitals over the forward windows from just behind door 1.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Bold",
+          "Gotham Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "ONE",
+      "mark": "KSZ/one-caribbean",
+      "place": "fuselage",
+      "at": [
+        0.671,
+        0.366
+      ],
+      "height": 0.22,
+      "length": 0.072,
+      "color": "red",
+      "style": "The ONE Caribbean mark: heavy italic capitals, the O a ring crossed by a swoosh that runs off to the left.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Black Italic"
+        ],
+        "weight": 900,
+        "slantDeg": 12,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "CARIBBEAN",
+      "place": "fuselage",
+      "at": [
+        0.674,
+        0.244
+      ],
+      "height": 0.08,
+      "length": 0.066,
+      "color": "darkRed",
+      "style": "Small bold dark red capitals under ONE.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Bold",
+          "Gotham Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "sunriseairways.net",
+      "place": "fuselage",
+      "at": [
+        0.639,
+        -0.186
+      ],
+      "height": 0.15,
+      "length": 0.126,
+      "color": "red",
+      "style": "Red lower case under the windows aft of the wing.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Montserrat SemiBold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      }
+    },
+    {
+      "text": "SUNRISE",
+      "place": "fin",
+      "at": [
+        0.2,
+        0.145
+      ],
+      "height": 0.115,
+      "length": 0.72,
+      "color": "white",
+      "style": "Bold white capitals across the fin's lower middle.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Bold",
+          "Gotham Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "airways",
+      "place": "fin",
+      "at": [
+        0.405,
+        0.043
+      ],
+      "height": 0.09,
+      "length": 0.43,
+      "color": "white",
+      "style": "Light white lower case, spaced out, under SUNRISE toward the trailing edge.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Light"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      }
+    }
+  ],
+  "logos": [
+    {
+      "mark": "KSZ/bird",
+      "place": "fin",
+      "at": [
+        0.47,
+        0.56
+      ],
+      "height": 0.39,
+      "colors": [
+        "white"
+      ],
+      "description": "Sunrise's bird: a bird's head and swept wing drawn in a few white strokes, facing aft, running off the fin's leading edge above SUNRISE.",
+      "reference": "https://commons.wikimedia.org/wiki/File:N628VA_A320,_Sunrise_Airways_(leased_from_GlobalX),_Miami_02-19-26_(55116630247).jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "notes": "Sunrise Airways (Haiti; ICAO KSZ, IATA S6) wet-leases two A320s from GlobalX; this all-white one is N291GX, measured on its right side (2026-02-20) and checked on its left (2026-07-17), which shows the same layout. Its earlier GlobalX paint was the white brush-X scheme: the wingtip fences still carry GlobalX's light blue with a white X (the fences drawn light blue, the X not). The fin fades from #F3412B at the root through #ED5F1D to #EB9C29 at the tip (sampled on N628VA and N291GX). On N291GX ONE CARIBBEAN spans x 0.67-0.74, its baseline about 1.15 m above the centerline; sunriseairways.net x 0.64-0.77 under the windows. Not drawn: the registration under ONE CARIBBEAN, the small US flag. N628VA wears these titles and fin over GlobalX's blue body (KSZ/globalx-body).",
+  "history": "New 2026-12-13. In this paint since the lease began (photos from 2025-12-11)."
+}

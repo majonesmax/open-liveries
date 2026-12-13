@@ -31,6 +31,18 @@
       "title": "Kalitta Air N708CK run K4223(Hong Kong International Airport to United States Ted Stevens Anchorage International Airport) 06-08-2025(2).jpg (CC BY-SA 4.0)",
       "accessed": "2026-11-13",
       "note": "N708CK (747-400F) right side, 2025-08-06: the same scheme on the 747."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kalitta_Air_N708CK_run_K4223(Hong_Kong_International_Airport_to_United_States_Ted_Stevens_Anchorage_International_Airport)_06-08-2025(2).jpg",
+      "title": "Kalitta Air N708CK run K4223(Hong Kong International Airport to United States Ted Stevens Anchorage International Airport) 06-08-2025(2).jpg (CC BY-SA 4.0, LN9267)",
+      "accessed": "2026-12-13",
+      "note": "747-400BCF N708CK, right side, near level, at Hong Kong, 2025-08-06. Flipped and fitted to shapes/B744-passenger.json (nose, tail cone, fin tip, crown 49 m back; residuals under 6 px): the three bands' edges on the body (probed) and on the fin (each row of the photo classified red, gold or white, the edges probed), the title's ends and cap height, both bar emblems."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kalitta_Air_B747-4B5(F),_N712CK,_MSN_1295_(01_2002),_as_K4_509_Anchorage_(ANC)_-_Los_Angeles_(LAX),_Flight_time_4_33_(54206734811).jpg",
+      "title": "Kalitta Air B747-4B5(F), N712CK, MSN 1295 (01 2002), as K4 509 Anchorage (ANC) - Los Angeles (LAX), Flight time 4 33 (54206734811).jpg (CC BY 2.0, Charles from Port Chester, New York)",
+      "accessed": "2026-12-13",
+      "note": "747-400F N712CK, left side, three-quarter front, at LAX, 2024-12-09: the same layout on a true -400F (the bands, the title low over the main deck between the bars, white engines). Not fitted (a three-quarter view)."
     }
   ],
   "palette": {
@@ -334,6 +346,317 @@
       }
     }
   ],
-  "notes": "Drawn from N795CK (777F, 2025, left side) and checked against N778CK (777-300ERSF) and N708CK (747-400F) from the right. The 747-400Fs and 767s wear the same scheme. Several Kalitta 777Fs fly in full DHL paint (tagged in airframes/CKS.json as BCS/standard); N772CK has been seen with Kalitta titles forward and a DHL-yellow aft fuselage and tail (a hybrid, not drawn). Re-checked 2026-11-15 against N795CK (777F, 2025-08-09) and N778CK (2025-10-24): the title's place, cap height and length (0.25) agree with both; the fuselage and fin bands are straight-edged (corners only), so nothing moved.",
-  "history": "Replaces Skyarium v1's approximate standard (a few colors from memory). The red and gold tail and 'KALITTA AIR' titles date from the airline's 2000 re-formation (from American International Airways)."
+  "notes": "Drawn from N795CK (777F, 2025, left side) and checked against N778CK (777-300ERSF) and N708CK (747-400F) from the right. The 747-400Fs and 767s wear the same scheme. Several Kalitta 777Fs fly in full DHL paint (tagged in airframes/CKS.json as BCS/standard); N772CK has been seen with Kalitta titles forward and a DHL-yellow aft fuselage and tail (a hybrid, not drawn). Re-checked 2026-11-15 against N795CK (777F, 2025-08-09) and N778CK (2025-10-24): the title's place, cap height and length (0.25) agree with both; the fuselage and fin bands are straight-edged (corners only), so nothing moved. The 747s are painted differently (types.B744, 2026-12-13). Kalitta's 747 fleet (2024-26 photos): N708CK, N712CK, N745CK in this scheme; N705CK, N709CK, N716CK in the older cheatline scheme (liveries/CKS/cheatline.json); N740CK and N741CK, ex-passenger BCFs, all white with no titles (CKS/white). The 777Fs N793CK and N794CK are all white with small titles (CKS/white-titles).",
+  "history": "Replaces Skyarium v1's approximate standard (a few colors from memory). The red and gold tail and 'KALITTA AIR' titles date from the airline's 2000 re-formation (from American International Airways).",
+  "types": {
+    "B744": {
+      "note": "Measured on the 747 (N708CK, 2025-08-06, fitted; checked on the -400F N712CK, 2024-12-09). The 777F's bands are the same three, but on the 747 they're steeper and further aft on the body (the forward red from x 0.79 at the belly to 0.85 at the crown, not 0.70 to 0.84), and on the fin they run up from the root parallel to the broad white leading edge, the forward red reaching the tip and the gold and aft red leaving through the trailing edge (at 93% and 59% of its height), where the 777's sweep down to the trailing edge from a red tip. The title sits low, its baseline on the main deck's window line (caps about 1.2 m, 18 m long), with the bar emblems a little taller than its capitals. The fit's baseline leans 0.04 from end to end (the camera is a little off level), so heights are the average. White engines, as the 777.",
+      "confidence": "high",
+      "sourceRefs": [
+        4,
+        5
+      ],
+      "fuselage": {
+        "areas": [
+          {
+            "name": "forward red band down the aft fuselage",
+            "color": "red",
+            "points": [
+              [
+                0.7935,
+                -1
+              ],
+              [
+                0.8487,
+                1
+              ],
+              [
+                0.889,
+                1
+              ],
+              [
+                0.844,
+                -1
+              ]
+            ],
+            "confidence": "high",
+            "sourceRefs": [
+              4,
+              5
+            ]
+          },
+          {
+            "name": "gold band",
+            "color": "gold",
+            "points": [
+              [
+                0.844,
+                -1
+              ],
+              [
+                0.889,
+                1
+              ],
+              [
+                0.926,
+                1
+              ],
+              [
+                0.8797,
+                -1
+              ]
+            ],
+            "confidence": "high",
+            "sourceRefs": [
+              4,
+              5
+            ]
+          },
+          {
+            "name": "aft red band, to the white tail cone",
+            "color": "red",
+            "points": [
+              [
+                0.8797,
+                -1
+              ],
+              [
+                0.926,
+                1
+              ],
+              [
+                0.98,
+                1
+              ],
+              [
+                0.94,
+                -1
+              ]
+            ],
+            "confidence": "medium",
+            "sourceRefs": [
+              4
+            ]
+          }
+        ]
+      },
+      "fin": {
+        "areas": [
+          {
+            "name": "forward red band: from the root behind a broad white leading edge, up to the tip and along it to the trailing edge",
+            "color": "red",
+            "points": [
+              [
+                0.297,
+                0
+              ],
+              [
+                0.2985,
+                0.02
+              ],
+              [
+                0.3347,
+                0.2959
+              ],
+              [
+                0.4201,
+                0.6407
+              ],
+              [
+                0.6179,
+                0.9857
+              ],
+              [
+                0.63,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0.927
+              ],
+              [
+                0.9013,
+                0.7831
+              ],
+              [
+                0.7122,
+                0.5075
+              ],
+              [
+                0.599,
+                0.2319
+              ],
+              [
+                0.5412,
+                0.0251
+              ],
+              [
+                0.538,
+                0
+              ]
+            ],
+            "smooth": true
+          },
+          {
+            "name": "gold band, from the root up to the trailing edge high on the fin",
+            "color": "gold",
+            "points": [
+              [
+                0.538,
+                0
+              ],
+              [
+                0.5412,
+                0.0251
+              ],
+              [
+                0.599,
+                0.2319
+              ],
+              [
+                0.7122,
+                0.5075
+              ],
+              [
+                0.9013,
+                0.7831
+              ],
+              [
+                1,
+                0.927
+              ],
+              [
+                1,
+                0.588
+              ],
+              [
+                0.9277,
+                0.4423
+              ],
+              [
+                0.825,
+                0.2359
+              ],
+              [
+                0.7527,
+                0.0295
+              ],
+              [
+                0.75,
+                0
+              ]
+            ],
+            "smooth": true
+          },
+          {
+            "name": "aft red band: the lower trailing part of the fin",
+            "color": "red",
+            "points": [
+              [
+                0.75,
+                0
+              ],
+              [
+                0.7527,
+                0.0295
+              ],
+              [
+                0.825,
+                0.2359
+              ],
+              [
+                0.9277,
+                0.4423
+              ],
+              [
+                1,
+                0.588
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "titles": [
+        {
+          "text": "KALITTA AIR",
+          "place": "fuselage",
+          "at": [
+            0.257,
+            0.04
+          ],
+          "height": 0.2,
+          "color": "black",
+          "style": "'KALITTA AIR' in wide, heavy, slightly flared capitals, low over the main deck (its baseline at the window line) between the two bar emblems.",
+          "confidence": "high",
+          "sourceRefs": [
+            4,
+            5
+          ],
+          "length": 0.263,
+          "type": {
+            "similar": [
+              "Friz Quadrata Bold",
+              "Optima Bold"
+            ],
+            "weight": 700,
+            "slantDeg": 0,
+            "width": "extended",
+            "strokes": "contrast",
+            "case": "upper"
+          }
+        }
+      ],
+      "logos": [
+        {
+          "mark": "CKS/speed-bars",
+          "place": "fuselage",
+          "at": [
+            0.216,
+            0.155
+          ],
+          "height": 0.23,
+          "colors": [
+            "black",
+            "gold"
+          ],
+          "description": "Kalitta's emblem: three stacked horizontal bars in black with thin gold gaps, the top one longest, cut on a slant at the outer end like speed lines; one before 'KALITTA' and one, facing the other way, after 'AIR'.",
+          "reference": "https://commons.wikimedia.org/wiki/File:Kalitta_Air_B747-4B5(F),_N712CK,_MSN_1295_(01_2002),_as_K4_509_Anchorage_(ANC)_-_Los_Angeles_(LAX),_Flight_time_4_33_(54206734811).jpg",
+          "confidence": "high",
+          "sourceRefs": [
+            4,
+            5
+          ]
+        },
+        {
+          "mark": "CKS/speed-bars",
+          "place": "fuselage",
+          "at": [
+            0.551,
+            0.155
+          ],
+          "height": 0.23,
+          "colors": [
+            "black",
+            "gold"
+          ],
+          "description": "The same emblem after 'AIR', its slanted end facing aft.",
+          "reference": "https://commons.wikimedia.org/wiki/File:20251024_Boeing_777-36NER(SF)_of_Kalitta_Air_(N778CK)_on_final_approach_at_HKG.jpg",
+          "confidence": "high",
+          "sourceRefs": [
+            4,
+            5
+          ]
+        }
+      ]
+    }
+  }
 }

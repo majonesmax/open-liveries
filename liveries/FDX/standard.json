@@ -38,6 +38,30 @@
       "title": "FedEx Express, MD-11F, N621FE (24332496500).jpg (CC BY 2.0)",
       "accessed": "2026-11-25",
       "note": "MD-11F from the right, 2016-01-26: on the right the flag is ahead of the registration."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N657FE_FedEx_Express_Airbus_A300F4-605R_(cn_748)_(54270785871).jpg",
+      "title": "N657FE FedEx Express Airbus A300F4-605R (cn 748) (54270785871).jpg (CC BY-SA 4.0, Tomás Del Coro)",
+      "accessed": "2026-12-13",
+      "note": "N657FE (A300-600F) left side, level, 2025-01-16: the purple's edge and the titles on the A300, fitted to shapes/A306 (tools/photo_trace.py)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_757-236(SF)_-_N946FD_-_FedEx_-_Guatemala_City_La_Aurora_-_MGGT,_Guatemala.jpg",
+      "title": "Boeing 757-236(SF) - N946FD - FedEx - Guatemala City La Aurora - MGGT, Guatemala.jpg (CC BY-SA 4.0, Rene Hernandez2)",
+      "accessed": "2026-12-13",
+      "note": "N946FD (757-200SF) right side, level, 2025-10-02, flipped and fitted to shapes/B752: the purple's edge and the titles."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N607FE_(2).jpg",
+      "title": "N607FE (2).jpg (CC BY-SA 4.0, Liam Thompson)",
+      "accessed": "2026-12-13",
+      "note": "N607FE (MD-11F) right side, level, 2026-08-16, flipped and fitted to shapes/MD11: the purple's edge, the titles, 'FedEx' on the tail engine and none on the fin. No 'Express' under the big title."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N574FE_(53584825920).jpg",
+      "title": "N574FE (53584825920).jpg (CC BY 2.0, Nocturne Adagietto)",
+      "accessed": "2026-12-13",
+      "note": "N574FE (MD-11F) left side from about 25° below, 2024-03-09, fitted to shapes/MD11: the purple's lower edge, the titles with 'Express', the tail engine's 'FedEx'."
     }
   ],
   "palette": {
@@ -356,6 +380,683 @@
       "length": 0.067
     }
   ],
-  "notes": "Drawn from N168FE (767-300F, July 2026). The FedEx logo is a wordmark, drawn as titles. Freighters have no windows. Re-checked 2026-11-15 on N168FE: 'Express' runs x 0.247 to 0.325 under the 'Ex', 'The World On Time' 0.038 to 0.105 under the cockpit, the engine's 'FedEx' 0.28 to 0.53 of the nacelle; the wordmark's lowercase stands about 0.72 of its capitals. One photo, from a little ahead, so the big title's place was left as drawn. Re-traced 2026-11-20 on N168FE with tools/photo_trace.py: the aft purple's edge was 0.025 to 0.05 aft all the way up, meeting the crown behind the fin's root and leaving a strip of white crown under the fin (seen in a 3D view); it reaches the crown at the fin's root (0.829).",
-  "history": "Replaces Skyarium v1's approximate standard (a few colors from memory). The FedEx livery came with the 1994 rebrand from Federal Express."
+  "notes": "Drawn from N168FE (767-300F, July 2026). The FedEx logo is a wordmark, drawn as titles. Freighters have no windows. Re-checked 2026-11-15 on N168FE: 'Express' runs x 0.247 to 0.325 under the 'Ex', 'The World On Time' 0.038 to 0.105 under the cockpit, the engine's 'FedEx' 0.28 to 0.53 of the nacelle; the wordmark's lowercase stands about 0.72 of its capitals. One photo, from a little ahead, so the big title's place was left as drawn. Re-traced 2026-11-20 on N168FE with tools/photo_trace.py: the aft purple's edge was 0.025 to 0.05 aft all the way up, meeting the crown behind the fin's root and leaving a strip of white crown under the fin (seen in a 3D view); it reaches the crown at the fin's root (0.829). Checked 2026-12-13 on the A300-600F, 757 and MD-11F (tools/photo_trace.py): each type's purple edge and titles differ from the 767's fitted by landmarks, so each has its own `types` entry. The MD-11F's 'FedEx' is on the tail engine, none on the fin. N607FE (MD-11F, 2026-08-16) wears no 'Express' under the big title: a lead to watch on other 2026 photos.",
+  "history": "Replaces Skyarium v1's approximate standard (a few colors from memory). The FedEx livery came with the 1994 rebrand from Federal Express.",
+  "types": {
+    "A306": {
+      "note": "On the A300-600F the purple starts well forward of the 767's fitted by landmarks: it leaves the belly at x 0.70 and meets the crown at 0.797 (against about 0.745 and 0.83 fitted), about 2.5 m further forward (N657FE, 2025, fitted to the shape). The big title is smaller and lower than the 767's (cap top 0.52, baseline -0.08) and starts a little further forward; 'Express' and 'The World On Time' measured on the same photo.",
+      "confidence": "medium",
+      "sourceRefs": [
+        5
+      ],
+      "fuselage": {
+        "areas": [
+          {
+            "name": "purple aft fuselage and tail cone",
+            "color": "purple",
+            "points": [
+              [
+                0.7,
+                -1
+              ],
+              [
+                0.703,
+                -0.946
+              ],
+              [
+                0.716,
+                -0.54
+              ],
+              [
+                0.73,
+                -0.235
+              ],
+              [
+                0.744,
+                -0.053
+              ],
+              [
+                0.7585,
+                0.091
+              ],
+              [
+                0.773,
+                0.259
+              ],
+              [
+                0.784,
+                0.407
+              ],
+              [
+                0.7955,
+                0.784
+              ],
+              [
+                0.797,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ],
+            "sourceRefs": [
+              5
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "titles": [
+        {
+          "text": "FedEx",
+          "place": "fuselage",
+          "at": [
+            0.126,
+            -0.076
+          ],
+          "height": 0.594,
+          "color": "purple",
+          "parts": [
+            {
+              "text": "Fed",
+              "color": "purple"
+            },
+            {
+              "text": "Ex",
+              "color": "orange"
+            }
+          ],
+          "style": "The FedEx logotype ('Fed' purple, 'Ex' orange; the arrow in the white space between E and x), very large over the forward fuselage.",
+          "confidence": "medium",
+          "sourceRefs": [
+            5
+          ],
+          "type": {
+            "similar": [
+              "Futura Bold",
+              "Univers 67 Bold Condensed"
+            ],
+            "weight": 800,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.72
+          },
+          "length": 0.157
+        },
+        {
+          "text": "Express",
+          "place": "fuselage",
+          "at": [
+            0.22,
+            -0.346
+          ],
+          "height": 0.186,
+          "color": "gray",
+          "style": "'Express' in gray under the 'Ex', regular weight.",
+          "confidence": "medium",
+          "sourceRefs": [
+            5
+          ],
+          "type": {
+            "similar": [
+              "Futura Book",
+              "Avenir Next Regular"
+            ],
+            "weight": 400,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.75
+          },
+          "length": 0.084
+        },
+        {
+          "text": "FedEx",
+          "place": "fin",
+          "at": [
+            0.215,
+            0.304
+          ],
+          "height": 0.15,
+          "color": "white",
+          "parts": [
+            {
+              "text": "Fed",
+              "color": "white"
+            },
+            {
+              "text": "Ex",
+              "color": "orange"
+            }
+          ],
+          "style": "'Fed' in white on the purple fin.",
+          "confidence": "high",
+          "sourceRefs": [
+            1
+          ],
+          "type": {
+            "similar": [
+              "Futura Bold"
+            ],
+            "weight": 800,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.72
+          },
+          "length": 0.54
+        },
+        {
+          "text": "FedEx",
+          "place": "engines",
+          "at": [
+            0.28,
+            0.1
+          ],
+          "height": 0.2,
+          "color": "purple",
+          "style": "A small FedEx logotype on the cowling.",
+          "confidence": "medium",
+          "sourceRefs": [
+            1
+          ],
+          "type": {
+            "similar": [
+              "Futura Bold"
+            ],
+            "weight": 800,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.72
+          },
+          "length": 0.25
+        },
+        {
+          "text": "The World On Time",
+          "place": "fuselage",
+          "at": [
+            0.054,
+            -0.3
+          ],
+          "height": 0.08,
+          "color": "gray",
+          "style": "A small slogan under the cockpit.",
+          "confidence": "low",
+          "sourceRefs": [
+            5
+          ],
+          "type": {
+            "similar": [
+              "Futura Book Oblique"
+            ],
+            "weight": 400,
+            "slantDeg": 10,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed"
+          },
+          "length": 0.05
+        }
+      ]
+    },
+    "B752": {
+      "note": "On the 757 the purple's edge runs about 1 m further forward than the 767's fitted by landmarks: x 0.72 at the belly to 0.808 at the crown (N946FD, 2025, right side, fitted to the shape). The big title is smaller and lower (cap top 0.41, baseline -0.27). Measured on the right side: the left side's 'Express' is placed by mirroring the right side's under the 'Ex' (not seen on a left-side photo); the slogan is from the right side.",
+      "confidence": "medium",
+      "sourceRefs": [
+        6
+      ],
+      "fuselage": {
+        "areas": [
+          {
+            "name": "purple aft fuselage and tail cone",
+            "color": "purple",
+            "points": [
+              [
+                0.722,
+                -1
+              ],
+              [
+                0.731,
+                -0.759
+              ],
+              [
+                0.748,
+                -0.312
+              ],
+              [
+                0.765,
+                -0.034
+              ],
+              [
+                0.779,
+                0.191
+              ],
+              [
+                0.793,
+                0.447
+              ],
+              [
+                0.806,
+                0.92
+              ],
+              [
+                0.808,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ],
+            "sourceRefs": [
+              6
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "titles": [
+        {
+          "text": "FedEx",
+          "place": "fuselage",
+          "at": [
+            0.162,
+            -0.27
+          ],
+          "height": 0.68,
+          "color": "purple",
+          "parts": [
+            {
+              "text": "Fed",
+              "color": "purple"
+            },
+            {
+              "text": "Ex",
+              "color": "orange"
+            }
+          ],
+          "style": "The FedEx logotype ('Fed' purple, 'Ex' orange; the arrow in the white space between E and x), very large over the forward fuselage.",
+          "confidence": "medium",
+          "sourceRefs": [
+            6
+          ],
+          "type": {
+            "similar": [
+              "Futura Bold",
+              "Univers 67 Bold Condensed"
+            ],
+            "weight": 800,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.72
+          },
+          "length": 0.149
+        },
+        {
+          "text": "Express",
+          "place": "fuselage",
+          "at": [
+            0.25,
+            -0.61
+          ],
+          "height": 0.29,
+          "color": "gray",
+          "style": "'Express' in gray under the 'Ex', regular weight.",
+          "confidence": "low",
+          "sourceRefs": [
+            6
+          ],
+          "type": {
+            "similar": [
+              "Futura Book",
+              "Avenir Next Regular"
+            ],
+            "weight": 400,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.75
+          },
+          "length": 0.061
+        },
+        {
+          "text": "FedEx",
+          "place": "fin",
+          "at": [
+            0.215,
+            0.304
+          ],
+          "height": 0.15,
+          "color": "white",
+          "parts": [
+            {
+              "text": "Fed",
+              "color": "white"
+            },
+            {
+              "text": "Ex",
+              "color": "orange"
+            }
+          ],
+          "style": "'Fed' in white on the purple fin.",
+          "confidence": "high",
+          "sourceRefs": [
+            1
+          ],
+          "type": {
+            "similar": [
+              "Futura Bold"
+            ],
+            "weight": 800,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.72
+          },
+          "length": 0.54
+        },
+        {
+          "text": "FedEx",
+          "place": "engines",
+          "at": [
+            0.28,
+            0.1
+          ],
+          "height": 0.2,
+          "color": "purple",
+          "style": "A small FedEx logotype on the cowling.",
+          "confidence": "medium",
+          "sourceRefs": [
+            1
+          ],
+          "type": {
+            "similar": [
+              "Futura Bold"
+            ],
+            "weight": 800,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.72
+          },
+          "length": 0.25
+        },
+        {
+          "text": "The World On Time",
+          "place": "fuselage",
+          "at": [
+            0.065,
+            -0.43
+          ],
+          "height": 0.08,
+          "color": "gray",
+          "style": "A small slogan under the cockpit.",
+          "confidence": "low",
+          "sourceRefs": [
+            6
+          ],
+          "type": {
+            "similar": [
+              "Futura Book Oblique"
+            ],
+            "weight": 400,
+            "slantDeg": 10,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed"
+          },
+          "length": 0.028
+        }
+      ]
+    },
+    "MD11": {
+      "note": "On the MD-11F the purple's edge runs about 1-2 m further forward than the 767's fitted by landmarks: x 0.71 at the belly to about 0.81 at the crown (N607FE 2026 side-on, N574FE 2024 from below; they differ by about 0.02, averaged; above y 0.35 hidden by the tailplane in both and carried up like the 767's). The fin carries no title: 'FedEx' (white 'Fed', orange 'Ex') is on the tail engine's nacelle, a fin title carried below the root. The big title averages the two photos (x 0.17-0.34); the 2026 photo has no 'Express' under it, the 2024 one does: kept. Not drawn: the tail engine's front cowl is white/silver ahead of the purple (forward of the fin's leading edge).",
+      "confidence": "medium",
+      "sourceRefs": [
+        7,
+        8
+      ],
+      "fuselage": {
+        "areas": [
+          {
+            "name": "purple aft fuselage and tail cone",
+            "color": "purple",
+            "points": [
+              [
+                0.71,
+                -1
+              ],
+              [
+                0.722,
+                -0.7
+              ],
+              [
+                0.736,
+                -0.4
+              ],
+              [
+                0.753,
+                -0.14
+              ],
+              [
+                0.769,
+                0.07
+              ],
+              [
+                0.79,
+                0.3
+              ],
+              [
+                0.803,
+                0.6
+              ],
+              [
+                0.808,
+                0.85
+              ],
+              [
+                0.809,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ],
+            "sourceRefs": [
+              7,
+              8
+            ],
+            "smooth": true
+          }
+        ]
+      },
+      "titles": [
+        {
+          "text": "FedEx",
+          "place": "fuselage",
+          "at": [
+            0.167,
+            -0.35
+          ],
+          "height": 0.72,
+          "color": "purple",
+          "parts": [
+            {
+              "text": "Fed",
+              "color": "purple"
+            },
+            {
+              "text": "Ex",
+              "color": "orange"
+            }
+          ],
+          "style": "The FedEx logotype ('Fed' purple, 'Ex' orange; the arrow in the white space between E and x), very large over the forward fuselage.",
+          "confidence": "medium",
+          "sourceRefs": [
+            7,
+            8
+          ],
+          "type": {
+            "similar": [
+              "Futura Bold",
+              "Univers 67 Bold Condensed"
+            ],
+            "weight": 800,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.72
+          },
+          "length": 0.178
+        },
+        {
+          "text": "Express",
+          "place": "fuselage",
+          "at": [
+            0.252,
+            -0.56
+          ],
+          "height": 0.2,
+          "color": "gray",
+          "style": "'Express' in gray under the 'Ex', regular weight.",
+          "confidence": "low",
+          "sourceRefs": [
+            7,
+            8
+          ],
+          "type": {
+            "similar": [
+              "Futura Book",
+              "Avenir Next Regular"
+            ],
+            "weight": 400,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.75
+          },
+          "length": 0.065
+        },
+        {
+          "text": "FedEx",
+          "place": "fin",
+          "at": [
+            0.134,
+            -0.423
+          ],
+          "height": 0.212,
+          "color": "white",
+          "parts": [
+            {
+              "text": "Fed",
+              "color": "white"
+            },
+            {
+              "text": "Ex",
+              "color": "orange"
+            }
+          ],
+          "style": "'FedEx' on the tail engine's nacelle (the fin carried below its root), 'Fed' white, 'Ex' orange; the fin above is plain purple.",
+          "confidence": "medium",
+          "sourceRefs": [
+            7,
+            8
+          ],
+          "type": {
+            "similar": [
+              "Futura Bold"
+            ],
+            "weight": 800,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.72
+          },
+          "length": 0.61
+        },
+        {
+          "text": "FedEx",
+          "place": "engines",
+          "at": [
+            0.28,
+            0.1
+          ],
+          "height": 0.2,
+          "color": "purple",
+          "style": "A small FedEx logotype on the cowling.",
+          "confidence": "medium",
+          "sourceRefs": [
+            1
+          ],
+          "type": {
+            "similar": [
+              "Futura Bold"
+            ],
+            "weight": 800,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed",
+            "xHeight": 0.72
+          },
+          "length": 0.25
+        },
+        {
+          "text": "The World On Time",
+          "place": "fuselage",
+          "at": [
+            0.031,
+            -0.53
+          ],
+          "height": 0.08,
+          "color": "gray",
+          "style": "A small slogan under the cockpit.",
+          "confidence": "low",
+          "sourceRefs": [
+            7,
+            8
+          ],
+          "type": {
+            "similar": [
+              "Futura Book Oblique"
+            ],
+            "weight": 400,
+            "slantDeg": 10,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed"
+          },
+          "length": 0.05
+        }
+      ]
+    }
+  }
 }

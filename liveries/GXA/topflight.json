@@ -1,0 +1,488 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "topflight",
+  "airline": "GXA",
+  "name": "Top Flight Air Charters",
+  "kind": "special",
+  "confidence": "medium",
+  "drawnOn": "A320",
+  "description": "GlobalX's blue and green swoosh flown for the charter firm Top Flight Air Charters, different on each side: on the left the fin carries 'TOP FLIGHT' with a plane for the hyphen in big white capitals reading up the fin and 'AIR CHARTERS' beside it in thin white capitals, in place of GlobalX's G; on the right the fin keeps the G and 'GLOBAL X', and 'TOPFLIGHT' runs in navy over the windows above the wing.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N630VA_A320,_GlobalX_(Top_Flight_Air_Charters),_Miami._02-20-26_(55148023670).jpg",
+      "title": "N630VA A320, GlobalX (Top Flight Air Charters), Miami. 02-20-26 (55148023670).jpg (CC BY 4.0, Duncan Kirk)",
+      "accessed": "2026-12-13",
+      "note": "N630VA, left side, taxiing at Miami, 2026-02-20: fitted to shapes/A320.json (nose, tail, fin tip, both doors, within 10 px); the fin's TOP FLIGHT and AIR CHARTERS measured here. The body is GXA/standard's."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N630VA_A320,_GlobalX_(Topflight),_Miami_02-20-26_(55147796653).jpg",
+      "title": "N630VA A320, GlobalX (Topflight), Miami 02-20-26 (55147796653).jpg (CC BY 4.0, Duncan Kirk)",
+      "accessed": "2026-12-13",
+      "note": "N630VA, right side, landing at Miami the same day: the G and GLOBAL X on the fin, 'TOPFLIGHT' in navy over the windows above the wing (its forward end in view, the rest behind the wing); flipped and fitted to the A320 shape (within 26 px, banked)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-214_-_N276GX_-_Global_X_-_Guatemala_-_La_Aurora_(GUA_-_MGGT).jpg",
+      "title": "Airbus A320-214 - N276GX - Global X - Guatemala - La Aurora (GUA - MGGT) (GFDL 1.2, Oscar Josué Elvir Vasquez)",
+      "accessed": "2026-11-22",
+      "note": "A320 N276GX taking off at Guatemala City, left side, near level, 2026-03-17. Fitted to shapes/A320.json (doors pinned, within 19 px: a little yawed): the green line's and band's edges, the title's ends and height, the fin's G and title, the engine's G."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N276GX_-_KHPN_-_24-11-22.jpg",
+      "title": "N276GX - KHPN - 24-11-22 (CC BY-SA 4.0, Dave Montiverdi)",
+      "accessed": "2026-11-22",
+      "note": "Right side, three-quarter from ahead, at White Plains, 2022-11-24: the green band whole above the wing (wide at the crown, narrowing down to the thin line under the windows), the title reading GLOBAL X with the X by the forward door, the fences' green and blue, the colours in sunlight."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-214_(N276GX,_cn_2695)_(11-22-2022).jpg",
+      "title": "Airbus A320-214 (N276GX, cn 2695) (11-22-2022) (CC BY-SA 4.0, ZLEA)",
+      "accessed": "2026-11-22",
+      "note": "Right side at Daytona Beach, 2022-11-22: the same layout; not measured."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F5",
+      "official": false
+    },
+    "blue": {
+      "hex": "#0A9AD2",
+      "name": "GlobalX blue",
+      "official": false
+    },
+    "green": {
+      "hex": "#6DC43F",
+      "name": "GlobalX green",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1B3A7A",
+      "name": "Top Flight navy",
+      "official": false
+    },
+    "finBlue": {
+      "hex": "#4ABFF3",
+      "name": "light blue (fin, as photographed)",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "green: the thin line under the windows from the nose, widening behind the wing into the band that sweeps up to the crown (its forward edge)",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.025,
+            -1,
+            1
+          ],
+          [
+            0.04,
+            -0.6
+          ],
+          [
+            0.083,
+            -0.52
+          ],
+          [
+            0.155,
+            -0.45
+          ],
+          [
+            0.245,
+            -0.39
+          ],
+          [
+            0.317,
+            -0.34
+          ],
+          [
+            0.45,
+            -0.26
+          ],
+          [
+            0.567,
+            -0.19
+          ],
+          [
+            0.615,
+            -0.08
+          ],
+          [
+            0.648,
+            0.2
+          ],
+          [
+            0.678,
+            0.55
+          ],
+          [
+            0.7,
+            0.82
+          ],
+          [
+            0.712,
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "blue lower fuselage, rising behind the green band to cover the whole rear fuselage and tail cone",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0.028,
+            -1,
+            1
+          ],
+          [
+            0.045,
+            -0.65
+          ],
+          [
+            0.083,
+            -0.57
+          ],
+          [
+            0.155,
+            -0.5
+          ],
+          [
+            0.245,
+            -0.44
+          ],
+          [
+            0.317,
+            -0.39
+          ],
+          [
+            0.45,
+            -0.32
+          ],
+          [
+            0.567,
+            -0.26
+          ],
+          [
+            0.63,
+            -0.13
+          ],
+          [
+            0.672,
+            0.1
+          ],
+          [
+            0.705,
+            0.42
+          ],
+          [
+            0.733,
+            0.78
+          ],
+          [
+            0.752,
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "blue",
+    "confidence": "high",
+    "sourceRefs": [
+      2,
+      3,
+      4
+    ]
+  },
+  "wings": {
+    "top": "#B9BEC5",
+    "under": "#C9CDD2"
+  },
+  "winglets": {
+    "outer": "green",
+    "inner": "green",
+    "areas": [
+      {
+        "name": "the fence's lower half, under the wing",
+        "color": "blue",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.45
+          ],
+          [
+            0,
+            0.45
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          2,
+          3
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      2,
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "blue",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      2,
+      3,
+      4
+    ]
+  },
+  "titles": [
+    {
+      "text": "GLOBALX",
+      "parts": [
+        {
+          "text": "GLO",
+          "color": "blue"
+        },
+        {
+          "text": "BAL",
+          "color": "green"
+        },
+        {
+          "text": "X",
+          "color": "blue"
+        }
+      ],
+      "place": "fuselage",
+      "at": [
+        0.177,
+        -0.006
+      ],
+      "height": 0.44,
+      "length": 0.24,
+      "color": "blue",
+      "style": "Thin, wide geometric capitals across the forward windows from behind the forward door: GLO in blue, BAL in green, then a bigger brushed X in blue, its strokes running a little above and below the letters. The G is the fin's G mark, a ring with a bar across.",
+      "confidence": "high",
+      "sourceRefs": [
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Regular",
+          "Avenir Next Regular"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "GLOBALX",
+      "place": "fin",
+      "at": [
+        0.32,
+        0.09
+      ],
+      "height": 0.1,
+      "length": 0.58,
+      "color": "white",
+      "style": "The same wordmark small in white, under the G mark, low on the fin.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Regular",
+          "Avenir Next Regular"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "side": "right"
+    },
+    {
+      "text": "TOPFLIGHT",
+      "mark": "GXA/topflight",
+      "place": "fin",
+      "side": "left",
+      "at": [
+        0.334,
+        0.068
+      ],
+      "height": 0.17,
+      "length": 1.12,
+      "rotationDeg": 53,
+      "color": "white",
+      "style": "Top Flight Air Charters' wordmark: heavy white capitals, a small airliner standing in for the gap between TOP and FLIGHT, reading up the fin toward the tip's trailing corner, with a small TM.",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Black",
+          "Gotham Black"
+        ],
+        "weight": 900,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "AIR CHARTERS",
+      "place": "fin",
+      "side": "left",
+      "at": [
+        0.621,
+        0.155
+      ],
+      "height": 0.07,
+      "length": 0.61,
+      "rotationDeg": 56,
+      "color": "white",
+      "style": "Thin white capitals alongside TOP FLIGHT on its trailing side, reading upward.",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Light"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "TOPFLIGHT",
+      "mark": "GXA/topflight",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.532,
+        0.4
+      ],
+      "height": 0.16,
+      "length": 0.1,
+      "color": "navy",
+      "style": "The same wordmark in navy, slanted, over the windows above the wing on the right side (its forward end, FLIGHT and the TM, in view; TOP behind the wing).",
+      "confidence": "low",
+      "sourceRefs": [
+        1
+      ]
+    }
+  ],
+  "logos": [
+    {
+      "mark": "GXA/g",
+      "place": "fin",
+      "at": [
+        0.614,
+        0.455
+      ],
+      "height": 0.32,
+      "colors": [
+        "white"
+      ],
+      "description": "The GlobalX G: a thin white ring, open at the top right (from about one o'clock to three), with a straight bar across its middle that starts outside the ring on the left and ends at the ring's right side; in the fin's upper middle.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Airbus_A320-214_-_N276GX_-_Global_X_-_Guatemala_-_La_Aurora_(GUA_-_MGGT).jpg",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "side": "right"
+    },
+    {
+      "mark": "GXA/g",
+      "place": "engines",
+      "at": [
+        0.4,
+        0.05
+      ],
+      "height": 0.6,
+      "colors": [
+        "white"
+      ],
+      "description": "The G in white on the side of the blue cowl.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Airbus_A320-214_-_N276GX_-_Global_X_-_Guatemala_-_La_Aurora_(GUA_-_MGGT).jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        2,
+        3
+      ]
+    }
+  ],
+  "notes": "Seen on N630VA only. Its fins differ by side: the left fin's G and GLOBAL X are replaced by Top Flight's titles (2025-11-15 and 2026-02-20), the right fin keeps them (2026-02-20, 2026-06-17, 2026-07-09), and the right side alone has the navy TOPFLIGHT over the windows. The fin blue looks a little lighter than the body's in the left photo (sampled #4ABFF3), drawn as the scheme's one blue. TOP FLIGHT measured: baseline from x 0.33, y 0.07 to x 0.54, y 0.88 (53° up from the root as built), capitals about 1 m; AIR CHARTERS on its trailing side at about 56°. The right side's TOPFLIGHT: its forward end at x 0.53, about 1.0-1.5 m above the centerline; its aft end is behind the wing and estimated from the letters (x about 0.63). Everything else is GXA/standard's, measured on N276GX.",
+  "history": "New 2026-12-13. N630VA wore GlobalX's plain standard scheme in 2025-01 and 2025-03 photos; Top Flight's titles by 2025-11-15.",
+  "from": "2025"
+}

@@ -1,0 +1,915 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "GNQ",
+  "name": "Government of Equatorial Guinea (P4-SKN, navy and gold)",
+  "kind": "standard",
+  "commonest": true,
+  "confidence": "medium",
+  "drawnOn": "B77L",
+  "description": "The Equatorial Guinea government's 777-200LR P4-SKN: a very dark navy (it reads black in dull light) and gold VIP scheme on white. Navy over the nose, the forward crown and a window band from the cockpit to the wing root, carrying a long gold baroque scroll; a white spear splits the crown from the band behind door 1. Gold and navy pinstripes under the band. Behind the wing the lower body is navy to the tail under a navy pinstripe and a wide gold stripe that run forward along the side, then hook down and back to the belly behind the wing. White fin with a navy tip cap, a gold stripe under it and a gold scroll. Navy engines.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Equatorial_Guinea_Government,_P4-SKN,_Boeing_777-2FB(LR)_(51525371673).jpg",
+      "title": "Equatorial Guinea Government, P4-SKN, Boeing 777-2FB(LR) (51525371673).jpg (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "Left side taxiing at Moscow Sheremetyevo, 2021-09-17, level: the measuring photo. Fitted to shapes/B77L.json (tools/photo_trace.py: nose, tail cone, fin tip, door 1; within 6 px of 1200), every edge read off pixel columns and probed. The hook behind the wing is half hidden by the flaps and gear fairing: its lower part measured, its top from the 2024 photos."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:P4-SKN@PEK_(20240531131252).jpg",
+      "title": "P4-SKN@PEK (20240531131252).jpg (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "Left side climbing out of Beijing in sun, 2024-05-31: the colours (navy #0E1326-#112544, gold #C9A178 where lit) and the hook's shape (too oblique to fit: shapes only)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:P4-SKN@PEK_(20240531131258).jpg",
+      "title": "P4-SKN@PEK (20240531131258).jpg (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-13",
+      "note": "The same climb six seconds later: the same scheme."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Equatorial_Guinea_Government,_P4-SKN,_Boeing_777-2FB_LR_(49564577288).jpg",
+      "title": "Equatorial Guinea Government, P4-SKN, Boeing 777-2FB LR (49564577288).jpg (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "Left side climbing, 2019-06-01: the same scheme."
+    },
+    {
+      "url": "https://flightaware.com/photos/view/14638083-7705d86c6b2e9eaea2f6e29822e9412f1f3868f7",
+      "title": "P4-SKN at Tokyo Haneda, 2025-07-18 (FlightAware user photo; reference photo, not openly licensed)",
+      "accessed": "2026-12-13",
+      "note": "The newest dated photo found: the right side in the same scheme (the navy band and scroll forward, the navy lower body aft, the fin) in July 2025. Evidence it's current; nothing measured off it."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F6F6F4",
+      "official": false
+    },
+    "navy": {
+      "hex": "#0F1C38",
+      "name": "very dark navy (reads black)",
+      "official": false
+    },
+    "gold": {
+      "hex": "#C29A68",
+      "name": "metallic gold",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#C4C7CB",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "name": "bare metal inlet lip",
+      "official": false
+    },
+    "sleeve": {
+      "hex": "#A9ADB3",
+      "name": "unpainted thrust-reverser sleeve",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "the navy forward: the nose above the chin, the crown back to about 18 m, and the window band from the cockpit to its rounded end over the wing root; a white spear between crown and band from just behind door 1",
+        "color": "navy",
+        "points": [
+          [
+            0.0,
+            -0.62,
+            1
+          ],
+          [
+            0.0,
+            -0.2275
+          ],
+          [
+            0.0198,
+            -0.3335
+          ],
+          [
+            0.0747,
+            -0.1599
+          ],
+          [
+            0.1655,
+            -0.1448
+          ],
+          [
+            0.2562,
+            -0.1131
+          ],
+          [
+            0.3835,
+            -0.0223
+          ],
+          [
+            0.4926,
+            0.0372
+          ],
+          [
+            0.5836,
+            0.0961
+          ],
+          [
+            0.6018,
+            0.1274
+          ],
+          [
+            0.611,
+            0.1616,
+            1
+          ],
+          [
+            0.6021,
+            0.2396
+          ],
+          [
+            0.575,
+            0.3274
+          ],
+          [
+            0.5479,
+            0.4002
+          ],
+          [
+            0.4935,
+            0.442
+          ],
+          [
+            0.3846,
+            0.4344
+          ],
+          [
+            0.2574,
+            0.4106
+          ],
+          [
+            0.1665,
+            0.3541
+          ],
+          [
+            0.1374,
+            0.3544,
+            1
+          ],
+          [
+            0.1666,
+            0.4196
+          ],
+          [
+            0.2031,
+            0.5367
+          ],
+          [
+            0.2396,
+            0.639
+          ],
+          [
+            0.267,
+            0.7863
+          ],
+          [
+            0.29,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the thin gold pinstripe inside the band's top edge",
+        "color": "gold",
+        "points": [
+          [
+            0.1664,
+            0.3332
+          ],
+          [
+            0.2573,
+            0.3885
+          ],
+          [
+            0.3845,
+            0.4117
+          ],
+          [
+            0.4935,
+            0.419
+          ],
+          [
+            0.5479,
+            0.3784
+          ],
+          [
+            0.575,
+            0.307
+          ],
+          [
+            0.602,
+            0.2205
+          ],
+          [
+            0.602,
+            0.1953
+          ],
+          [
+            0.5749,
+            0.2803
+          ],
+          [
+            0.5478,
+            0.35
+          ],
+          [
+            0.4934,
+            0.3893
+          ],
+          [
+            0.3844,
+            0.3823
+          ],
+          [
+            0.2573,
+            0.3598
+          ],
+          [
+            0.1664,
+            0.306
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the gold pinstripe under the band",
+        "color": "gold",
+        "points": [
+          [
+            0.0198,
+            -0.3522
+          ],
+          [
+            0.0747,
+            -0.1672
+          ],
+          [
+            0.1654,
+            -0.1508
+          ],
+          [
+            0.2562,
+            -0.1191
+          ],
+          [
+            0.3835,
+            -0.0283
+          ],
+          [
+            0.4926,
+            0.0312
+          ],
+          [
+            0.5835,
+            0.09
+          ],
+          [
+            0.6063,
+            0.12
+          ],
+          [
+            0.6062,
+            0.0837
+          ],
+          [
+            0.5835,
+            0.054
+          ],
+          [
+            0.4925,
+            -0.0046
+          ],
+          [
+            0.3834,
+            -0.0642
+          ],
+          [
+            0.2561,
+            -0.1556
+          ],
+          [
+            0.1654,
+            -0.1871
+          ],
+          [
+            0.0746,
+            -0.2115
+          ],
+          [
+            0.0197,
+            -0.4734
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the navy pinstripe under the gold one",
+        "color": "navy",
+        "points": [
+          [
+            0.0197,
+            -0.5428
+          ],
+          [
+            0.0746,
+            -0.2338
+          ],
+          [
+            0.1653,
+            -0.2054
+          ],
+          [
+            0.2561,
+            -0.174
+          ],
+          [
+            0.3834,
+            -0.0823
+          ],
+          [
+            0.4925,
+            -0.0225
+          ],
+          [
+            0.5834,
+            0.036
+          ],
+          [
+            0.6062,
+            0.0657
+          ],
+          [
+            0.6061,
+            0.0417
+          ],
+          [
+            0.5834,
+            0.0121
+          ],
+          [
+            0.4924,
+            -0.0465
+          ],
+          [
+            0.3833,
+            -0.1064
+          ],
+          [
+            0.256,
+            -0.1987
+          ],
+          [
+            0.1652,
+            -0.2299
+          ],
+          [
+            0.0745,
+            -0.2636
+          ],
+          [
+            0.0196,
+            -0.6526
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "aft, outermost: the navy pinstripe along the side, widening into the navy front stripe of the hook down to the belly",
+        "color": "navy",
+        "points": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.9292,
+            0.3256
+          ],
+          [
+            0.8562,
+            0.0519
+          ],
+          [
+            0.8014,
+            -0.0229
+          ],
+          [
+            0.7284,
+            -0.0977
+          ],
+          [
+            0.6736,
+            -0.2041
+          ],
+          [
+            0.6374,
+            -0.1598
+          ],
+          [
+            0.6255,
+            -0.2189
+          ],
+          [
+            0.6297,
+            -0.3672
+          ],
+          [
+            0.643,
+            -0.5119
+          ],
+          [
+            0.6564,
+            -0.7055
+          ],
+          [
+            0.6725,
+            -1.0
+          ],
+          [
+            0.6814,
+            -1.0,
+            1
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the thin white gap between the navy pinstripe and the gold",
+        "color": "white",
+        "points": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.9291,
+            0.2195
+          ],
+          [
+            0.8561,
+            -0.0092
+          ],
+          [
+            0.8013,
+            -0.0727
+          ],
+          [
+            0.7283,
+            -0.1408
+          ],
+          [
+            0.6735,
+            -0.2487
+          ],
+          [
+            0.6392,
+            -0.1851
+          ],
+          [
+            0.63,
+            -0.2458
+          ],
+          [
+            0.6333,
+            -0.3684
+          ],
+          [
+            0.6458,
+            -0.4794
+          ],
+          [
+            0.6592,
+            -0.6347
+          ],
+          [
+            0.6744,
+            -0.8657
+          ],
+          [
+            0.6887,
+            -1.0,
+            1
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the wide gold stripe along the side and down the hook",
+        "color": "gold",
+        "points": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.929,
+            0.1618
+          ],
+          [
+            0.856,
+            -0.044
+          ],
+          [
+            0.8012,
+            -0.1013
+          ],
+          [
+            0.7282,
+            -0.1657
+          ],
+          [
+            0.6735,
+            -0.2747
+          ],
+          [
+            0.641,
+            -0.1982
+          ],
+          [
+            0.6326,
+            -0.2596
+          ],
+          [
+            0.6361,
+            -0.3552
+          ],
+          [
+            0.6468,
+            -0.4635
+          ],
+          [
+            0.6602,
+            -0.5736
+          ],
+          [
+            0.6763,
+            -0.7181
+          ],
+          [
+            0.696,
+            -1.0,
+            1
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the thin white line between the wide gold stripe and the navy lower body, along the side and down the hook",
+        "color": "white",
+        "points": [
+          [
+            0.9997,
+            0.1256
+          ],
+          [
+            0.9285,
+            -0.1152
+          ],
+          [
+            0.8555,
+            -0.1908
+          ],
+          [
+            0.8008,
+            -0.2033
+          ],
+          [
+            0.7278,
+            -0.2329
+          ],
+          [
+            0.6733,
+            -0.3283
+          ],
+          [
+            0.646,
+            -0.2602
+          ],
+          [
+            0.6396,
+            -0.3133
+          ],
+          [
+            0.6446,
+            -0.3738
+          ],
+          [
+            0.6566,
+            -0.4231
+          ],
+          [
+            0.6727,
+            -0.4921
+          ],
+          [
+            0.6905,
+            -0.677
+          ],
+          [
+            0.7059,
+            -1.0
+          ],
+          [
+            0.7115,
+            -1.0,
+            1
+          ],
+          [
+            1,
+            -1.0
+          ],
+          [
+            1,
+            0.1275
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the navy lower body from the hook to the tail cone",
+        "color": "navy",
+        "points": [
+          [
+            0.9998,
+            0.0511
+          ],
+          [
+            0.9287,
+            -0.1494
+          ],
+          [
+            0.8557,
+            -0.2131
+          ],
+          [
+            0.801,
+            -0.2217
+          ],
+          [
+            0.728,
+            -0.2486
+          ],
+          [
+            0.6733,
+            -0.3452
+          ],
+          [
+            0.6462,
+            -0.2768
+          ],
+          [
+            0.6416,
+            -0.3155
+          ],
+          [
+            0.6451,
+            -0.3581
+          ],
+          [
+            0.6569,
+            -0.4055
+          ],
+          [
+            0.6731,
+            -0.4733
+          ],
+          [
+            0.691,
+            -0.6512
+          ],
+          [
+            0.7061,
+            -1.0
+          ],
+          [
+            0.7114,
+            -1.0,
+            1
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            1.0,
+            0.0511
+          ]
+        ],
+        "smooth": true
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "the navy tip cap: the fin's top above a line falling toward the leading edge",
+        "color": "navy",
+        "points": [
+          [
+            -0.05,
+            0.6103
+          ],
+          [
+            1.05,
+            0.7897
+          ],
+          [
+            1.05,
+            1.05
+          ],
+          [
+            -0.05,
+            1.05
+          ]
+        ]
+      },
+      {
+        "name": "the gold stripe under the cap, parallel to it with a white gap",
+        "color": "gold",
+        "points": [
+          [
+            -0.05,
+            0.5411
+          ],
+          [
+            1.05,
+            0.7013
+          ],
+          [
+            1.05,
+            0.7553
+          ],
+          [
+            -0.05,
+            0.5698
+          ]
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "navy",
+    "inletLip": "lip",
+    "pylon": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ],
+    "areas": [
+      {
+        "name": "the bare gray thrust-reverser sleeve behind the navy fan cowl, to the cowl's end",
+        "color": "sleeve",
+        "points": [
+          [
+            0.68,
+            -1.05
+          ],
+          [
+            1.05,
+            -1.05
+          ],
+          [
+            1.05,
+            1.05
+          ],
+          [
+            0.68,
+            1.05
+          ]
+        ]
+      }
+    ]
+  },
+  "logos": [
+    {
+      "mark": "GNQ/scroll-fin",
+      "place": "fin",
+      "at": [
+        0.558,
+        0.3053
+      ],
+      "height": 0.5813,
+      "colors": [
+        "gold"
+      ],
+      "description": "The gold baroque scroll on the fin's white: a five-petal rosette in a ring of acanthus, a frond rising to the trailing edge's top, a tulip bud and leaves running forward along the root. Placed from the mark's trace (rectified onto the fin through the 2021 fit).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "GNQ/scroll-band",
+      "place": "fuselage",
+      "at": [
+        0.2054,
+        0.0528
+      ],
+      "height": 0.5368,
+      "colors": [
+        "gold"
+      ],
+      "description": "The long gold baroque scroll along the navy window band, 3.7 m to 22.2 m back (x 0.058-0.348), dipping with the band toward the nose; windows show through it. Placed from the mark's trace (rectified to the side view through the 2021 fit).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "P4-SKN",
+      "registration": true,
+      "place": "fuselage",
+      "at": [
+        0.7518,
+        0.1746
+      ],
+      "height": 0.079,
+      "length": 0.0327,
+      "color": "navy",
+      "style": "The registration in small navy capitals over the aft windows ahead of door 4 (half hidden by the wing in the measuring photo; whole in the 2024 ones).",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "A government VIP jet: drawn like any livery, kept off the public specials finder. The owner calls it black and gold; in sun (Beijing 2024) the dark paint is a very dark navy, so navy it is. Measured on one level left-side photo (2021): the right side is assumed mirrored, which the 2025 Haneda reference shows in layout only. The hook's top under the wing root is hidden in the measuring photo and drawn from the 2024 photos' shape: medium-low there. The 'emblem' by door 1 in earlier drafts is the door's own operating placard (white and red bars beside its viewport, as on door 2 inside the scroll), not a crest: dropped. Not drawn: a second thin navy line under the band's pinstripes near the nose (seen at the cockpit, fading out), the engines' small emblems. The thin white line between the aft gold stripe and the navy lower body (clear in the Beijing 2024 photos) and the engines' bare gray thrust-reverser sleeves behind the navy fan cowls (from about 0.68 of the nacelle, Beijing 2024; low confidence on that split) were added 2026-12-13. 'P4-SKN' under the left wing (Beijing 2024) has no place in the schema (titles can't go under the wing). The band's lower edge and its gold and navy pinstripes were lowered forward of x 0.26 (by up to 0.14 of the radius at x 0.075) to where the 2021 photo shows them, probed column by column through its fit; they sat about 0.4 m high there."
+}

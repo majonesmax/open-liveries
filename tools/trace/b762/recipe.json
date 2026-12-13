@@ -1,0 +1,194 @@
+{
+  "_about": "767-200 and 767-200ER (passenger), from Boeing D6-58328 Rev K 2.2.1 (page index 27): side, plan and front views on one sheet. Pixels of layers.py rasters at scale 20, line centres. The 767-300's points (b763-passenger/) moved onto this sheet by plug.py, the -300's two fuselage plugs taken out (3.07 m ahead of the wing and 3.35 m behind it: the -300 is 6.43 m longer, its engine inlet printed 3.07 m further back), the sheet drawn 0.8% larger than the -300's, then snapped onto this sheet's lines. The sheet prints no fuselage length: the scale is the printed 48.51 m overall length to the fin tip's trailing corner (110.82 px a meter by line centres, taken as 110.75 with the -300's 0.07% line-centre offset; the 47.57 m span by the front view's tips gives 110.64, 0.1% less). A plain wingtip, as drawn.",
+  "out": "../../../../shapes/B762.json",
+  "length": 47.214,
+  "files": {
+    "side": "side.snap.json",
+    "plan": "plan.snap.json",
+    "front": "front.snap.json",
+    "features": "features.json"
+  },
+  "refs": {
+    "side": {
+      "nose": 205,
+      "tail": 5434,
+      "cowlEnd": 2323
+    },
+    "plan": {
+      "nose": 205,
+      "centerline": 2880
+    },
+    "front": {
+      "centerline": 2704,
+      "crownTop": 1105
+    }
+  },
+  "windows": {
+    "from": 6.861,
+    "to": 34.964,
+    "pitch": 0.508,
+    "width": 0.27,
+    "z": [
+      0.484,
+      0.884
+    ],
+    "clearOfDoors": true,
+    "note": "Boeing's drawing has no cabin windows: placed at the 767's 20 in (0.508 m) frame pitch, from behind door 1 to ahead of the aft door, as on the 767-300's shape (b763-passenger), one in the middle of the overwing exit; size and height from photos (0.27 by 0.40 m). The 767-200 has no door 2 and one overwing exit a side."
+  },
+  "doors": [
+    {
+      "kind": "door",
+      "box": [
+        770,
+        1277,
+        886,
+        1475
+      ]
+    },
+    {
+      "kind": "exit",
+      "box": [
+        2369,
+        1330,
+        2436,
+        1447
+      ]
+    },
+    {
+      "kind": "door",
+      "box": [
+        4149,
+        1263,
+        4265,
+        1459
+      ]
+    },
+    {
+      "kind": "cargo",
+      "box": [
+        1466,
+        1494,
+        1665,
+        1696
+      ]
+    },
+    {
+      "kind": "cargo",
+      "box": [
+        3520,
+        1494,
+        3719,
+        1696
+      ]
+    },
+    {
+      "kind": "cargo",
+      "box": [
+        3938,
+        1535,
+        4040,
+        1683
+      ]
+    }
+  ],
+  "cockpitPanes": [
+    [
+      [
+        398,
+        1308
+      ],
+      [
+        428,
+        1316
+      ],
+      [
+        407,
+        1359
+      ],
+      [
+        397,
+        1360
+      ],
+      [
+        361,
+        1357
+      ],
+      [
+        377,
+        1333
+      ]
+    ],
+    [
+      [
+        473,
+        1313
+      ],
+      [
+        477,
+        1314
+      ],
+      [
+        463,
+        1379
+      ],
+      [
+        418,
+        1362
+      ],
+      [
+        439,
+        1319
+      ]
+    ],
+    [
+      [
+        491,
+        1312
+      ],
+      [
+        531,
+        1315
+      ],
+      [
+        536,
+        1366
+      ],
+      [
+        533,
+        1368
+      ],
+      [
+        475,
+        1382
+      ]
+    ]
+  ],
+  "printed": {
+    "fuselage height": 5.41,
+    "fuselage width": 5.03,
+    "wingspan": 47.57,
+    "tailplane span": 18.62,
+    "engine out from the centerline": 7.92,
+    "overall length": 48.51,
+    "wing tip leading edge from the nose": 30.4,
+    "wing tip chord": 2.29,
+    "engine inlet from the nose": 15.65,
+    "nacelle width": 2.79
+  },
+  "meta": {
+    "id": "B762",
+    "name": "Boeing 767-200 (passenger), plain wingtips",
+    "types": [
+      "B762"
+    ],
+    "confidence": "medium",
+    "sources": [
+      {
+        "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/767_REV_K.pdf",
+        "title": "Boeing, 767 Airplane Characteristics for Airport Planning (D6-58328 Rev K, December 2024), 2.2.1 General Dimensions: Model 767-200, -200ER",
+        "accessed": "2026-12-13",
+        "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b762/); the figures are the aircraft's measurements, not a copy of the drawing. The 767-300's placed points moved by its two plugs (plug.py) and snapped onto this sheet. The 767-200 and -200ER as Boeing draws them: plain wingtips, door 1, one overwing exit and the aft door a side, no door 2. Freighter conversions (the 767-200SF/BDSF flown by ABX Air) add a main-deck cargo door forward on the left and plug most windows: the door isn't in this shape, and their schemes hide the windows."
+      }
+    ]
+  }
+}
