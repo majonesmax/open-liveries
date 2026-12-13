@@ -3,6 +3,15 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.13
+
+Compared with 2026.12.12. Totals: 428 schemes (406 drawn) from 216 airlines. 1544 tagged airframes. 83 shapes.
+
+### Schemes
+
+- Changes 1 scheme (the fields that differ):
+  - `ASA/standard` 2016 livery: sources, fuselage, notes
+
 ## 2026.12.12
 
 Compared with 2026.12.09. Totals: 428 schemes (406 drawn) from 216 airlines. 1544 tagged airframes. 83 shapes.
