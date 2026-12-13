@@ -12,6 +12,12 @@
    "title": "Boeing, 737 MAX Airplane Characteristics for Airport Planning (D6-38A004 Rev K, July 2025), 2.2.1 General Dimensions: Model 737-7",
    "accessed": "2026-11-15",
    "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b37m/); the figures are the aircraft's measurements, not a copy of the drawing. The sheet is a picture of about 24 pixels a meter, so the outlines are good to about 5 cm, not the 1 cm of the vector sheets. The Advanced Technology winglet's lower blade isn't traced."
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_737_MAX_head-on.jpg",
+   "title": "Air Canada 737 MAX head-on (Planes Up North, Wikimedia Commons, CC BY 4.0)",
+   "accessed": "2026-12-13",
+   "note": "The LEAP-1B nacelle seen from ahead (engines[0].section): its outline 1.02 times as wide as tall (the sheet's plan 1.02-1.03, which halfWidth takes), the lower half a superellipse of exponent 2.6 with the top round; the inlet round (2.0)."
   }
  ],
  "fuselage": {
@@ -169,6 +175,7 @@
    [35.199, 0.028],
    [35.2, 0.058]
   ],
+  "apu": {"x": 35.2, "z": 1.27, "width": 0.35},
   "widest": 0.024
  },
  "fin": {
@@ -473,7 +480,34 @@
     [14.915, -2.282],
     [14.942, -2.231],
     [14.946, -2.099]
-   ]
+   ],
+   "halfWidth": [
+    [10.874, 1.047],
+    [10.924, 1.088],
+    [11.024, 1.129],
+    [11.174, 1.149],
+    [11.374, 1.204],
+    [11.574, 1.231],
+    [12.474, 1.231],
+    [12.724, 1.193],
+    [13.074, 1.173],
+    [13.274, 1.129],
+    [14.074, 1.064],
+    [14.374, 0.973],
+    [14.424, 0.933],
+    [14.474, 0.822],
+    [14.524, 0.882],
+    [14.574, 0.766],
+    [14.624, 0.733],
+    [14.824, 0.732],
+    [14.924, 0.69]
+   ],
+   "section": {
+    "lower": [
+     [10.874, 2.0],
+     [12.274, 2.6]
+    ]
+   }
   }
  ],
  "cabin": {

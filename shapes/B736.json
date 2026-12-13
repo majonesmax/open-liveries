@@ -10,6 +10,12 @@
       "title": "Boeing, 737-600/-700/-800/-900 Airplane Characteristics for Airport Planning (D6-58325-7 Rev C, October 2025), 2.2.1 General Dimensions: Model 737-600",
       "accessed": "2026-11-15",
       "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b736/); the figures are the aircraft's measurements, not a copy of the drawing. Plain wing tips, as the sheet draws them (few 737-600s carry winglets). The drawing has no cabin windows: they're placed at the 737's frame pitch on the overwing exit, at the 737-800's height. The eyebrow windows are left out, as on the 737-700 and -800. The side view draws the engine's inlet lip 9.08 m from the nose where the sheet prints 8.84 m (its plan view draws it at 9.38 m): the nacelle is moved 0.24 m forward to the printed figure (build.py, as for any inlet more than 1.5% off). This sheet also draws the fin about 0.3 m further aft on the tail cone than the 737-700W's sheet does; kept as drawn."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:S2-AFL_Boeing_737-83N_Biman_Bangladesh_Airlines_Head_On_(9545564071).jpg",
+      "title": "S2-AFL Boeing 737-83N Biman Bangladesh Airlines Head On (Faisal Akram, Wikimedia Commons, CC BY-SA 2.0)",
+      "accessed": "2026-12-13",
+      "note": "The CFM56-7B nacelle seen from ahead at a distance (engines[0].section, halfWidth): its outline 1.126 times as wide as tall, the lower half a superellipse of exponent 3.3 with the top round (23 points, 1.7 px rms); the inlet's dark throat 1.08 times as wide as tall and round (2.2). The NG sheets draw the 737 Classic's nacelle (1.2 wide over tall), so the widths are this photo's share of the side view's height."
     }
   ],
   "fuselage": {
@@ -118,7 +124,8 @@
       [29.79, 0.02],
       [29.79, 0.041]
     ],
-    "widest": 0.021
+    "apu": {"x": 29.79, "z": 1.01, "width": 0.3, "height": 0.5},
+  "widest": 0.021
   },
   "fin": {
     "leading": [
@@ -267,7 +274,26 @@
         [12.247, -2.227],
         [12.713, -2.168],
         [12.845, -2.135]
-      ]
+      ],
+      "halfWidth": [
+        [8.84, 0.842],
+        [9.39, 0.952],
+        [9.89, 1.026],
+        [10.39, 1.056],
+        [10.79, 1.038],
+        [11.29, 0.975],
+        [11.74, 0.879],
+        [11.89, 0.826],
+        [12.14, 0.632],
+        [12.34, 0.538],
+        [12.84, 0.439]
+      ],
+      "section": {
+        "lower": [
+          [8.94, 2.2],
+          [10.39, 3.3]
+        ]
+      }
     }
   ],
   "cabin": {

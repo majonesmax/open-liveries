@@ -17,7 +17,47 @@
 import * as THREE from 'three';
 import { colorOf, NEUTRAL, PROPELLER, sideProjection, wingletBox, spinnerPaint, stubPylonColor, UNPAINTED_FUSELAGE, } from '../../../../renderer/dist/index.js';
 import { finMaterial, finUv, fuselageMaterial, lerp, paint, surface } from './model.js';
-import { AIRFOIL_DEPTH, gearLeg, halfThickness, liftingSurface, nacelle, propeller, pylon } from './parts.js';
+import { AIRFOIL_DEPTH, apuExhaust, BARE_METAL, ENGINE_INSIDE, engineCore, exhaustEnd, gearLeg, halfThickness, liftingSurface, nacelle, propeller, pylon, sectionPoint, } from './parts.js';
+import { firstKnee, fitNozzle, sample, stationFit, straightFit } from './fit.js';
+/**
+ * A traced line evened out: each point's height the Gaussian-weighted mean of the points within `w` m of it along x,
+ * so a trace's wobble doesn't dent or bulge the surface lofted round it; its first and last `keep` m left as traced
+ * (an inlet lip's rounding, a fairing's square cut).
+ */
+function smoothLine(line, w = 0.35, keep = 0.25) {
+    const pts = line.map(([a, b]) => [a, b]);
+    if (pts.length < 5)
+        return pts;
+    const xs = pts.map(([a]) => a);
+    const [lo, hi] = [Math.min(...xs), Math.max(...xs)];
+    return pts.map(([a, b]) => {
+        if (a - lo < keep || hi - a < keep)
+            return [a, b];
+        let sum = 0;
+        let weight = 0;
+        for (const [qa, qb] of pts) {
+            const d = Math.abs(qa - a);
+            if (d > w)
+                continue;
+            const k = Math.exp(-((d / (w / 2)) ** 2));
+            sum += k * qb;
+            weight += k;
+        }
+        return [a, weight ? sum / weight : b];
+    });
+}
+/** An engine with its traced lines evened out (`smoothLine`): top, bottom, plan and nozzle. */
+function smoothEngine(e) {
+    return {
+        ...e,
+        top: smoothLine(e.top),
+        bottom: smoothLine(e.bottom),
+        ...(e.halfWidth ? { halfWidth: smoothLine(e.halfWidth) } : {}),
+        ...(e.nozzle
+            ? { nozzle: { ...e.nozzle, top: smoothLine(e.nozzle.top), bottom: smoothLine(e.nozzle.bottom) } }
+            : {}),
+    };
+}
 /** b at a along a line of [a, b] points, held level beyond its ends. */
 function at(line, a) {
     const sorted = [...line].sort((p, q) => p[0] - q[0]);
@@ -39,10 +79,50 @@ function at(line, a) {
 }
 /** A line's points as [b, a]: to look up x by height on a side-view line given as [x, z]. */
 const flip = (line) => line.map(([a, b]) => [b, a]);
+/**
+ * How square a wing engine's nacelle is below, along it (docs/SHAPES.md, Engines: `section.lower`): one exponent held
+ * from the lip to `cowlEnd`, or a line of them; round behind `cowlEnd` (the core), eased to it over 0.3 m. Undefined
+ * where the shape doesn't say: round.
+ */
+function sectionLower(e) {
+    const lower = e.section?.lower;
+    if (lower === undefined)
+        return undefined;
+    const cowl = e.cowlEnd ?? Infinity;
+    const held = (x) => (typeof lower === 'number' ? lower : at(lower, x));
+    return (x) => {
+        const n = held(Math.min(x, cowl));
+        return x <= cowl ? n : 2 + (n - 2) * Math.max(0, 1 - (x - cowl) / 0.3);
+    };
+}
 const ends = (line, i) => {
     const values = line.map((p) => p[i]);
     return [Math.min(...values), Math.max(...values)];
 };
+/** Whether a canvas texture is painted (not see-through) at (u, v), where its picture can be read; else undefined. */
+function opacityOf(texture) {
+    const canvas = texture.image;
+    const context = canvas && typeof canvas.getContext === 'function' ? canvas.getContext('2d') : null;
+    if (!canvas || !context || !canvas.width || !canvas.height)
+        return undefined;
+    const { width, height } = canvas;
+    const data = context.getImageData(0, 0, width, height).data;
+    return (u, v) => {
+        const i = Math.min(Math.max(Math.round(u * (width - 1)), 0), width - 1);
+        const row = texture.flipY ? 1 - v : v;
+        const j = Math.min(Math.max(Math.round(row * (height - 1)), 0), height - 1);
+        return (data[4 * (j * width + i) + 3] ?? 0) > 128;
+    };
+}
+/** An inlet's lip: an even tube round its opening at x (`ry` up, `rz` across round `y`). */
+function lipRing(x, y, ry, rz, material) {
+    const ring = Array.from({ length: 64 }, (_, k) => {
+        const a = (k / 64) * 2 * Math.PI;
+        return new THREE.Vector3(x, y - ry * Math.cos(a), rz * Math.sin(a));
+    });
+    const tube = 0.06 * Math.min(ry, rz);
+    return new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(ring, true), 96, tube, 10, true), material);
+}
 /**
  * The aircraft, centered on its fuselage's middle, nose toward −x. With `{ gear: true }` and a shape that measures
  * it, its wheels stand on one ground plane, at `userData.ground` (y) in the returned group's frame.
@@ -52,9 +132,29 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
     const { fuselage, fin, wing, stabilizer, wingtip } = shape;
     const L = fuselage.length;
     const color = (name, fallback) => colorOf(scheme, name, fallback);
-    const crown = (x) => at(fuselage.crown, x);
-    const belly = (x) => at(fuselage.belly, x);
-    const half = (x) => at(fuselage.halfWidth, x);
+    // Where an APU's exhaust leaves the tail cone (fuselage.apu), the cone's last stretch holds its opening: a drawing's
+    // outline that closes to an edge or a point there (its plan often does) is eased out over the last 1.2 m to hold it.
+    const apu = fuselage.apu;
+    const apuW = apu ? apu.width / 2 + 0.03 : 0;
+    const apuH = apu ? (apu.height ?? apu.width) / 2 + 0.03 : 0;
+    const holds = (x) => {
+        if (!apu)
+            return 0;
+        const t = Math.min(Math.max((x - (apu.x - 1.2)) / 1.2, 0), 1);
+        return t * t * (3 - 2 * t);
+    };
+    const crown = (x) => {
+        const z = at(fuselage.crown, x);
+        return apu ? z + holds(x) * Math.max(apu.z + apuH - z, 0) : z;
+    };
+    const belly = (x) => {
+        const z = at(fuselage.belly, x);
+        return apu ? z - holds(x) * Math.max(z - (apu.z - apuH), 0) : z;
+    };
+    const half = (x) => {
+        const y = at(fuselage.halfWidth, x);
+        return apu ? y + holds(x) * Math.max(Math.abs(apu.y ?? 0) + apuW - y, 0) : y;
+    };
     // The wing's thickness ratio along the span. Where the shape measures its depth (the front view's top to bottom,
     // `wing.depth`), the ratio that gives that depth over the chord, held from its last measured station easing to a
     // usual airliner tip's 10% deep at the tip (drawings exaggerate a thin tip's depth); else 14% easing to 10% (a
@@ -236,12 +336,73 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
         }
         : undefined);
     group.add(new THREE.Mesh(body, fuselageMaterial(textures)));
+    // The tail cone's end: closed by its own section there (an ellipse of the end's height and width, in the body's
+    // paint), with the APU's exhaust opening in it where the shape gives one. Where an S-duct's nozzle leaves the
+    // tail cone at its end (the 727's, the L-1011's), the end is the nozzle: open, the nozzle drawn with its engine.
     const endGap = (crown(L) - belly(L)) / 2;
-    if (endGap > 0.05) {
-        const cap = new THREE.Mesh(new THREE.CircleGeometry(endGap, 32), paint(color(scheme.fuselage?.base, UNPAINTED_FUSELAGE)));
-        cap.position.set(L, (crown(L) + belly(L)) / 2, 0);
-        cap.rotation.y = Math.PI / 2;
-        group.add(cap);
+    const endMiddle = (crown(L) + belly(L)) / 2;
+    const sDuctNozzle = shape.engines
+        .filter((t) => t.mount === 'tail' && t.duct === 's' && t.nozzle)
+        .map((t) => (t.nozzle ? fitNozzle(t.nozzle, t.x[1]) : undefined))
+        .find((n) => n && n.exit >= L - 0.15);
+    if (sDuctNozzle && sDuctNozzle.radius(sDuctNozzle.exit) >= 0.6 * endGap) {
+        // A ring closing the end round the nozzle, where the end is larger than it.
+        const rn = 1.01 * sDuctNozzle.radius(L);
+        const cn = sDuctNozzle.centre(L) - endMiddle;
+        if (half(L) > rn + 0.03 || endGap > rn + 0.03) {
+            const outline = new THREE.Shape().absellipse(0, 0, half(L), endGap, 0, 2 * Math.PI, false, 0);
+            outline.holes.push(new THREE.Path().absellipse(0, cn, rn, rn, 0, 2 * Math.PI, true, 0));
+            const ring = new THREE.Mesh(new THREE.ShapeGeometry(outline, 48), paint(color(scheme.fuselage?.base, UNPAINTED_FUSELAGE), { side: THREE.DoubleSide }));
+            ring.rotation.y = -Math.PI / 2;
+            ring.position.set(L, endMiddle, 0);
+            group.add(ring);
+        }
+    }
+    else if (endGap > 0.05 && half(L) > 0.02) {
+        const base = paint(color(scheme.fuselage?.base, UNPAINTED_FUSELAGE), { side: THREE.DoubleSide });
+        if (apu && apu.x >= L - 0.05) {
+            // A flat end round the exhaust's opening (the 737's, the A320's: the cone cut off at its exhaust).
+            const outline = new THREE.Shape().absellipse(0, 0, half(L), endGap, 0, 2 * Math.PI, false, 0);
+            const h = (apu.height ?? apu.width) / 2;
+            outline.holes.push(new THREE.Path().absellipse(apu.y ?? 0, apu.z - endMiddle, apu.width / 2, h, 0, 2 * Math.PI, true, 0));
+            const cap = new THREE.Mesh(new THREE.ShapeGeometry(outline, 48), base);
+            // Turned to face along x: its x across the body (out to the left, z), its y up.
+            cap.rotation.y = -Math.PI / 2;
+            cap.position.set(L, endMiddle, 0);
+            group.add(cap);
+        }
+        else {
+            // Without one, a shallow dome (a blunt tail cone's end is rounded, not a flat plate): out a quarter of its
+            // smaller radius.
+            const bulge = 0.25 * Math.min(half(L), endGap);
+            const dome = (u, v) => {
+                const a = v * 2 * Math.PI;
+                const r = Math.sin((u * Math.PI) / 2);
+                return new THREE.Vector3(L + bulge * Math.cos((u * Math.PI) / 2), endMiddle - endGap * r * Math.cos(a), half(L) * r * Math.sin(a));
+            };
+            // In the tail cone's own paint: the body's picture at its end, round the same way.
+            const endPaint = (_u, v) => [0.995, v];
+            const endMaterial = fuselageMaterial(textures);
+            endMaterial.side = THREE.DoubleSide;
+            group.add(new THREE.Mesh(surface(dome, [8, 48], new THREE.Vector3(1, 0, 0), endPaint), endMaterial));
+        }
+    }
+    if (apu) {
+        const height = apu.height ?? apu.width;
+        group.add(apuExhaust(apu.x, apu.z, apu.y ?? 0, apu.width, height));
+        // A tail cone bare from its end forward (`bare` meters, the 787's and the regional jets'): a metal sleeve round it.
+        if (apu.bare && apu.bare > 0) {
+            const from = apu.x - apu.bare;
+            const sleeve = surface((u, v) => {
+                const x = lerp(from, Math.min(apu.x, L), u);
+                const angle = v * 2 * Math.PI;
+                const c = Math.cos(angle);
+                const widest = widestAt(x);
+                const y = c > 0 ? widest - (widest - belly(x)) * c : widest - (crown(x) - widest) * c;
+                return new THREE.Vector3(x, widest + (y - widest) * 1.004, 1.004 * half(x) * Math.sin(angle));
+            }, [24, 48], new THREE.Vector3(0, 0, 1));
+            group.add(new THREE.Mesh(sleeve, paint(BARE_METAL, { metalness: 0.6, roughness: 0.35 })));
+        }
     }
     // The fin, from a little inside the fuselage to its tip; ahead of the leading edge, the fillet where there is one.
     const projection = sideProjection(shape);
@@ -259,12 +420,23 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
         return new THREE.Vector3(lerp(leading, trailing, u), z, 0);
     };
     // Each face stands off the middle by half a 10% airfoil's thickness, so the fin has an edge and catches the light.
+    /** Half the fin's thickness over its chord, a share `a` of the way along it. */
+    const finHalfShare = (a) => {
+        const s = Math.min(Math.max(a, 0), 1);
+        return 5 * 0.1 * (0.2969 * Math.sqrt(s) - 0.126 * s - 0.3516 * s ** 2 + 0.2843 * s ** 3 - 0.1036 * s ** 4);
+    };
+    /** Half the fin's thickness at (x, height z), in meters: 0 outside its chord there. */
+    const finHalfAt = (x, z) => {
+        const leading = at(flip(fin.leading), z);
+        const trailing = at(flip(fin.trailing), z);
+        const chord = trailing - leading;
+        const a = (x - leading) / (chord || 1);
+        return chord > 0 && a >= 0 && a <= 1 ? finHalfShare(a) * chord : 0;
+    };
     const finFace = (face) => (u, v) => {
         const p = finPoint(u, v);
         const chord = finPoint(1, v).x - finPoint(0, v).x;
-        const a = Math.min(Math.max(u, 0), 1);
-        const half = 5 * 0.1 * (0.2969 * Math.sqrt(a) - 0.126 * a - 0.3516 * a ** 2 + 0.2843 * a ** 3 - 0.1036 * a ** 4);
-        return p.setZ(face * half * chord);
+        return p.setZ(face * finHalfShare(u) * chord);
     };
     group.add(new THREE.Mesh(surface(finFace(1), [32, 48], new THREE.Vector3(0, 0, 1), finUv(projection, 'left')), finMaterial(textures.finLeft)));
     group.add(new THREE.Mesh(surface(finFace(-1), [32, 48], new THREE.Vector3(0, 0, -1), finUv(projection, 'right')), finMaterial(textures.finRight)));
@@ -477,7 +649,8 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
         }
         // Engines: turned round the middle of their top and bottom lines, wearing the engine texture; an inlet lip and
         // fan; a pylon up into the wing, as the side view draws it.
-        for (const [listed, e] of shape.engines.entries()) {
+        for (const [listed, raw] of shape.engines.entries()) {
+            const e = smoothEngine(raw);
             // A tail engine is built once, below; the others are counted without it (the renderer's engines).
             if (e.mount === 'tail')
                 continue;
@@ -494,7 +667,10 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
             const front = e.propeller ? nose : (stations.find((x) => radius(x) >= 0.85 * open) ?? nose);
             const plan = e.halfWidth && e.halfWidth.length > 1 ? e.halfWidth : undefined;
             const halfWidth = plan ? (x) => Math.max(at(plan, x), 0.05) : undefined;
-            group.add(nacelle(front, back, centre, radius, side * e.y, textures.engine, halfWidth));
+            const lower = sectionLower(e);
+            group.add(nacelle(front, back, centre, radius, side * e.y, textures.engine, halfWidth, lower));
+            // Closed: the dark lining, fan and spinner, core and plug (a turboprop's front is its propeller).
+            group.add(engineCore(front, back, centre, radius, side * e.y, halfWidth, { fan: !e.propeller, lower }));
             // A propeller (a turboprop's) in place of an inlet and fan; its nacelle holds the wing, so no pylon.
             if (e.propeller) {
                 const spinner = color(spinnerPaint(scheme), NEUTRAL.engines);
@@ -503,15 +679,15 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
             }
             const r0 = radius(front);
             if (engines.inletLip) {
-                const lip = new THREE.Mesh(new THREE.TorusGeometry(r0 * 0.95, r0 * 0.06, 12, 40), paint(color(engines.inletLip, cowling), { metalness: 0.6, roughness: 0.3 }));
-                lip.rotation.y = Math.PI / 2;
-                lip.position.set(front, centre(front), side * e.y);
+                // A tube round the lip's own section, 95% of the way out (squared off below where the nacelle is).
+                const w0 = halfWidth ? halfWidth(front) : r0;
+                const ring = Array.from({ length: 64 }, (_, k) => {
+                    const [up, across] = sectionPoint((k / 64) * 2 * Math.PI, 0.95 * r0, 0.95 * w0, lower?.(front));
+                    return new THREE.Vector3(front, centre(front) + up, side * e.y + across);
+                });
+                const lip = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(ring, true), 96, 0.06 * Math.min(r0, w0), 10, true), paint(color(engines.inletLip, cowling), { metalness: 0.6, roughness: 0.3 }));
                 group.add(lip);
             }
-            const fan = new THREE.Mesh(new THREE.CircleGeometry(r0 * 0.9, 40), paint('#2a2e35'));
-            fan.rotation.y = -Math.PI / 2;
-            fan.position.set(front + 0.15, centre(front), side * e.y);
-            group.add(fan);
             if (e.mount === 'fuselage') {
                 if (e.pylon) {
                     // From inside the fuselage's side to the nacelle's middle, held level past its measured ends.
@@ -537,78 +713,401 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
             }
         }
     }
-    // Engines on the tail's centerline (docs/SHAPES.md): wearing the fin's pictures, which paint them with the fin's
-    // paint carried down as the side view does, through the side projection (the fin's way); a straight duct's nacelle
-    // round its top and bottom lines and its plan's width, on its strut; an S-duct's intake a half-pod standing on the
-    // crown; a dark inlet, the lip, and the bare exhaust.
-    for (const e of shape.engines) {
-        if (e.mount !== 'tail')
+    // Engines on the tail's centerline (docs/SHAPES.md), wearing the fin's pictures through the side projection (the
+    // fin's way). They're built from a few dimensions fitted to their traced lines, not lofted round the traces, so
+    // they come out round and straight:
+    // - A straight duct's (the DC-10's, MD-11's): a round pod turned round its own axis, that axis a straight line
+    //   fitted to the traced middle and its radius a monotone spline through six stations from the lip to the cowl's
+    //   end; on its strut. Behind the cowl, the bare nozzle a straight cone fitted to its trace, ending in the core and
+    //   the plug; over it the fairing under the rudder, a flat-sided piece: a flat top on a straight line fitted to the
+    //   traced top, vertical sides, a level floor at the nozzle's top, and its aft edge where the trace draws it.
+    // - An S-duct's (the 727's, L-1011's): the intake's fairing on the crown, its section round the inlet at the lip
+    //   easing over a meter into one standing on the crown; its nozzle at the tail cone a straight cone fitted to its
+    //   trace, ending in the core and the plug.
+    for (const raw of shape.engines) {
+        if (raw.mount !== 'tail')
             continue;
+        const e = smoothEngine(raw);
         const sDuct = e.duct === 's';
         const xs = [...e.top, ...e.bottom].map(([x]) => x);
         const [front, back] = [Math.min(...xs), Math.max(...xs)];
         const top = (x) => at(e.top, x);
         const bottom = (x) => Math.min(at(e.bottom, x), top(x) - 0.05);
-        const width = (x) => Math.max(e.halfWidth && e.halfWidth.length > 1 ? at(e.halfWidth, x) : (top(x) - bottom(x)) / 2, 0.05);
-        // An S-duct's intake is round round its own lip and stands on the crown: its section runs from inside the
-        // fuselage up to its top, so from ahead it shows a round intake on a rounded fairing, not a half-pod.
-        const low = (x) => (sDuct ? Math.min(bottom(x), crown(x) - 0.1) : bottom(x));
-        const centre = (x) => (top(x) + low(x)) / 2;
-        const rise = (x) => (top(x) - low(x)) / 2;
-        // The inlet: dark, its lip in the scheme's lip colour where it names one. Unless the shape gives it, it's where
-        // the lip is fully open: the station within its first meter where the top and bottom lines stand furthest apart.
-        const lipX = Array.from({ length: 21 }, (_, i) => front + i * 0.05).reduce((best, x) => top(x) - bottom(x) > top(best) - bottom(best) ? x : best);
+        // The inlet's lip: the first station within the first meter where the outline opens to 92% of its widest there
+        // (ahead of it the traced lines only close the lip's rounding, which would cap the intake).
+        const stations = Array.from({ length: 21 }, (_, i) => front + i * 0.05);
+        const open = Math.max(...stations.map((x) => top(x) - bottom(x)));
+        const lipX = stations.find((x) => top(x) - bottom(x) >= 0.92 * open) ?? front;
         // A point's place in the side view, a little in from the outline's edge (where the picture's paint ends).
         const seen = (p, c) => projection.uv(p.x, c + (p.y - c) * 0.97);
-        for (const side of [1, -1]) {
+        const skins = [1, -1].map((side) => {
             const map = side > 0 ? textures.finLeft : textures.finRight;
-            const uv = (_u, _v, p) => {
-                const [pu, pv] = seen(p, centre(p.x));
+            const opaque = opacityOf(map);
+            const place = (x, y, middle) => {
+                const [pu, pv] = seen(new THREE.Vector3(x, y), middle);
                 return [side > 0 ? pu : 1 - pu, pv];
             };
-            // From the bottom (v 0) up this side to the top (v 1).
-            const pod = (u, v) => {
-                // An S-duct's fairing starts at its lip: ahead of it the lines only close the lip's rounding.
-                const x = lerp(sDuct ? lipX : front, back, u);
-                const a = v * Math.PI;
-                return new THREE.Vector3(x, centre(x) - rise(x) * Math.cos(a), side * width(x) * Math.sin(a));
+            return {
+                side,
+                place,
+                opaque,
+                material: paint('#ffffff', { map }),
+                uv: (middle) => (_u, _v, p) => place(p.x, p.y, middle(p.x)),
+                // A flat piece's paint where the side view draws none (below the outline's closing line under a fairing):
+                // the paint the picture has straight above it, so its sides wear one paint down to the floor.
+                within: (roof, footEnd, below) => (_u, _v, p) => {
+                    // A little clear of the picture's edge (its mipmaps blur the edge's see-through pixels inward), and clear
+                    // of the fin's aft edge.
+                    const r = roof(p.x) - 0.1;
+                    const x = Math.min(p.x, footEnd - 0.3);
+                    const from = Math.max(p.y, below(x));
+                    for (let y = from; y < r; y += 0.03) {
+                        const uv = place(x, y, y);
+                        if (!opaque || opaque(uv[0], uv[1])) {
+                            const clear = y === from ? y : Math.min(y + 0.15, r);
+                            return place(x, clear, clear);
+                        }
+                    }
+                    return place(x, r, r);
+                },
             };
-            group.add(new THREE.Mesh(surface(pod, [48, 24], new THREE.Vector3(0, 0, side), uv), paint('#ffffff', { map })));
-            if (e.strut && !sDuct) {
-                const [s0, s1] = e.strut;
-                const strut = (u, v) => {
-                    const x = lerp(s0, s1, u);
-                    return new THREE.Vector3(x, lerp(crown(x) - 0.1, centre(x), v), side * 0.35 * width(x));
+        });
+        const lipPaint = engines.inletLip
+            ? paint(color(engines.inletLip, cowling), { metalness: 0.6, roughness: 0.3 })
+            : undefined;
+        const exhaust = Math.min(e.x[1], back);
+        const nozzleTraced = e.nozzle && e.nozzle.top.length > 1 && e.nozzle.bottom.length > 1 ? e.nozzle : undefined;
+        // The straight duct's cowl ends where the bare nozzle runs on from it (the MD-11's, the DC-10's).
+        const cowlEnd = !sDuct && nozzleTraced && e.cowlEnd && e.cowlEnd > lipX + 1 && e.cowlEnd < back ? e.cowlEnd : undefined;
+        // Fitted to the raw trace: the smoothing would round the plug's knee off.
+        const nozzle = raw.nozzle && nozzleTraced ? fitNozzle(raw.nozzle, raw.x[1], cowlEnd) : undefined;
+        /** How far the fuselage's section at x reaches from a middle at height c (its furthest point round it). */
+        const bodyReach = (x, c) => {
+            const widest = widestAt(x);
+            let reach = 0;
+            for (let k = 0; k < 48; k++) {
+                const a = (k / 48) * 2 * Math.PI;
+                const y = Math.cos(a) > 0 ? widest - (widest - belly(x)) * Math.cos(a) : widest - (crown(x) - widest) * Math.cos(a);
+                reach = Math.max(reach, Math.hypot(y - c, half(x) * Math.sin(a)));
+            }
+            return reach;
+        };
+        if (sDuct) {
+            const inletZ = e.inlet?.z ?? (top(lipX) + bottom(lipX)) / 2;
+            const plan = e.halfWidth && e.halfWidth.length > 1 ? e.halfWidth : undefined;
+            const planEnd = plan ? Math.max(...plan.map(([x]) => x)) : lipX;
+            const planFit = plan ? stationFit((x) => at(plan, x), lipX, planEnd) : undefined;
+            const inletW = (e.inlet?.width ?? 2 * (planFit ? planFit(lipX) : (top(lipX) - bottom(lipX)) / 2)) / 2;
+            const inletH = (e.inlet?.height ?? top(lipX) - bottom(lipX)) / 2;
+            // The intake's fairing, a broad hump on the crown (L-1011 maintenance manual 6-10-00, figures 1 and 2: its sides
+            // stand upright at the inlet's full width from the inlet's widest down to the fuselage, and in plan they run
+            // aft at that width to about the fin's leading edge, then melt into the fuselage's own sides; Commons photos
+            // from the side, behind and below). Its section, one side, from the top down: a round cap from the top to its
+            // shoulder at the inlet's middle height, its flank upright from there, flaring at the foot into the fuselage.
+            // Under the fin the cap is the fin's fillet: from the fin's thickness at the top (the side view's line where
+            // fairing and fin meet) out, concave, to the shoulder. Over the nozzle it narrows with the tail cone and stands
+            // on the nozzle. At the lip it starts as the inlet's ring, easing over its first meter into that section.
+            // Its half-width at the shoulder: the plan's, held, then never more than 85% of the fuselage's, easing to all
+            // of it over the last meter before the nozzle (from behind, the fairing over the nozzle is as wide as the
+            // tail cone's end round it).
+            const share = (x) => nozzle ? 0.85 + 0.15 * Math.min(Math.max((x - nozzle.from + 1) / 1, 0), 1) : 0.85;
+            const across = (x) => Math.max(Math.min(planFit ? planFit(x) : (top(x) - bottom(x)) / 2, share(x) * half(x)), 0.05);
+            const ease = (x) => {
+                const t = Math.min(Math.max((x - lipX) / 1, 0), 1);
+                return t * t * (3 - 2 * t);
+            };
+            // What it stands on a lateral out: the fuselage's upper side, or round the nozzle at the tail cone's end.
+            const surfaceAt = (x, l) => {
+                const t = Math.min(Math.abs(l) / (half(x) || 1), 1);
+                const body = widestAt(x) + (crown(x) - widestAt(x)) * Math.sqrt(1 - t * t);
+                if (!nozzle || x < nozzle.from)
+                    return body;
+                const c = nozzle.centre(Math.min(x, nozzle.exit));
+                const r = Math.max(1.01 * nozzle.radius(Math.min(x, nozzle.exit)), bodyReach(x, c) + 0.015);
+                return Math.max(body, c + Math.sqrt(Math.max(r * r - l * l, 0)));
+            };
+            // Its foot: out from the flank by half its width (0.6 m at most) ahead of the plan's end, then out 0.5 m more
+            // a meter aft (melting into the fuselage's sides), never past 90% of the fuselage's half-width; sunk into what
+            // it stands on, so the flank's flare crosses the fuselage's skin at a shallow angle rather than standing on it
+            // as a ridge.
+            const footOut = (x) => {
+                const w = across(x);
+                return Math.max(w, Math.min(w + Math.min(0.5 * w, 0.6) + 0.5 * Math.max(x - planEnd, 0), 0.9 * half(x)));
+            };
+            const shoulderZ = (x) => Math.min(top(x) - across(x), inletZ);
+            /** One side's section at x, s from 0 (its foot, on the centerline under it) to 1 (its top). */
+            const standing = (x, s) => {
+                const T = top(x);
+                const w = across(x);
+                const ys = shoulderZ(x);
+                const out = footOut(x);
+                const yFoot = surfaceAt(x, out) - 0.15;
+                if (s <= 0.1) {
+                    // Under it, inside the fuselage: from the centerline out to the foot.
+                    const t = s / 0.1;
+                    return [out * t, Math.min(surfaceAt(x, 0) - 0.3, yFoot)];
+                }
+                if (s <= 0.5) {
+                    // The flank, up from the foot to the shoulder: concave at the foot.
+                    const t = (s - 0.1) / 0.4;
+                    const k = (1 - t) ** 3;
+                    return [w + (out - w) * k, lerp(yFoot, ys, t)];
+                }
+                // The cap: round where it's no taller than wide; under the fin, the fin's fillet.
+                const t = (s - 0.5) / 0.5;
+                const capH = Math.max(T - ys, 0.01);
+                // Concave only under the fin (from half a meter ahead of its leading edge at that height), where the cap
+                // stands taller than it is wide; ahead of it a tall round dorsal rising into the fin's leading edge.
+                const smooth = (c) => {
+                    const k = Math.min(Math.max(c, 0), 1);
+                    return k * k * (3 - 2 * k);
                 };
-                group.add(new THREE.Mesh(surface(strut, [16, 4], new THREE.Vector3(0, 0, side), uv), paint('#ffffff', { map })));
+                const fillet = smooth(capH / w - 1) * smooth((x - at(flip(fin.leading), T) + 0.5) / 1.5);
+                // Its top on the fin's face (just outside it, so the seam is the side view's line, not a ragged crossing).
+                const wt = fillet * Math.min(finHalfAt(x, T) + 0.005, w);
+                // A superellipse's quarter, round (n = 2.2) easing to concave (n = 0.7) as it becomes the fin's fillet.
+                const n = lerp(2.2, 0.7, fillet);
+                return [wt + (w - wt) * (1 - t ** n) ** (1 / n), ys + capH * t];
+            };
+            /** The section at x: the inlet's ring at the lip, eased into the standing one. */
+            const section = (x, s) => {
+                const k = ease(x);
+                const a = s * Math.PI;
+                const ring = [inletW * Math.sin(a), inletZ - inletH * Math.cos(a)];
+                if (k >= 1)
+                    return standing(x, s);
+                const st = standing(x, s);
+                return [lerp(ring[0], st[0], k), lerp(ring[1], st[1], k)];
+            };
+            // The section's s where it passes the crown's height: below, it wears the fuselage's picture; above, the fin's.
+            const crownS = (x) => {
+                const y = crown(x);
+                let [lo, hi] = [0.1, 1];
+                if (section(x, hi)[1] <= y)
+                    return 1;
+                if (section(x, lo)[1] >= y)
+                    return lo;
+                for (let i = 0; i < 24; i++) {
+                    const mid = (lo + hi) / 2;
+                    if (section(x, mid)[1] < y)
+                        lo = mid;
+                    else
+                        hi = mid;
+                }
+                return (lo + hi) / 2;
+            };
+            const runs = Math.max(Math.round((back - lipX) / 0.15), 48);
+            const middle = (x) => (top(x) + crown(x)) / 2;
+            for (const { side, material, uv, place, opaque } of skins) {
+                const upper = (u, v) => {
+                    const x = lerp(lipX, back, u);
+                    const s0 = crownS(x);
+                    const [l, y] = section(x, lerp(s0, 1, v));
+                    return new THREE.Vector3(x, y, side * l);
+                };
+                const lower = (u, v) => {
+                    const x = lerp(lipX, back, u);
+                    const s0 = crownS(x);
+                    const [l, y] = section(x, lerp(0, s0, v));
+                    return new THREE.Vector3(x, y, side * l);
+                };
+                // Its paint above the crown read a little above the crown and the nozzle, where the picture draws the
+                // fuselage's outline and the nozzle below the fairing: so its foot wears the fairing's paint, not their strokes.
+                const footing = (x) => Math.max(crown(x), nozzle && x > nozzle.from ? nozzle.centre(x) + nozzle.radius(x) : -Infinity) + 0.12;
+                // Over the nozzle, where the picture draws the nozzle's and the fin root's outlines close together, the paint
+                // just ahead of it; and where the picture is see-through, a little further forward at the same height.
+                const paintEnd = (nozzle ? nozzle.from : back) - 0.3;
+                const paintAt = (_u, _v, p) => {
+                    const y = (x) => Math.min(Math.max(lerp(middle(x), p.y, 0.97), Math.min(footing(x), top(x) - 0.1)), top(x) - 0.15);
+                    for (let x = Math.min(p.x, paintEnd); x > p.x - 3; x -= 0.1) {
+                        const [pu, pv] = place(x, y(x), y(x));
+                        if (!opaque || opaque(pu, pv))
+                            return uv(middle)(_u, _v, new THREE.Vector3(x, y(x), p.z));
+                    }
+                    return uv(middle)(_u, _v, new THREE.Vector3(p.x, y(p.x), p.z));
+                };
+                group.add(new THREE.Mesh(surface(upper, [runs, 48], new THREE.Vector3(0, 0, side), paintAt), material));
+                // Below the crown it wears the fuselage's picture, as the fuselage does at that height (its row round the
+                // section where the fuselage stands that high), so it runs on into the fuselage's paint.
+                const bodyPaint = (_u, _v, p) => {
+                    const widest = widestAt(p.x);
+                    const a = Math.acos(-Math.min(Math.max((p.y - widest) / (crown(p.x) - widest || 1), -1), 1));
+                    const v = a / (2 * Math.PI);
+                    return [Math.min(Math.max(p.x / L, 0), 1), side > 0 ? v : 1 - v];
+                };
+                group.add(new THREE.Mesh(surface(lower, [runs, 12], new THREE.Vector3(0, 0, side), bodyPaint), fuselageMaterial(textures)));
+            }
+            // Its aft end, where it closes over the nozzle: the last section's outline closed across, in the fin's base.
+            const endFace = (u, v) => {
+                const [l, y] = section(back, lerp(0.1, 1, u));
+                return new THREE.Vector3(back, y, lerp(-l, l, v));
+            };
+            group.add(new THREE.Mesh(surface(endFace, [24, 2], new THREE.Vector3(1, 0, 0)), paint(color(scheme.fin?.base ?? scheme.fuselage?.base, UNPAINTED_FUSELAGE), { side: THREE.DoubleSide })));
+            // Its lining and fan, short of where the section leaves the inlet's (its exhaust is the nozzle, below).
+            group.add(engineCore(lipX, lipX + 0.6, () => inletZ, () => inletH, 0, () => inletW, { exhaust: false }));
+            if (lipPaint)
+                group.add(lipRing(lipX, inletZ, inletH, inletW, lipPaint));
+        }
+        else {
+            // The pod's axis: a straight line through the traced middle, from behind the lip's rounding to where the top
+            // still traces the pod (the rudder's foot rises from it ahead of the cowl's end).
+            const podEnd = cowlEnd ?? exhaust;
+            const step = cowlEnd ? firstKnee(top, lipX + 1, podEnd, 1.5, 1) : undefined;
+            const podTop = step !== undefined ? step - 0.05 : podEnd;
+            const centre = straightFit(sample((x) => (top(x) + bottom(x)) / 2, lipX + 0.4, Math.min(podTop, podEnd) - 0.1, 40));
+            // Its radius: half the traced height while the top traces the pod, then the axis to the traced bottom.
+            const traced = (x) => (x <= podTop ? (top(x) - bottom(x)) / 2 : centre(x) - bottom(x));
+            const radius = stationFit(traced, lipX, podEnd);
+            for (const { side, material, uv } of skins) {
+                const pod = (u, v) => {
+                    const x = lerp(lipX, podEnd, u);
+                    const a = v * Math.PI;
+                    const r = radius(x);
+                    return new THREE.Vector3(x, centre(x) - r * Math.cos(a), side * r * Math.sin(a));
+                };
+                group.add(new THREE.Mesh(surface(pod, [64, 32], new THREE.Vector3(0, 0, side), uv(centre)), material));
+                if (e.strut) {
+                    // Behind the fan: a strut traced from ahead of it would show through the intake.
+                    const [s0, s1] = [Math.max(e.strut[0], lipX + 0.6), e.strut[1]];
+                    const strut = (u, v) => {
+                        const x = lerp(s0, s1, u);
+                        return new THREE.Vector3(x, lerp(crown(x) - 0.1, centre(x), v), side * 0.3 * radius(x));
+                    };
+                    group.add(new THREE.Mesh(surface(strut, [16, 4], new THREE.Vector3(0, 0, side), uv(centre)), material));
+                }
+            }
+            // Closed like a wing engine: the lining, fan and spinner; at its end the core and plug unless the nozzle runs on.
+            group.add(engineCore(lipX, podEnd, centre, radius, 0, undefined, { exhaust: !nozzle }));
+            if (lipPaint)
+                group.add(lipRing(lipX, centre(lipX), radius(lipX), radius(lipX), lipPaint));
+            if (cowlEnd && nozzle) {
+                // The fairing over the nozzle: the fin's root carried aft over the pod and the nozzle (DC10.pdf and MD11.pdf
+                // sheet 2.2, side and plan; Commons photos from the side and behind). Its top is a straight line fitted to the
+                // traced top from the rudder's foot (where the top steps up) to its aft edge, carried forward under the fin;
+                // it starts inside the fin, where the fin's own thickness at that height is the fairing's, so its sides run on
+                // from the fin's faces with no step. Its sides are flat and upright, flaring at the foot onto the pod and the
+                // nozzle (the photos from behind), so it stands on them with no gap; behind the nozzle's exit, where the trace
+                // draws its floor over the plug (the MD-11's), it has a flat floor there.
+                const xF = step ?? cowlEnd - 0.5;
+                const aftKnee = firstKnee(top, xF + 0.5, back, 1.5, -1);
+                const topEnd = aftKnee ?? back;
+                const roof = straightFit(sample(top, xF + 0.25, topEnd - 0.1, 30));
+                const nozzleR = (x) => 1.01 * nozzle.radius(x);
+                // A floor traced behind the nozzle's exit, over the plug (the MD-11's): level at its traced height.
+                const under = raw.bottom.filter(([x, z]) => x > nozzle.exit + 0.1 && z > nozzle.centre(nozzle.exit));
+                const floorZ = under.length ? under.reduce((s, [, z]) => s + z, 0) / under.length : undefined;
+                // The aft edge, upright: where the trace draws its foot over the floor (the MD-11's); without a floor, on the
+                // nozzle's exit (the DC-10's: the sheet's side view stands its aft edge on the nozzle's end, the photos at or
+                // just past it; the trace's top ends 0.3 m short of it).
+                const footX = floorZ === undefined
+                    ? Math.max(topEnd, nozzle.exit)
+                    : Math.max(topEnd, ...[...raw.top, ...raw.bottom]
+                        .filter(([x, z]) => x > topEnd - 0.05 && Math.abs(z - floorZ) < 0.15)
+                        .map(([x]) => x));
+                // Its half-width: about a ninth of the pod's widest radius where it leaves the fin (0.16 m on both: the
+                // plans measure 0.33-0.35 m across there, the photos from behind agree), narrowing a quarter to its aft edge.
+                const widest = Math.max(...sample(radius, lipX, cowlEnd, 40).map(([, r]) => r));
+                const w0 = 0.11 * widest;
+                const w = (x) => w0 * (1 - (0.25 * Math.max(x - xF, 0)) / Math.max(footX - xF, 0.1));
+                // Its front: the first station aft along the fin's root where the fin is no thicker than the fairing.
+                let x0 = xF;
+                for (let x = xF; x > xF - 6; x -= 0.05) {
+                    if (finHalfAt(x, roof(x)) >= w(x)) {
+                        x0 = x;
+                        break;
+                    }
+                }
+                // What it stands on, a lateral out from the middle: the pod, the nozzle (its exit's held beyond it), or the
+                // floor; sunk a little into it so no seam shows.
+                const onRound = (c, r, l) => c + Math.sqrt(Math.max(r * r - l * l, 0));
+                const ground = (x, l) => {
+                    if (floorZ !== undefined && x > nozzle.exit)
+                        return floorZ;
+                    const n = onRound(nozzle.centre(Math.min(x, nozzle.exit)), nozzleR(Math.min(x, nozzle.exit)), l);
+                    const p = x <= cowlEnd ? onRound(centre(x), radius(x), l) : -Infinity;
+                    return (x >= cowlEnd - 0.25 ? Math.max(n, p) : p) - 0.03;
+                };
+                // The foot's flare: out to 1.8 times its half-width over its last 0.3 m where it stands on the pod or the
+                // nozzle, easing off over 0.3 m behind the exit where it meets a floor.
+                const flare = (x) => floorZ === undefined ? 1 : Math.min(Math.max((nozzle.exit + 0.3 - x) / 0.3, 0), 1);
+                const sideAt = (x, t) => {
+                    // t from 0 at the roof's edge to 1 at the foot.
+                    const wx = w(x);
+                    const out = wx * (1 + 0.8 * flare(x));
+                    const foot = ground(x, out);
+                    const kneeY = Math.min(foot + 0.3, roof(x));
+                    const knee = 0.8;
+                    if (t <= knee)
+                        return [wx, lerp(roof(x), kneeY, t / knee)];
+                    const s = (t - knee) / (1 - knee);
+                    return [wx + (out - wx) * s * s, lerp(kneeY, foot, s)];
+                };
+                // Where the side view's picture draws the fairing: above the pod's and nozzle's top, or the floor.
+                const clear = (x) => ground(x, 0) + 0.15;
+                const finBase = color(scheme.fin?.base ?? scheme.fuselage?.base, UNPAINTED_FUSELAGE);
+                const finPaint = paint(finBase, { side: THREE.DoubleSide });
+                const along = (u) => lerp(x0, footX, u);
+                for (const { side, material, within } of skins) {
+                    const wall = (u, v) => {
+                        const x = along(u);
+                        const [l, y] = sideAt(x, v);
+                        return new THREE.Vector3(x, y, side * l);
+                    };
+                    // Fine enough that its paint's edge, where it's carried down, follows the picture's.
+                    group.add(new THREE.Mesh(surface(wall, [96, 40], new THREE.Vector3(0, 0, side), within(roof, topEnd, clear)), material));
+                }
+                // Its roof, its front inside the fin, its aft face, and its floor over the plug, in the fin's base paint.
+                const across = (x, v, t) => {
+                    const [l, y] = sideAt(x, t);
+                    return new THREE.Vector3(x, y, lerp(-l, l, v));
+                };
+                const roofTop = (u, v) => {
+                    const x = lerp(x0, footX, u);
+                    return new THREE.Vector3(x, roof(x), lerp(-w(x), w(x), v));
+                };
+                const face = (x) => (u, v) => {
+                    const [l, y] = sideAt(x, u);
+                    return new THREE.Vector3(x, y, lerp(-l, l, v));
+                };
+                group.add(new THREE.Mesh(surface(roofTop, [48, 2], new THREE.Vector3(0, 1, 0)), finPaint));
+                group.add(new THREE.Mesh(surface(face(x0), [16, 2], new THREE.Vector3(-1, 0, 0)), finPaint));
+                group.add(new THREE.Mesh(surface(face(footX), [16, 2], new THREE.Vector3(1, 0, 0)), finPaint));
+                if (floorZ !== undefined) {
+                    const floor = (u, v) => across(lerp(nozzle.exit, footX, u), v, 1);
+                    group.add(new THREE.Mesh(surface(floor, [16, 2], new THREE.Vector3(0, -1, 0)), finPaint));
+                }
             }
         }
-        const inletZ = e.inlet?.z ?? (top(lipX) + bottom(lipX)) / 2;
-        const inletW = (e.inlet?.width ?? 2 * width(lipX)) / 2;
-        const inletH = (e.inlet?.height ?? top(lipX) - bottom(lipX)) / 2;
-        const fan = new THREE.Mesh(new THREE.CircleGeometry(1, 40), paint('#2a2e35'));
-        fan.scale.set(inletW * 0.88, inletH * 0.88, 1);
-        fan.rotation.y = -Math.PI / 2;
-        fan.position.set(lipX + 0.1, inletZ, 0);
-        group.add(fan);
-        if (engines.inletLip) {
-            const lip = new THREE.Mesh(new THREE.TorusGeometry(1, 0.06, 12, 40), paint(color(engines.inletLip, cowling), { metalness: 0.6, roughness: 0.3 }));
-            lip.scale.set(inletW * 0.95, inletH * 0.95, Math.min(inletW, inletH));
-            lip.rotation.y = Math.PI / 2;
-            lip.position.set(lipX, inletZ, 0);
-            group.add(lip);
-        }
-        if (e.nozzle) {
-            const { top: nt, bottom: nb } = e.nozzle;
-            const ns = [...nt, ...nb].map(([x]) => x);
-            const [n0, n1] = [Math.min(...ns), Math.max(...ns)];
-            const nozzle = (u, v) => {
-                const x = lerp(n0, n1, u);
-                const r = Math.max((at(nt, x) - at(nb, x)) / 2, 0.02);
+        if (nozzle) {
+            // The bare nozzle: a straight cone from inside the cowl (or the tail cone) to its exit, its core and plug there.
+            const start = cowlEnd ? cowlEnd - 0.25 : nozzle.from;
+            const cone = (u, v) => {
+                const x = lerp(start, nozzle.exit, u);
                 const a = v * 2 * Math.PI;
-                return new THREE.Vector3(x, (at(nt, x) + at(nb, x)) / 2 - r * Math.cos(a), r * Math.sin(a));
+                // An S-duct's nozzle is the tail cone's last stretch, traced on its outline: round, just over the cone's
+                // section there so the fuselage's skin doesn't show through it.
+                const c = nozzle.centre(x);
+                const r = Math.max(1.01 * nozzle.radius(x), sDuct ? bodyReach(x, c) + 0.015 : 0);
+                return new THREE.Vector3(x, c - r * Math.cos(a), r * Math.sin(a));
             };
-            group.add(new THREE.Mesh(surface(nozzle, [24, 32], new THREE.Vector3(0, -1, 0)), paint('#9da4ac', { metalness: 0.6, roughness: 0.35, side: THREE.DoubleSide })));
+            group.add(new THREE.Mesh(surface(cone, [8, 48], new THREE.Vector3(0, -1, 0)), paint(BARE_METAL, { metalness: 0.6, roughness: 0.35, side: THREE.DoubleSide })));
+            const rExit = nozzle.radius(nozzle.exit);
+            group.add(exhaustEnd(nozzle.exit, nozzle.centre(nozzle.exit), rExit, rExit, 0, { plug: !nozzle.plug }));
+            if (nozzle.plug) {
+                // A plug traced aft of the exit (the MD-11's long one): a cone from inside the exit to its tip.
+                const { radius: rp, centre: cp, tip } = nozzle.plug;
+                const base = nozzle.exit - 0.15;
+                // Drawn shorter than traced (the trace's 1.8 m point stood out too far in 3D): about three of its radii out of
+                // the nozzle, a cone with a blunt, rounded nose.
+                const end = Math.min(tip[0], nozzle.exit + 3 * rp);
+                const plug = (u, v) => {
+                    const x = lerp(base, end, u);
+                    const r = rp * Math.sqrt(Math.max(1 - u ** 1.6, 0)) * (1 - 0.35 * u);
+                    const a = v * 2 * Math.PI;
+                    return new THREE.Vector3(x, lerp(cp, tip[1], u) - r * Math.cos(a), r * Math.sin(a));
+                };
+                group.add(new THREE.Mesh(surface(plug, [24, 32], new THREE.Vector3(0, -1, 0)), paint(ENGINE_INSIDE.plug, { metalness: 0.5, roughness: 0.35 })));
+            }
         }
     }
     // The landing gear down: each leg's wheels on the ground line, its strut straight up to the structure over the

@@ -49,22 +49,140 @@ export function liftingSurface(station, thickness, colors, side, steps = 40, tip
     return group;
 }
 /**
+ * A point on a nacelle's cross-section, `angle` round from its bottom (0) up its left side: [up, across] from its
+ * middle, `r` up and `w` across. Its upper half is round (an ellipse); its lower half a superellipse of exponent `n`
+ * (docs/SHAPES.md, Engines: `section.lower`), 2 round, about 3 flat-bottomed with round corners (a 737's). The halves
+ * meet level with the middle, where the section is widest, so they join smoothly for any `n`.
+ */
+export function sectionPoint(angle, r, w, n = 2) {
+    const up = -Math.cos(angle);
+    const across = Math.sin(angle);
+    const e = up < 0 ? 2 / n : 1;
+    return [r * Math.sign(up) * Math.abs(up) ** e, w * Math.sign(across) * Math.abs(across) ** e];
+}
+/**
  * A nacelle turned round its middle line, wearing `renderTexture(scheme, 'engine')`: u inlet to exhaust; v from the
  * bottom up its left side (+z) to the top, then down its right side, even in its height as the texture's rows are.
- * Round, or as wide as `halfWidth` where its plan is measured (a turboprop's deep, narrow nacelle).
+ * Round, or as wide as `halfWidth` where its plan is measured (a turboprop's deep, narrow nacelle; a 737's, wider than
+ * tall), its lower half as square as `lower` makes it there (`sectionPoint`).
  */
-export function nacelle(front, back, centre, radius, out, texture, halfWidth) {
+export function nacelle(front, back, centre, radius, out, texture, halfWidth, lower) {
     const geometry = surface((u, v) => {
         const x = front + (back - front) * u;
-        const angle = v * 2 * Math.PI;
         const r = radius(x);
-        const w = halfWidth ? halfWidth(x) : r;
-        return new THREE.Vector3(x, centre(x) - r * Math.cos(angle), out + w * Math.sin(angle));
+        const [up, across] = sectionPoint(v * 2 * Math.PI, r, halfWidth ? halfWidth(x) : r, lower?.(x));
+        return new THREE.Vector3(x, centre(x) + up, out + across);
     }, [40, 64], new THREE.Vector3(0, -1, 0), (u, v) => {
-        const y = -Math.cos(v * 2 * Math.PI);
+        // The row is the point's height in the section (squared off below, its height share isn't the angle's cosine).
+        const [y] = sectionPoint(v * 2 * Math.PI, 1, 1, lower?.(front + (back - front) * u));
         return [u, v <= 0.5 ? (1 + y) / 4 : 1 - (1 + y) / 4];
     });
     return new THREE.Mesh(geometry, paint('#ffffff', { map: texture, side: THREE.DoubleSide }));
+}
+/** The inside of an engine: dark, as an intake and an exhaust look from outside. */
+export const ENGINE_INSIDE = {
+    lining: '#1d2025',
+    fan: '#24272d',
+    core: '#141619',
+    spinner: '#b8bcc2',
+    plug: '#7d8187',
+};
+/** A cone turned round x from its tip to its base, `radius` at the base: a spinner or an exhaust plug. */
+function cone(tip, base, radius, y, z, color, scale = 1) {
+    const profile = Array.from({ length: 13 }, (_, i) => {
+        const t = i / 12;
+        return new THREE.Vector2(radius * Math.sqrt(1 - (1 - t) ** 2), lerp(tip, base, t));
+    });
+    const mesh = new THREE.Mesh(new THREE.LatheGeometry(profile, 32), paint(color, { metalness: 0.5, roughness: 0.35, side: THREE.DoubleSide }));
+    mesh.rotation.z = -Math.PI / 2; // the lathe's axis (y) along x: its profile's heights are the cone's x, either way
+    mesh.position.set(0, y, z);
+    mesh.scale.set(1, 1, scale);
+    return mesh;
+}
+/**
+ * A disc square to x at `x`, `ry` up and `rz` across, seen from both sides: round, or its lower half squared off as a
+ * nacelle's section is there (`n`, `sectionPoint`).
+ */
+function disc(x, y, z, ry, rz, color, n = 2) {
+    const outline = new THREE.Shape(Array.from({ length: 64 }, (_, i) => {
+        const [up, across] = sectionPoint((i / 64) * 2 * Math.PI, 1, 1, n);
+        return new THREE.Vector2(across, up);
+    }));
+    const mesh = new THREE.Mesh(new THREE.ShapeGeometry(outline), paint(color, { side: THREE.DoubleSide }));
+    mesh.rotation.y = -Math.PI / 2;
+    mesh.scale.set(rz, ry, 1);
+    mesh.position.set(x, y, z);
+    return mesh;
+}
+/**
+ * What closes a turbofan's nacelle (`front` to `back`, round `centre`, `radius` up and `halfWidth` across, at `out`):
+ * a dark lining inside it, so the livery's texture never shows through the intake or the exhaust; the fan a little
+ * behind the lip with its spinner pointing forward; and at the exhaust the dark core with the exhaust plug's cone
+ * standing aft of it. Each sized from the nacelle's own lines at that end, so every type's engine keeps its proportions,
+ * and squared off below as the nacelle is (`lower`, `sectionPoint`); the spinner stays round, as a fan's is. `fan:
+ * false` (a turboprop, whose propeller has its spinner) leaves the front to the propeller.
+ */
+export function engineCore(front, back, centre, radius, out, halfWidth, { fan = true, exhaust = true, lower, } = {}) {
+    const group = new THREE.Group();
+    const across = (x) => (halfWidth ? halfWidth(x) : radius(x));
+    const lining = surface((u, v) => {
+        const x = front + (back - front) * u;
+        const [up, side] = sectionPoint(v * 2 * Math.PI, 0.97 * radius(x), 0.97 * across(x), lower?.(x));
+        return new THREE.Vector3(x, centre(x) + up, out + side);
+    }, [24, 32], new THREE.Vector3(0, -1, 0));
+    group.add(new THREE.Mesh(lining, paint(ENGINE_INSIDE.lining, { side: THREE.DoubleSide, roughness: 0.9 })));
+    const r0 = radius(front);
+    if (fan) {
+        // The fan sits about a fifth of the inlet's radius behind the lip; the spinner reaches forward from it.
+        const fanX = front + Math.min(0.22 * r0, 0.4);
+        group.add(disc(fanX, centre(fanX), out, 0.96 * radius(fanX), 0.96 * across(fanX), ENGINE_INSIDE.fan, lower?.(fanX)));
+        // Round, as a fan's spinner is, however wide or squared off the inlet round it.
+        const spinner = 0.27 * Math.min(r0, across(front));
+        group.add(cone(fanX - 0.75 * spinner * 2, fanX, spinner, centre(fanX), out, ENGINE_INSIDE.spinner));
+    }
+    if (!exhaust)
+        return group;
+    const coreX = back - Math.min(0.15 * radius(back), 0.25);
+    group.add(exhaustEnd(back, centre(coreX), radius(coreX), across(coreX), out, { plug: fan, lower: lower?.(coreX) }));
+    return group;
+}
+/**
+ * An exhaust's end at `back` (its nozzle's end), `ry` up and `rz` across round `y`, at `out`: the core's dark face a
+ * little inside it and, unless `plug` is false, the exhaust plug's cone standing aft of it.
+ */
+export function exhaustEnd(back, y, ry, rz, out, { plug = true, lower } = {}) {
+    const group = new THREE.Group();
+    const coreX = back - Math.min(0.15 * ry, 0.25);
+    group.add(disc(coreX, y, out, 0.96 * ry, 0.96 * rz, ENGINE_INSIDE.core, lower));
+    if (plug)
+        group.add(cone(back + 0.9 * ry, coreX, 0.55 * ry, y, out, ENGINE_INSIDE.plug, rz / ry));
+    return group;
+}
+/** Bare metal: a nozzle's, an APU's exhaust duct. */
+export const BARE_METAL = '#9da4ac';
+/**
+ * An APU's exhaust where it leaves the tail cone (`fuselage.apu`, docs/SHAPES.md): its opening `width` across and
+ * `height` tall round (`y` up, `out` across) at `x`, facing aft. A short open duct in bare metal ending at `x`, its lip a
+ * metal ring there, and the dark inside a little ahead of it, so the opening reads as a hole from behind and the side.
+ */
+export function apuExhaust(x, y, out, width, height) {
+    const group = new THREE.Group();
+    const [rz, ry] = [width / 2, height / 2];
+    const depth = Math.min(0.25, 0.5 * Math.max(rz, ry));
+    const duct = surface((u, v) => {
+        const a = v * 2 * Math.PI;
+        return new THREE.Vector3(x - depth + depth * u, y - ry * Math.cos(a), out + rz * Math.sin(a));
+    }, [2, 40], new THREE.Vector3(0, -1, 0));
+    const metal = { metalness: 0.6, roughness: 0.35, side: THREE.DoubleSide };
+    group.add(new THREE.Mesh(duct, paint(BARE_METAL, metal)));
+    const ring = Array.from({ length: 48 }, (_, k) => {
+        const a = (k / 48) * 2 * Math.PI;
+        return new THREE.Vector3(x, y - ry * Math.cos(a), out + rz * Math.sin(a));
+    });
+    const tube = Math.max(0.06 * Math.min(rz, ry), 0.012);
+    group.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(ring, true), 64, tube, 8, true), paint(BARE_METAL, metal)));
+    group.add(disc(x - 0.6 * depth, y, out, 0.98 * ry, 0.98 * rz, ENGINE_INSIDE.core));
+    return group;
 }
 /**
  * A pylon as the side view draws it: from the nacelle's top (a quarter and 95% of the way back) up to the wing

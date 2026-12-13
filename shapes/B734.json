@@ -10,6 +10,12 @@
       "title": "Boeing, 737-100/-200/-300/-400/-500 Airplane Characteristics for Airport Planning (D6-58325-6 Rev E, November 2023), 2.2.5 General Dimensions: Model 737-400",
       "accessed": "2026-11-15",
       "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b734/); the figures are the aircraft's measurements, not a copy of the drawing. The 737-300's points moved by the fuselage plugs, then snapped onto this sheet. Plain wing tips, as the sheet draws them. The sheet draws the cabin windows; the one behind the wing's line in the drawing is placed at its own position. The side view draws the fuselage 3.95 m tall (line centres) where the sheet prints 4.01 m and the front view draws 3.99 m, so the shape is fit to the printed height (fit_height.py). The side view draws the engine's inlet lip 12.14 m from the nose and the plan view 12.83 m; the sheet prints 12.55 m (the 737-300, -400 and -500 sheets all draw the plan's nacelle 0.69 m further back than the side's). The nacelle is moved 0.41 m back to the printed figure (build.py, as for any inlet more than 1.5% off); the wing stays where the plan draws it. Confidence medium for the views' disagreement."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-300_front_view.svg",
+      "title": "Boeing 737-300 front view (Wikimedia Commons, public domain, NASA)",
+      "accessed": "2026-12-13",
+      "note": "The CFM56-3 nacelle seen from ahead (engines[0].section, halfWidth): its outer outline 1.15 times as wide as tall and its inlet 1.10, the lower halves fit as superellipses of exponent 3.0 and 3.4-3.6 with the top round (3.2 taken at the lip, between the inlet's fit and the cowl's, as the upper half can't be pointed as the drawing's is). The Boeing sheet's front view fits 3.0 on the cowl too. No head-on photo of a 737 Classic was found on Commons."
     }
   ],
   "fuselage": {
@@ -112,7 +118,8 @@
       [35.115, 0.089],
       [35.23, 0.0]
     ],
-    "widest": -0.036
+    "apu": {"x": 35.23, "z": 0.98, "width": 0.3, "height": 0.5},
+  "widest": -0.036
   },
   "fin": {
     "leading": [
@@ -261,7 +268,26 @@
         [16.409, -2.185],
         [16.475, -2.17],
         [16.511, -2.148]
-      ]
+      ],
+      "halfWidth": [
+        [12.55, 0.842],
+        [13.3, 1.008],
+        [13.7, 1.061],
+        [14.05, 1.087],
+        [14.65, 1.068],
+        [15.15, 0.976],
+        [15.5, 0.886],
+        [15.65, 0.815],
+        [15.8, 0.649],
+        [15.95, 0.563],
+        [16.5, 0.458]
+      ],
+      "section": {
+        "lower": [
+          [12.65, 3.2],
+          [14.05, 3.0]
+        ]
+      }
     }
   ],
   "cabin": {

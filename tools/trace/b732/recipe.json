@@ -1,0 +1,45 @@
+{
+  "_about": "737-200, from Boeing D6-58325-6 Rev E (November 2023) 2.2.2 (page index 30): side, plan and front views on one sheet, drawn 1.2% smaller than the 737-300's. Pixels of layers.py rasters at scale 14, line centres (side_all.png: side.png and glass.png together). The fuselage from the 737-300's points with its two plugs taken out (plug.py: 1.12 m ahead of the wing, 1.52 m behind it), the sheet's own lines snapped; the dorsal fin, fin, shorter tailplane, JT8D nacelle and tail cone placed here. The main-deck cargo door the sheet marks '-200C only' isn't in the shape.",
+  "out": "../../../../shapes/B732.json",
+  "length": 29.54,
+  "files": {"side": "side.snap.json", "plan": "plan.snap.json", "front": "front.snap.json", "features": "features.json"},
+  "refs": {
+    "side": {"nose": 199, "tail": 3908, "windowRow": [992, 1046], "windowGap": 5, "windowMinWidth": 20, "windowInset": 2, "windowBand": [999, 1040]},
+    "plan": {"nose": 194, "centerline": 1956.5},
+    "front": {"centerline": 2041.5, "crownTop": 977}
+  },
+  "doors": [
+    {"kind": "door", "box": [783, 909, 887, 1135]},
+    {"kind": "exit", "box": [1883, 977, 1944, 1095]},
+    {"kind": "door", "box": [3084, 931, 3176, 1135]},
+    {"kind": "cargo", "box": [1202, 1207, 1351, 1315]},
+    {"kind": "cargo", "box": [2576, 1210, 2726, 1315]}
+  ],
+  "cockpitPanes": [
+    [[413, 1013], [470, 960], [480, 970], [452, 1017]],
+    [[452, 1017], [482, 972], [547, 973], [523, 1030]],
+    [[523, 1030], [547, 973], [613, 975], [618, 995], [612, 1003]]
+  ],
+  "printed": {
+    "fuselage height": 4.01,
+    "fuselage width": 3.76,
+    "wingspan": 28.35,
+    "tailplane span": 10.97,
+    "engine out from the centerline": 4.83,
+    "overall length": 30.53
+  },
+  "meta": {
+    "id": "B732",
+    "name": "Boeing 737-200",
+    "types": ["B732"],
+    "confidence": "medium",
+    "sources": [
+      {
+        "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737CL_REV_E.pdf",
+        "title": "Boeing, 737-100/-200/-300/-400/-500 Airplane Characteristics for Airport Planning (D6-58325-6 Rev E, November 2023), 2.2.2 General Dimensions: Model 737-200; 2.3.1 Ground Clearances: Model 737-100, -200, -200C; 7.2.2 Landing Gear Footprint: Model 737-200",
+        "accessed": "2026-12-13",
+        "note": "NOTE_PLACEHOLDER"
+      }
+    ]
+  }
+}

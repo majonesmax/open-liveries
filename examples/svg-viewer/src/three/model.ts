@@ -18,7 +18,7 @@ import {
   UNPAINTED_FUSELAGE,
 } from '../../../../renderer/dist/index.js';
 import type { AircraftShape, Livery, SideProjection } from '../../../../renderer/dist/index.js';
-import { liftingSurface, nacelle, pylon } from './parts.js';
+import { liftingSurface, nacelle, pylon, engineCore } from './parts.js';
 import type { Station } from './parts.js';
 
 export interface Textures {
@@ -226,10 +226,8 @@ export function buildAircraft(scheme: Livery, shape: AircraftShape, textures: Te
         lip.position.set(e.front, e.height, side * e.out);
         group.add(lip);
       }
-      const fan = new THREE.Mesh(new THREE.CircleGeometry(e.radius * 0.93, 40), paint('#2a2e35'));
-      fan.rotation.y = -Math.PI / 2;
-      fan.position.set(e.front + 0.05, e.height, side * e.out);
-      group.add(fan);
+      // Closed: the dark lining, fan and spinner, core and plug.
+      group.add(engineCore(e.front, e.back, () => e.height, radius, side * e.out));
       const wingHeight = shape.wing.height + e.out * tan(shape.wing.dihedralDeg);
       if (e.out > shape.fuselage.radius && e.height < wingHeight) {
         const top = (x: number): number => e.height + radius(x);

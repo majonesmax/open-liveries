@@ -137,6 +137,45 @@
             }
           }
         },
+        "apu": {
+          "description": "The APU's exhaust where it leaves the tail cone (docs/SHAPES.md, Tail cone and APU exhaust): its opening facing aft. Left out: not measured; the tail cone's end is closed in the body's paint.",
+          "type": "object",
+          "required": [
+            "x",
+            "z",
+            "width"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "x": {
+              "description": "Its opening's plane, meters from the nose (the tail cone's end, where the exhaust is there).",
+              "type": "number"
+            },
+            "y": {
+              "description": "Its opening's middle out from the centerline, positive to the left (default 0).",
+              "type": "number"
+            },
+            "z": {
+              "description": "Its opening's middle, side view height.",
+              "type": "number"
+            },
+            "width": {
+              "description": "The opening across, meters.",
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "height": {
+              "description": "The opening's height, meters (default: as wide, round).",
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "bare": {
+              "description": "How much of the tail cone ahead of the opening is bare metal, meters (the 787's, the regional jets').",
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
         "hump": {
           "description": "An upper deck standing above the main tube (a 747's): `crown` is the main tube's own top beneath it, and paint on the fuselage stays on the main tube; the hump wears the crown's paint carried up.",
           "type": "object",
@@ -299,8 +338,31 @@
             "$ref": "#/$defs/range"
           },
           "halfWidth": {
-            "description": "Plan view, [x, y] along the nacelle's (or intake's) side from its own middle, inlet to exhaust: on the tail; on a wing where the nacelle isn't round (a turboprop's, deep and narrow).",
+            "description": "Plan view, [x, y] along the nacelle's (or intake's) side from its own middle, inlet to exhaust: on the tail; on a wing where the nacelle isn't round (a turboprop's, deep and narrow; a 737's, wider than tall; a 737-200's JT8D pod, taller than wide).",
             "$ref": "#/$defs/line"
+          },
+          "section": {
+            "description": "Front view, on a wing where the nacelle isn't round below (a 737's, flat under its fan): how square its lower half is. Its width is `halfWidth`'s (else its height's) and its upper half stays round.",
+            "type": "object",
+            "required": [
+              "lower"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "lower": {
+                "description": "The lower half's superellipse exponent: 2 round, about 3 flat-bottomed with round corners, 4 and more nearly square. One number held from the lip to `cowlEnd` (else the exhaust); or [x, exponent] along the nacelle where the lip and the cowl behind it differ, held past its ends. Behind `cowlEnd` the core is round.",
+                "oneOf": [
+                  {
+                    "type": "number",
+                    "minimum": 2,
+                    "maximum": 8
+                  },
+                  {
+                    "$ref": "#/$defs/line"
+                  }
+                ]
+              }
+            }
           },
           "propeller": {
             "description": "A propeller ahead of the nacelle (a turboprop's): its disc and spinner, on the nacelle's middle out from the centerline (`y`).",

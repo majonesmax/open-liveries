@@ -419,6 +419,10 @@ def check_shape(path: Path, validator: Draft202012Validator) -> list[str]:
         ys = [p[0] for p in wf["section"]]
         if ys[0] != 0 or any(q < p for p, q in pairwise(ys)):
             problems.append(f"{where}: fuselage.wingFairing.section should run out from the centerline (y 0, rising)")
+    # The APU's exhaust (docs/SHAPES.md): its opening within the tail cone's last 2 m, no further aft than its end.
+    apu = fuselage.get("apu")
+    if apu and not fuselage["length"] - 2 <= apu["x"] <= fuselage["length"] + 0.05:
+        problems.append(f"{where}: fuselage.apu should sit on the tail cone's last 2 m (x {apu['x']:.2f})")
     for part in ("wing", "stabilizer"):
         depth = shape[part].get("depth", [])
         if any(q[0] < p[0] for p, q in pairwise(depth)) or any(p[1] <= 0 for p in depth):

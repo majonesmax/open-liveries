@@ -67,6 +67,19 @@ export interface MeasuredShape {
             full: [number, number];
             section: Line;
         };
+        /**
+         * The APU's exhaust where it leaves the tail cone (docs/SHAPES.md): its opening's middle (x back, y out to the
+         * left, z up), `width` across and `height` tall (default round), facing aft; `bare`, meters of tail cone ahead
+         * of it left as bare metal. Left out: not measured (the end is closed in the body's paint).
+         */
+        apu?: {
+            x: number;
+            y?: number;
+            z: number;
+            width: number;
+            height?: number;
+            bare?: number;
+        };
     };
     fin: {
         leading: Line;
@@ -99,9 +112,16 @@ export interface MeasuredShape {
         strut?: [number, number];
         /**
          * From above: [x, y] of its nacelle's (or intake's) side from its middle, inlet to exhaust: a tail engine's, or a
-         * nacelle on a wing that isn't round (a turboprop's).
+         * nacelle on a wing that isn't round (a turboprop's, deep and narrow; a 737's, wider than tall).
          */
         halfWidth?: Line;
+        /**
+         * Seen from ahead, where a wing engine's nacelle isn't round below (a 737's, flat under its fan): its lower half's
+         * superellipse exponent (2 round), one held from the lip to `cowlEnd` or [x, exponent] along it. Its top stays round.
+         */
+        section?: {
+            lower: number | Line;
+        };
         /** A tail engine's bare exhaust where it shows, from the side. */
         nozzle?: {
             top: Line;

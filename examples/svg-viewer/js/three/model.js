@@ -10,7 +10,7 @@
 //   aren't drawn.
 import * as THREE from 'three';
 import { colorOf, fuselageProfile, NEUTRAL, sideProjection, UNPAINTED_FUSELAGE, } from '../../../../renderer/dist/index.js';
-import { liftingSurface, nacelle, pylon } from './parts.js';
+import { liftingSurface, nacelle, pylon, engineCore } from './parts.js';
 /** The fuselage's material: its paint, and where a metal scheme shows its metal, a mirror finish. */
 export const fuselageMaterial = (textures) => textures.fuselageFinish
     ? paint('#ffffff', {
@@ -155,10 +155,8 @@ export function buildAircraft(scheme, shape, textures) {
                 lip.position.set(e.front, e.height, side * e.out);
                 group.add(lip);
             }
-            const fan = new THREE.Mesh(new THREE.CircleGeometry(e.radius * 0.93, 40), paint('#2a2e35'));
-            fan.rotation.y = -Math.PI / 2;
-            fan.position.set(e.front + 0.05, e.height, side * e.out);
-            group.add(fan);
+            // Closed: the dark lining, fan and spinner, core and plug.
+            group.add(engineCore(e.front, e.back, () => e.height, radius, side * e.out));
             const wingHeight = shape.wing.height + e.out * tan(shape.wing.dihedralDeg);
             if (e.out > shape.fuselage.radius && e.height < wingHeight) {
                 const top = (x) => e.height + radius(x);

@@ -19,7 +19,7 @@ the landing gear); not the sources, checks or notes, which stay in the shapes.
                          "slats": [[y0, y1, kind s | k, chord %, angle?], ...]},
         "tip": {"kind", "le", "te": [x, z, ...], "front": [y, z, ...]},
         "eng": [{"x": [lip, exhaust], "cowl", "y", "top", "bot": [x, z, ...], "m": "fuselage" | "tail" (else wing),
-                 "duct": "s", "half": [x, y, ...], "inlet": [z, width, height], "strut": [x, x],
+                 "duct": "s", "half": [x, y, ...], "low": n | [x, n, ...], "inlet": [z, width, height], "strut": [x, x],
                  "nozzle": {"top", "bot"}, "pylon": {"le", "te": [y, x, ...], "z": [y, z, ...], "t": thickness},
                  "prop": {"x", "z", "d", "n", "spinner": [tip x, base x, diameter]}}],
         "win", "win2": {"z": [bottom, top], "w": width, "x": [...], "wb": [first, last] where a freighter's would be},
@@ -102,6 +102,10 @@ def engine(e: dict[str, Any]) -> dict[str, Any]:
         out["duct"] = "s"
     if e.get("halfWidth"):
         out["half"] = flat(e["halfWidth"], SMALL)
+    if e.get("section"):
+        # The lower half's superellipse exponent (docs/SHAPES.md, Engines): one, or [x, n] along the nacelle.
+        lower = e["section"]["lower"]
+        out["low"] = lower if isinstance(lower, (int, float)) else [v for p in lower for v in (cm(p[0]), p[1])]
     if e.get("inlet"):
         inlet = e["inlet"]
         out["inlet"] = [cm(inlet["z"]), cm(inlet["width"]), cm(inlet["height"])]
@@ -160,6 +164,9 @@ def compact(shape: dict[str, Any]) -> dict[str, Any]:
             "full": [cm(v) for v in fairing["full"]],
             "section": flat(fairing["section"], SMALL),
         }
+    if fuselage.get("apu"):
+        apu = fuselage["apu"]
+        out["apu"] = {k: cm(apu[k]) for k in ("x", "y", "z", "width", "height", "bare") if k in apu}
     fin = shape["fin"]
     out["fin"] = {"le": flat(fin["leading"]), "te": flat(fin["trailing"])}
     if fin.get("fillet"):

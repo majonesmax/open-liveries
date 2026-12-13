@@ -3,6 +3,63 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.13.4
+
+Compared with 2026.12.13.3. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 89 shapes.
+
+### Shapes
+
+- Changes `A20N` Airbus A320neo with sharklets: fuselage.
+- Changes `A21N` Airbus A321neo (ACF) with sharklets: fuselage.
+- Changes `A319` Airbus A319-100 with sharklets: fuselage.
+- Changes `A320` Airbus A320-200 with sharklets: fuselage.
+- Changes `A321` Airbus A321-200 with sharklets (CFM56): fuselage.
+- Changes `A359` Airbus A350-900: fuselage.
+- Changes `A35K-freighter` Airbus A350F: fuselage.
+- Changes `A35K` Airbus A350-1000: fuselage.
+- Changes `B37M` Boeing 737-7 (737 MAX 7): sources, fuselage, engines.
+- Changes `B38M` Boeing 737-8 (737 MAX 8): sources, fuselage, engines.
+- Changes `B39M` Boeing 737-9 (737 MAX 9): sources, fuselage, engines.
+- Changes `B3XM` Boeing 737-10 (737 MAX 10): fuselage.
+- Adds `B732` Boeing 737-200.
+- Changes `B733` Boeing 737-300: sources, fuselage, engines.
+- Changes `B734` Boeing 737-400: sources, fuselage, engines.
+- Changes `B735` Boeing 737-500: sources, fuselage, engines.
+- Changes `B736` Boeing 737-600: sources, fuselage, engines.
+- Changes `B737` Boeing 737-700 (with winglets): sources, fuselage, engines.
+- Changes `B738` Boeing 737-800 with winglets: sources, fuselage, engines.
+- Changes `B739` Boeing 737-900ER with winglets: sources, fuselage, engines.
+- Changes `B788` Boeing 787-8: fuselage.
+- Changes `B789` Boeing 787-9: fuselage.
+- Changes `B78X` Boeing 787-10: fuselage.
+- Changes `CRJ2` Mitsubishi (Bombardier) CRJ200: fuselage.
+- Changes `CRJ7` Mitsubishi (Bombardier) CRJ700: fuselage, engines.
+- Changes `CRJ9` Mitsubishi (Bombardier) CRJ900: fuselage, engines.
+- Changes `DC10` McDonnell Douglas DC-10-30: engines.
+- Changes `E135-erj140` Embraer ERJ-140: fuselage, engines.
+- Changes `E135` Embraer ERJ-135: fuselage, engines.
+- Changes `E145` Embraer ERJ-145: fuselage, engines.
+- Changes `E170` Embraer 170: fuselage.
+- Changes `E190` Embraer 190: fuselage.
+- Changes `E195` Embraer 195: fuselage.
+- Changes `E275` Embraer 175-E2: fuselage.
+- Changes `E290` Embraer 190-E2: fuselage.
+- Changes `E295` Embraer 195-E2: fuselage.
+- Changes `E45X` Embraer ERJ-145XR: fuselage, engines.
+- Changes `E75L` Embraer 175 with the enhanced wingtip: fuselage.
+- Changes `L101-500` Lockheed L-1011-500 TriStar: fuselage, engines.
+- Changes `L101` Lockheed L-1011-1 TriStar: fuselage, engines.
+
+### Format
+
+- Adds to `schema/shape.schema.json`: `engines[]/section`, `engines[]/section/lower`, `fuselage/apu`, `fuselage/apu/bare`, `fuselage/apu/height`, `fuselage/apu/width`, `fuselage/apu/x`, `fuselage/apu/y`, `fuselage/apu/z`.
+- Changes the renderer (`renderer/src`): `measured.ts`.
+- Changes the viewer (`examples/svg-viewer/src`): `three/fit.ts`, `three/measured-model.ts`, `three/model.ts`, `three/parts.ts`.
+
+### Docs and tools
+
+- Changes `docs/SHAPES.md`, `tools/export_shapes.py`, `tools/trace/README.md`, `tools/trace/b732/front.anchors.json`, `tools/trace/b732/plan.anchors.json`, `tools/trace/b732/recipe.json`, `tools/trace/b732/side.anchors.json`, `tools/validate.py`.
+
 ## 2026.12.13.3
 
 Compared with 2026.12.13.2. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 88 shapes.

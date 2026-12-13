@@ -1,7 +1,7 @@
 # Shapes
 
-_Status: new (2026-11-15). Eighty-three shapes: `A30B` (the A300B4), `A306` (the A300-600F), `L101` (the L-1011-1 TriStar), `L101-500` (the L-1011-500), `B462` (the BAe 146-200), `A319`, `A320`, `A20N`, `A321`, `A21N`, `A332`, `A333`, `A338`, `A339`, `A343` (the A340-300), `AT46` (the ATR 42-600, and -500), `AT76` (the ATR 72-600, and -500), `A346` (the A340-600), `A388` (the A380-800),
-`A359`, `A35K`, `A35K-freighter` (the A350F), `BCS1` (the A220-100), `BCS3` (the A220-300), `B733`, `B734`, `B735` (the 737 Classics), `B736`, `B737`, `B738`, `B739`, `B37M`, `B38M`, `B39M`, `B3XM`, `B752` (the 757-200), `B753` (the 757-300), `B772` (the 777-200ER), `B77L` (the 777F),
+_Status: new (2026-11-15). Eighty-four shapes: `A30B` (the A300B4), `A306` (the A300-600F), `L101` (the L-1011-1 TriStar), `L101-500` (the L-1011-500), `B462` (the BAe 146-200), `A319`, `A320`, `A20N`, `A321`, `A21N`, `A332`, `A333`, `A338`, `A339`, `A343` (the A340-300), `AT46` (the ATR 42-600, and -500), `AT76` (the ATR 72-600, and -500), `A346` (the A340-600), `A388` (the A380-800),
+`A359`, `A35K`, `A35K-freighter` (the A350F), `BCS1` (the A220-100), `BCS3` (the A220-300), `B732` (the 737-200), `B733`, `B734`, `B735` (the 737 Classics), `B736`, `B737`, `B738`, `B739`, `B37M`, `B38M`, `B39M`, `B3XM`, `B752` (the 757-200), `B753` (the 757-300), `B772` (the 777-200ER), `B77L` (the 777F),
 `B77W`, `B778` (the 777-8), `B779` (the 777-9), `B712` (the 717-200), `B722` (the 727-200F), `B722-passenger` (the 727-200), `C17` (the C-17A Globemaster III), `C30J` (the C-130J Hercules), `CN35` (the CN-235: the HC-144), `CVLT` (the Convair 580), `B74S` (the 747SP), `B742` (the 747-100 and -200), `B744` (the 747-400F), `B744-passenger` (the 747-400), `B748` (the 747-8F), `B748-passenger` (the 747-8 Intercontinental), `B763` (the 767-300F), `B763-passenger` (the 767-300ER), `B788`, `B789`, `B78X`, `CRJ2` (the CRJ200), `CRJ7` (the CRJ700), `CRJ9` (the CRJ900), `DH8D` (the Dash 8-400), `E135` (the ERJ-135), `E135-erj140` (the ERJ-140), `E145` (the ERJ-145), `E45X` (the ERJ-145XR), `E170`, `E75L`, `E275` (the E175-E2), `E190`, `E195`, `E290` (the E190-E2), `E295` (the E195-E2), `DC91` (the DC-9-10), `DC93` (the DC-9-30), `DC95` (the DC-9-50), `DC10` (the DC-10-30, serving the -10 and -40), `MD82` (the MD-80: MD-81, -82, -83, -88), `MD90` (the MD-90-30), `MD11` (the MD-11F), `MD11-passenger` (the MD-11). The renderer draws on them (`--shape shapes/A320.json`, or the parsed file
 as `shape`). See renderer/README.md, "A measured type"._
 
@@ -345,6 +345,18 @@ line runs from root to tip, or from nose to tail.
 [x, y] and `widest`, the z of the cross-section's widest line. A cross-section at x is two quarter-ellipses each side.
 They run from the widest line up to the crown and down to the belly, with half-width `halfWidth` at x.
 
+**Tail cone and APU exhaust.** The fuselage ends where the planning sheet's side view ends, and many sheets end it in a
+cut, not a point: the 737's, A320's, 767's, 777's, MD-80's and MD-11's tail cones stop at a flat end 0.4 to 1.6 m tall.
+The 3D model closes that end with its own section in the body's paint, an ellipse as tall and wide as the end. Without an
+exhaust there it's a shallow dome. `apu` is the APU's exhaust where it leaves the tail cone: its opening's middle `x`,
+`z` and `y` (default 0, positive to the left), its `width` and `height` (default round), facing aft. `bare` is how much
+of the tail cone ahead of it is bare metal (the 787's, the CRJ's and ERJ's). The model draws the opening dark inside a
+short metal duct with a lip. Where the outline closes to an edge or a point before the opening (a plan traced to the
+centerline), the last 1.2 m of the cone eases out to hold it. Its place is the end the sheet draws. Its size comes from
+photos from behind and below, as a share of that end, unless a document prints it. Airbus's ground clearances print the
+APU exhaust's height (AP), which sits at the A320's end within 0.06 m. A type whose exhaust isn't on the end (the MD-80's
+and 717's) or isn't measured has no `apu`.
+
 An upper deck standing above the main tube (a 747's) is `hump`. It has its `crown` from the side as [x, z], from where
 it leaves the main tube's crown to where it rejoins it. It has its `width` from the front where it rises from the main
 tube. Optionally it has its `section`, the front view's outline [y, z] where it stands highest, from its top down to
@@ -472,7 +484,7 @@ where the drawing shows it raked. Gear doors aren't measured.
 Gear is measured on the fifteen shapes the 1985 broadcast flies, each from its own document's sections (named in its
 source): the 727s, 737-300, 747-100/-200, 747SP, 757-200, MD-80, DC-9-10/-30/-50, DC-10, L-1011-1 and -500, A300B4 and
 BAe 146-200. The 747s have body gear and the DC-10-30 its two-wheel center gear (the -10, which the shape also serves,
-has none). The L-1011's tire sizes are from its FAA type certificate (A23WE) and Goodyear's application chart, as its
+has none). The 737-200's is measured the same way from its own sheet (2.2.2, 2.3.1, 7.2.2). The L-1011's tire sizes are from its FAA type certificate (A23WE) and Goodyear's application chart, as its
 maintenance manual prints only the footprint. The L-1011-500's wheelbase (18.80 m) is the -1's less the forward plug,
 which lands on the published figure. The BAe 146's gear is EASA's track, wheelbase and tires with its main legs where
 the Commons schematic draws them, hung from the fuselage's side (its sponsons aren't drawn). Ground lines agree within
@@ -500,6 +512,23 @@ ERJs, MD-80 and MD-90). There it hangs on a stub `pylon` from the fuselage's sid
 `leading` and `trailing` edges as [y, x] from its root (at the fuselage) to its tip (at the nacelle). It has its middle
 height from the front as `z`, [y, z], and its `thickness` there (the front view's top to bottom). A type whose engines
 are all on the fuselage has none on the wing. A wing doesn't need one.
+
+**A nacelle that isn't round below** (a 737's: its engines hang low under a low wing) has a `section`. Its `lower` is
+how square the lower half is from the front, as a superellipse's exponent: 2 is round, about 3 flat-bottomed with
+round corners, 4 and up nearly square. The upper half stays round, and the halves meet level with the middle, where
+the nacelle is widest. Its width is `halfWidth`'s, else its height. One number holds from the lip to
+`cowlEnd`. A line, [x, exponent], gives a lip that differs from the cowl behind it. Behind `cowlEnd` the core is round.
+The 737 Classic's CFM56-3 is flattest at its lip (3.2, the "hamster pouch" inlet) with its cowl at 3.0. The NG's
+CFM56-7 has a near-round inlet (2.2) in a cowl squared off below (3.3). The MAX's LEAP-1B is nearly round (2.0 at the
+lip, 2.6 on the cowl). The NG's and MAX's are fit to head-on Commons photos (a 737-800 and a 737 MAX 8, taxiing at a
+distance). The Classic's are fit to its sheet's front view and to a public-domain Commons drawing, as no head-on photo
+of one was found. Their widths (`halfWidth`) are the MAX sheet's plan where it shows ahead of the wing, that share of
+the height (1.02 to 1.03, as its photo) held under it. The Classic and NG sheets draw one nacelle for both (the NG's
+reuse the Classic's lines in plan and front), 1.2 times as wide as tall, wider than the photos and drawing show. So
+their widths are those references' share of the side view's height: the NG's 1.09 at the lip to 1.13 where it stands
+tallest, the Classic's 1.10 to 1.15. The 737-200's JT8D pod is round below and
+taller than wide (its `halfWidth` only). The A300's and 757's nacelles are round from the front within 6% (their
+sheets' inlets).
 
 **A turboprop's engine** is a wing engine with a `propeller`. That gives the disc's plane `x` (back from the nose), the
 hub's height `z`, its `diameter` and number of `blades`, and its `spinner` from the side. The spinner's `x` is its tip
