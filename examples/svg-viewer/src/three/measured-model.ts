@@ -820,9 +820,18 @@ export function buildMeasuredAircraft(
           const ratio = p.thickness / Math.max(chord((root + e.y) / 2), 0.5);
           // The body's paint where it meets the fuselage, unless the scheme names it (docs/COORDINATES.md).
           const pylonColor = stubPylonColor(scheme, shape, index, side > 0 ? 'left' : 'right') ?? UNPAINTED_FUSELAGE;
+          // Its leading edge never ahead of the fan (engineCore's, a fifth of the lip's radius in) and a little behind
+          // it: it runs on to the nacelle's middle, so a measured edge at the lip (the CRJ900's, the DC-9's) crossed the
+          // open intake to the spinner as a blade, seen from ahead and to the side (the owner, 2026-12-14).
+          const fanX = front + Math.min(0.22 * r0, 0.4) + 0.05;
           const station = (v: number): Station => {
             const y = lerp(root, e.y, v);
-            return { leading: at(p.leading, y), trailing: at(p.trailing, y), height: at(p.z, y), out: y };
+            return {
+              leading: Math.max(at(p.leading, y), fanX),
+              trailing: at(p.trailing, y),
+              height: at(p.z, y),
+              out: y,
+            };
           };
           group.add(
             liftingSurface(station, { root: ratio, tip: ratio }, { top: pylonColor, under: pylonColor }, side, 12),
