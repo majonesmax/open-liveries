@@ -700,12 +700,15 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
                     // Its leading edge never ahead of the fan (engineCore's, a fifth of the lip's radius in) and a little behind
                     // it: it runs on to the nacelle's middle, so a measured edge at the lip (the CRJ900's, the DC-9's) crossed the
                     // open intake to the spinner as a blade, seen from ahead and to the side (the owner, 2026-12-14).
+                    // And inside the nozzle's opening it ends just inside it, or it stands out of the open tailpipe the same way.
                     const fanX = front + Math.min(0.22 * r0, 0.4) + 0.05;
+                    const nozzle = halfWidth ? halfWidth(back) : radius(back);
                     const station = (v) => {
                         const y = lerp(root, e.y, v);
+                        const trailing = at(p.trailing, y);
                         return {
                             leading: Math.max(at(p.leading, y), fanX),
-                            trailing: at(p.trailing, y),
+                            trailing: Math.abs(e.y - y) < nozzle ? Math.min(trailing, back - 0.05) : trailing,
                             height: at(p.z, y),
                             out: y,
                         };

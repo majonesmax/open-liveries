@@ -3,6 +3,25 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.14.2
+
+Compared with 2026.12.14. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 89 shapes.
+
+### Shapes
+
+- Changes `DC91` McDonnell Douglas DC-9-10: engines.
+- Changes `DC93` McDonnell Douglas DC-9-30: engines.
+- Changes `DC95` McDonnell Douglas DC-9-50: engines.
+- Changes `MD82` McDonnell Douglas MD-80 (MD-81, MD-82, MD-83, MD-88): engines.
+
+### Format
+
+- Changes the viewer (`examples/svg-viewer/src`): `three/measured-model.ts`.
+
+### Docs and tools
+
+- Changes `docs/SHAPES.md`.
+
 ## 2026.12.14
 
 Compared with 2026.12.13.4. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 89 shapes.

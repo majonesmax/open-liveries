@@ -131,7 +131,10 @@ and DC-9-51 sheets. The DC-9-10's wing (no slats) and the DC-9-50's JT8D-17 nace
 height and width and the cockpit panes are the MD-80's (the same nose and cabin section). The DC-9-15 and DC-9-51
 sheets draw the tube 3% short of the printed 3.61 m (fit to it). Their plans draw the wing short of its printed span:
 the DC-9-10's by 3.1% (the front view agrees with the print). The DC-9-51 sheet draws the cockpit's roof about 0.15 m
-fuller than the DC-9-32's (confidence medium for all three).
+fuller than the DC-9-32's (confidence medium for all three). The JT8D nacelles' traces ran on to a point (the drawings' tailpipe
+closing to a cone), drawn as a dark spike. Since 2026-12-14 they end where the outline narrows to 60% of its tallest,
+a blunt open tailpipe as photos show it (Commons NWA DC-9), with the stub pylon's trailing edge moved forward by the
+same amount; the MD-80's (`MD82`) the same.
 
 The DC-10 (`DC10`) comes from McDonnell Douglas's DC/MD-10 document (DAC-67803A, Revision A April 2004), on boeing.com
 as DC10.pdf. Its DC-10-30 sheet is a gridded scan like the DC-9s'. The shape starts from the MD-11's points less its
