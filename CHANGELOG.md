@@ -3,6 +3,14 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.15
+
+Compared with 2026.12.14.3. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 89 shapes.
+
+### Docs and tools
+
+- Changes `tools/export_compact.py`.
+
 ## 2026.12.14.3
 
 Compared with 2026.12.14.2. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 89 shapes.

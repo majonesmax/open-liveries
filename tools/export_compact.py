@@ -164,9 +164,17 @@ def compact_paint(livery: Livery) -> Compact:
     # Windows painted over on this jet (BA's BEA retro behind its forward door). Add-only: older readers draw them.
     if fuselage.get("windowsCovered"):
         out["winCovered"] = fuselage["windowsCovered"]
+    # No cabin windows at all (a freighter's scheme): on a type measured only as an airliner (UPS's 757s), none drawn.
+    # Add-only: older readers draw the shape's windows.
+    if fuselage.get("windows") == "hidden":
+        out["winHidden"] = True
     if fin:
         out["fin"] = resolve_color(livery, fin.get("base")) or out["body"]
         out["finAreas"] = areas(livery, fin.get("areas"), 0, 1)
+        # The dorsal fillet's own paint (Delta's navy under a white crown). Add-only: older readers paint it as the
+        # crown.
+        if fin.get("fillet"):
+            out["fillet"] = resolve_color(livery, fin["fillet"])
         if fin.get("rudder"):
             out["finAreas"].insert(0, {"c": resolve_color(livery, fin["rudder"]), "p": RUDDER})
     if found := titles(livery):
