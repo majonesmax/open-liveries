@@ -416,6 +416,10 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
         let leading = at(flip(fin.leading), z);
         if (fillet && z >= filletLow && z <= filletHigh)
             leading = Math.min(leading, at(fillet, z));
+        // Under the fillet's lowest point, its front carried straight down into the body: the fillet ended in a flat
+        // underside, and where the crown dips under it (an E175's, ~5 cm) the sky showed through (the owner, 2026-12-14).
+        else if (fillet && z < filletLow)
+            leading = Math.min(leading, ...fillet.map(([, x]) => x));
         const trailing = at(flip(fin.trailing), z);
         return new THREE.Vector3(lerp(leading, trailing, u), z, 0);
     };

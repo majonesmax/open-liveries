@@ -1,7 +1,7 @@
 // A scheme seen from one side, in the paint order of docs/COORDINATES.md: each part's base, its areas, the
 // radome and the paint round the glass, then titles and logos, then the windows over them.
 import { COCKPIT_FRAME, COCKPIT_GLASS, NEUTRAL, NOZZLE, OUTLINE, OUTLINE_DARK, PROPELLER, spinnerPaint, UNPAINTED_FUSELAGE, WINDOW_GLASS, } from './colors.js';
-import { inside, rect } from './geometry.js';
+import { inside, rect, VIEW_WIDTH } from './geometry.js';
 import { doorSeam, cabinWindow, drawAreas, maskAround, paintDoors, paintFuselage, paintGlass, polish, ROUND, runs, shade, stubPylonPaint, } from './paint.js';
 import { carriedToTheCrown } from './landmarks.js';
 import { drawLabels } from './side-labels.js';
@@ -289,15 +289,22 @@ function drawFin(livery, side, canvas, parts, outline) {
         const filletClip = canvas.clipTo('fillet', densify(ahead).map(([x, y]) => parts.fin(x, y)));
         const fillet = svgElement('g', { 'clip-path': filletClip }, group);
         paintFilletFromCrown(livery, side, canvas, parts, fin.fillet, fillet);
-        // Below the fin's root (aft, where the crown falls away under it) is the body's too: a fin's logo (United's
-        // globe) stays off the tail cone's top.
+        // Under the crown is the body's too. Under the crown, not under the fin's root line: that runs level from the
+        // leading edge's foot, and aft, where the crown falls away under the fin, the fin's own skin between the two took
+        // the body's paint, a white band along the root of Delta's navy E175 fin (the owner, 2026-12-14).
+        const far = 10 * VIEW_WIDTH;
+        const xs = measured.fuselageSamples;
+        const crown = xs.map((x) => parts.fuselage(x, 1));
+        const [nose, tail] = [crown[0], crown.at(-1)];
+        const aft = Math.sign(tail[0] - nose[0]);
         const below = [
-            [0, -0.4],
-            [1.2, -0.4],
-            [1.2, 0],
-            [0, 0],
+            [nose[0] - aft * far, far],
+            [nose[0] - aft * far, nose[1]],
+            ...crown,
+            [tail[0] + aft * far, tail[1]],
+            [tail[0] + aft * far, far],
         ];
-        const belowClip = canvas.clipTo('finfoot', densify(below).map(([x, y]) => parts.fin(x, y)));
+        const belowClip = canvas.clipTo('finfoot', below);
         paintFilletFromCrown(livery, side, canvas, parts, undefined, svgElement('g', { 'clip-path': belowClip }, group));
     }
     canvas.polygon(outline, 'none', canvas.svg, { stroke: OUTLINE });

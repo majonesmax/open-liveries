@@ -3,6 +3,21 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.14.3
+
+Compared with 2026.12.14.2. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Changes 1 scheme (the fields that differ):
+  - `DAL/connection` Delta Connection (2007 livery): sources, fin, logos, titles
+
+### Format
+
+- Adds to `schema/livery.schema.json`: `$defs/title/type/tracked`.
+- Changes the renderer (`renderer/src`): `labels.ts`, `scheme.ts`, `side.ts`.
+- Changes the viewer (`examples/svg-viewer/src`): `three/measured-model.ts`.
+
 ## 2026.12.14.2
 
 Compared with 2026.12.14. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 89 shapes.

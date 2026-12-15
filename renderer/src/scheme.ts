@@ -145,6 +145,8 @@ export interface TitleType {
   case?: 'upper' | 'lower' | 'mixed';
   /** Lowercase height as a share of the cap height, measured (about 0.7 in most typefaces). */
   xHeight?: number;
+  /** Widely spaced (tracked) letters: spread to the title's length by the gaps between them, not by wider letters. */
+  tracked?: boolean;
 }
 
 export interface TitlePart {

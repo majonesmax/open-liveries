@@ -89,8 +89,11 @@ export function drawTitle(title: Title, placement: TitlePlacement, parent: Eleme
   const spread = length ? length / (title.text.length * ADVANCE_PER_EM * setSize) : 1;
   // Not for a letter or two: an average advance says nothing about one round letter's width (La Compagnie's big C,
   // lettered apart, came out outlined thick).
+  // A tracked title (Delta Connection's thin, spaced CONNECTION) is spread by its gaps, so its letters stay as drawn.
   const strokePerEm =
-    spread > 1.1 && Array.from(title.text.trim()).length >= 3 ? Math.min((spread - 1) * STROKE_PER_SPREAD, 0.06) : 0;
+    !type.tracked && spread > 1.1 && Array.from(title.text.trim()).length >= 3
+      ? Math.min((spread - 1) * STROKE_PER_SPREAD, 0.06)
+      : 0;
   // A stroke thickens a letter all round, so it also stands taller (half the stroke over the cap line, half under
   // the baseline): the letters are set that much smaller and lifted by half the stroke, so the ink stays between the
   // measured baseline and cap height. Otherwise two lines set close (FedEx's FEDERAL over EXPRESS) run together.
@@ -105,7 +108,7 @@ export function drawTitle(title: Title, placement: TitlePlacement, parent: Eleme
     'font-weight': type.weight ?? 600,
     'font-stretch': fontStretchFor(title),
     textLength: spreadTo ? round1(spreadTo) : undefined,
-    lengthAdjust: spreadTo ? 'spacingAndGlyphs' : undefined,
+    lengthAdjust: spreadTo ? (type.tracked ? 'spacing' : 'spacingAndGlyphs') : undefined,
     stroke: stroke ? color : undefined,
     'stroke-width': stroke ? round1(stroke) : undefined,
     'stroke-linejoin': stroke ? 'round' : undefined,
