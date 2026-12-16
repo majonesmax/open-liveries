@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.aircraft.airbus.com/sites/default/files/2023-02/Airbus-Commercial-Aircraft-AC-A300F4-600-Dec-2009.pdf",
-   "title": "Airbus, A300F4-600 Airplane Characteristics for Airport Planning (Dec 01/09), 2.2 General Airplane Dimensions and Airplane Dimensions, Model A300F4-600 (Jan 30/94)",
+   "title": "Airbus, A300F4-600 Airplane Characteristics for Airport Planning (Dec 01/09), 2.2 General Airplane Dimensions and Airplane Dimensions, Model A300F4-600 (Jan 30/94); 2.3 Ground Clearances; 7.2 Landing Gear Footprint",
    "accessed": "2026-11-25",
-   "note": "Dimensions and outlines read off 2.2's side and front views (page 2, tools/trace/a306/), a 1994 scan of about 33 px a meter without a grid, starting from the A300B4's points (tools/trace/a30b/) moved onto it and snapped; the figures are the aircraft's measurements, not a copy of the drawing. The side view is drawn 6.9% taller than long (the tube 6.03 m against its printed 5.64 m, the fin 8.88 m above the crown against its printed 8.30 m) and is evened out; the front view is drawn 2.3% large against its printed 44.84 m span and is rendered to the side's scale. Page 1's plan is on graph paper and not to one scale (3% wider than long), so the plan is the B4's (the same wing and section) with the -600's 0.47 m longer aft fuselage (a plug at 34.4 m: plan.py), which the side view bears out: its fin is the B4's 0.47 m further aft, within a line's width. The tail cone, the belly's sweep up to it and the CF6-80C2 nacelle are this sheet's. The tailplane is drawn as the B4's 16.9 m and narrowed to the printed 16.26 m. The front view draws the nacelles 16.5 m apart against the printed 15.88 m: placed at the print. The A300-600's wingtip fences aren't drawn on this sheet and aren't in the shape. No cabin windows. Doors as drawn: the crew door (left; drawn down to the centerline), the main-deck cargo door (left, 3.63 by 2.29 m drawn), the lower-deck forward and aft cargo doors and the bulk door (right, drawn dashed)."
+   "note": "Dimensions and outlines read off 2.2's side and front views (page 2, tools/trace/a306/), a 1994 scan of about 33 px a meter without a grid, starting from the A300B4's points (tools/trace/a30b/) moved onto it and snapped; the figures are the aircraft's measurements, not a copy of the drawing. The side view is drawn 6.9% taller than long (the tube 6.03 m against its printed 5.64 m, the fin 8.88 m above the crown against its printed 8.30 m) and is evened out; the front view is drawn 2.3% large against its printed 44.84 m span and is rendered to the side's scale. Page 1's plan is on graph paper and not to one scale (3% wider than long), so the plan is the B4's (the same wing and section) with the -600's 0.47 m longer aft fuselage (a plug at 34.4 m: plan.py), which the side view bears out: its fin is the B4's 0.47 m further aft, within a line's width. The tail cone, the belly's sweep up to it and the CF6-80C2 nacelle are this sheet's. The tailplane is drawn as the B4's 16.9 m and narrowed to the printed 16.26 m. The front view draws the nacelles 16.5 m apart against the printed 15.88 m: placed at the print. The A300-600's wingtip fences aren't drawn on this sheet and aren't in the shape. No cabin windows. Doors as drawn: the crew door (left; drawn down to the centerline), the main-deck cargo door (left, 3.63 by 2.29 m drawn), the lower-deck forward and aft cargo doors and the bulk door (right, drawn dashed). Gear (2026-12-15): 2.2's nose gear 6.67 m from the nose and 18.60 m wheelbase (7.2: 18 604 mm), 9.60 m track, 7.2's spacings (625 and 927 mm, 1 397 mm tandem) and tires (40 x 14 nose, 49 x 17 main). The ground (-5.1 m) is the mean of the wingtip less 2.3's G (5.83 m: -5.03), the tailplane's tip less D (7.72 m: -5.15), the nacelle's bottom less F (1.07 m: -4.74) and the fin's tip less J (16.50 m: -5.45), the middles of 2.3's operating empty and maximum ramp weight columns: they spread as the A300B4's do, and their mean is its -5.1 too."
   }
  ],
  "fuselage": {
@@ -631,6 +631,13 @@
     [2.491, 0.633],
     [2.413, 0.71]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -5.1,
+  "legs": [
+   {"kind": "nose", "x": 6.67, "y": 0, "wheels": 2, "spacing": 0.625, "tire": [1.016, 0.356]},
+   {"kind": "main", "x": 25.27, "y": 4.8, "wheels": 4, "spacing": 0.927, "tandem": 1.397, "tire": [1.245, 0.432]}
   ]
  },
  "checks": [

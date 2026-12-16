@@ -487,7 +487,7 @@ where the drawing shows it raked. Gear doors aren't measured.
 Gear is measured on the fifteen shapes the 1985 broadcast flies, each from its own document's sections (named in its
 source): the 727s, 737-300, 747-100/-200, 747SP, 757-200, MD-80, DC-9-10/-30/-50, DC-10, L-1011-1 and -500, A300B4 and
 BAe 146-200. The 747s have body gear and the DC-10-30 its two-wheel center gear (the -10, which the shape also serves,
-has none). The 737-200's is measured the same way from its own sheet (2.2.2, 2.3.1, 7.2.2). The L-1011's tire sizes are from its FAA type certificate (A23WE) and Goodyear's application chart, as its
+has none). The 737-200's is measured the same way from its own sheet (2.2.2, 2.3.1, 7.2.2). So is the A300-600's (2.2, 2.3, 7.2): the B4's layout with bigger main tires. The L-1011's tire sizes are from its FAA type certificate (A23WE) and Goodyear's application chart, as its
 maintenance manual prints only the footprint. The L-1011-500's wheelbase (18.80 m) is the -1's less the forward plug,
 which lands on the published figure. The BAe 146's gear is EASA's track, wheelbase and tires with its main legs where
 the Commons schematic draws them, hung from the fuselage's side (its sponsons aren't drawn). Ground lines agree within
