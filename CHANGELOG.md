@@ -3,6 +3,55 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.16
+
+Compared with 2026.12.15.4. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Changes 16 schemes (the fields that differ):
+  - `AAR/standard` 2006 livery (saekdong tail): fin
+  - `ASA/regional-horizon` Alaska regional, Horizon (2016 livery): fin
+  - `ASA/regional` Alaska regional, SkyWest (2016 livery): fin
+  - `ASA/standard` 2016 livery: fin
+  - `EIN/standard` 2019 livery: fin
+  - `EXS/standard` Jet2holidays sunburst livery: fin
+  - `ICE/standard` 2023 livery: fin
+  - `JBU/spotlight` 2023 livery, Spotlight (repainted A320s): fin
+  - `LOT/standard` Standard: fuselage, notes
+  - `MXY/standard` Breeze blue: description, logos, titles
+  - `PGT/standard` flypgs.com (yellow tail): titles
+  - `SAS/standard` 2019 livery: palette, titles
+  - `SCX/standard` 2018 livery: fin
+  - `THA/standard` 2005 livery: fin
+  - `UAL/standard` 2019 livery (Evo Blue): fin, titles
+  - `VTE/standard` Contour blues: fin
+
+### Airframes
+
+- Tags 8 airframes. By airline:
+  - `ANA` All Nippon Airways: tags 1 airframe (JA875A).
+  - `BBC` BBC: tags 1 airframe (S2-AJY).
+  - `CMA` CMA: tags 1 airframe (F-HMRO).
+  - `CTN` CTN: tags 1 airframe (9A-CAI).
+  - `DTR` DTR: tags 1 airframe (OY-RUM).
+  - `RWD` RWD: tags 1 airframe (9XR-WN).
+  - `RXI` RXI: tags 1 airframe (HZ-RXAB).
+  - `WFL` WFL: tags 1 airframe (EC-OND).
+
+### Airlines and operators
+
+- Adds 7 airlines: `BBC` Biman Bangladesh Airlines, `CMA` CMA CGM Air Cargo, `CTN` Croatia Airlines, `DTR` DAT, `RWD` RwandAir, `RXI` Riyadh Air, `WFL` World2Fly.
+
+### Format
+
+- Adds to `schema/livery.schema.json`: `$defs/fin/filletFromCrown`.
+- Changes the renderer (`renderer/src`): `index.ts`, `labels.ts`, `scheme.ts`, `side-labels.ts`, `side-parts.ts`, `side.ts`.
+
+### Docs and tools
+
+- Changes `docs/COORDINATES.md`, `tools/export_compact.py`.
+
 ## 2026.12.15.4
 
 Compared with 2026.12.15.3. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 89 shapes.

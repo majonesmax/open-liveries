@@ -35,12 +35,9 @@ export declare function finFaceX(livery: Livery, side: Side): (x: number) => num
  * the fuselage): above the fuselage's crown, as they're drawn over it; and on a fin with a fillet, not below its
  * root aft of the leading edge, the tail cone's top, which the fin's own paint leaves to the crown's (`drawFin`).
  * Ahead of the leading edge is the fillet, faired into the fin: the fin's art runs onto it only where the fillet wears
- * the fin's own paint (`fin.fillet` the fin's base: United's globe on its A320s, 777s and 767). Where it keeps the
+ * the fin's own paint (`filletPaint`: the fin's base by default; United's globe on its A320s, 777s and 767). Where it keeps the
  * crown's paint the art stops at the leading edge: a United 737's fillet is white under the globe, and the globe drawn
  * across it read as a blue fillet (Skyarium's owner against photos, 2026-12-15).
  */
-export declare function finLabelClips(parts: Parts, fin?: {
-    base?: string;
-    fillet?: string;
-}): Point[][];
+export declare function finLabelClips(parts: Parts, scheme?: Pick<Livery, 'fin' | 'fuselage' | 'palette'>): Point[][];
 export {};

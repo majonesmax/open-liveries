@@ -16,6 +16,7 @@ import { drawFinPicture, drawSide, drawWingletPicture, wingletCrop } from './sid
 import { drawEngineTexture, drawFuselageTexture } from './texture.js';
 export { isMeasuredShape, measuredShapeProblems } from './measured.js';
 export { schemeOn } from './per-type.js';
+export { filletPaint } from './scheme.js';
 export { NARROWBODY, REGIONAL, SHAPES, WIDEBODY, shapeNamed, shapeProblems } from './shape.js';
 export { belowLabelCount };
 export { colorOf, NEUTRAL, PROPELLER, spinnerPaint, UNPAINTED_FUSELAGE } from './colors.js';

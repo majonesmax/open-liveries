@@ -140,7 +140,7 @@ export function drawLabels(
     finLayer ??= svgElement(
       'g',
       { 'clip-path': canvas.clipTo('finLabels', outlines.fin) },
-      finLabelClips(parts, livery.fin).reduce(
+      finLabelClips(parts, livery).reduce(
         (parent: Element, clip, i) => svgElement('g', { 'clip-path': canvas.clipTo(`finShown${i}`, clip) }, parent),
         canvas.svg,
       ),

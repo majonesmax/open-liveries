@@ -68,6 +68,7 @@ fuselageProfile(shape): (x) => { crown, belly }
 colorOf(scheme, name, fallback): string    // a palette name (or hex) to a hex
 stubPylonColor(scheme, shape, engine, side?): string | undefined  // a rear engine's stub pylon (3D)
 spinnerPaint(scheme): string | undefined   // a propeller's spinner: the engines' cowling (3D: colorOf it)
+filletPaint(scheme): Color | undefined      // the fin's fillet: its own, else the fin's base on a coloured fin (3D)
 NEUTRAL, PROPELLER, UNPAINTED_FUSELAGE     // the colors for parts a scheme leaves out; a propeller's blades
 ```
 

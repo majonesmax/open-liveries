@@ -123,8 +123,18 @@ export function drawTitle(title: Title, placement: TitlePlacement, parent: Eleme
     const letters = parts.reduce((sum, part) => sum + Array.from(part.text).length, 0);
     let x = side === 'right' ? -length : 0;
     for (const part of parts) {
-      const share = (length * Array.from(part.text).length) / letters;
-      svgElement('text', attributes(canvas.color(part.color), x, share), group).textContent = part.text;
+      const chars = Array.from(part.text);
+      const share = (length * chars.length) / letters;
+      // SVG drops a <text>'s leading and trailing spaces, so a part's text is set trimmed, spread over its letters'
+      // share only, with the gap for its spaces kept ("CMA CGM " then "AIR": the space between them stays).
+      const lead = chars.length - Array.from(part.text.trimStart()).length;
+      const trail = chars.length - Array.from(part.text.trimEnd()).length;
+      const ink = Math.max(chars.length - lead - trail, 0);
+      if (ink) {
+        const per = share / chars.length;
+        svgElement('text', attributes(canvas.color(part.color), x + lead * per, ink * per), group).textContent =
+          part.text.trim();
+      }
       x += share;
     }
     return;

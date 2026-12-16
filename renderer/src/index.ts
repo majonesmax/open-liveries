@@ -26,6 +26,7 @@ export type { AircraftShape, Chords } from './shape.js';
 export type { GearLeg, MeasuredShape } from './measured.js';
 export { isMeasuredShape, measuredShapeProblems } from './measured.js';
 export { schemeOn } from './per-type.js';
+export { filletPaint } from './scheme.js';
 
 /** A shape to draw on: a parametric one (built in, or your own numbers), or a measured type from shapes/. */
 export type Shape = AircraftShape | MeasuredShape;

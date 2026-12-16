@@ -1,0 +1,698 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "BBC",
+  "name": "Biman Bangladesh Airlines (2010)",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2010",
+  "drawnOn": "B789",
+  "description": "White, with two broad swooshes sweeping up from the belly behind the nose: a red one ahead and a dark green one behind it, curving up under the forward windows toward the wing. Behind the wing they run on as two thin parallel lines under the aft windows, green over red, to the tailplane. 'BANGLADESH AIRLINES' in dark green capitals over the forward windows, '787' large in dark green italics under the windows behind door 1. The white fin has a red top behind a curved edge, a white then a dark green curved stripe under it, and a large red disc with the white Balaka (the stylized stork) in its middle, 'বিমান' in dark green under it at the root. White nacelles with the red disc and stork.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:S2-AJX_Boeing_787-9_Bangladesh_Airlines_LHR_4.11.20.jpg",
+      "title": "S2-AJX Boeing 787-9 Bangladesh Airlines LHR 4.11.20.jpg (CC BY-SA 2.0, Colin Cooke Photo)",
+      "accessed": "2026-12-16",
+      "note": "S2-AJX left side on approach to Heathrow, 2020-11-04: fitted to the measured 787-9 shape (nose, tail, fin tip and root, doors 1 and 4; within 13 px, camera 10° below); the red and green swooshes' edges, the aft green and red lines, the titles' ends and heights, the flag, the fin's red top, green stripe and red disc."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:S2-AJY_(49478920368).jpg",
+      "title": "S2-AJY (49478920368).jpg (CC BY-SA 2.0, awilson154)",
+      "accessed": "2026-12-16",
+      "note": "S2-AJY left side on approach, 2020-02-01: the same scheme on the tagged jet, the swooshes and lines, the nacelle's disc."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:S2-AJY_-_Shonar_Tori_-_Boeing_787-9_Dreamliner_-_Biman_Bangladesh_Airlines_-_MSN_60328_-_VGHS.jpg",
+      "title": "S2-AJY - Shonar Tori - Boeing 787-9 Dreamliner - Biman Bangladesh Airlines - MSN 60328 - VGHS.jpg (CC BY-SA 4.0, Md Shaifuzzaman Ayon)",
+      "accessed": "2026-12-16",
+      "note": "S2-AJY left side under an overcast sky at Dhaka, 2021-07-23: the colors without low sun (the titles' dark green), the 2021 portrait decal behind the cockpit (not drawn)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Biman_Bangladesh_Airlines,_S2-AJX,_Boeing_787-9_Dreamliner_(49597689787).jpg",
+      "title": "Biman Bangladesh Airlines, S2-AJX, Boeing 787-9 Dreamliner (49597689787).jpg (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2026-12-16",
+      "note": "S2-AJX left side landing at Heathrow, 2020-01-11: the layout level and side-on."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Biman_Airlines_logo.svg",
+      "title": "Biman Airlines logo.svg (public domain, Wikimedia Commons)",
+      "accessed": "2026-12-16",
+      "note": "The Balaka (stylized white stork) on the red disc: the reference for the fin's and the nacelles' mark."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F2EE",
+      "official": false
+    },
+    "red": {
+      "hex": "#C8102E",
+      "official": false,
+      "name": "Biman red"
+    },
+    "green": {
+      "hex": "#0B4A3B",
+      "official": false,
+      "name": "Biman green (swoosh, line, stripe, titles)"
+    },
+    "wingGray": {
+      "hex": "#C3C7CD",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "red swoosh, from the belly behind the nose gear up under the forward windows",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.086,
+            -1
+          ],
+          [
+            0.0908,
+            -0.9492
+          ],
+          [
+            0.1141,
+            -0.5955
+          ],
+          [
+            0.147,
+            -0.3872
+          ],
+          [
+            0.1797,
+            -0.2675
+          ],
+          [
+            0.2128,
+            -0.1749
+          ],
+          [
+            0.2574,
+            -0.0377
+          ],
+          [
+            0.2897,
+            0.0078
+          ],
+          [
+            0.3219,
+            0.03
+          ],
+          [
+            0.3609,
+            0.052
+          ],
+          [
+            0.42,
+            0.06,
+            1
+          ],
+          [
+            0.3607,
+            0.0203
+          ],
+          [
+            0.3217,
+            -0.025
+          ],
+          [
+            0.2894,
+            -0.0546
+          ],
+          [
+            0.257,
+            -0.1227
+          ],
+          [
+            0.2243,
+            -0.2301
+          ],
+          [
+            0.1955,
+            -0.3661
+          ],
+          [
+            0.1629,
+            -0.4871
+          ],
+          [
+            0.1301,
+            -0.6891
+          ],
+          [
+            0.1,
+            -1
+          ]
+        ]
+      },
+      {
+        "name": "green swoosh, from the belly ahead of the wing up under the red, on as a line under the aft windows to the tailplane",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.1336,
+            -1
+          ],
+          [
+            0.162,
+            -0.7558
+          ],
+          [
+            0.195,
+            -0.4892
+          ],
+          [
+            0.2238,
+            -0.3342
+          ],
+          [
+            0.2566,
+            -0.2002
+          ],
+          [
+            0.2891,
+            -0.1242
+          ],
+          [
+            0.3214,
+            -0.0715
+          ],
+          [
+            0.3607,
+            0.0046
+          ],
+          [
+            0.45,
+            0.07
+          ],
+          [
+            0.592,
+            0.106
+          ],
+          [
+            0.68,
+            0.03
+          ],
+          [
+            0.74,
+            0.0
+          ],
+          [
+            0.79,
+            -0.03
+          ],
+          [
+            0.845,
+            -0.06
+          ],
+          [
+            0.885,
+            -0.1,
+            1
+          ],
+          [
+            0.845,
+            -0.155
+          ],
+          [
+            0.79,
+            -0.12
+          ],
+          [
+            0.74,
+            -0.085
+          ],
+          [
+            0.68,
+            -0.06
+          ],
+          [
+            0.592,
+            0.01
+          ],
+          [
+            0.45,
+            -0.035
+          ],
+          [
+            0.3601,
+            -0.1042
+          ],
+          [
+            0.3208,
+            -0.1953
+          ],
+          [
+            0.2883,
+            -0.2886
+          ],
+          [
+            0.2553,
+            -0.474
+          ],
+          [
+            0.2216,
+            -1
+          ]
+        ]
+      },
+      {
+        "name": "red line under the green, from under the wing root to the tailplane",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.51,
+            -0.06,
+            1
+          ],
+          [
+            0.592,
+            -0.037
+          ],
+          [
+            0.68,
+            -0.08
+          ],
+          [
+            0.74,
+            -0.11
+          ],
+          [
+            0.79,
+            -0.15
+          ],
+          [
+            0.845,
+            -0.18
+          ],
+          [
+            0.885,
+            -0.22,
+            1
+          ],
+          [
+            0.845,
+            -0.26
+          ],
+          [
+            0.79,
+            -0.215
+          ],
+          [
+            0.74,
+            -0.165
+          ],
+          [
+            0.68,
+            -0.15
+          ],
+          [
+            0.592,
+            -0.138
+          ]
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "rudder": "white",
+    "areas": [
+      {
+        "name": "red top, behind a curved edge from the leading edge high to the trailing edge halfway",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            0.738
+          ],
+          [
+            0.1004,
+            0.7321
+          ],
+          [
+            0.3544,
+            0.6856
+          ],
+          [
+            0.5841,
+            0.6223
+          ],
+          [
+            0.8005,
+            0.538
+          ],
+          [
+            0.9651,
+            0.4286
+          ],
+          [
+            1,
+            0.405
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "green curved stripe under the red (a white one between)",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            0.69
+          ],
+          [
+            0.0704,
+            0.686
+          ],
+          [
+            0.3392,
+            0.6395
+          ],
+          [
+            0.58,
+            0.572
+          ],
+          [
+            0.7927,
+            0.4835
+          ],
+          [
+            0.965,
+            0.3698
+          ],
+          [
+            1,
+            0.345
+          ],
+          [
+            1,
+            0.17
+          ],
+          [
+            0.9652,
+            0.2144
+          ],
+          [
+            0.833,
+            0.3827
+          ],
+          [
+            0.686,
+            0.4627
+          ],
+          [
+            0.5141,
+            0.5176
+          ],
+          [
+            0.2988,
+            0.5809
+          ],
+          [
+            0.0781,
+            0.619
+          ],
+          [
+            0,
+            0.625
+          ]
+        ]
+      },
+      {
+        "name": "red disc (the Balaka's ground)",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.7648,
+            0.2863
+          ],
+          [
+            0.6864,
+            0.362
+          ],
+          [
+            0.5684,
+            0.4252
+          ],
+          [
+            0.4229,
+            0.4674
+          ],
+          [
+            0.2908,
+            0.4802
+          ],
+          [
+            0.1839,
+            0.4679
+          ],
+          [
+            0.1424,
+            0.426
+          ],
+          [
+            0.1629,
+            0.3631
+          ],
+          [
+            0.2338,
+            0.2875
+          ],
+          [
+            0.3269,
+            0.216
+          ],
+          [
+            0.4406,
+            0.1528
+          ],
+          [
+            0.549,
+            0.1106
+          ],
+          [
+            0.649,
+            0.0935
+          ],
+          [
+            0.7224,
+            0.1101
+          ],
+          [
+            0.7735,
+            0.152
+          ],
+          [
+            0.7869,
+            0.2149
+          ]
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "BBC/balaka",
+      "place": "fin",
+      "at": [
+        0.48,
+        0.29
+      ],
+      "height": 0.1,
+      "colors": [
+        "white"
+      ],
+      "description": "The Balaka: a stylized stork in flight drawn in white bars, wings swept back and neck forward, across the middle of the red disc.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Biman_Airlines_logo.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        4
+      ]
+    },
+    {
+      "mark": "BBC/balaka-disc",
+      "place": "engines",
+      "at": [
+        0.43,
+        0.18
+      ],
+      "height": 0.6,
+      "colors": [
+        "red",
+        "white"
+      ],
+      "description": "The Balaka in white on a red disc, on the side of each nacelle.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Biman_Airlines_logo.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "mark": "BBC/flag-bangladesh",
+      "place": "fuselage",
+      "at": [
+        0.1461,
+        0.387
+      ],
+      "height": 0.18,
+      "colors": [
+        "#006A4E",
+        "#F42A41"
+      ],
+      "description": "A small flag of Bangladesh (a red disc on green) ahead of the title, over the forward windows.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "BANGLADESH AIRLINES",
+      "place": "fuselage",
+      "at": [
+        0.1728,
+        0.29
+      ],
+      "height": 0.18,
+      "length": 0.222,
+      "color": "green",
+      "style": "Wide, heavy sans-serif capitals in dark green over the forward windows, from behind the flag to over door 2.",
+      "type": {
+        "similar": [
+          "Eurostile Extended Bold",
+          "Helvetica Neue Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "787",
+      "place": "fuselage",
+      "at": [
+        0.1209,
+        -0.18
+      ],
+      "height": 0.26,
+      "length": 0.065,
+      "color": "green",
+      "style": "Large heavy italic numerals in dark green under the windows just behind door 1.",
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Italic",
+          "Arial Black"
+        ],
+        "weight": 800,
+        "slantDeg": 14,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "বিমান",
+      "place": "fin",
+      "at": [
+        0.455,
+        0.01
+      ],
+      "height": 0.07,
+      "length": 0.33,
+      "color": "green",
+      "style": "The airline's name in Bengali, a heavy slanted wordmark, under the disc just above the fin's root.",
+      "type": {
+        "similar": [
+          "Noto Sans Bengali"
+        ],
+        "weight": 800,
+        "slantDeg": 8,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "notes": "Measured on S2-AJX (left, Heathrow 2020-11-04) fitted to shapes/B789.json: the red swoosh from the belly at x 0.09 to under the windows at x 0.36 (y 0.02-0.05), the green from the belly at x 0.13-0.22 to x 0.36 (y 0.0 to -0.10); behind the wing the green line y 0.11-0.01 at x 0.59 to -0.03/-0.16 at x 0.85 and the red under it, both ending at the tailplane at x 0.885. Between x 0.36 and 0.58 the engine and the wing hide the side, and the red swoosh sits above the green there while the aft red line runs under it: drawn as the green carried through and the red swoosh ending in a point, the aft red line starting in one under the wing root (low). The fin's edges and the disc were probed off the same photo. 'BANGLADESH AIRLINES' x 0.173-0.395, its baseline at y 0.29; '787' x 0.121-0.186. Only the left side has been seen in open photos: the right is drawn as the left. Not drawn: the jets' names and the 2020-2021 portrait decals behind the cockpit, 'DREAMLINER' and the registration aft.",
+  "history": "New 2026-12-16. Biman has flown this red and green scheme since its 2010 rebrand; the 787s came from 2018 (787-8) and 2019 (787-9)."
+}

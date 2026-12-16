@@ -4,6 +4,7 @@ import { COCKPIT_FRAME, COCKPIT_GLASS, NEUTRAL, NOZZLE, OUTLINE, OUTLINE_DARK, P
 import { inside, rect, VIEW_WIDTH } from './geometry.js';
 import { doorSeam, cabinWindow, drawAreas, maskAround, paintDoors, paintFuselage, paintGlass, polish, ROUND, runs, shade, stubPylonPaint, } from './paint.js';
 import { carriedToTheCrown } from './landmarks.js';
+import { filletPaint } from './scheme.js';
 import { drawLabels } from './side-labels.js';
 import { finFaceX, finStrip, partOutlines, sideParts } from './side-parts.js';
 import { createCanvas, densify, round1, svgElement } from './svg.js';
@@ -275,9 +276,10 @@ function drawFin(livery, side, canvas, parts, outline) {
     }
     drawAreas(fin.areas, side, [-0.2, 1.1], onFace, canvas, group, undefined, [0, 1]);
     if (measured?.finFillet) {
-        // The dorsal fillet ahead of the leading edge is the body's, faired up into the fin: the paint on the crown
-        // under it carries straight up (stripes flowing from the body into the tail pass through it), unless the
-        // scheme gives it its own colour (easyJet's white). It never takes the fin's paint.
+        // The dorsal fillet ahead of the leading edge, faired up into the fin: one colour, the fin's base unless the
+        // scheme gives its own (easyJet's white); or, where the scheme says it keeps the crown's paint
+        // (`fin.filletFromCrown`), that paint carried straight up, so stripes flowing from the body into the tail pass
+        // through it. The fin's own areas never run onto it.
         const ahead = [
             [-1, -0.2],
             [0, -0.2],
@@ -288,7 +290,7 @@ function drawFin(livery, side, canvas, parts, outline) {
         // put the right side's fillet behind the trailing edge).
         const filletClip = canvas.clipTo('fillet', densify(ahead).map(([x, y]) => parts.fin(x, y)));
         const fillet = svgElement('g', { 'clip-path': filletClip }, group);
-        paintFilletFromCrown(livery, side, canvas, parts, fin.fillet, fillet);
+        paintFilletFromCrown(livery, side, canvas, parts, filletPaint(livery), fillet);
         // Under the crown is the body's too. Under the crown, not under the fin's root line: that runs level from the
         // leading edge's foot, and aft, where the crown falls away under the fin, the fin's own skin between the two took
         // the body's paint, a white band along the root of Delta's navy E175 fin (the owner, 2026-12-14).

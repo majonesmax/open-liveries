@@ -553,8 +553,12 @@
           "$ref": "#/$defs/color"
         },
         "fillet": {
-          "description": "The dorsal fillet's paint (the curved fairing ahead of the fin's root, on types that have one), where it isn't what the fin's leading edge carries forward: easyJet's is white under an orange fin.",
+          "description": "The dorsal fillet's paint (the curved fairing ahead of the fin's root, on types that have one). Unset, it's the fin's base where that isn't the fuselage's, as on nearly every painted fin, and the crown's paint carried up where it is; give it where it differs: easyJet's is white under an orange fin.",
           "$ref": "#/$defs/color"
+        },
+        "filletFromCrown": {
+          "description": "True where the fillet under a painted fin keeps the crown's paint, carried up from the body, instead of the fin's (a United 737's is white under the blue fin). Ignored when `fillet` is given.",
+          "type": "boolean"
         },
         "areas": {
           "description": "Colored areas on the fin, drawn in order over its base color.",

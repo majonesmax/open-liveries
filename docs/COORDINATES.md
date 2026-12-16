@@ -215,10 +215,13 @@ only (no `fuselage`) falls back to that default to be drawn.
 
 ## The fillet
 
-A dorsal fillet is the curved fairing ahead of the fin's root on types that have one. It belongs to the body. A renderer
-paints it with the fuselage's paint on the crown under it, carried up along the slant of the body's stripes there. So a
-stripe flowing from the body into the tail passes through it unbroken. `fin.fillet` gives it one color instead where the
-photos show that (easyJet's white). The fin's own areas stop at its leading edge.
+A dorsal fillet is the curved fairing ahead of the fin's root on types that have one. A renderer paints it one color:
+`fin.fillet` where the scheme gives it (easyJet's white under an orange fin), else on a painted fin (its base not the
+fuselage's) the fin's base, as on nearly every one. On a fin in the body's colour, and where the photos show the fillet
+keeping the body's paint under a painted fin (a United 737's white under the blue fin: the scheme says
+`fin.filletFromCrown: true`), the renderer paints it with the fuselage's paint on the crown under it,
+carried up along the slant of the body's stripes there, so a stripe flowing from the body into the tail passes through
+it unbroken. The fin's own areas stop at its leading edge.
 
 Below the fin's root, behind its leading edge, is the body too: where the tail cone falls away under the fin (an A320,
 a 777) it shows the crown's paint, not the fin's. The fin's titles and logos stop at the root and the crown. They may

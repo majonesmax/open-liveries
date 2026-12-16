@@ -1,0 +1,698 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "WFL",
+  "name": "World2Fly",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2021",
+  "drawnOn": "A333",
+  "description": "All white with 'world2fly' large in rounded navy lowercase over the forward windows, its '2' built from the emblem's shapes (a coral-red dot over a teal half-disc on a light-blue base). A royal-blue fin, the emblem upright on its upper middle: the coral-red disc ahead of the teal half-disc, the light-blue base below with its forward top corner rounded. Royal-blue nacelles with 'w2fly.es' in white. EC-OND's sharklets are blue; CS-WFP's and the A350s' are teal.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:World2Fly_CS-WFP.jpg",
+      "title": "World2Fly CS-WFP.jpg (CC BY-SA 2.0, Alec Wilson)",
+      "accessed": "2026-12-16",
+      "note": "CS-WFP (A330-300, World2Fly Portugal) left side on approach, 2022-05-26, overcast: fitted to the measured A330-300 shape (nose, tail, fin tip, both end doors; within 18 px, camera 7° below). The title's ends, baseline and heights, the fin's emblem (the red disc, the teal half-disc and the blue base of the '2') measured shape by shape, 'w2fly.es' on the nacelle."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:World2Fly_Portugal,_CS-WFP,_Airbus_A330-343_(53665984307).jpg",
+      "title": "World2Fly Portugal, CS-WFP, Airbus A330-343 (53665984307).jpg (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2026-12-16",
+      "note": "CS-WFP right side from below in sunlight, 2024-04-09: the colours in daylight (royal-blue fin, coral-red disc, teal, light blue), the emblem on the right face reading the same way round (not mirrored), the right side's title."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:World2Fly_EC-OND_at_Lisbon_Portela_Airport_2025_279.jpg",
+      "title": "World2Fly EC-OND at Lisbon Portela Airport 2025 279.jpg (CC BY-SA 4.0, Mike Peel)",
+      "accessed": "2026-12-16",
+      "note": "EC-OND right side from a terminal window at Lisbon, 2025-07-20: the same title and A330-300 badge, royal-blue nacelles, the royal-blue fin with the emblem (seen edge-on), and blue sharklets where CS-WFP's are teal."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:World2Fly_EC-OND_at_Lisbon_Portela_Airport_2025_278.jpg",
+      "title": "World2Fly EC-OND at Lisbon Portela Airport 2025 278.jpg (CC BY-SA 4.0, Mike Peel)",
+      "accessed": "2026-12-16",
+      "note": "EC-OND head-on at the gate, 2025-07-20: all-white nose and belly, blue nacelles, blue sharklets with a lighter leading edge."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:At_Salvador,_Bahia_2025_277.jpg",
+      "title": "At Salvador, Bahia 2025 277.jpg (CC BY-SA 4.0, Mike Peel)",
+      "accessed": "2026-12-16",
+      "note": "EC-OND left side from above and ahead at Lisbon, 2025-07-20 (the file's name is wrong): the left title and the fin's red disc showing on the left face."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "royal": {
+      "hex": "#16359A",
+      "official": false,
+      "name": "the fin, nacelles and sharklets (royal blue)"
+    },
+    "navy": {
+      "hex": "#1C2A6B",
+      "official": false,
+      "name": "the title"
+    },
+    "coral": {
+      "hex": "#F05A45",
+      "official": false,
+      "name": "the emblem's red disc"
+    },
+    "teal": {
+      "hex": "#7FD8D6",
+      "official": false,
+      "name": "the emblem's half-disc"
+    },
+    "markBlue": {
+      "hex": "#5E9BEB",
+      "official": false,
+      "name": "the emblem's base"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "royal",
+    "rudder": "royal",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "emblem, left face: the blue base of the '2'",
+        "color": "markBlue",
+        "side": "left",
+        "points": [
+          [
+            0.943,
+            0.196
+          ],
+          [
+            0.862,
+            0.317
+          ],
+          [
+            0.619,
+            0.315
+          ],
+          [
+            0.599,
+            0.313
+          ],
+          [
+            0.582,
+            0.308
+          ],
+          [
+            0.57,
+            0.299
+          ],
+          [
+            0.563,
+            0.287
+          ],
+          [
+            0.562,
+            0.272
+          ],
+          [
+            0.565,
+            0.255
+          ],
+          [
+            0.574,
+            0.235
+          ],
+          [
+            0.586,
+            0.215
+          ],
+          [
+            0.603,
+            0.194
+          ]
+        ]
+      },
+      {
+        "name": "emblem, left face: the teal half-disc (the '2''s bowl)",
+        "color": "teal",
+        "side": "left",
+        "points": [
+          [
+            0.362,
+            0.625
+          ],
+          [
+            0.404,
+            0.623
+          ],
+          [
+            0.45,
+            0.617
+          ],
+          [
+            0.498,
+            0.606
+          ],
+          [
+            0.547,
+            0.593
+          ],
+          [
+            0.595,
+            0.575
+          ],
+          [
+            0.639,
+            0.555
+          ],
+          [
+            0.677,
+            0.534
+          ],
+          [
+            0.71,
+            0.51
+          ],
+          [
+            0.737,
+            0.485
+          ],
+          [
+            0.756,
+            0.461
+          ],
+          [
+            0.768,
+            0.437
+          ],
+          [
+            0.774,
+            0.415
+          ],
+          [
+            0.773,
+            0.395
+          ],
+          [
+            0.766,
+            0.378
+          ],
+          [
+            0.753,
+            0.363
+          ],
+          [
+            0.734,
+            0.353
+          ],
+          [
+            0.709,
+            0.347
+          ],
+          [
+            0.68,
+            0.344
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "emblem, left face: the red disc",
+        "color": "coral",
+        "side": "left",
+        "points": [
+          [
+            0.444,
+            0.539
+          ],
+          [
+            0.462,
+            0.522
+          ],
+          [
+            0.47,
+            0.507
+          ],
+          [
+            0.469,
+            0.493
+          ],
+          [
+            0.462,
+            0.482
+          ],
+          [
+            0.445,
+            0.476
+          ],
+          [
+            0.422,
+            0.474
+          ],
+          [
+            0.393,
+            0.476
+          ],
+          [
+            0.361,
+            0.482
+          ],
+          [
+            0.327,
+            0.492
+          ],
+          [
+            0.292,
+            0.506
+          ],
+          [
+            0.261,
+            0.521
+          ],
+          [
+            0.234,
+            0.538
+          ],
+          [
+            0.212,
+            0.555
+          ],
+          [
+            0.199,
+            0.571
+          ],
+          [
+            0.196,
+            0.585
+          ],
+          [
+            0.202,
+            0.595
+          ],
+          [
+            0.218,
+            0.602
+          ],
+          [
+            0.244,
+            0.604
+          ],
+          [
+            0.277,
+            0.602
+          ],
+          [
+            0.313,
+            0.596
+          ],
+          [
+            0.351,
+            0.585
+          ],
+          [
+            0.387,
+            0.572
+          ],
+          [
+            0.419,
+            0.556
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "emblem, right face: the blue base of the '2'",
+        "color": "markBlue",
+        "side": "right",
+        "points": [
+          [
+            0.616,
+            0.194
+          ],
+          [
+            0.505,
+            0.315
+          ],
+          [
+            0.748,
+            0.316
+          ],
+          [
+            0.771,
+            0.314
+          ],
+          [
+            0.797,
+            0.309
+          ],
+          [
+            0.824,
+            0.3
+          ],
+          [
+            0.851,
+            0.288
+          ],
+          [
+            0.876,
+            0.274
+          ],
+          [
+            0.9,
+            0.257
+          ],
+          [
+            0.922,
+            0.237
+          ],
+          [
+            0.942,
+            0.217
+          ],
+          [
+            0.956,
+            0.196
+          ]
+        ]
+      },
+      {
+        "name": "emblem, right face: the teal half-disc (the '2''s bowl)",
+        "color": "teal",
+        "side": "right",
+        "points": [
+          [
+            0.306,
+            0.625
+          ],
+          [
+            0.271,
+            0.622
+          ],
+          [
+            0.243,
+            0.616
+          ],
+          [
+            0.224,
+            0.605
+          ],
+          [
+            0.215,
+            0.591
+          ],
+          [
+            0.215,
+            0.573
+          ],
+          [
+            0.224,
+            0.553
+          ],
+          [
+            0.241,
+            0.531
+          ],
+          [
+            0.266,
+            0.508
+          ],
+          [
+            0.295,
+            0.483
+          ],
+          [
+            0.33,
+            0.459
+          ],
+          [
+            0.367,
+            0.435
+          ],
+          [
+            0.407,
+            0.413
+          ],
+          [
+            0.448,
+            0.394
+          ],
+          [
+            0.49,
+            0.376
+          ],
+          [
+            0.53,
+            0.362
+          ],
+          [
+            0.568,
+            0.352
+          ],
+          [
+            0.604,
+            0.346
+          ],
+          [
+            0.637,
+            0.344
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "emblem, right face: the red disc",
+        "color": "coral",
+        "side": "right",
+        "points": [
+          [
+            0.457,
+            0.539
+          ],
+          [
+            0.481,
+            0.522
+          ],
+          [
+            0.509,
+            0.507
+          ],
+          [
+            0.541,
+            0.493
+          ],
+          [
+            0.573,
+            0.483
+          ],
+          [
+            0.604,
+            0.477
+          ],
+          [
+            0.632,
+            0.475
+          ],
+          [
+            0.656,
+            0.477
+          ],
+          [
+            0.674,
+            0.483
+          ],
+          [
+            0.684,
+            0.494
+          ],
+          [
+            0.687,
+            0.508
+          ],
+          [
+            0.682,
+            0.523
+          ],
+          [
+            0.668,
+            0.54
+          ],
+          [
+            0.646,
+            0.557
+          ],
+          [
+            0.618,
+            0.573
+          ],
+          [
+            0.584,
+            0.586
+          ],
+          [
+            0.549,
+            0.597
+          ],
+          [
+            0.514,
+            0.603
+          ],
+          [
+            0.482,
+            0.605
+          ],
+          [
+            0.455,
+            0.603
+          ],
+          [
+            0.437,
+            0.596
+          ],
+          [
+            0.429,
+            0.586
+          ],
+          [
+            0.429,
+            0.572
+          ],
+          [
+            0.439,
+            0.556
+          ]
+        ],
+        "smooth": true
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      4
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "royal",
+    "inner": "royal",
+    "confidence": "medium",
+    "sourceRefs": [
+      2,
+      3,
+      4
+    ]
+  },
+  "engines": {
+    "cowling": "royal",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "titles": [
+    {
+      "text": "world2fly",
+      "place": "fuselage",
+      "at": [
+        0.113,
+        0.289
+      ],
+      "height": 0.37,
+      "length": 0.139,
+      "color": "navy",
+      "parts": [
+        {
+          "text": "world",
+          "color": "navy"
+        },
+        {
+          "text": "2",
+          "color": "markBlue"
+        },
+        {
+          "text": "fly",
+          "color": "navy"
+        }
+      ],
+      "style": "Heavy rounded geometric lowercase in navy over the forward windows, from just behind the first door to the second; the '2' is the emblem itself (coral dot, teal half-disc, light-blue base), not a letter.",
+      "type": {
+        "similar": [
+          "Nunito Black",
+          "Avenir Next Heavy"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.61
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "w2fly.es",
+      "place": "engines",
+      "at": [
+        0.26,
+        0.07
+      ],
+      "height": 0.41,
+      "length": 0.465,
+      "color": "white",
+      "style": "White rounded lowercase web address across the nacelle's side.",
+      "type": {
+        "similar": [
+          "Nunito Black",
+          "Avenir Next Heavy"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.65
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "notes": "Measured on CS-WFP (left, 2022) fitted to shapes/A333.json and checked on its right side (2024, sunlit) and on EC-OND (2025, from a terminal: not side-on, so not measured). 'world2fly' x 0.113-0.252, baseline at 1.23 m (y 0.29), ascenders 1.05 m tall. The emblem on the fin is three shapes: the red disc (15 px radius on the photo, about 0.55 m), the teal half-disc with its flat side forward and the blue base whose forward top corner is a quarter-ellipse; the right face shows the same picture, not mirrored (CS-WFP 2024): drawn as left- and right-face areas, the right's reflected about the emblem's middle, since an unmirrored fin (mirrored: false) would shear it on the swept fin. No public-domain file of the logo was found on Commons, so it's measured off the photo. EC-OND's sharklets are blue where CS-WFP's (and the A350s') are teal: drawn as EC-OND wears them. Not drawn: the A330-300 badge and the registration.",
+  "history": "New 2026-12-16. World2Fly, the Iberostar group's charter airline, started flying in 2021 in this scheme; A330-300s and A350-900s."
+}

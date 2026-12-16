@@ -1,0 +1,171 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "CMA",
+  "name": "CMA CGM Air Cargo",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2021",
+  "drawnOn": "B77L",
+  "description": "All white and windowless. 'CMA CGM AIR CARGO' in one line of large geometric capitals across the forward fuselage from just behind the forward door to over the engine, 'CMA CGM' and 'CARGO' in dark navy and 'AIR' in crimson. On the white fin the CMA CGM logo, nearly the fin's full chord: 'CMA CGM' in navy capitals between two red crescent strokes, one above sweeping up to the right, one below sweeping down to the left. White engines, grey wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:CMA_CGM_Air_Cargo_F-HMRO_B777F.jpg",
+      "title": "CMA CGM Air Cargo F-HMRO B777F.jpg (CC BY-SA 4.0, Zima Savolainen-Schtakleff)",
+      "accessed": "2026-12-16",
+      "note": "F-HMRO left side, side-on on the runway at Paris-Charles de Gaulle, 2026-09-26: fitted to the measured 777-200LR shape (nose, tail, fin tip and root, crown and belly at 10 m, the forward door; within 17 px, camera 6° below); the title's ends, cap height and baseline, the color split, the fin logo's box."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:F-HMRF.jpg",
+      "title": "F-HMRF.jpg (CC BY-SA 4.0, Zima Savolainen)",
+      "accessed": "2026-12-16",
+      "note": "F-HMRF left side in sunlight, 2023-08-04: the same scheme two years earlier, white engines and the title's colors."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:20251024_Boeing_777-F_of_CMA_CGM_Air_Cargo_(F-HMRF)_on_final_approach_at_HKG.jpg",
+      "title": "20251024 Boeing 777-F of CMA CGM Air Cargo (F-HMRF) on final approach at HKG.jpg (CC BY-SA 4.0, Windmemories)",
+      "accessed": "2026-12-16",
+      "note": "F-HMRF right side on approach to Hong Kong, 2025-10-24: the right side's title reads 'CMA CGM AIR CARGO' nose to tail at the same place, the fin logo the same way round."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:CMA_CGM_logo.svg",
+      "title": "CMA CGM logo.svg (public domain, text logo)",
+      "accessed": "2026-12-16",
+      "note": "The logo the fin carries: 'CMA CGM' between the two red crescent strokes."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1E2346",
+      "official": false,
+      "name": "'CMA CGM', 'CARGO' and the logo's lettering"
+    },
+    "red": {
+      "hex": "#A52A45",
+      "official": false,
+      "name": "'AIR' and the logo's crescents"
+    },
+    "wingGray": {
+      "hex": "#B9BEC5",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "hidden",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "rudder": "white",
+    "mirrored": false,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "CMA/logo",
+      "place": "fin",
+      "at": [
+        0.56,
+        0.387
+      ],
+      "height": 0.32,
+      "colors": [
+        "navy",
+        "red"
+      ],
+      "description": "The CMA CGM logo across nearly the whole chord a little under the fin's middle: 'CMA CGM' in navy geometric capitals, a red crescent stroke over 'CGM' rising to a blunt end at the right, a second under 'CMA CGM' falling to a blunt end at the left. Upright and reading the same way on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:CMA_CGM_logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        2,
+        3
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "CMA CGM AIR CARGO",
+      "place": "fuselage",
+      "at": [
+        0.137,
+        0.02
+      ],
+      "height": 0.32,
+      "length": 0.313,
+      "color": "navy",
+      "parts": [
+        {
+          "text": "CMA CGM ",
+          "color": "navy"
+        },
+        {
+          "text": "AIR",
+          "color": "red"
+        },
+        {
+          "text": " CARGO",
+          "color": "navy"
+        }
+      ],
+      "style": "One line of large geometric sans-serif capitals (the logo's lettering) mid-fuselage, from just behind the forward door to over the engine: 'CMA CGM' and 'CARGO' navy, 'AIR' crimson.",
+      "type": {
+        "similar": [
+          "Gotham Bold",
+          "Montserrat SemiBold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "notes": "Measured on F-HMRO (left, Paris-CDG 2026-09-26) fitted to shapes/B77L.json: the title x 0.137-0.450 with its baseline at y 0.02 (the fit reads it 0.075 at the C and -0.04 at the O, a small tilt from the camera, so the middle's taken) and cap height 0.32; 'AIR' x 0.287-0.337; the fin logo's lettering x 0.15-0.96 of the chord at y 0.39, the crescents from y 0.23 to 0.55. Colors from the photos, not the airline's. Not drawn: the registration with its small EU flag and 'BOEING 777F' under the wing's trailing edge, stencils. The A350F ordered by the airline isn't in the dataset yet.",
+  "history": "New 2026-12-16. CMA CGM Air Cargo is the container line CMA CGM's air freight arm, flying since 2021. Its 777Fs wear this scheme in photos from 2023 to 2026."
+}

@@ -1,0 +1,709 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "DTR",
+  "name": "DAT",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2020",
+  "drawnOn": "AT76",
+  "description": "White, with a red nose cone and green engine nacelles. On the white fin DAT's round emblem: a circle cut by a white aircraft seen from above into a green cap at the top, a red segment on one side, an orange one on the other, a blue one at the bottom and a small yellow sliver; the same picture on both sides, so the red is forward on the left and aft on the right. 'DAT' in dark red bold capitals with a small emblem ahead of it below the windows by the wing, and again small behind the cockpit. '#IFLYGREEN' in white on the nacelles.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Danish_Air_Transport_(DAT)_ATR_72-600_OY-RUN.jpg",
+      "title": "Danish Air Transport (DAT) ATR 72-600 OY-RUN.jpg (CC BY-SA 2.0, BriYYZ)",
+      "accessed": "2026-12-16",
+      "note": "OY-RUN left side, side-on at Innsbruck, 2020-02-01: fitted to the measured ATR 72-600 shape by the nose, tail, fin tip, the crown at 4 m and the belly at 20 m (within 1 px, camera 17° below). The fin emblem's five fields traced corner by corner off an 8x enlargement, both 'DAT' titles and their emblems, the red nose cone's aft edge, the green nacelles and '#IFLYGREEN'."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:20210915_Copenhagen_Airport_0189_(51480271879).jpg",
+      "title": "20210915 Copenhagen Airport 0189 (51480271879).jpg (CC BY 2.0, Johan Wessman / News Oresund)",
+      "accessed": "2026-12-16",
+      "note": "OY-RUV right side taking off at Copenhagen, 2021-09-15: the right side's emblem is the same picture unreversed (red aft, orange forward), the titles and nacelles as on the left."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:OY-RUV_ATR_72_DAT_VBY_01.jpg",
+      "title": "OY-RUV ATR 72 DAT VBY 01.jpg (CC BY-SA 4.0, Bene Riobó)",
+      "accessed": "2026-12-16",
+      "note": "OY-RUV left side from below at Visby, 2023-07-28: the scheme unchanged in 2023 (the jet also carries a handball team's decal, not drawn); the nacelles green all round."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "red": {
+      "hex": "#E5321F",
+      "official": false,
+      "name": "the nose cone and the emblem's red"
+    },
+    "green": {
+      "hex": "#0A9A4E",
+      "official": false,
+      "name": "the nacelles and the emblem's cap"
+    },
+    "orange": {
+      "hex": "#F26A1B",
+      "official": false
+    },
+    "blue": {
+      "hex": "#1D3E9C",
+      "official": false
+    },
+    "yellow": {
+      "hex": "#E8B22A",
+      "official": false
+    },
+    "titleRed": {
+      "hex": "#9E1B32",
+      "official": false,
+      "name": "'DAT'"
+    },
+    "wingGray": {
+      "hex": "#C3C7CD",
+      "official": false
+    },
+    "deice": {
+      "hex": "#2B2F36",
+      "official": false,
+      "name": "the de-icing boots"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "red",
+      "to": 0.041
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "rudder": "white",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "the emblem's green cap (left side)",
+        "color": "green",
+        "points": [
+          [
+            0.111,
+            0.376
+          ],
+          [
+            0.124,
+            0.402
+          ],
+          [
+            0.158,
+            0.422
+          ],
+          [
+            0.222,
+            0.431
+          ],
+          [
+            0.297,
+            0.426
+          ],
+          [
+            0.375,
+            0.405
+          ],
+          [
+            0.439,
+            0.372
+          ],
+          [
+            0.384,
+            0.363
+          ],
+          [
+            0.331,
+            0.349
+          ],
+          [
+            0.302,
+            0.333,
+            1
+          ],
+          [
+            0.242,
+            0.349
+          ],
+          [
+            0.174,
+            0.365
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the emblem's red segment (left side)",
+        "color": "red",
+        "points": [
+          [
+            0.105,
+            0.362,
+            1
+          ],
+          [
+            0.129,
+            0.358
+          ],
+          [
+            0.208,
+            0.321
+          ],
+          [
+            0.287,
+            0.282
+          ],
+          [
+            0.359,
+            0.175,
+            1
+          ],
+          [
+            0.312,
+            0.183
+          ],
+          [
+            0.25,
+            0.208
+          ],
+          [
+            0.182,
+            0.248
+          ],
+          [
+            0.133,
+            0.297
+          ],
+          [
+            0.11,
+            0.333
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the emblem's orange segment (left side)",
+        "color": "orange",
+        "points": [
+          [
+            0.405,
+            0.29,
+            1
+          ],
+          [
+            0.445,
+            0.312
+          ],
+          [
+            0.485,
+            0.339,
+            1
+          ],
+          [
+            0.518,
+            0.307
+          ],
+          [
+            0.542,
+            0.263,
+            1
+          ],
+          [
+            0.489,
+            0.247
+          ],
+          [
+            0.444,
+            0.271
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "the emblem's blue segment (left side)",
+        "color": "blue",
+        "points": [
+          [
+            0.394,
+            0.241,
+            1
+          ],
+          [
+            0.478,
+            0.211
+          ],
+          [
+            0.515,
+            0.154,
+            1
+          ],
+          [
+            0.47,
+            0.154
+          ],
+          [
+            0.417,
+            0.174
+          ],
+          [
+            0.403,
+            0.207
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "the emblem's yellow sliver (left side)",
+        "color": "yellow",
+        "points": [
+          [
+            0.549,
+            0.229
+          ],
+          [
+            0.546,
+            0.21
+          ],
+          [
+            0.537,
+            0.182
+          ],
+          [
+            0.533,
+            0.178
+          ],
+          [
+            0.534,
+            0.198
+          ],
+          [
+            0.538,
+            0.218
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "the emblem's green cap (right side)",
+        "color": "green",
+        "points": [
+          [
+            0.386,
+            0.365
+          ],
+          [
+            0.341,
+            0.349
+          ],
+          [
+            0.304,
+            0.333,
+            1
+          ],
+          [
+            0.252,
+            0.349
+          ],
+          [
+            0.179,
+            0.363
+          ],
+          [
+            0.11,
+            0.372
+          ],
+          [
+            0.124,
+            0.405
+          ],
+          [
+            0.17,
+            0.426
+          ],
+          [
+            0.237,
+            0.431
+          ],
+          [
+            0.315,
+            0.422
+          ],
+          [
+            0.38,
+            0.402
+          ],
+          [
+            0.432,
+            0.376
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the emblem's red segment (right side)",
+        "color": "red",
+        "points": [
+          [
+            0.496,
+            0.333
+          ],
+          [
+            0.524,
+            0.297
+          ],
+          [
+            0.542,
+            0.248
+          ],
+          [
+            0.527,
+            0.208
+          ],
+          [
+            0.497,
+            0.183
+          ],
+          [
+            0.46,
+            0.175,
+            1
+          ],
+          [
+            0.391,
+            0.282
+          ],
+          [
+            0.415,
+            0.321
+          ],
+          [
+            0.441,
+            0.358
+          ],
+          [
+            0.459,
+            0.362,
+            1
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "smooth": true
+      },
+      {
+        "name": "the emblem's orange segment (right side)",
+        "color": "orange",
+        "points": [
+          [
+            0.249,
+            0.271
+          ],
+          [
+            0.236,
+            0.247
+          ],
+          [
+            0.162,
+            0.263,
+            1
+          ],
+          [
+            0.125,
+            0.307
+          ],
+          [
+            0.113,
+            0.339,
+            1
+          ],
+          [
+            0.191,
+            0.312
+          ],
+          [
+            0.262,
+            0.29,
+            1
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the emblem's blue segment (right side)",
+        "color": "blue",
+        "points": [
+          [
+            0.375,
+            0.207
+          ],
+          [
+            0.403,
+            0.174
+          ],
+          [
+            0.375,
+            0.154
+          ],
+          [
+            0.33,
+            0.154,
+            1
+          ],
+          [
+            0.295,
+            0.211
+          ],
+          [
+            0.339,
+            0.241,
+            1
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the emblem's yellow sliver (right side)",
+        "color": "yellow",
+        "points": [
+          [
+            0.226,
+            0.218
+          ],
+          [
+            0.256,
+            0.198
+          ],
+          [
+            0.282,
+            0.178
+          ],
+          [
+            0.273,
+            0.182
+          ],
+          [
+            0.228,
+            0.21
+          ],
+          [
+            0.2,
+            0.229
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "green",
+    "inletLip": "green",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "titles": [
+    {
+      "text": "DAT",
+      "place": "fuselage",
+      "at": [
+        0.488,
+        -0.352
+      ],
+      "height": 0.181,
+      "length": 0.034,
+      "color": "titleRed",
+      "style": "Bold plain sans-serif capitals in dark red below the windows beside the wing root, the emblem small ahead of them.",
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "DAT",
+      "place": "fuselage",
+      "at": [
+        0.154,
+        -0.128
+      ],
+      "height": 0.069,
+      "length": 0.0145,
+      "color": "titleRed",
+      "style": "The same, small, behind the cockpit windows.",
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "text": "#IFLYGREEN",
+      "place": "engines",
+      "at": [
+        0.19,
+        -0.7
+      ],
+      "height": 0.24,
+      "length": 0.26,
+      "color": "white",
+      "style": "White condensed bold capitals along the green nacelle's side.",
+      "type": {
+        "similar": [
+          "Helvetica Neue Condensed Bold",
+          "Arial Narrow Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "logos": [
+    {
+      "mark": "DTR/emblem",
+      "place": "fuselage",
+      "at": [
+        0.4766,
+        -0.266
+      ],
+      "height": 0.194,
+      "colors": [
+        "green",
+        "red",
+        "orange",
+        "blue",
+        "yellow"
+      ],
+      "description": "DAT's round emblem, small, ahead of the 'DAT' title below the windows: a circle cut by a white aircraft seen from above into a green cap, red, orange and blue segments and a yellow sliver (the fin's emblem, drawn there as areas).",
+      "reference": "https://www.dat.dk",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "DTR/emblem",
+      "place": "fuselage",
+      "at": [
+        0.1485,
+        -0.092
+      ],
+      "height": 0.075,
+      "colors": [
+        "green",
+        "red",
+        "orange",
+        "blue",
+        "yellow"
+      ],
+      "description": "The emblem again, smaller, ahead of the small 'DAT' behind the cockpit.",
+      "reference": "https://www.dat.dk",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "notes": "Measured on OY-RUN (left, Innsbruck 2020-02-01) fitted to shapes/AT76.json by the nose, tail, fin tip, crown and belly. The cabin landmarks didn't fit with them: the photo's windows and aft door sit about 1.3 m further aft of the nose than the shape's (the 24 windows behind the exit span the same 12.5 m), so the fit leaves them out and the titles are placed by the nose and tail. The fin emblem is drawn as areas, the left side as measured and the right side reflected about the emblem's middle (24.21 m back from the nose), since the same picture is painted unreversed on both sides; the right side's placement is from OY-RUV at Copenhagen (low resolution). 'DAT' x 0.488-0.522, baseline y -0.35, cap top -0.17. No photo of OY-RUM itself is open; DAT's other ATR 72-600s wear this scheme. Not drawn: the registration, the small door and placard markings, the handball decal on OY-RUV. No public-domain DAT logo was found on Commons: the emblem's reference is the airline's site.",
+  "history": "New 2026-12-16. The earliest dated photo used is OY-RUN's of February 2020; when DAT first painted it isn't checked."
+}

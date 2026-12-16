@@ -83,8 +83,10 @@ export interface Fuselage extends Evidence {
 export interface Fin extends Evidence {
     base: Color;
     rudder?: Color;
-    /** The dorsal fillet's paint, where it isn't what the fin's leading edge carries forward. */
+    /** The dorsal fillet's paint. Unset, the fin's base where it isn't the body's (`filletPaint`). */
     fillet?: Color;
+    /** The fillet keeps the crown's paint, carried up from the body, instead of the fin's (a United 737's white). */
+    filletFromCrown?: boolean;
     areas?: Area[];
     /** False when the right face shows the left face's picture unreversed. Default true. */
     mirrored?: boolean;
@@ -220,4 +222,11 @@ export interface Livery {
     /** Paint that differs on a type, by shape id (or ICAO type): see `TypePaint`. */
     types?: Record<string, TypePaint>;
 }
+/**
+ * The dorsal fillet's one colour: `fin.fillet` where the scheme gives it, else, on a painted fin (its base not the
+ * fuselage's), the fin's base, as such a fin's fillet nearly always is (Turkish's red, LOT's navy). Undefined where
+ * the fillet keeps the crown's paint: on a fin in the body's colour, where the body's stripes carry on up into it,
+ * and where the scheme says so (`fin.filletFromCrown`: a United 737's white under the blue fin).
+ */
+export declare function filletPaint(scheme: Pick<Livery, 'fin' | 'fuselage' | 'palette'>): Color | undefined;
 export {};

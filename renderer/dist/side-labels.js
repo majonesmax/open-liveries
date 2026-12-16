@@ -100,7 +100,7 @@ export function drawLabels(livery, side, canvas, parts, outlines, only, finParen
             fuselageLayer ??= svgElement('g', { 'clip-path': canvas.clipTo('fusLabels', outlines.fuselage) }, canvas.svg);
             return fuselageLayer;
         }
-        finLayer ??= svgElement('g', { 'clip-path': canvas.clipTo('finLabels', outlines.fin) }, finLabelClips(parts, livery.fin).reduce((parent, clip, i) => svgElement('g', { 'clip-path': canvas.clipTo(`finShown${i}`, clip) }, parent), canvas.svg));
+        finLayer ??= svgElement('g', { 'clip-path': canvas.clipTo('finLabels', outlines.fin) }, finLabelClips(parts, livery).reduce((parent, clip, i) => svgElement('g', { 'clip-path': canvas.clipTo(`finShown${i}`, clip) }, parent), canvas.svg));
         return finLayer;
     };
     const deferred = Object.assign([], {

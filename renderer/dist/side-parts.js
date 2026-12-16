@@ -1,6 +1,7 @@
 // The side view's parts as the picture shows them: each part's mapping into the picture (the right side mirrored,
 // nose to the right) and the outlines the views clip each part's paint to.
 import { rect, VIEW_WIDTH } from './geometry.js';
+import { filletPaint } from './scheme.js';
 import { densify } from './svg.js';
 /**
  * A strip of the fin from x0 to x1, root to tip. It starts a little below the root (y −0.2) so the fin meets
@@ -54,11 +55,11 @@ export function finFaceX(livery, side) {
  * the fuselage): above the fuselage's crown, as they're drawn over it; and on a fin with a fillet, not below its
  * root aft of the leading edge, the tail cone's top, which the fin's own paint leaves to the crown's (`drawFin`).
  * Ahead of the leading edge is the fillet, faired into the fin: the fin's art runs onto it only where the fillet wears
- * the fin's own paint (`fin.fillet` the fin's base: United's globe on its A320s, 777s and 767). Where it keeps the
+ * the fin's own paint (`filletPaint`: the fin's base by default; United's globe on its A320s, 777s and 767). Where it keeps the
  * crown's paint the art stops at the leading edge: a United 737's fillet is white under the globe, and the globe drawn
  * across it read as a blue fillet (Skyarium's owner against photos, 2026-12-15).
  */
-export function finLabelClips(parts, fin) {
+export function finLabelClips(parts, scheme) {
     const { measured } = parts.geometry;
     const far = 10 * VIEW_WIDTH;
     const xs = measured?.fuselageSamples ?? Array.from({ length: 121 }, (_, i) => i / 120);
@@ -76,7 +77,7 @@ export function finLabelClips(parts, fin) {
     ];
     if (!measured?.finFillet)
         return [aboveCrown];
-    const ontoFillet = fin?.fillet !== undefined && fin.fillet === fin.base;
+    const ontoFillet = scheme?.fin !== undefined && filletPaint(scheme) === scheme.fin.base;
     const offTheFoot = ontoFillet
         ? [
             [-3, -1],

@@ -23,6 +23,7 @@ test('exports exactly the documented API', () => {
     'WIDEBODY',
     'belowLabelCount',
     'colorOf',
+    'filletPaint',
     'fuselageProfile',
     'isMeasuredShape',
     'measuredShapeProblems',

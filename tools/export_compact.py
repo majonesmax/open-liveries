@@ -171,10 +171,14 @@ def compact_paint(livery: Livery) -> Compact:
     if fin:
         out["fin"] = resolve_color(livery, fin.get("base")) or out["body"]
         out["finAreas"] = areas(livery, fin.get("areas"), 0, 1)
-        # The dorsal fillet's own paint (Delta's navy under a white crown). Add-only: older readers paint it as the
-        # crown.
+        # The dorsal fillet's paint (renderer/src/scheme.ts, filletPaint): its own (easyJet's white under an orange
+        # fin), else on a painted fin the fin's base, as such a fin's fillet nearly always is. Absent where it keeps
+        # the crown's paint: a fin in the body's colour, or `filletFromCrown` (a United 737's white under the blue
+        # fin). Add-only: older readers paint it as the crown.
         if fin.get("fillet"):
             out["fillet"] = resolve_color(livery, fin["fillet"])
+        elif not fin.get("filletFromCrown") and (out["fin"] or "").upper() != (out["body"] or "").upper():
+            out["fillet"] = out["fin"]
         if fin.get("rudder"):
             out["finAreas"].insert(0, {"c": resolve_color(livery, fin["rudder"]), "p": RUDDER})
     if found := titles(livery):
