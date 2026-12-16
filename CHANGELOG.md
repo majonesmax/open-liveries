@@ -3,6 +3,41 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.15.4
+
+Compared with 2026.12.15.3. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 89 shapes.
+
+### Shapes
+
+- Changes `A338` Airbus A330-800: sources, gear.
+- Changes `A343` Airbus A340-300: sources, gear.
+- Changes `A346` Airbus A340-600: sources, gear.
+- Changes `AT43` ATR 42-300 (42-200/-300/-320): sources, gear.
+- Changes `AT46` ATR 42-600: sources, gear.
+- Changes `B37M` Boeing 737-7 (737 MAX 7): sources, gear.
+- Changes `B3XM` Boeing 737-10 (737 MAX 10): sources, gear.
+- Changes `B712` Boeing 717-200: sources, gear.
+- Changes `B734` Boeing 737-400: sources, gear.
+- Changes `B735` Boeing 737-500: sources, gear.
+- Changes `B736` Boeing 737-600: sources, gear.
+- Changes `B753` Boeing 757-300 (PW2000 nacelles), plain wingtips: sources, gear.
+- Changes `B778` Boeing 777-8: sources, gear.
+- Changes `B779` Boeing 777-9: sources, gear.
+- Changes `CN35` Airbus (CASA) CN-235: sources, gear.
+- Changes `CVLT` Convair 580: sources, gear.
+- Changes `E135-erj140` Embraer ERJ-140: sources, gear.
+- Changes `E135` Embraer ERJ-135: sources, gear.
+- Changes `E145` Embraer ERJ-145: sources, gear.
+- Changes `E275` Embraer 175-E2: sources, gear.
+- Changes `E290` Embraer 190-E2: sources, gear.
+- Changes `E295` Embraer 195-E2: sources, gear.
+- Changes `E45X` Embraer ERJ-145XR: sources, gear.
+- Changes `MD90` McDonnell Douglas MD-90: sources, gear.
+
+### Docs and tools
+
+- Changes `docs/SHAPES.md`.
+
 ## 2026.12.15.3
 
 Compared with 2026.12.15.2. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 89 shapes.

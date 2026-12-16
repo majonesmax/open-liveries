@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/717.pdf",
-   "title": "Boeing, 717 Airplane Characteristics for Airport Planning (D6-58330 Rev B, November 2014), 2.2 General Dimensions, 2.3 Ground Clearances, 2.7.1 Forward and Aft Cargo Door Clearances, 2.7.2 Door Clearances: Model 717-200",
+   "title": "Boeing, 717 Airplane Characteristics for Airport Planning (D6-58330 Rev B, November 2014), 2.2 General Dimensions, 2.3 Ground Clearances, 2.7.1 Forward and Aft Cargo Door Clearances, 2.7.2 Door Clearances: Model 717-200; 7.2 Landing Gear Footprint: Model 717-200",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views of 2.2 (tools/trace/b712/); the figures are the aircraft's measurements, not a copy of the drawing. A T-tail (the tailplane on the fin's top) and two BR715 nacelles on the rear fuselage, each on a stub pylon. The sheet draws the cabin windows and the left side's doors: the main entry door sits within 1 cm of 2.7.2's printed 4.38 m to its middle. The right side's service door is placed from 2.7.2's partial plan (its opening 4.14-4.84 m from the nose, 27.3 in wide, 48.5 in tall, its sill with the main door's). The cargo doors (on the right) are at 2.7.1's table (9.94 m and 24.56 m to their middles); the sheet draws the forward one 0.28 m aft of that, the aft one 0.14 m. Heights above the crown are checked against 2.3's ground clearances, each the middle of its range (the aircraft's attitudes and loads) less the crown's: good to about 0.15 m. The plan prints the engine 3.30 m (10 ft 10 in) from the centerline, where both the plan and the front view draw the nacelle's middle at 2.87 m, the nacelle as wide as printed (1.94 m against 1.93) and 0.25 m clear of the fuselage; the shape keeps the drawing's (−13%)."
+   "note": "Dimensions and outlines read off the side, plan and front views of 2.2 (tools/trace/b712/); the figures are the aircraft's measurements, not a copy of the drawing. A T-tail (the tailplane on the fin's top) and two BR715 nacelles on the rear fuselage, each on a stub pylon. The sheet draws the cabin windows and the left side's doors: the main entry door sits within 1 cm of 2.7.2's printed 4.38 m to its middle. The right side's service door is placed from 2.7.2's partial plan (its opening 4.14-4.84 m from the nose, 27.3 in wide, 48.5 in tall, its sill with the main door's). The cargo doors (on the right) are at 2.7.1's table (9.94 m and 24.56 m to their middles); the sheet draws the forward one 0.28 m aft of that, the aft one 0.14 m. Heights above the crown are checked against 2.3's ground clearances, each the middle of its range (the aircraft's attitudes and loads) less the crown's: good to about 0.15 m. The plan prints the engine 3.30 m (10 ft 10 in) from the centerline, where both the plan and the front view draw the nacelle's middle at 2.87 m, the nacelle as wide as printed (1.94 m against 1.93) and 0.25 m clear of the fuselage; the shape keeps the drawing's (−13%). Gear (2026-12-15): 2.2's nose gear 2.31 m (7 ft 7 in) from the nose, 17.60 m wheelbase (57 ft 9 in; 7.2 the same) and 4.88 m track (7.2: 16 ft 0.1 in, between the struts' middles); 7.2's spacings (14.0 in nose, 26.0 in main: their outer widths, 20.6 in and 19 ft 5.1 in, less one tire) and tires (26 x 6.6 nose, H41 x 15.0-19 main). The ground is 2.96 m below the centerline: the mean of 2.3's L (the crown, 14 ft 10 in-15 ft 7 in: -2.84), E (the fin's top, 28 ft 9 in-29 ft 8 in: -3.02), G (the tailplane's tip, 25 ft 2 in-26 ft 1 in: -3.07), F (the wingtip, 7 ft 2 in-7 ft 8 in: -2.90) and H (the nacelle's middle, 9 ft 8 in-10 ft 3 in: -2.98), the middles of the ranges less each part's height in the shape. They spread 0.23 m, the crown highest, as on the MD-80's and MD-90's tables (the aircraft sits a little nose down)."
   }
  ],
  "fuselage": {
@@ -482,6 +482,13 @@
     [2.84, 1.01],
     [3.006, 1.228]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -2.96,
+  "legs": [
+   {"kind": "nose", "x": 2.31, "y": 0, "wheels": 2, "spacing": 0.356, "tire": [0.66, 0.168]},
+   {"kind": "main", "x": 19.91, "y": 2.44, "wheels": 2, "spacing": 0.66, "tire": [1.041, 0.381]}
   ]
  },
  "checks": [

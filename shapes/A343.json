@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.aircraft.airbus.com/sites/default/files/2025-12/AC_A340-200-300_20251201.pdf",
-   "title": "Airbus, A340-200/-300 Aircraft Characteristics: Airport and Maintenance Planning (Dec 01/25), 2-2-0 General Aircraft Dimensions, A340-300 sheets 1 and 2",
+   "title": "Airbus, A340-200/-300 Aircraft Characteristics: Airport and Maintenance Planning (Dec 01/25), 2-2-0 General Aircraft Dimensions, A340-300 sheets 1 and 2; 2-3-0 Ground Clearances, A340-300 (FIGURE-2-3-0-991-005-A01); 7-2-0 Landing Gear Footprint, A340-300 (FIGURE-7-2-0-991-029-A01)",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a343/); the figures are the aircraft's measurements, not a copy of the drawing. The sheets draw the A330-300's fuselage, wing and tail (the A330-300's traced points, a333/, moved onto them and snapped); the four CFM56-5C nacelles are traced here. The side view is turned level from the sheet's ground attitude (0.72°); the plan and front are rasterized at the side view's scale (this side view is drawn 0.37% smaller than the A330-300's, its plan and front the same). Engines out from the centerline from the front view's inlets: the inboard pair on the printed 18.74 m; the outboard pair 0.43 m further out each side than the printed 38.54 m apart (+2.2%), which the plan's nacelle (0.17 m out) agrees with in direction: kept as drawn. The inboard nacelle's nozzle is hidden past the outboard nacelle's lip and ends there. The cabin windows are the drawing's; those behind the wing's lines are placed at its pitch. Fuselage width from 2-5-0's cabin cross-section (5.64 m)."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a343/); the figures are the aircraft's measurements, not a copy of the drawing. The sheets draw the A330-300's fuselage, wing and tail (the A330-300's traced points, a333/, moved onto them and snapped); the four CFM56-5C nacelles are traced here. The side view is turned level from the sheet's ground attitude (0.72°); the plan and front are rasterized at the side view's scale (this side view is drawn 0.37% smaller than the A330-300's, its plan and front the same). Engines out from the centerline from the front view's inlets: the inboard pair on the printed 18.74 m; the outboard pair 0.43 m further out each side than the printed 38.54 m apart (+2.2%), which the plan's nacelle (0.17 m out) agrees with in direction: kept as drawn. The inboard nacelle's nozzle is hidden past the outboard nacelle's lip and ends there. The cabin windows are the drawing's; those behind the wing's lines are placed at its pitch. Fuselage width from 2-5-0's cabin cross-section (5.64 m). Gear (2026-12-15): 2-2-0's nose gear 6.67 m from the nose, main gear 32.05 m and two-wheel center gear 33.04 m; 7-2-0's 25.375 m and 26.372 m from the nose gear, 10.684 m track, spacings (0.710 m nose; 1.397 m across and 1.981 m between axles on the main bogies; 0.965 m on the center gear) and tires (1050x395R16 nose, 1400x530R23 main and center). The ground is 5.12 m below the centerline: the mean of 2-3-0's table (the middle of its MRW forward and aft CG and 125 000 kg columns, jacked left out) less each part's height in the shape: the fuselage bottoms F1 4.70, F2 5.00, F3 5.26 and tops F4 4.77, F5 5.46 (their x read off the figure's arrows), the winglet's top W1 4.80, HT 5.48, VT 5.64 and the inboard and outboard nacelles' bottoms N1 5.06, N2 5.06 m. The aft parts read lower, as on the A330s (the table's aircraft slightly nose down)."
   }
  ],
  "fuselage": {
@@ -714,6 +714,14 @@
     [3.235, 0.724],
     [2.781, 0.724]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -5.12,
+  "legs": [
+   {"kind": "nose", "x": 6.67, "y": 0, "wheels": 2, "spacing": 0.71, "tire": [1.05, 0.395]},
+   {"kind": "main", "x": 32.05, "y": 5.342, "wheels": 4, "spacing": 1.397, "tandem": 1.981, "tire": [1.4, 0.53]},
+   {"kind": "center", "x": 33.04, "y": 0, "mount": "fuselage", "wheels": 2, "spacing": 0.965, "tire": [1.4, 0.53]}
   ]
  },
  "checks": [

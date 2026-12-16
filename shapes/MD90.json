@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/MD90.pdf",
-   "title": "Boeing, MD-90-30/-30ER Airplane Characteristics for Airport Planning (MDC K9099, October 2002), 2.2 General Airplane Dimensions, 2.3 Ground Clearances, 2.7.1 Lower Forward, Mid, and Aft Cargo Door Clearances, 2.7.2 Passenger Entrance and Service Door Clearances, 2.7.5 Aft Service Door Clearances",
+   "title": "Boeing, MD-90-30/-30ER Airplane Characteristics for Airport Planning (MDC K9099, October 2002), 2.2 General Airplane Dimensions, 2.3 Ground Clearances, 2.7.1 Lower Forward, Mid, and Aft Cargo Door Clearances, 2.7.2 Passenger Entrance and Service Door Clearances, 2.7.5 Aft Service Door Clearances; 7.2 Footprint: Model MD-90-30/-30ER",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off 2.3's side and front views (drawn larger than 2.2's) and 2.2's plan rendered to their scale (tools/trace/md90/); the figures are the aircraft's measurements, not a copy of the drawing. A T-tail (the tailplane on the fin's top fairing) and two V2500 nacelles on the rear fuselage, each on a stub pylon. Both sheets draw the aircraft nose down at its ground attitude: the side view is turned level (0.84°). The side view draws the tube 3.6% taller than the printed 3.61 m (the front view 3%), so the fuselage is fit to the printed height (fit_height.py); the plan's width agrees with the printed 3.35 m. The plan prints the engine 2.90 m (9 ft 6 in) from the centerline where it draws the nacelle's middle at 2.95 m, the nacelle as wide as the front view's inlet (2.11 m): the shape keeps the drawing's (+1.8%). The sheet draws the cabin windows and the left side's doors: the main entry door 4.34 m to its middle against 2.7.2's printed 4.38 m, the aft service door within 1 cm of 2.7.5's 30.6 m. The right side's forward service door is placed from 2.7.2's partial plan (27 in wide, 48.5 in tall, 4.51 m to its middle, its sill with the main door's). The cargo doors (on the right) are drawn dashed and sit within 0.11 m of 2.7.1's table. 2.3's ground clearances aren't used as checks: the drawing's heights above its ground line read 4-7% above the table's (the crown 4.84 m against 4.5-4.7 m), and the table's ranges cover the aircraft's attitudes and loads."
+   "note": "Dimensions and outlines read off 2.3's side and front views (drawn larger than 2.2's) and 2.2's plan rendered to their scale (tools/trace/md90/); the figures are the aircraft's measurements, not a copy of the drawing. A T-tail (the tailplane on the fin's top fairing) and two V2500 nacelles on the rear fuselage, each on a stub pylon. Both sheets draw the aircraft nose down at its ground attitude: the side view is turned level (0.84°). The side view draws the tube 3.6% taller than the printed 3.61 m (the front view 3%), so the fuselage is fit to the printed height (fit_height.py); the plan's width agrees with the printed 3.35 m. The plan prints the engine 2.90 m (9 ft 6 in) from the centerline where it draws the nacelle's middle at 2.95 m, the nacelle as wide as the front view's inlet (2.11 m): the shape keeps the drawing's (+1.8%). The sheet draws the cabin windows and the left side's doors: the main entry door 4.34 m to its middle against 2.7.2's printed 4.38 m, the aft service door within 1 cm of 2.7.5's 30.6 m. The right side's forward service door is placed from 2.7.2's partial plan (27 in wide, 48.5 in tall, 4.51 m to its middle, its sill with the main door's). The cargo doors (on the right) are drawn dashed and sit within 0.11 m of 2.7.1's table. 2.3's ground clearances aren't used as checks: the drawing's heights above its ground line read 4-7% above the table's (the crown 4.84 m against 4.5-4.7 m), and the table's ranges cover the aircraft's attitudes and loads. Gear (2026-12-15): 2.2's nose gear 2.31 m (7 ft 7 in) from the nose and 23.52 m wheelbase (77 ft 2 in; 7.2 the same), 7.2's 5.09 m track (16 ft 8.2 in; 2.2 rounds it to 16 ft 8 in), spacings (14.0 in nose, 28.1 in main) and tires (26 x 6.6 nose, H44.5 x 16.5-21 main, the MD-80's). The ground is 3.19 m below the centerline: the mean of 2.3's M (the crown, 14 ft 11 in-15 ft 7 in: -2.85), Q (mid-fuselage bottom, 4 ft 3 in-4 ft 8 in: -3.17), F (the fin's top, 30 ft 5 in-31 ft 2 in: -3.31), H (the tailplane's tip, 26 ft 8 in-27 ft 5 in: -3.33) and G (the wingtip, 8 ft 4 in-8 ft 10 in: -3.29), the middles of the ranges less each part's height in the shape (2.85-3.33 m, as the MD-80's 2.89-3.39). As on the MD-80 the aircraft sits a little nose down on its gear, which a level shape and one ground line can't show: 2.3's M and P (the belly at the forward door, 3 ft 1 in-3 ft 8 in: -2.84) read 0.35 m higher than this ground."
   }
  ],
  "fuselage": {
@@ -530,6 +530,13 @@
     [3.157, 1.144],
     [3.026, 0.919]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -3.19,
+  "legs": [
+   {"kind": "nose", "x": 2.31, "y": 0, "wheels": 2, "spacing": 0.356, "tire": [0.66, 0.168]},
+   {"kind": "main", "x": 25.83, "y": 2.545, "wheels": 2, "spacing": 0.714, "tire": [1.13, 0.419]}
   ]
  },
  "checks": [

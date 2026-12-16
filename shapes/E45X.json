@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.embraer.com/media/2q1d040a/erj-emb-145_apm_140.pdf",
-   "title": "Embraer, EMB-145 Airport Planning Manual (APM-145/1100, Revision 16, Nov 29/24), 2.2 Airplane Dimensions, Figure 2.2.2 EMB-145XR Airplane General Dimensions, Figure 2.7.1 Door Clearances",
+   "title": "Embraer, EMB-145 Airport Planning Manual (APM-145/1100, Revision 16, Nov 29/24), 2.2 Airplane Dimensions, Figure 2.2.2 EMB-145XR Airplane General Dimensions, Figure 2.7.1 Door Clearances; Figure 2.3.1 Ground Clearances (sheet 4, EMB-145XR); 7.2 Footprint, Figure 7.2.1",
    "accessed": "2026-11-16",
-   "note": "Dimensions and outlines read off Figure 2.2.2's side, plan and front views, drawn at 0.910 of Figure 2.2.1's scale and evened out to it (tools/trace/e45x/: the EMB-145's points moved onto it and snapped, the winglets placed here); the figures are the aircraft's measurements, not a copy of the drawing. The ventral strakes under the tail cone aren't in the shape. The right side's service door is placed from Figure 2.7.1 as on the EMB-145."
+   "note": "Dimensions and outlines read off Figure 2.2.2's side, plan and front views, drawn at 0.910 of Figure 2.2.1's scale and evened out to it (tools/trace/e45x/: the EMB-145's points moved onto it and snapped, the winglets placed here); the figures are the aircraft's measurements, not a copy of the drawing. The ventral strakes under the tail cone aren't in the shape. The right side's service door is placed from Figure 2.7.1 as on the EMB-145. Gear (2026-12-15): Figure 2.2.2 prints the 14.44 m wheelbase and the 4.10 m track (Figure 7.2.1, Footprint, the same). The nose gear's distance from the nose isn't printed: 2.18 m is read off 2.2.2's side view, where the wheelbase's extension line stands (2.177 m at the figure's scale), as on the EMB-145. Figure 7.2.1 prints the nose wheels 0.34 m apart and the main wheels 0.46 m, the nose tires 19.5 x 6.75-8 and the XR's main tires H30 x 9.5-16. The ground (-2.50 m) is the mean of eight parts less Figure 2.3.1 sheet 4's clearances (the EMB-145XR's; the middle of each part's range over every weight and CG listed): the nose tip C (1.36 m: -2.13), the main door's sill D (1.52 m: -2.26), the overwing exit's sill G (2.23 m: -2.47), the wing tip J (2.06 m: -2.52), the winglet's tip K (3.44 m: -2.56), the nacelle's low point L (2.38 m: -2.62), the baggage door's sill M (1.74 m: -2.66) and the fin's tip Q (6.73 m: -2.77). They spread 0.6 m, as the table puts the aircraft 1.1 to 1.5 degrees nose down; the mean is taken. The main legs hang from the wing's lower surface over the axle, under the wing's root."
   }
  ],
  "fuselage": {
@@ -406,6 +406,13 @@
     [3.115, 0.4],
     [3.422, 0.715]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -2.5,
+  "legs": [
+   {"kind": "nose", "x": 2.18, "y": 0, "wheels": 2, "spacing": 0.34, "tire": [0.495, 0.171]},
+   {"kind": "main", "x": 16.62, "y": 2.05, "wheels": 2, "spacing": 0.46, "tire": [0.762, 0.241]}
   ]
  },
  "checks": [

@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.embraer.com/media/5q5owkk0/erj-emb-135_apm_135.pdf",
-   "title": "Embraer, EMB-135 Airport Planning Manual (APM-145/1238, Revision 14, Nov 29/24), 2.2 Airplane Dimensions, Figure 2.2.1 Airplane General Dimensions, Figure 2.7.1 Door Clearances",
+   "title": "Embraer, EMB-135 Airport Planning Manual (APM-145/1238, Revision 14, Nov 29/24), 2.2 Airplane Dimensions, Figure 2.2.1 Airplane General Dimensions, Figure 2.7.1 Door Clearances; Figure 2.3.1 Ground Clearances; 7.2 Footprint, Figure 7.2.1",
    "accessed": "2026-11-16",
-   "note": "Dimensions and outlines read off Figure 2.2.1's side, plan and front views (tools/trace/e135/: the EMB-145's points moved by the two plugs and snapped onto this figure); the figures are the aircraft's measurements, not a copy of the drawing. ICAO's E135 also covers the ERJ-140 (its own shape, E135-erj140)."
+   "note": "Dimensions and outlines read off Figure 2.2.1's side, plan and front views (tools/trace/e135/: the EMB-145's points moved by the two plugs and snapped onto this figure); the figures are the aircraft's measurements, not a copy of the drawing. ICAO's E135 also covers the ERJ-140 (its own shape, E135-erj140). Gear (2026-12-15): Figure 2.2.1 prints the 12.43 m wheelbase and the 4.10 m track (Figure 7.2.1, Footprint, the same). The nose gear's distance from the nose isn't printed: 2.17 m is read off 2.2.1's side view, where the wheelbase's extension line stands (2.172 m at the figure's scale, its 24.39 m fuselage and 26.33 m overall length agreeing within 0.01%; the EMB-145's figure gives 2.18 m). Figure 7.2.1 prints the nose wheels 0.34 m apart and the main wheels 0.46 m, the nose tires 19.5 x 6.75-8 and the main tires 30 x 9.5-14. The ground (-2.50 m) is the mean of seven parts less Figure 2.3.1's clearances (the middle of each part's range over every weight and CG listed): the nose tip C (1.34 m: -2.11), the main door's sill D (1.53 m: -2.25), the overwing exit's sill G (2.25 m: -2.47), the wing tip I (2.09 m: -2.58), the nacelle's low point J (2.38 m: -2.61), the baggage door's sill K (1.74 m: -2.66) and the fin's tip M (6.75 m: -2.79). They spread 0.7 m, as the table puts the aircraft 1.3 to 1.8 degrees nose down; the mean is taken. The main legs hang from the wing's lower surface over the axle, under the wing's root."
   }
  ],
  "fuselage": {
@@ -376,6 +376,13 @@
     [3.115, 0.408],
     [3.422, 0.724]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -2.5,
+  "legs": [
+   {"kind": "nose", "x": 2.17, "y": 0, "wheels": 2, "spacing": 0.34, "tire": [0.495, 0.171]},
+   {"kind": "main", "x": 14.6, "y": 2.05, "wheels": 2, "spacing": 0.46, "tire": [0.762, 0.241]}
   ]
  },
  "checks": [

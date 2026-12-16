@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.embraer.com/media/vmsjxvk5/e-jets-e2_apm_e-jetse2.pdf",
-   "title": "Embraer, E-Jets E2 Airport Planning Manual (APM 5824 Rev 25, Nov 29/24), Section 02, Figure 2.3 General Aircraft Dimensions (E175-E2); 2.2.3 and 2.2.8 dimensions; Figure 2.21 cabin cross-section",
+   "title": "Embraer, E-Jets E2 Airport Planning Manual (APM 5824 Rev 25, Nov 29/24), Section 02, Figure 2.3 General Aircraft Dimensions (E175-E2); 2.2.3 and 2.2.8 dimensions; Figure 2.21 cabin cross-section; Figure 2.7 Aircraft Ground Clearances, Table 2.11 (+20 °C); Section 07, Figure 7.1 Footprint (E190-E2)",
    "accessed": "2026-11-16",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/e275/), starting from the E190-E2's placed points less two fuselage plugs; the figures are the aircraft's measurements, not a copy of the drawing. The figure prints 19.67 m from the nose to the aft cargo door but draws it at 20.66 m, in agreement with its own length and wheelbase: the shape keeps the drawing's."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/e275/), starting from the E190-E2's placed points less two fuselage plugs; the figures are the aircraft's measurements, not a copy of the drawing. The figure prints 19.67 m from the nose to the aft cargo door but draws it at 20.66 m, in agreement with its own length and wheelbase: the shape keeps the drawing's. Gear (2026-12-15): Figure 2.3 prints the nose gear 4.55 m from the nose, the 10.56 m wheelbase and the 6.04 m track. Section 07 covers the E190-E2 and E195-E2 only, so the E175-E2's tires and wheel spacings aren't printed: they're the E190-E2's (Figure 7.1: nose wheels 0.42 m apart, main wheels 0.87 m, H27 x 8.5R12 and H42 x 16.0R20 tires). The ground (-3.28 m) is the mean of eight parts less Table 2.11's clearances (Figure 2.7, at +20 °C; the middle of each part's range over every weight and CG listed): the forward and aft main doors' sills B (2.81 m: -3.30) and G (2.82 m: -3.31), the forward and aft baggage doors' sills C (1.73 m: -3.34) and F (1.81 m: -3.36), the nacelle's low point D (0.56 m: -3.24), the wing tip E (3.65 m: -3.27), the tailplane's tip J (4.35 m: -3.19) and the fin's tip K (10.04 m: -3.25). The table puts the aircraft within 0.3 degree of level and they agree within 0.17 m. H (the fuselage's tangency point) isn't a part of the shape."
   }
  ],
  "fuselage": {
@@ -426,6 +426,13 @@
     [3.221, 0.455],
     [2.568, 0.472]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -3.28,
+  "legs": [
+   {"kind": "nose", "x": 4.55, "y": 0, "wheels": 2, "spacing": 0.42, "tire": [0.686, 0.216]},
+   {"kind": "main", "x": 15.11, "y": 3.02, "wheels": 2, "spacing": 0.87, "tire": [1.067, 0.406]}
   ]
  },
  "checks": [

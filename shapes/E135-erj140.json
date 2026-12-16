@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.embraer.com/media/3cknpwik/erj-140_apm_140-1.pdf",
-   "title": "Embraer, ERJ-140 Airport Planning Manual (APM-145/1521, Revision 8, Nov 29/24), 2.2 Airplane Dimensions, Figure 2.2.1 Airplane General Dimensions, Figure 2.7.1 Door Clearances",
+   "title": "Embraer, ERJ-140 Airport Planning Manual (APM-145/1521, Revision 8, Nov 29/24), 2.2 Airplane Dimensions, Figure 2.2.1 Airplane General Dimensions, Figure 2.7.1 Door Clearances; Figure 2.3.1 Ground Clearances; 7.2 Footprint, Figure 7.2.1",
    "accessed": "2026-11-16",
-   "note": "The fuselage, overall length and nose-to-main-gear figures give the two plugs taken out of the EMB-145's measured lines (tools/trace/e140/); the figures are the aircraft's measurements, not a copy of the drawing. Figure 2.2.1 isn't drawn to one scale and isn't used for the outlines; its door figure's 12.79 m to the overwing exit is the ERJ-135's (the photos and the plugs put it at 13.86 m)."
+   "note": "The fuselage, overall length and nose-to-main-gear figures give the two plugs taken out of the EMB-145's measured lines (tools/trace/e140/); the figures are the aircraft's measurements, not a copy of the drawing. Figure 2.2.1 isn't drawn to one scale and isn't used for the outlines; its door figure's 12.79 m to the overwing exit is the ERJ-135's (the photos and the plugs put it at 13.86 m). Gear (2026-12-15): Figure 2.2.1 prints the 13.53 m wheelbase and the 4.10 m track. Figure 7.2.1 (Footprint) prints 4.10 m but a 12.43 m wheelbase, the ERJ-135's (the two manuals share the sheet), so the shape keeps 2.2.1's, which the plugs are built on. The nose gear's distance from the nose isn't printed: it's the EMB-145's 2.18 m (read off that manual's Figure 2.2.1; both plugs are behind it), as this figure isn't drawn to one scale. Figure 7.2.1 prints the nose wheels 0.34 m apart and the main wheels 0.46 m, the nose tires 19.5 x 6.75-8 and the main tires 30 x 9.5-14 (KE) or 30 x 9.5-16 (KL), the same size. The ground (-2.49 m) is the mean of seven parts less Figure 2.3.1's clearances (the middle of each part's range over every weight and CG listed): the nose tip C (1.36 m: -2.14), the main door's sill D (1.53 m: -2.27), the overwing exit's sill G (2.24 m: -2.48), the wing tip I (1.95 m: -2.46), the nacelle's low point J (2.38 m: -2.61), the baggage door's sill K (1.74 m: -2.67) and the fin's tip M (6.73 m: -2.77). They spread 0.6 m, as the table puts the aircraft 1.2 to 1.6 degrees nose down; the mean is taken. The main legs hang from the wing's lower surface over the axle, under the wing's root."
   },
   {
    "url": "https://www.embraer.com/media/2q1d040a/erj-emb-145_apm_140.pdf",
@@ -395,6 +395,13 @@
     [3.115, 0.4],
     [3.422, 0.715]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -2.49,
+  "legs": [
+   {"kind": "nose", "x": 2.18, "y": 0, "wheels": 2, "spacing": 0.34, "tire": [0.495, 0.171]},
+   {"kind": "main", "x": 15.71, "y": 2.05, "wheels": 2, "spacing": 0.46, "tire": [0.762, 0.241]}
   ]
  },
  "checks": [

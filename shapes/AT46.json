@@ -12,7 +12,7 @@
    "url": "https://www.atr-aircraft.com/wp-content/uploads/2020/07/42-500.pdf",
    "title": "ATR, ATR 42-500 (ATR family brochure, 2019): side, plan and front views with their dimensions",
    "accessed": "2026-11-16",
-   "note": "Outlines read off the sheet's three views (tools/trace/at46/); the figures are the aircraft's measurements, not a copy of the drawing. ATR's Airport Planning Manuals aren't published on its public site; this is ATR's own dimensioned drawing, drawn as an illustration, so its confidence is medium. The 42-600 is the same airframe as the 42-500 (ATR's 42-600 brochure prints the same figures). The front view is drawn 2.1% smaller than the side and was rendered to its scale; the plan, drawn turned, was turned level. It draws the propeller disc 1.8% smaller than its printed 3.93 m, which the shape keeps. Doors from the side view; their sides as the ATR 72's (photos, AT76's sources)."
+   "note": "Outlines read off the sheet's three views (tools/trace/at46/); the figures are the aircraft's measurements, not a copy of the drawing. ATR's Airport Planning Manuals aren't published on its public site; this is ATR's own dimensioned drawing, drawn as an illustration, so its confidence is medium. The 42-600 is the same airframe as the 42-500 (ATR's 42-600 brochure prints the same figures). The front view is drawn 2.1% smaller than the side and was rendered to its scale; the plan, drawn turned, was turned level. It draws the propeller disc 1.8% smaller than its printed 3.93 m, which the shape keeps. Doors from the side view; their sides as the ATR 72's (photos, AT76's sources). Gear (`gear`, 2026-12-15): the sheet prints the 8.78 m wheelbase and 4.10 m track, and the 7.59 m height; it prints no ground clearances (0.835 m is the propellers' clearance from the fuselage). Measured as the ATR 72's (AT76), whose sponson-mounted gear is the same design. The side view draws the wheelbase's extension lines 8.51 m apart, so the main axle is where it draws it (10.20 m from the nose) and the nose gear the printed 8.78 m ahead (1.42 m; drawn at 1.69 m: the same 0.27 m disagreement as the ATR 72 sheet's). The main legs are in the fuselage's sponsons (`mount: \"fuselage\"`, half the printed track out; the front view draws them 4.07 m apart), their `top` at the sponson's drawn bottom, 1.59 m below the centerline. The wheels' spacing across is the front view's, not a printed figure (0.43 m main, the mean of the two sides' 0.39 and 0.46 m; 0.35 m nose); the tires are EASA's (32x8.8R16 main, 450x190-5 nose), as drawn within a line's width. The ground (-2.16 m) is the mean of the sheet's own ground line (-2.02 m, where the drawn wheels stand) and the fin's tip less the printed 7.59 m height (-2.29 m): the two spread 0.27 m, as the ATR 72's do (-2.15 and -2.40), and the mean lands on the ATR 72's -2.15 m, the same fuselage on the same gear."
   },
   {
    "url": "https://www.atr-aircraft.com/wp-content/uploads/2023/04/260611-Digital-42_600Brochure3.pdf",
@@ -25,6 +25,12 @@
    "title": "Air Tahiti ATR 42-600 F-WWLP, left side (Ken Fielding, CC BY-SA 3.0)",
    "accessed": "2026-11-16",
    "note": "Door sides only: the forward cargo door, forward exit and aft door on the left, as the sheet draws them."
+  },
+  {
+   "url": "https://web.archive.org/web/20261015020645/https://www.easa.europa.eu/en/downloads/7358/en",
+   "title": "EASA, Type-Certificate Data Sheet No. EASA.A.084, ATR 42 / ATR 72 (Issue 14, 23 February 2026), Section 1 (ATR 42), 22. Wheels and Tyres",
+   "accessed": "2026-12-15",
+   "note": "Section 1 (ATR 42), 22. Wheels and Tyres: main 32x8.8R16 (12 ply on the -400/-500), nose 450x190-5 or 435x190 R5, for every ATR 42 model; the gear's tires, [0.813, 0.224] and [0.45, 0.19] m by their sizes."
   }
  ],
  "fuselage": {
@@ -356,6 +362,29 @@
     [2.733, 0.396],
     [2.331, 0.382]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -2.16,
+  "legs": [
+   {
+    "kind": "nose",
+    "x": 1.42,
+    "y": 0,
+    "wheels": 2,
+    "spacing": 0.35,
+    "tire": [0.45, 0.19]
+   },
+   {
+    "kind": "main",
+    "x": 10.2,
+    "y": 2.05,
+    "mount": "fuselage",
+    "top": [10.2, -1.59],
+    "wheels": 2,
+    "spacing": 0.43,
+    "tire": [0.813, 0.224]
+   }
   ]
  },
  "checks": [

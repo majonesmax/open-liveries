@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.aircraft.airbus.com/sites/default/files/2025-12/AC_A330_20251201.pdf",
-   "title": "Airbus, A330 Aircraft Characteristics: Airport and Maintenance Planning (Dec 01/25), 2-2-0 General Aircraft Dimensions, A330-800 sheets 1 and 2",
+   "title": "Airbus, A330 Aircraft Characteristics: Airport and Maintenance Planning (Dec 01/25), 2-2-0 General Aircraft Dimensions, A330-800 sheets 1 and 2; 2-3-0 Ground Clearances, A330-800 sheets 1 and 2 (FIGURE-2-3-0-991-036-A01); 7-2-0 Landing Gear Footprint, A330-800 (FIGURE-7-2-0-991-054-A01)",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a338/); the figures are the aircraft's measurements, not a copy of the drawing. The A330-900's points moved by the two fuselage plugs out (plug.py) and snapped to this sheet; the fin is the A330-200's (8.80 m, against the A330-900's 8.30 m). The sheet draws the aircraft 1.4% shorter than its printed 58.82 m (it and its other printed lengths are the A330-900's less ten frames, 5.33 m, where the overall lengths differ by 4.84 m), at the A330-900 sheet's scale across: the side and plan are stretched lengthwise to the printed length, so the length and the printed 5.64 m height share one scale. The side view is turned level from the sheet's ground attitude (0.46°). Engine out from the centerline: half the printed 18.74 m between the engines."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/a338/); the figures are the aircraft's measurements, not a copy of the drawing. The A330-900's points moved by the two fuselage plugs out (plug.py) and snapped to this sheet; the fin is the A330-200's (8.80 m, against the A330-900's 8.30 m). The sheet draws the aircraft 1.4% shorter than its printed 58.82 m (it and its other printed lengths are the A330-900's less ten frames, 5.33 m, where the overall lengths differ by 4.84 m), at the A330-900 sheet's scale across: the side and plan are stretched lengthwise to the printed length, so the length and the printed 5.64 m height share one scale. The side view is turned level from the sheet's ground attitude (0.46°). Engine out from the centerline: half the printed 18.74 m between the engines. Gear (2026-12-15): 2-2-0's nose gear 6.67 m from the nose and main gear 28.85 m; 7-2-0's 22.180 m wheelbase, 10.684 m track, spacings (0.710 m nose, 1.397 m across and 1.981 m between axles on the main bogie) and tires (1050x395R16 nose, 1400x530R23 main), the A330-200's. The ground is 5.38 m below the centerline: the mean of 2-3-0's A330-800 tables (the middles of the MRW and 135 000 kg columns, each at its forward and aft CG, jacked left out) less each part's height in the shape, the A330-900's parts: F1 4.87, F2 5.42, F3 4.91, F4 5.57, the sharklet's top W1 5.42, HT 5.82, VT 5.97 and N1 (without the drain mast) 5.08 m. The fuselage's four agree with the A330-900's within 0.03 m (their mean 5.19 m, its 5.20 m), but this table prints the same wing and tailplane 0.2 to 0.5 m higher than the A330-900's (W1 8.07 m against 7.59 m) and the fin 1.13 m higher where the shape's is 0.83 m taller, so those read lower; the mean is taken, as on the A330-900 (5.28 m)."
   }
  ],
  "fuselage": {
@@ -674,6 +674,13 @@
     [3.151, 0.619],
     [2.685, 0.619]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -5.38,
+  "legs": [
+   {"kind": "nose", "x": 6.67, "y": 0, "wheels": 2, "spacing": 0.71, "tire": [1.05, 0.395]},
+   {"kind": "main", "x": 28.85, "y": 5.342, "wheels": 4, "spacing": 1.397, "tandem": 1.981, "tire": [1.4, 0.53]}
   ]
  },
  "checks": [

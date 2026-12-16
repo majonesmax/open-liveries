@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/757_Rev_H.pdf",
-   "title": "Boeing, 757 Airplane Characteristics for Airport Planning (D6-58327 Rev H, December 2024), 2.2.2 General Dimensions: Model 757-300; 2.7.1 Door Clearances",
+   "title": "Boeing, 757 Airplane Characteristics for Airport Planning (D6-58327 Rev H, December 2024), 2.2.2 General Dimensions: Model 757-300; 2.7.1 Door Clearances; 2.3.2 Ground Clearances: Model 757-300; 7.2 Landing Gear Footprint: Model 757-200, -200PF, -300",
    "accessed": "2026-11-25",
-   "note": "Dimensions and outlines read off 2.2.2's side, plan and front views (tools/trace/b753/), starting from the 757-200's points (tools/trace/b752/) moved by the two plugs 2.7.1's door table and the wheelbases give (4.064 m between door 2 and the wing, 3.048 m between the wing and the aft cargo door) and snapped onto this sheet, which is drawn 3.6% larger than 2.2.1; the figures are the aircraft's measurements, not a copy of the drawing. Plain wingtips (the document has no winglet sheet; United's and Delta's 757-300s fly with blended winglets, which this shape doesn't have) and the PW2000's nacelle (as on the 757-200's sheet; Condor's and Icelandair's RB211s are longer). The sheet draws the cabin windows; the seven behind the wing's lines are placed at its own pitch. Doors 1, 2, 3 (the Type I exit behind the wing), 4 and the cargo doors sit within 0.1 m of 2.7.1's table. As on the 757-200's sheet the side view draws the fuselage 4.22 m tall against the printed 4.01 m (2.2.1's figure: 2.2.2 prints no height; its plan's width is as printed): fit to it (fit_height.py; the check's +1.4% is the wing-body fairing). The front view draws the nacelle 2.35 m across where the sheet prints 2.46 m (RR) and 2.70 m (PW); kept the drawing's."
+   "note": "Dimensions and outlines read off 2.2.2's side, plan and front views (tools/trace/b753/), starting from the 757-200's points (tools/trace/b752/) moved by the two plugs 2.7.1's door table and the wheelbases give (4.064 m between door 2 and the wing, 3.048 m between the wing and the aft cargo door) and snapped onto this sheet, which is drawn 3.6% larger than 2.2.1; the figures are the aircraft's measurements, not a copy of the drawing. Plain wingtips (the document has no winglet sheet; United's and Delta's 757-300s fly with blended winglets, which this shape doesn't have) and the PW2000's nacelle (as on the 757-200's sheet; Condor's and Icelandair's RB211s are longer). The sheet draws the cabin windows; the seven behind the wing's lines are placed at its own pitch. Doors 1, 2, 3 (the Type I exit behind the wing), 4 and the cargo doors sit within 0.1 m of 2.7.1's table. As on the 757-200's sheet the side view draws the fuselage 4.22 m tall against the printed 4.01 m (2.2.1's figure: 2.2.2 prints no height; its plan's width is as printed): fit to it (fit_height.py; the check's +1.4% is the wing-body fairing). The front view draws the nacelle 2.35 m across where the sheet prints 2.46 m (RR) and 2.70 m (PW); kept the drawing's. Gear (2026-12-15): 2.2.2's nose gear 5.89 m from the nose, 22.35 m wheelbase (7.2 prints the same) and 7.32 m track; 7.2's tire sizes (H31 x 13.0-12 nose, H40 x 14.5-19 main, as the 757-200's), spacings (0.61 m, 0.86 m) and bogie (1.14 m). The ground is 4.26 m below the centerline: the mean of 2.3.2's A (the crown, 6.27-6.50 m: -4.33), K (the fin, 13.56-13.64 m: -4.16) and L (the PW2043 nacelle's bottom, 0.81-0.99 m: -4.31), the middles of its ranges less each part's height in the shape. Its M and O are left out as on the 757-200 (the figure doesn't make clear which wingtip or tailplane point they reach)."
   }
  ],
  "fuselage": {
@@ -567,6 +567,13 @@
     [2.34, 0.038],
     [2.448, 0.562]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -4.26,
+  "legs": [
+   {"kind": "nose", "x": 5.89, "y": 0, "wheels": 2, "spacing": 0.61, "tire": [0.787, 0.33]},
+   {"kind": "main", "x": 28.24, "y": 3.66, "wheels": 4, "spacing": 0.86, "tandem": 1.14, "tire": [1.016, 0.368]}
   ]
  },
  "checks": [

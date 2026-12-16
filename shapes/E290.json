@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.embraer.com/media/vmsjxvk5/e-jets-e2_apm_e-jetse2.pdf",
-   "title": "Embraer, E-Jets E2 Airport Planning Manual (APM 5824 Rev 25, Nov 29/24), Section 02, Figure 2.1 General Aircraft Dimensions (E190-E2); Figure 2.19 cabin cross-section",
+   "title": "Embraer, E-Jets E2 Airport Planning Manual (APM 5824 Rev 25, Nov 29/24), Section 02, Figure 2.1 General Aircraft Dimensions (E190-E2); Figure 2.19 cabin cross-section; Figure 2.5 Aircraft Ground Clearances, Table 2.5 (+20 °C); Section 07, Figure 7.1 Footprint",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/e290/); the figures are the aircraft's measurements, not a copy of the drawing. Scaled by the figure's 36.33 m nose-to-tail-cone length; the manual's text prints 36.24 m overall, 0.25% shorter."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/e290/); the figures are the aircraft's measurements, not a copy of the drawing. Scaled by the figure's 36.33 m nose-to-tail-cone length; the manual's text prints 36.24 m overall, 0.25% shorter. Gear (2026-12-15): Figure 2.1 prints the nose gear 4.55 m from the nose, the 12.77 m wheelbase and the 6.73 m track; Figure 7.1 (Footprint) prints 12.61 m and 6.73 m, the nose wheels 0.42 m apart and the main wheels 0.87 m, the nose tires H27 x 8.5R12 and the main tires H42 x 16.0R20. The shape keeps 2.1's wheelbase, from the same figure as its outlines (and the E175-E2's plugs). The ground (-3.49 m) is the mean of eight parts less Table 2.5's clearances (Figure 2.5, at +20 °C; the middle of each part's range over every weight and CG listed): the nose tip B (2.34 m: -3.22), the forward passenger and cargo doors' sills D (2.86 m: -3.32) and E (1.81 m: -3.35), the nacelle's low point F (0.49 m: -3.44), the wing tip G (3.95 m: -3.49), the aft cargo and passenger doors' sills J (2.15 m: -3.64) and L (3.23 m: -3.69) and the fin's tip M (10.57 m: -3.77). They spread 0.55 m, as the table puts the aircraft 0.6 to 1.2 degrees nose down; the mean is taken. H (the overwing escape) is measured to the wing under the exit, not its sill, and isn't used."
   }
  ],
  "fuselage": {
@@ -424,6 +424,13 @@
     [3.222, 0.451],
     [2.567, 0.467]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -3.49,
+  "legs": [
+   {"kind": "nose", "x": 4.55, "y": 0, "wheels": 2, "spacing": 0.42, "tire": [0.686, 0.216]},
+   {"kind": "main", "x": 17.32, "y": 3.365, "wheels": 2, "spacing": 0.87, "tire": [1.067, 0.406]}
   ]
  },
  "checks": [

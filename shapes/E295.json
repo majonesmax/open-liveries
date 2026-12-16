@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.embraer.com/media/vmsjxvk5/e-jets-e2_apm_e-jetse2.pdf",
-   "title": "Embraer, E-Jets E2 Airport Planning Manual (APM 5824 Rev 25, Nov 29/24), Section 02, Figure 2.2 General Aircraft Dimensions (E195-E2); Figure 2.20 cabin cross-section",
+   "title": "Embraer, E-Jets E2 Airport Planning Manual (APM 5824 Rev 25, Nov 29/24), Section 02, Figure 2.2 General Aircraft Dimensions (E195-E2); Figure 2.20 cabin cross-section; Figure 2.6 Aircraft Ground Clearances, Table 2.8 (+20 °C); Section 07, Figure 7.2 Footprint",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/e295/); the figures are the aircraft's measurements, not a copy of the drawing. The front view is drawn at 1.17 times the side's scale and is brought to it from its printed span."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/e295/); the figures are the aircraft's measurements, not a copy of the drawing. The front view is drawn at 1.17 times the side's scale and is brought to it from its printed span. Gear (2026-12-15): Figure 2.2 prints the nose gear 4.55 m from the nose, the 15.71 m wheelbase and the 6.73 m track; Figure 7.2 (Footprint) prints 15.7 m and 6.73 m, the nose wheels 0.41 m apart and the main wheels 0.87 m, the nose tires H27 x 8.5R12 and the main tires H42 x 16.0R20. The ground (-3.49 m) is the mean of eight parts less Table 2.8's clearances (Figure 2.6, at +20 °C; the middle of each part's range over every weight and CG listed): the nose tip B (2.36 m: -3.23), the forward passenger and cargo doors' sills D (2.86 m: -3.32) and E (1.81 m: -3.42), the nacelle's low point F (0.49 m: -3.44), the wing tip G (3.95 m: -3.37), the aft cargo and passenger doors' sills J (2.15 m: -3.68) and L (3.23 m: -3.69) and the fin's tip M (10.57 m: -3.77). They spread 0.55 m, as the table puts the aircraft 0.4 to 0.9 degree nose down; the mean is taken. H (the overwing escape) is measured to the wing under the exit and isn't used. Table 2.8's E, F, H, J, L and M columns repeat Table 2.5's (the E190-E2's) row for row."
   }
  ],
  "fuselage": {
@@ -430,6 +430,13 @@
     [3.227, 0.456],
     [2.566, 0.473]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -3.49,
+  "legs": [
+   {"kind": "nose", "x": 4.55, "y": 0, "wheels": 2, "spacing": 0.41, "tire": [0.686, 0.216]},
+   {"kind": "main", "x": 20.26, "y": 3.365, "wheels": 2, "spacing": 0.87, "tire": [1.067, 0.406]}
   ]
  },
  "checks": [

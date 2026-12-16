@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/777X_Rev_G.pdf",
-   "title": "Boeing, 777-9 Airplane Characteristics for Airport Planning (D6-86073 Rev G, September 2025, preliminary information), 2.2.1 General Dimensions: Model 777-9",
+   "title": "Boeing, 777-9 Airplane Characteristics for Airport Planning (D6-86073 Rev G, September 2025, preliminary information), 2.2.1 General Dimensions: Model 777-9; 2.3.1 Ground Clearances: Model 777-9; 7.2.1 Landing Gear Footprint: Model 777-9",
    "accessed": "2026-11-15",
-   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b779/); the figures are the aircraft's measurements, not a copy of the drawing. Boeing marks the document preliminary (the type isn't yet certified), so the confidence is medium. The wing is drawn with its folding tips extended, as flown (71.76 m; 64.85 m folded on the ground). The sheet draws the cabin windows; those behind the wing's lines and one behind a dimension line are placed at the drawing's own window pitch. Engine out from the centerline: the plan's printed 10.64 m. Door 3, hidden by the flaps on 2.2.1, is from the door table (2.7.1), which also puts the three lower cargo doors on the right. The cockpit panes are the 777-300ER's (the 777X keeps the 777's flight deck): the sheet's windshield is drawn too small and low to meet its twin over the nose."
+   "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b779/); the figures are the aircraft's measurements, not a copy of the drawing. Boeing marks the document preliminary (the type isn't yet certified), so the confidence is medium. The wing is drawn with its folding tips extended, as flown (71.76 m; 64.85 m folded on the ground). The sheet draws the cabin windows; those behind the wing's lines and one behind a dimension line are placed at the drawing's own window pitch. Engine out from the centerline: the plan's printed 10.64 m. Door 3, hidden by the flaps on 2.2.1, is from the door table (2.7.1), which also puts the three lower cargo doors on the right. The cockpit panes are the 777-300ER's (the 777X keeps the 777's flight deck): the sheet's windshield is drawn too small and low to meet its twin over the nose. Gear (2026-12-15): the nose gear 5.89 m from the nose (19 ft 4 in), the 32.33 m wheelbase (to the bogie's middle axle, as 7.2.1 draws it) and 10.82 m track from 2.2.1; 7.2.1's tire sizes (43x17.5R17 nose, 52x21.0R22 main) and spacings (0.78 m nose, 1.40 m main across, 1.45 m between axles and 2.93 m first to last on the six-wheel bogie), the 777-300ER's. The ground is 5.70 m below the centerline: the mean of 2.3.1's crown (A), nacelle bottom (F), extended wingtip (K), tailplane tip (P) and fin tip (Q) heights (middles of their minimum and maximum) less each part's height in the shape: 5.52, 5.63, 5.39, 5.97 and 5.96 m. They spread as the 777-300ER's do (its mean 5.71 m), the aft parts reading lower."
   }
  ],
  "fuselage": {
@@ -774,6 +774,13 @@
     [2.469, 0.382],
     [2.446, 0.405]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -5.7,
+  "legs": [
+   {"kind": "nose", "x": 5.89, "y": 0, "wheels": 2, "spacing": 0.78, "tire": [1.092, 0.445]},
+   {"kind": "main", "x": 38.22, "y": 5.41, "wheels": 6, "spacing": 1.4, "tandem": 2.93, "tire": [1.321, 0.533]}
   ]
  },
  "checks": [

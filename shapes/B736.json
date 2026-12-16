@@ -7,9 +7,9 @@
   "sources": [
     {
       "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737NG_REV_C.pdf",
-      "title": "Boeing, 737-600/-700/-800/-900 Airplane Characteristics for Airport Planning (D6-58325-7 Rev C, October 2025), 2.2.1 General Dimensions: Model 737-600",
+      "title": "Boeing, 737-600/-700/-800/-900 Airplane Characteristics for Airport Planning (D6-58325-7 Rev C, October 2025), 2.2.1 General Dimensions: Model 737-600; 2.3.1 Ground Clearances: Model 737-600, -700, -700C; 7.2.1 Landing Gear Footprint: Model Advanced 737-600, -700, -800, -800BCF, -900, -900ER, With and Without Winglets",
       "accessed": "2026-11-15",
-      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b736/); the figures are the aircraft's measurements, not a copy of the drawing. Plain wing tips, as the sheet draws them (few 737-600s carry winglets). The drawing has no cabin windows: they're placed at the 737's frame pitch on the overwing exit, at the 737-800's height. The eyebrow windows are left out, as on the 737-700 and -800. The side view draws the engine's inlet lip 9.08 m from the nose where the sheet prints 8.84 m (its plan view draws it at 9.38 m): the nacelle is moved 0.24 m forward to the printed figure (build.py, as for any inlet more than 1.5% off). This sheet also draws the fin about 0.3 m further aft on the tail cone than the 737-700W's sheet does; kept as drawn."
+      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b736/); the figures are the aircraft's measurements, not a copy of the drawing. Plain wing tips, as the sheet draws them (few 737-600s carry winglets). The drawing has no cabin windows: they're placed at the 737's frame pitch on the overwing exit, at the 737-800's height. The eyebrow windows are left out, as on the 737-700 and -800. The side view draws the engine's inlet lip 9.08 m from the nose where the sheet prints 8.84 m (its plan view draws it at 9.38 m): the nacelle is moved 0.24 m forward to the printed figure (build.py, as for any inlet more than 1.5% off). This sheet also draws the fin about 0.3 m further aft on the tail cone than the 737-700W's sheet does; kept as drawn. Gear (2026-12-15): the nose gear 4.09 m from the nose (13 ft 5 in), the 11.23 m wheelbase (36 ft 10 in) and 5.72 m track (18 ft 9 in) from 2.2.1; 7.2.1's tire sizes for the 737-600 (27 x 7.75-15 nose, H43.5 x 16.0-21 main; the H44.5 x 16.5-21 is an option) and spacings (0.41 m nose, 0.86 m main). The ground is 3.27 m below the centerline: the mean of 2.3.1's top of fuselage, engine, wingtip, stabilizer and vertical tail heights for the 737-600 (middles of their OEW and MTW figures; the table prints no fuselage bottom) less each part's height in the shape. They spread 0.56 m, from 2.93 m (the fin) to 3.49 m (the crown); without the fin the mean is 3.35 m. As on the 737-700, the shape's fin stands 7.67 m over its crown where the table puts 7.12 m between them, so the fin is likely drawn tall. The doors aren't used."
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:S2-AFL_Boeing_737-83N_Biman_Bangladesh_Airlines_Head_On_(9545564071).jpg",
@@ -365,6 +365,13 @@
         [2.321, 0.681],
         [2.354, 0.714]
       ]
+    ]
+  },
+  "gear": {
+    "ground": -3.27,
+    "legs": [
+      {"kind": "nose", "x": 4.09, "y": 0, "wheels": 2, "spacing": 0.41, "tire": [0.686, 0.197]},
+      {"kind": "main", "x": 15.32, "y": 2.86, "wheels": 2, "spacing": 0.86, "tire": [1.105, 0.406]}
     ]
   },
   "checks": [

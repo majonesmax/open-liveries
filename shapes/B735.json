@@ -7,9 +7,9 @@
   "sources": [
     {
       "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737CL_REV_E.pdf",
-      "title": "Boeing, 737-100/-200/-300/-400/-500 Airplane Characteristics for Airport Planning (D6-58325-6 Rev E, November 2023), 2.2.6 General Dimensions: Model 737-500",
+      "title": "Boeing, 737-100/-200/-300/-400/-500 Airplane Characteristics for Airport Planning (D6-58325-6 Rev E, November 2023), 2.2.6 General Dimensions: Model 737-500; 2.3.2 Ground Clearances: Model 737-300, -400, -500; 7.2.4 Landing Gear Footprint: Model Advanced 737-300, -400, -500",
       "accessed": "2026-11-15",
-      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b735/); the figures are the aircraft's measurements, not a copy of the drawing. The 737-300's points moved by the fuselage plugs, then snapped onto this sheet. Plain wing tips, as the sheet draws them. The sheet draws the cabin windows; the one behind the wing's line in the drawing is placed at its own position. The side view draws the fuselage 3.93 m tall (line centres) where the sheet prints 4.01 m and the front view draws 3.99 m, so the shape is fit to the printed height (fit_height.py). The side view draws the engine's inlet lip 8.94 m from the nose and the plan view 9.63 m; the sheet prints 9.35 m (the 737-300, -400 and -500 sheets all draw the plan's nacelle 0.69 m further back than the side's). The nacelle is moved 0.41 m back to the printed figure (build.py, as for any inlet more than 1.5% off); the wing stays where the plan draws it. Confidence medium for the views' disagreement."
+      "note": "Dimensions and outlines read off the side, plan and front views (tools/trace/b735/); the figures are the aircraft's measurements, not a copy of the drawing. The 737-300's points moved by the fuselage plugs, then snapped onto this sheet. Plain wing tips, as the sheet draws them. The sheet draws the cabin windows; the one behind the wing's line in the drawing is placed at its own position. The side view draws the fuselage 3.93 m tall (line centres) where the sheet prints 4.01 m and the front view draws 3.99 m, so the shape is fit to the printed height (fit_height.py). The side view draws the engine's inlet lip 8.94 m from the nose and the plan view 9.63 m; the sheet prints 9.35 m (the 737-300, -400 and -500 sheets all draw the plan's nacelle 0.69 m further back than the side's). The nacelle is moved 0.41 m back to the printed figure (build.py, as for any inlet more than 1.5% off); the wing stays where the plan draws it. Confidence medium for the views' disagreement. Gear (2026-12-15): the nose gear 4.09 m from the nose (13 ft 5 in), the 11.07 m wheelbase (36 ft 4 in; 7.2.4 prints 11.08 m) and 5.23 m track from 2.2.6; 7.2.4's standard tire sizes (27 x 7.75-15 nose, H40 x 14.5-19 main) and spacings (0.41 m nose, 0.77 m main). The ground is 3.04 m below the centerline: the mean of 2.3.2's top of fuselage, bottom of fuselage, engine, wingtip, stabilizer and vertical tail heights (middles of their OEW and MTW figures) less each part's height in the shape, which spread 0.26 m, from 2.92 m (the fin) to 3.18 m (the crown), as on the 737-300. The doors aren't used."
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-300_front_view.svg",
@@ -374,6 +374,13 @@
         [2.329, 0.687],
         [2.354, 0.711]
       ]
+    ]
+  },
+  "gear": {
+    "ground": -3.04,
+    "legs": [
+      {"kind": "nose", "x": 4.09, "y": 0, "wheels": 2, "spacing": 0.41, "tire": [0.686, 0.197]},
+      {"kind": "main", "x": 15.16, "y": 2.615, "wheels": 2, "spacing": 0.77, "tire": [1.016, 0.368]}
     ]
   },
   "checks": [

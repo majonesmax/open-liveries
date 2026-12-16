@@ -9,9 +9,9 @@
  "sources": [
   {
    "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/777X_Rev_G.pdf",
-   "title": "Boeing, 777-9 Airplane Characteristics for Airport Planning (D6-86073 Rev G, September 2025, preliminary information), 2.2.1 General Dimensions: Model 777-9, and 2.7.1 Door Locations",
+   "title": "Boeing, 777-9 Airplane Characteristics for Airport Planning (D6-86073 Rev G, September 2025, preliminary information), 2.2.1 General Dimensions: Model 777-9, and 2.7.1 Door Locations; 2.3.1 Ground Clearances: Model 777-9; 7.2.1 Landing Gear Footprint: Model 777-9",
    "accessed": "2026-11-15",
-   "note": "The outlines are the 777-9's (shapes/B779.json, tools/trace/b779/) with the 777-8's two fuselage plugs taken out (tools/trace/b778/): the same wing, GE9X nacelles, tail and fuselage section, which every Boeing 777-8 source says it shares. Its door table (2.7.1) places door 3 (42.72 m on the 777-9), which the sheet's side view hides behind the flaps. Fuselage height, width, tailplane span and engine position are the 777-9's printed figures. Its table puts all three lower cargo doors, the bulk door included, on the right (as D6-58329-2's 777-200LR/-300ER cargo-door figure draws them)."
+   "note": "The outlines are the 777-9's (shapes/B779.json, tools/trace/b779/) with the 777-8's two fuselage plugs taken out (tools/trace/b778/): the same wing, GE9X nacelles, tail and fuselage section, which every Boeing 777-8 source says it shares. Its door table (2.7.1) places door 3 (42.72 m on the 777-9), which the sheet's side view hides behind the flaps. Fuselage height, width, tailplane span and engine position are the 777-9's printed figures. Its table puts all three lower cargo doors, the bulk door included, on the right (as D6-58329-2's 777-200LR/-300ER cargo-door figure draws them). Gear (2026-12-15): no planning document prints the 777-8 yet. Both brochures print its wheelbase as 28.6 m (93 ft 10 in; the 2015 brochure's 777-8X, the 777-8F's), the 777-9's 32.33 m less this shape's forward plug (3.74 m). The nose gear stays 5.89 m from the nose (the 2015 brochure: it \"remains the same\"), so the main bogie's middle axle is 34.49 m from the nose. Track 10.82 m (35 ft 6 in, the 777-8F brochure's E, as the 777-9's 2.2.1). Tires: 43x17.5R17 nose and 52x21R22 main (the 2015 brochure's 777X footprint; the 777-8F brochure prints 52.5x21.0R23 main tires for the freighter). The spacings (0.78 m nose, 1.40 m across, 2.93 m first to last axle) and the ground (5.70 m below the centerline) are the 777-9's (D6-86073 7.2.1 and 2.3.1), whose crown, nacelle, wingtip, tailplane and fin stand at the same heights in this shape. The 2015 brochure's estimated maximum tail height (19.5 m, against the 777-9X's 19.7 m) hints the 777-8 sits up to 0.2 m lower at the tail; not used."
   },
   {
    "url": "https://www.boeing.com/resources/boeingdotcom/commercial/airports/acaps/777_8F_Brochure.pdf",
@@ -27,7 +27,7 @@
   },
   {
    "url": "https://web.archive.org/web/20230213094036/https://www.boeing.com/resources/boeingdotcom/commercial/airports/acaps/777Xbrochure.pdf",
-   "title": "Boeing, 777X Airport Compatibility Brochure (May 2015, preliminary), 777-8X general arrangement and servicing arrangement",
+   "title": "Boeing, 777X Airport Compatibility Brochure (May 2015, preliminary), 777-8X general arrangement and servicing arrangement, 777X landing gear footprint",
    "accessed": "2026-11-15",
    "note": "The 777-8 as first designed (69.8 m, 1.07 m shorter behind the wing than today's; the same 93 ft 10 in wheelbase). Its servicing plan places door 2 at its passenger bridge (about 19.3 m from the nose) and draws door tabs on both sides at about 38.9, 43.2 and 54.9 m: the 777-9's door 3, optional exit and door 4 with the plugs out, so the forward plug is ahead of door 2 and the aft one between door 3 and the exit. Read off a small plan view, to about 0.3 m. The door positions here follow from that, not from a 777-8 door table (none is published): confidence low."
   }
@@ -782,6 +782,13 @@
     [2.469, 0.382],
     [2.446, 0.405]
    ]
+  ]
+ },
+ "gear": {
+  "ground": -5.7,
+  "legs": [
+   {"kind": "nose", "x": 5.89, "y": 0, "wheels": 2, "spacing": 0.78, "tire": [1.092, 0.445]},
+   {"kind": "main", "x": 34.49, "y": 5.41, "wheels": 6, "spacing": 1.4, "tandem": 2.93, "tire": [1.321, 0.533]}
   ]
  },
  "checks": [
