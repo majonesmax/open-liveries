@@ -3,6 +3,27 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.17
+
+Compared with 2026.12.16. Totals: 472 schemes (452 drawn) from 229 airlines. 1759 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Adds 7 schemes:
+  - `BBC/standard` Biman Bangladesh Airlines (2010)
+  - `CMA/standard` CMA CGM Air Cargo
+  - `CTN/standard` Croatia Airlines
+  - `DTR/standard` DAT
+  - `RWD/standard` RwandAir
+  - `RXI/standard` Riyadh Air
+  - `WFL/standard` World2Fly
+- Changes 1 scheme (the fields that differ):
+  - `EIN/retro-1960s` Retro 1960s (75th anniversary): drawnOn, finish, description, sources, notes, palette, fuselage, fin, wings, stabilizer, winglets, engines, logos, titles (now drawn)
+
+### Docs and tools
+
+- Changes `README.md`.
+
 ## 2026.12.16
 
 Compared with 2026.12.15.4. Totals: 465 schemes (444 drawn) from 222 airlines. 1751 tagged airframes. 89 shapes.

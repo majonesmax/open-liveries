@@ -5,17 +5,1604 @@
   "name": "Retro 1960s (75th anniversary)",
   "kind": "retro",
   "confidence": "high",
-  "description": "Fuselage: White upper fuselage, light gray/silver lower fuselage. Cheatlines: A thin dark-green cheatline through the window line nose to tail. Tail: White fin with several horizontal dark-green stripes and a green shamrock in a white circle. Engines: Gray/white. Winglets: Wingtip fences (approximate). Titles: 'AER LINGUS · IRISH INTERNATIONAL' in small dark-green capitals above the forward windows; small Irish flag. Artwork: none. Colors hex: approximate.",
+  "drawnOn": "A320",
+  "from": "2011-03",
+  "finish": "metallic",
+  "description": "Aer Lingus's 1965-81 look on A320 EI-DVM 'St Colmán', painted for the airline's 75th anniversary. Fuselage: white upper body over a silver-grey lower body, split by a near-black window band about half a metre deep with a white line under it; forward the band narrows and wraps right across the nose under the windscreen, ending at a black radome tip on a white nose; aft it runs to the tail cone. Tail: white fin with six level near-black stripes across it, cut round a white disc carrying the green shamrock, high and toward the trailing edge. Engines: white fan cowls with teal inlet cowls (since about 2023; white before). Titles: 'AER LINGUS' in near-black and 'IRISH INTERNATIONAL' in olive green, italic extended capitals above the windows, with a slanted Irish tricolour after them; 'EI-DVM' in white in the band behind the aft door.",
   "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EI-DVM_(53411676857).jpg",
+      "title": "EI-DVM (53411676857) (CC BY-SA 2.0, Alec Wilson)",
+      "accessed": "2026-12-17",
+      "note": "Left side, side-on on the runway at Birmingham, 2023-12-21: fitted to shapes/A320.json (nose, tail, fin tip, both doors, first and last window). The band, the white line under it and the grey's top edge, the titles, flag, registration, 'AIRBUS A320' and the fin's stripes and disc probed on it (tools/photo_trace.py). Main left-side source; the engine's teal inlet cowl."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EI-DVM_Aer_Lingus_Airbus_A320-214,_cn_4634_landing_at_Schiphol_(AMS_-_EHAM),_Netherlands_pic4.JPG",
+      "title": "EI-DVM Aer Lingus Airbus A320-214, cn 4634 landing at Schiphol, pic4 (public domain, Alf van Beem)",
+      "accessed": "2026-12-17",
+      "note": "Right side, level, 2017-03-30: flipped nose-left and fitted to shapes/A320.json (doors within 15 px). Band, nose, fin stripes and disc probed on it; the right side's title order (AER LINGUS aft, the flag forward) and positions."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EI-DVM_A320_Aerlingus_retrojet_(8557113489).jpg",
+      "title": "EI-DVM A320 Aerlingus retrojet (8557113489) (CC BY-SA 2.0, Maarten Visser)",
+      "accessed": "2026-12-17",
+      "note": "Right side close up from the door to the nose, 2013-01-02: the band against the windows (7 px above and below a 51 px window: the band 0.41-0.92 m above the centreline, the grey from 0.12 m), the band narrowing to the nose under the windscreen, the white radome with its black tip, colours sampled."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EI-DVM_Aer_Lingus_Airbus_A320-214,_cn_4634_landing_at_Schiphol_(AMS_-_EHAM),_Netherlands_pic1.JPG",
+      "title": "EI-DVM Aer Lingus Airbus A320-214, cn 4634 landing at Schiphol, pic1 (public domain, Alf van Beem)",
+      "accessed": "2026-12-17",
+      "note": "Head-on, 2017-03-30: the band runs right across the nose under the windscreen, its lower edge touching the black radome tip; white round the tip, the grey only from the chin down."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EI-DVM_A320_Aer_Lingus_retro_scheme_(9467277498).jpg",
+      "title": "EI-DVM A320 Aer Lingus retro scheme (9467277498) (CC BY 2.0, Mark Harkin)",
+      "accessed": "2026-12-17",
+      "note": "Left side from ahead, 2013-07-23: the band's wrap round the nose and the black tip (about 0.9 m across) in three-quarter view."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EI-DVM_-_Airbus_A320_-_Aer_Lingus.jpg",
+      "title": "EI-DVM - Airbus A320 - Aer Lingus (CC0, Dylan Agbagni)",
+      "accessed": "2026-12-17",
+      "note": "Right side from behind in sun, 2024-06-25: the fin's six stripes and disc close up, the shamrock's leaves and stem; the right engine's inlet cowl teal over a white fan cowl; colours sampled in daylight (the band and stripes read black)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EI-DVM_A320_Aer_Lingus_SCQ_03.jpg",
+      "title": "EI-DVM A320 Aer Lingus SCQ 03 (CC BY-SA 4.0, Bene Riobó)",
+      "accessed": "2026-12-17",
+      "note": "Right side parked at Santiago, 2014-09-13: the right side's title span and flag checked against the doors (the nose and tail cone hidden, so not fitted)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EI-DVM_Airbus_A320-214_A320_-_EIN_%22Retro%22_(29538583365).jpg",
+      "title": "EI-DVM Airbus A320-214 A320 - EIN \"Retro\" (29538583365) (CC BY-SA 2.0, flybyeigenheer)",
+      "accessed": "2026-12-17",
+      "note": "Left side at Geneva, 2016-08-31: 'AER LINGUS' darker than the olive 'IRISH INTERNATIONAL'; the title's length; a small round decal ahead of the title then, gone by 2017."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EI-DVM,_Airbus_A320_of_Aer_Lingus_at_Manchester_Airport,_2017_-_24190740847.jpg",
+      "title": "EI-DVM, Airbus A320 of Aer Lingus at Manchester Airport, 2017 (CC BY-SA 2.0, Riik@mctr)",
+      "accessed": "2026-12-17",
+      "note": "Left side, 2017-12-14: the title's start and length against the doors; white engine inlets then."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EI-DVM-AerLingus-EGCC.jpg",
+      "title": "EI-DVM-AerLingus-EGCC (CC BY 4.0, Oscaracton)",
+      "accessed": "2026-12-17",
+      "note": "Right side at Manchester, 2026-05-17: the scheme still worn as drawn (distant)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Aer_Lingus_Logo_(1965_-_1981).jpg",
+      "title": "Aer Lingus Logo (1965 - 1981) (public domain, from a 1970 bag tag)",
+      "accessed": "2026-12-17",
+      "note": "The 1965 mark the tail recalls: the shamrock in a white disc over horizontal stripes. Reference for the mark's drawing."
+    },
     {
       "url": "https://airlinegeeks.com/2024/05/10/livery-of-the-week-aer-lingus-retro-scheme/",
       "accessed": "2026-11-12"
     },
     {
-      "url": "https://commons.wikimedia.org/wiki/Category:EI-DVM_(aircraft)",
-      "accessed": "2026-11-12"
+      "url": "https://commons.wikimedia.org/wiki/File:EI-DVM_A320_Aer_Lingus_SCQ_02.jpg",
+      "title": "EI-DVM A320 Aer Lingus SCQ 02 (CC BY-SA 4.0, Bene Riobó)",
+      "accessed": "2026-12-17",
+      "note": "Right side from ahead and below, close, 2014-09-13: the band's wrap under the windscreen to the black tip, the flag ahead of the title, white engines then; faint green 'Aer Lingus' and shamrock lettering under the left wing root (not drawn)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EI-DVM_A320_Aer_Lingus_SCQ.jpg",
+      "title": "EI-DVM A320 Aer Lingus SCQ (CC BY-SA 4.0, Bene Riobó)",
+      "accessed": "2026-12-17",
+      "note": "Right side from below in sun, 2017-04-13: the band and fin stripes a very dark green there, near-black elsewhere; silver belly."
     }
   ],
-  "notes": "Common at UK airports.",
-  "from": "2011-03"
+  "notes": "Measured on the left from a 2023 photo and on the right from a 2017 one, each fitted to shapes/A320.json, and checked against a 2013 close-up of the nose, a 2017 head-on and 2024 and 2026 photos; the design hasn't changed since 2012. The band's edges and the grey's top through the cabin are level lines measured against the windows on the close-up (band 0.41-0.92 m above the centreline, grey from 0.12 m) and converted to fuselage y on the A320; the fits read 0.1-0.15 m low there, so they were used for the nose and the aft taper, not for the band's height. The band and fin stripes are a very dark green that reads black in most photos (sampled #0A0C10 in 2024 sun, #202422 to #37433E in 2014 and 2017 sun): drawn #1C2421. The fin's stripes are level (constant fin y) and stop round a disc of white about 2.3 m across, centred at fin x 0.6, y 0.46; the stripes' x ends round it are computed on the A320's fin. The titles are given per side: on the right the order runs the other way (flag, IRISH INTERNATIONAL, AER LINGUS from the nose) and the block starts 1.5 m further aft, and its gap between the words is narrower (0.4 m against 0.7 m). The flag is the same picture on both sides (green on the viewer's left), so green is forward on the left and aft on the right. The engines' inlet cowls were white until at least 2019 and are teal in 2023 (left engine) and 2024 (right engine): drawn teal; the 2026 photo is too distant to tell. Not drawn: the name 'St Colmán' under the cockpit, 'VM' on the nose gear doors, the small Airbus emblem, a small round decal ahead of the left title seen only in 2016, faint green 'Aer Lingus' lettering with a shamrock under the left wing root in a 2014 photo (none in 2013; current state unknown), 'EI-DVM' under the left wing.",
+  "palette": {
+    "white": {
+      "hex": "#F2F3F5",
+      "official": false
+    },
+    "silver": {
+      "hex": "#B5BAC0",
+      "name": "silver-grey lower body",
+      "official": false
+    },
+    "band": {
+      "hex": "#1C2421",
+      "name": "very dark green (reads near-black)",
+      "official": false
+    },
+    "olive": {
+      "hex": "#5F7346",
+      "name": "olive green of 'IRISH INTERNATIONAL'",
+      "official": false
+    },
+    "shamrock": {
+      "hex": "#3F5B30",
+      "name": "shamrock green",
+      "official": false
+    },
+    "flagGreen": {
+      "hex": "#169B62",
+      "official": false
+    },
+    "flagOrange": {
+      "hex": "#FF883E",
+      "official": false
+    },
+    "teal": {
+      "hex": "#006272",
+      "name": "Aer Lingus teal (inlet cowls)",
+      "official": false
+    },
+    "nose": {
+      "hex": "#1A1A1C",
+      "name": "black radome tip",
+      "official": false
+    },
+    "stab": {
+      "hex": "#D3D7DC",
+      "name": "light grey tailplane",
+      "official": false
+    }
+  },
+  "fuselage": {
+    "base": "silver",
+    "areas": [
+      {
+        "name": "white upper body, down to the grey's top (0.12 m above the centreline through the cabin, curving down to the chin forward)",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            -1
+          ],
+          [
+            0.0059,
+            -1
+          ],
+          [
+            0.0063,
+            -0.53
+          ],
+          [
+            0.0105,
+            -0.34
+          ],
+          [
+            0.015,
+            -0.19
+          ],
+          [
+            0.021,
+            -0.11
+          ],
+          [
+            0.028,
+            -0.035
+          ],
+          [
+            0.035,
+            0.0
+          ],
+          [
+            0.048,
+            0.0
+          ],
+          [
+            0.06,
+            0.01
+          ],
+          [
+            0.071,
+            0.03
+          ],
+          [
+            0.09,
+            0.05
+          ],
+          [
+            0.1065,
+            0.06
+          ],
+          [
+            0.1597,
+            0.043
+          ],
+          [
+            0.2396,
+            0.042
+          ],
+          [
+            0.3726,
+            0.04
+          ],
+          [
+            0.5057,
+            0.037
+          ],
+          [
+            0.6388,
+            0.034
+          ],
+          [
+            0.7187,
+            -0.005
+          ],
+          [
+            0.7586,
+            -0.055
+          ],
+          [
+            0.7852,
+            -0.099
+          ],
+          [
+            0.8118,
+            -0.148
+          ],
+          [
+            0.8384,
+            -0.202
+          ],
+          [
+            0.8651,
+            -0.276
+          ],
+          [
+            0.8917,
+            -0.391
+          ],
+          [
+            0.9183,
+            -0.576
+          ],
+          [
+            0.9369,
+            -0.893
+          ],
+          [
+            0.9381,
+            -1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "near-black window band, over the crown ahead of the windscreen and round the nose to the tail cone",
+        "color": "band",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            0.0521,
+            1
+          ],
+          [
+            0.0612,
+            0.645
+          ],
+          [
+            0.0745,
+            0.517
+          ],
+          [
+            0.0852,
+            0.453
+          ],
+          [
+            0.0932,
+            0.41
+          ],
+          [
+            0.1011,
+            0.375
+          ],
+          [
+            0.1118,
+            0.346
+          ],
+          [
+            0.1224,
+            0.328
+          ],
+          [
+            0.1597,
+            0.302
+          ],
+          [
+            0.2396,
+            0.3
+          ],
+          [
+            0.3726,
+            0.298
+          ],
+          [
+            0.5057,
+            0.295
+          ],
+          [
+            0.6388,
+            0.291
+          ],
+          [
+            0.7187,
+            0.266
+          ],
+          [
+            0.7586,
+            0.232
+          ],
+          [
+            0.7852,
+            0.204
+          ],
+          [
+            0.8118,
+            0.178
+          ],
+          [
+            0.8384,
+            0.153
+          ],
+          [
+            0.8651,
+            0.122
+          ],
+          [
+            0.8917,
+            0.079
+          ],
+          [
+            0.9183,
+            0.027
+          ],
+          [
+            0.9369,
+            -0.022
+          ],
+          [
+            0.9529,
+            -0.072
+          ],
+          [
+            0.9662,
+            -0.125
+          ],
+          [
+            0.9795,
+            -0.21
+          ],
+          [
+            0.9902,
+            -0.334
+          ],
+          [
+            1.0,
+            -0.577
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            0.9657,
+            -1
+          ],
+          [
+            0.9529,
+            -0.602
+          ],
+          [
+            0.9369,
+            -0.441
+          ],
+          [
+            0.9183,
+            -0.321
+          ],
+          [
+            0.8917,
+            -0.207
+          ],
+          [
+            0.8651,
+            -0.126
+          ],
+          [
+            0.8384,
+            -0.071
+          ],
+          [
+            0.8118,
+            -0.029
+          ],
+          [
+            0.7852,
+            0.011
+          ],
+          [
+            0.7586,
+            0.048
+          ],
+          [
+            0.7187,
+            0.092
+          ],
+          [
+            0.6388,
+            0.125
+          ],
+          [
+            0.5057,
+            0.129
+          ],
+          [
+            0.3726,
+            0.131
+          ],
+          [
+            0.2396,
+            0.133
+          ],
+          [
+            0.1597,
+            0.135
+          ],
+          [
+            0.1224,
+            0.154
+          ],
+          [
+            0.105,
+            0.155
+          ],
+          [
+            0.09,
+            0.165
+          ],
+          [
+            0.072,
+            0.18
+          ],
+          [
+            0.06,
+            0.2
+          ],
+          [
+            0.047,
+            0.27
+          ],
+          [
+            0.04,
+            0.34
+          ],
+          [
+            0.034,
+            0.385
+          ],
+          [
+            0.028,
+            0.41
+          ],
+          [
+            0.022,
+            0.43
+          ],
+          [
+            0.0165,
+            0.46
+          ],
+          [
+            0.0115,
+            0.5
+          ],
+          [
+            0.0085,
+            0.6
+          ],
+          [
+            0.0065,
+            0.72
+          ],
+          [
+            0,
+            0.75
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "flag: green (left side, forward)",
+        "color": "flagGreen",
+        "side": "left",
+        "points": [
+          [
+            0.432,
+            0.369
+          ],
+          [
+            0.44,
+            0.369
+          ],
+          [
+            0.4446,
+            0.476
+          ],
+          [
+            0.4367,
+            0.476
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          2,
+          6
+        ]
+      },
+      {
+        "name": "flag: orange (left side, aft)",
+        "color": "flagOrange",
+        "side": "left",
+        "points": [
+          [
+            0.4453,
+            0.369
+          ],
+          [
+            0.4533,
+            0.369
+          ],
+          [
+            0.4579,
+            0.476
+          ],
+          [
+            0.45,
+            0.476
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          2,
+          6
+        ]
+      },
+      {
+        "name": "flag: orange (right side, forward)",
+        "color": "flagOrange",
+        "side": "right",
+        "points": [
+          [
+            0.1676,
+            0.374
+          ],
+          [
+            0.1755,
+            0.374
+          ],
+          [
+            0.1709,
+            0.482
+          ],
+          [
+            0.1629,
+            0.483
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          2,
+          6
+        ]
+      },
+      {
+        "name": "flag: green (right side, aft)",
+        "color": "flagGreen",
+        "side": "right",
+        "points": [
+          [
+            0.1809,
+            0.374
+          ],
+          [
+            0.1888,
+            0.374
+          ],
+          [
+            0.1842,
+            0.482
+          ],
+          [
+            0.1762,
+            0.482
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          2,
+          6
+        ]
+      }
+    ],
+    "radome": {
+      "color": "nose",
+      "to": 0.0065
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "stripe 1 of 6 (top down), notched by the disc",
+        "color": "band",
+        "points": [
+          [
+            -0.05,
+            0.631,
+            1
+          ],
+          [
+            0.2602,
+            0.631,
+            1
+          ],
+          [
+            0.2786,
+            0.6397
+          ],
+          [
+            0.3006,
+            0.6469
+          ],
+          [
+            0.326,
+            0.6526
+          ],
+          [
+            0.3544,
+            0.6567
+          ],
+          [
+            0.3857,
+            0.6592
+          ],
+          [
+            0.4192,
+            0.66
+          ],
+          [
+            0.4546,
+            0.6592
+          ],
+          [
+            0.4913,
+            0.6567
+          ],
+          [
+            0.5289,
+            0.6526
+          ],
+          [
+            0.5667,
+            0.6469
+          ],
+          [
+            0.6043,
+            0.6397
+          ],
+          [
+            0.6411,
+            0.631,
+            1
+          ],
+          [
+            1.05,
+            0.631,
+            1
+          ],
+          [
+            1.05,
+            0.695,
+            1
+          ],
+          [
+            -0.05,
+            0.695,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          5
+        ],
+        "smooth": true
+      },
+      {
+        "name": "stripe 2 of 6 (top down), ahead of the disc",
+        "color": "band",
+        "points": [
+          [
+            -0.05,
+            0.5454,
+            1
+          ],
+          [
+            0.2303,
+            0.5454,
+            1
+          ],
+          [
+            0.2275,
+            0.5534
+          ],
+          [
+            0.2254,
+            0.5614
+          ],
+          [
+            0.2241,
+            0.5694
+          ],
+          [
+            0.2237,
+            0.5774
+          ],
+          [
+            0.2244,
+            0.5854
+          ],
+          [
+            0.2263,
+            0.5934
+          ],
+          [
+            0.2296,
+            0.6014
+          ],
+          [
+            0.2346,
+            0.6094,
+            1
+          ],
+          [
+            -0.05,
+            0.6094,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          5
+        ],
+        "smooth": true
+      },
+      {
+        "name": "stripe 2 of 6 (top down), behind the disc",
+        "color": "band",
+        "points": [
+          [
+            0.8341,
+            0.5454,
+            1
+          ],
+          [
+            1.05,
+            0.5454,
+            1
+          ],
+          [
+            1.05,
+            0.6094,
+            1
+          ],
+          [
+            0.7109,
+            0.6094,
+            1
+          ],
+          [
+            0.7317,
+            0.6014
+          ],
+          [
+            0.7505,
+            0.5934
+          ],
+          [
+            0.7677,
+            0.5854
+          ],
+          [
+            0.7833,
+            0.5774
+          ],
+          [
+            0.7977,
+            0.5694
+          ],
+          [
+            0.8108,
+            0.5614
+          ],
+          [
+            0.823,
+            0.5534
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          5
+        ],
+        "smooth": true
+      },
+      {
+        "name": "stripe 3 of 6 (top down), ahead of the disc",
+        "color": "band",
+        "points": [
+          [
+            -0.05,
+            0.4598,
+            1
+          ],
+          [
+            0.2941,
+            0.4598,
+            1
+          ],
+          [
+            0.2861,
+            0.4678
+          ],
+          [
+            0.2784,
+            0.4758
+          ],
+          [
+            0.2712,
+            0.4838
+          ],
+          [
+            0.2643,
+            0.4918
+          ],
+          [
+            0.2578,
+            0.4998
+          ],
+          [
+            0.2518,
+            0.5078
+          ],
+          [
+            0.2462,
+            0.5158
+          ],
+          [
+            0.2412,
+            0.5238,
+            1
+          ],
+          [
+            -0.05,
+            0.5238,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          5
+        ],
+        "smooth": true
+      },
+      {
+        "name": "stripe 3 of 6 (top down), behind the disc",
+        "color": "band",
+        "points": [
+          [
+            0.9061,
+            0.4598,
+            1
+          ],
+          [
+            1.05,
+            0.4598,
+            1
+          ],
+          [
+            1.05,
+            0.5238,
+            1
+          ],
+          [
+            0.8598,
+            0.5238,
+            1
+          ],
+          [
+            0.8679,
+            0.5158
+          ],
+          [
+            0.8752,
+            0.5078
+          ],
+          [
+            0.8819,
+            0.4998
+          ],
+          [
+            0.8879,
+            0.4918
+          ],
+          [
+            0.8934,
+            0.4838
+          ],
+          [
+            0.8982,
+            0.4758
+          ],
+          [
+            0.9024,
+            0.4678
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          5
+        ],
+        "smooth": true
+      },
+      {
+        "name": "stripe 4 of 6 (top down), ahead of the disc",
+        "color": "band",
+        "points": [
+          [
+            -0.05,
+            0.3742,
+            1
+          ],
+          [
+            0.4025,
+            0.3742,
+            1
+          ],
+          [
+            0.3906,
+            0.3822
+          ],
+          [
+            0.379,
+            0.3902
+          ],
+          [
+            0.3679,
+            0.3982
+          ],
+          [
+            0.3571,
+            0.4062
+          ],
+          [
+            0.3467,
+            0.4142
+          ],
+          [
+            0.3367,
+            0.4222
+          ],
+          [
+            0.327,
+            0.4302
+          ],
+          [
+            0.3176,
+            0.4382,
+            1
+          ],
+          [
+            -0.05,
+            0.4382,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          5
+        ],
+        "smooth": true
+      },
+      {
+        "name": "stripe 4 of 6 (top down), behind the disc",
+        "color": "band",
+        "points": [
+          [
+            0.9127,
+            0.3742,
+            1
+          ],
+          [
+            1.05,
+            0.3742,
+            1
+          ],
+          [
+            1.05,
+            0.4382,
+            1
+          ],
+          [
+            0.9134,
+            0.4382,
+            1
+          ],
+          [
+            0.9152,
+            0.4302
+          ],
+          [
+            0.9164,
+            0.4222
+          ],
+          [
+            0.9171,
+            0.4142
+          ],
+          [
+            0.9173,
+            0.4062
+          ],
+          [
+            0.917,
+            0.3982
+          ],
+          [
+            0.9161,
+            0.3902
+          ],
+          [
+            0.9147,
+            0.3822
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          5
+        ],
+        "smooth": true
+      },
+      {
+        "name": "stripe 5 of 6 (top down), ahead of the disc",
+        "color": "band",
+        "points": [
+          [
+            -0.05,
+            0.2886,
+            1
+          ],
+          [
+            0.5717,
+            0.2886,
+            1
+          ],
+          [
+            0.5503,
+            0.2966
+          ],
+          [
+            0.5309,
+            0.3046
+          ],
+          [
+            0.5129,
+            0.3126
+          ],
+          [
+            0.4961,
+            0.3206
+          ],
+          [
+            0.4802,
+            0.3286
+          ],
+          [
+            0.4652,
+            0.3366
+          ],
+          [
+            0.4508,
+            0.3446
+          ],
+          [
+            0.437,
+            0.3526,
+            1
+          ],
+          [
+            -0.05,
+            0.3526,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          5
+        ],
+        "smooth": true
+      },
+      {
+        "name": "stripe 5 of 6 (top down), behind the disc",
+        "color": "band",
+        "points": [
+          [
+            0.842,
+            0.2886,
+            1
+          ],
+          [
+            1.05,
+            0.2886,
+            1
+          ],
+          [
+            1.05,
+            0.3526,
+            1
+          ],
+          [
+            0.9045,
+            0.3526,
+            1
+          ],
+          [
+            0.9002,
+            0.3446
+          ],
+          [
+            0.8952,
+            0.3366
+          ],
+          [
+            0.8893,
+            0.3286
+          ],
+          [
+            0.8825,
+            0.3206
+          ],
+          [
+            0.8747,
+            0.3126
+          ],
+          [
+            0.8655,
+            0.3046
+          ],
+          [
+            0.8548,
+            0.2966
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          5
+        ],
+        "smooth": true
+      },
+      {
+        "name": "stripe 6 of 6 (top down), notched by the disc",
+        "color": "band",
+        "points": [
+          [
+            -0.05,
+            0.203,
+            1
+          ],
+          [
+            1.05,
+            0.203,
+            1
+          ],
+          [
+            1.05,
+            0.267,
+            1
+          ],
+          [
+            0.7858,
+            0.267,
+            1
+          ],
+          [
+            0.7757,
+            0.2649
+          ],
+          [
+            0.7654,
+            0.2631
+          ],
+          [
+            0.7548,
+            0.2618
+          ],
+          [
+            0.7441,
+            0.2608
+          ],
+          [
+            0.733,
+            0.2602
+          ],
+          [
+            0.7218,
+            0.26
+          ],
+          [
+            0.7104,
+            0.2602
+          ],
+          [
+            0.6988,
+            0.2608
+          ],
+          [
+            0.687,
+            0.2618
+          ],
+          [
+            0.675,
+            0.2631
+          ],
+          [
+            0.6629,
+            0.2649
+          ],
+          [
+            0.6507,
+            0.267,
+            1
+          ],
+          [
+            -0.05,
+            0.267,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          5
+        ],
+        "smooth": true
+      }
+    ],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      5
+    ]
+  },
+  "wings": {
+    "top": "#B9BEC5",
+    "under": "#C9CDD2"
+  },
+  "stabilizer": {
+    "top": "stab",
+    "under": "stab"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "confidence": "low",
+    "sourceRefs": [
+      5
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "teal",
+    "areas": [
+      {
+        "name": "teal inlet cowl",
+        "color": "teal",
+        "points": [
+          [
+            0,
+            -1
+          ],
+          [
+            0.23,
+            -1
+          ],
+          [
+            0.23,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          5
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      5,
+      8
+    ]
+  },
+  "logos": [
+    {
+      "mark": "EIN/shamrock-1960s",
+      "place": "fin",
+      "at": [
+        0.6,
+        0.46
+      ],
+      "height": 0.36,
+      "colors": [
+        "white",
+        "shamrock",
+        "band"
+      ],
+      "description": "The 1965 Aer Lingus shamrock: a white disc (about 2.1 m across) with a mid-green shamrock, three heart-shaped leaves with thin near-black outlines and white gaps between them, the top leaf upright and the two side leaves pointing in to the middle, and a thin stem curving down from the centre to the viewer's left (forward on the left face, aft on the right: the same picture both sides, not mirrored). The fin's stripes stop round it with a white margin.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Aer_Lingus_Logo_(1965_-_1981).jpg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        5,
+        10
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "AER LINGUS",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.1605,
+        0.386
+      ],
+      "height": 0.097,
+      "length": 0.0828,
+      "color": "band",
+      "style": "Widely spaced italic extended sans capitals, medium weight, in the band's near-black, above the windows. Ahead of 'IRISH INTERNATIONAL' on the left.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        7,
+        8
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Extended Oblique",
+          "Univers 53 Extended Oblique"
+        ],
+        "weight": 400,
+        "slantDeg": 14,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "IRISH INTERNATIONAL",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.2614,
+        0.384
+      ],
+      "height": 0.097,
+      "length": 0.1546,
+      "color": "olive",
+      "style": "The same italic extended capitals in olive green, after a wide gap.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        7,
+        8
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Extended Oblique",
+          "Univers 53 Extended Oblique"
+        ],
+        "weight": 400,
+        "slantDeg": 14,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "IRISH INTERNATIONAL",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.2002,
+        0.385
+      ],
+      "height": 0.097,
+      "length": 0.1653,
+      "color": "olive",
+      "style": "The same italic extended capitals in olive green, after a wide gap. On the right it's forward of 'AER LINGUS', with the flag ahead of it.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2,
+        6
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Extended Oblique",
+          "Univers 53 Extended Oblique"
+        ],
+        "weight": 400,
+        "slantDeg": 14,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "AER LINGUS",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.3761,
+        0.382
+      ],
+      "height": 0.096,
+      "length": 0.0876,
+      "color": "band",
+      "style": "Widely spaced italic extended sans capitals, medium weight, in the band's near-black, above the windows. Aft on the right.",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        6
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Extended Oblique",
+          "Univers 53 Extended Oblique"
+        ],
+        "weight": 400,
+        "slantDeg": 14,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "EI-DVM",
+      "registration": true,
+      "place": "fuselage",
+      "at": [
+        0.8105,
+        0.021
+      ],
+      "height": 0.115,
+      "length": 0.0386,
+      "color": "white",
+      "style": "White bold upright sans capitals in the band just behind the aft door.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "AIRBUS A320",
+      "place": "fuselage",
+      "at": [
+        0.8145,
+        0.302
+      ],
+      "height": 0.079,
+      "length": 0.0391,
+      "color": "band",
+      "style": "Small black bold italic capitals above the band behind the aft door, after a small Airbus emblem (not drawn).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Italic"
+        ],
+        "weight": 700,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ]
 }
