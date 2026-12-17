@@ -3,6 +3,26 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.17.2
+
+Compared with 2026.12.17. Totals: 472 schemes (452 drawn) from 229 airlines. 1759 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Changes 1 scheme (the fields that differ):
+  - `SCX/standard` 2018 livery: fin
+
+### Shapes
+
+- Changes `AT43` ATR 42-300 (42-200/-300/-320): cockpit.
+- Changes `AT46` ATR 42-600: cockpit.
+- Changes `AT73` ATR 72-200 (72-201/-202, 72-211/-212): cockpit.
+- Changes `AT76` ATR 72-600: sources, cockpit.
+
+### Docs and tools
+
+- Changes `tools/trace/at46/recipe.json`, `tools/trace/at76/recipe.json`.
+
 ## 2026.12.17
 
 Compared with 2026.12.16. Totals: 472 schemes (452 drawn) from 229 airlines. 1759 tagged airframes. 89 shapes.
