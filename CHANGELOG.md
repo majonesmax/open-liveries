@@ -3,6 +3,16 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.17.3
+
+Compared with 2026.12.17.2. Totals: 472 schemes (452 drawn) from 229 airlines. 1759 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Changes 2 schemes (the fields that differ):
+  - `JBU/wicked-blue` Wicked Blue (Boston postcard): description, fuselage, fin, logos, titles, notes
+  - `WJA/planet-hollywood` Planet Hollywood Hotels & Resorts (ex-Sunwing special flown by WestJet): description, sources, logos, titles, notes
+
 ## 2026.12.17.2
 
 Compared with 2026.12.17. Totals: 472 schemes (452 drawn) from 229 airlines. 1759 tagged airframes. 89 shapes.
