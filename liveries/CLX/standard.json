@@ -31,6 +31,18 @@
       "title": "LX-VCJ@PEK (20261030164014).jpg (CC BY-SA 4.0, N509FZ)",
       "accessed": "2026-11-15",
       "note": "LX-VCJ (747-8F) left side near level on approach, 2026-10-30: the title's ends and heights against the stripes; it carries a City of Zhengzhou badge by the door (not drawn)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cargolux_Boeing_747-4HAF(ER)_LX-LCL_London_Stansted_Airport.jpg",
+      "title": "Cargolux Boeing 747-4HAF(ER) LX-LCL London Stansted Airport.jpg (BWard 1997, CC BY-SA 4.0)",
+      "accessed": "2026-12-18",
+      "note": "LX-LCL (747-400F) left side from ahead, 2021-10-15: the stripes start right at the title's 'x'."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cargolux_Boeing_747-4HAF(ER)_LX-LCL_London_Stansted_Airport_(4).jpg",
+      "title": "Cargolux Boeing 747-4HAF(ER) LX-LCL London Stansted Airport (4).jpg (BWard 1997, CC BY-SA 4.0)",
+      "accessed": "2026-12-18",
+      "note": "LX-LCL (747-400F) right side from behind, 2021-10-15: the full 'cargolux' reading nose-ward from the tail as on the left, the stripes starting right behind its 'c'."
     }
   ],
   "palette": {
@@ -349,5 +361,139 @@
     }
   ],
   "notes": "Drawn from 747-8Fs LX-VCA (2025) and LX-VCD (2024). Freighters have no windows. Individual 747s carry city names and sponsor badges by the door (e.g. 'City of Luxembourg'), not drawn. The 747-400Fs wear the same scheme. LX-VCC wears a 50th anniversary scheme and LX-VCM a 'cutaway' special (not this). Re-checked 2026-11-15 on LX-VCJ (747-8F, left, 2026-10-30): 'cargolux' starts at x 0.143 just behind the forward door (not 0.124) and runs 0.211; its ascenders reach ~0.28 r above the red stripe's top, so its height is 0.5 (from 0.6), its lowercase 0.8 of the ascenders; the stripes start right behind its x (0.355, from 0.33). The small 'cargolux' by the nose cube is too small on any photo to measure a length: left without one.",
-  "history": "Replaces Skyarium v1's approximate standard (a few colors from memory). Cargolux has flown the red tail with the cube mark and red over blue stripes since the 1980s, refreshed with lower-case titles."
+  "history": "Replaces Skyarium v1's approximate standard (a few colors from memory). Cargolux has flown the red tail with the cube mark and red over blue stripes since the 1980s, refreshed with lower-case titles.",
+  "types": {
+    "B744": {
+      "note": "On the 747-400F the stripes start where the title ends, as on the 747-8F (LX-LCL, 2021, both sides). Fitted from the 747-8F the title keeps its length in meters and ends at x 0.370, but the stripes' start was carried by the landmarks to x 0.336, under the title's last letter (the 'x' on the left, the 'c' on the right). Here they start at 0.371, their heights at that point on the 747-8F's slope, and the rest of the stripes and the red aft fuselage as the fit places them.",
+      "confidence": "medium",
+      "sourceRefs": [
+        4,
+        5
+      ],
+      "fuselage": {
+        "areas": [
+          {
+            "name": "red stripe",
+            "color": "red",
+            "below": [
+              [
+                0.371,
+                0.282
+              ],
+              [
+                0.588,
+                0.23
+              ],
+              [
+                0.784,
+                0.15
+              ],
+              [
+                0.946,
+                0.07
+              ]
+            ],
+            "above": [
+              [
+                0.371,
+                0.192
+              ],
+              [
+                0.588,
+                0.14
+              ],
+              [
+                0.784,
+                0.06
+              ],
+              [
+                0.946,
+                -0.02
+              ]
+            ],
+            "confidence": "medium",
+            "sourceRefs": [
+              4,
+              5
+            ]
+          },
+          {
+            "name": "light blue stripe",
+            "color": "blue",
+            "below": [
+              [
+                0.371,
+                0.192
+              ],
+              [
+                0.588,
+                0.14
+              ],
+              [
+                0.784,
+                0.06
+              ],
+              [
+                0.946,
+                -0.02
+              ]
+            ],
+            "above": [
+              [
+                0.371,
+                0.112
+              ],
+              [
+                0.588,
+                0.06
+              ],
+              [
+                0.784,
+                -0.02
+              ],
+              [
+                0.946,
+                -0.1
+              ]
+            ],
+            "confidence": "medium",
+            "sourceRefs": [
+              4,
+              5
+            ]
+          },
+          {
+            "name": "red aft fuselage under the fin",
+            "color": "red",
+            "points": [
+              [
+                0.696,
+                0.19
+              ],
+              [
+                0.774,
+                1
+              ],
+              [
+                0.946,
+                1
+              ],
+              [
+                0.946,
+                0.07
+              ],
+              [
+                0.784,
+                0.15
+              ]
+            ],
+            "confidence": "medium",
+            "sourceRefs": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  }
 }

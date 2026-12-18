@@ -8,19 +8,19 @@
   "from": "2023",
   "confidence": "medium",
   "drawnOn": "A21N",
-  "description": "The UK government's A321neo G-GBNI, flown for it by Titan Airways (as KRH, Sparrowhawk, on prime ministerial and royal trips). White, with 'UNITED KINGDOM' in gold sans capitals above the forward windows. A thin navy pinstripe starts low under door 1, rises to just under the windows and, under the wing, widens into the lowest of three ribbons that sweep up the rear fuselage: navy, red and navy with white between, cut square by the last door. Behind them the union flag wraps the tail: a broad red band (the St George upright) round the rear fuselage and up the crown into the fin, the fin itself the flag set diagonally (navy, white, the red St George and the counterchanged red saltire), and the tail cone navy with white across the top, a white arm and a white-edged red arm. Small union flags on door 1 and over the windows by the overwing exits; 'G-GBNI' above the rear windows. Sharklets white with a navy trailing band and a red tip. White nacelles.",
+  "description": "The UK government's A321neo G-GBNI, flown for it by Titan Airways (as KRH, Sparrowhawk, on prime ministerial and royal trips). White, with 'UNITED KINGDOM' in gold sans capitals above the forward windows. A thin navy pinstripe starts low under door 1, rises to just under the windows and, under the wing, widens into the lowest of three ribbons that sweep up the rear fuselage: navy, red and navy with white between, cut square by the last door. Behind them the union flag wraps the tail: a broad red band (the St George upright) round the rear fuselage, its forward edge one straight slant from the crown behind door 4 down and forward to the belly, and up the crown into the fin, the fin itself the flag set diagonally (navy, white, the red St George and the counterchanged red saltire), and the tail cone navy with white across the top, a white arm and a white-edged red arm. Small union flags on door 1 and over the windows by the overwing exits; 'G-GBNI' above the rear windows. Sharklets white with a navy trailing band and a red tip. White nacelles.",
   "sources": [
     {
       "url": "https://commons.wikimedia.org/wiki/File:G-GBNI_A321_(54684359161).jpg",
       "title": "G-GBNI on its takeoff run, 2025-07-28, left side (Jonathan Payne, CC BY-SA 4.0)",
       "accessed": "2026-12-17",
-      "note": "The measuring photo: level and side-on, fitted to shapes/A21N.json (tools/photo_trace.py: nose, tail cone, fin tip, doors 1 and 4, the crown at 11.7 and 29.7 m; within 35 px of 3840, the doors reading about 0.4 m forward). Read column by column every 50 px: the navy pinstripe from 6 m back (low under door 1) rising to just under the window row at 20-23 m, the three ribbons aft of the wing (navy, red and the broad navy one the pinstripe becomes) and their square-cut ends by the last door; the red band round the rear fuselage and the red carried along the crown ahead of the fin; the fin's union flag read row by row every 20 px; the title, registration and flags placed by probe."
+      "note": "The measuring photo: level and side-on, fitted to shapes/A21N.json (tools/photo_trace.py: nose, tail cone, fin tip, doors 1 and 4, the crown at 11.7 and 29.7 m; within 35 px of 3840, the doors reading about 0.4 m forward). Read column by column every 50 px: the navy pinstripe from 6 m back (low under door 1) rising to just under the window row at 20-23 m, the three ribbons aft of the wing (navy, red and the broad navy one the pinstripe becomes) and their square-cut ends by the last door; the red band round the rear fuselage and the red carried along the crown ahead of the fin; the fin's union flag read row by row every 20 px; the title, registration and flags placed by probe. Retraced 2026-12-18: the fin's flag corner by corner against the photo's own fin edges, and the red band's forward edge."
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:G-GBNI@PEK_(20260601181400).jpg",
       "title": "G-GBNI on approach at Beijing Capital, 2026-06-01, right side from below (N509FZ, CC BY-SA 4.0)",
       "accessed": "2026-12-17",
-      "note": "The newest open photo and the right side, flipped nose-left and fitted to shapes/A21N.json (nose, tail cone, fin tip, door 4, crown and belly at 12.5 and 30.3 m; within 11 px of 3840; camera 15° below). The right side is the left's design mirrored (the ribbons, band and flag the same way round relative to the nose). Seen from below it shows what the wing and tailplane hide on the left: the pinstripe running on under the wing into the lowest ribbon (24-28 m), and the tail cone's flag below the tailplane (a white arm sloping down and forward, a white-edged red arm sloping down and aft, navy between and aft)."
+      "note": "The newest open photo and the right side, flipped nose-left and fitted to shapes/A21N.json (nose, tail cone, fin tip, door 4, crown and belly at 12.5 and 30.3 m; within 11 px of 3840; camera 15° below). The right side is the left's design mirrored (the ribbons, band and flag the same way round relative to the nose). Seen from below it shows what the wing and tailplane hide on the left: the pinstripe running on under the wing into the lowest ribbon (24-28 m), and the tail cone's flag below the tailplane (a white arm sloping down and forward, a white-edged red arm sloping down and aft, navy between and aft). Retraced 2026-12-18: the red band's forward edge read off it (tools/photo_trace.py, flipped and fitted again: nose, tail cone, fin tip, doors 1 and 4) running straight down to the belly."
     },
     {
       "url": "https://commons.wikimedia.org/wiki/File:G-GBNI_-_Airbus_A321-251NX(LR)_-Titan_Airways_STN_310126.jpg",
@@ -1328,7 +1328,7 @@
         ]
       },
       {
-        "name": "the broad red band round the rear fuselage (the flag's St George upright), carried forward along the crown to the fin's root",
+        "name": "the broad red band round the rear fuselage (the flag's St George upright), its forward edge one straight slant from the crown behind door 4 down and forward to the belly, carried forward along the crown to the fin's root",
         "color": "red",
         "points": [
           [
@@ -1390,29 +1390,37 @@
             1
           ],
           [
-            0.83577,
-            -0.96863,
+            0.8015,
+            -0.97,
             1
           ],
           [
-            0.81339,
-            -0.48015
+            0.8043,
+            -0.868
           ],
           [
-            0.8265,
-            -0.33509
+            0.8112,
+            -0.61
           ],
           [
-            0.83816,
-            -0.20487
+            0.8183,
+            -0.41
           ],
           [
-            0.84842,
-            -0.02096
+            0.8263,
+            -0.19
           ],
           [
-            0.85297,
-            0.23515
+            0.8335,
+            0.025
+          ],
+          [
+            0.8438,
+            0.29
+          ],
+          [
+            0.8495,
+            0.55
           ],
           [
             0.86248,
@@ -1455,41 +1463,138 @@
     "base": "red",
     "areas": [
       {
-        "name": "white: the St George cross's forward edging and the saltire's white, from the leading edge",
+        "name": "white: the St George cross's forward edging and the saltire's white below the navy, down the leading edge",
         "color": "white",
         "points": [
           [
-            -0.08,
+            -0.1,
             1.06
           ],
           [
-            0.5717,
+            0.5436,
             1.06
           ],
           [
-            0.5717,
-            0.9918
+            0.4678,
+            0.8629
           ],
           [
-            0.2972,
-            0.16,
+            0.4546,
+            0.8284
+          ],
+          [
+            0.4426,
+            0.794
+          ],
+          [
+            0.4318,
+            0.7596
+          ],
+          [
+            0.4219,
+            0.7251
+          ],
+          [
+            0.4129,
+            0.6907
+          ],
+          [
+            0.4046,
+            0.6562
+          ],
+          [
+            0.3969,
+            0.6218
+          ],
+          [
+            0.3898,
+            0.5874
+          ],
+          [
+            0.3833,
+            0.5529
+          ],
+          [
+            0.3772,
+            0.5185
+          ],
+          [
+            0.3715,
+            0.4841
+          ],
+          [
+            0.3662,
+            0.4496
+          ],
+          [
+            0.3612,
+            0.4152
+          ],
+          [
+            0.3565,
+            0.3807
+          ],
+          [
+            0.3521,
+            0.3463
+          ],
+          [
+            0.348,
+            0.3119
+          ],
+          [
+            0.3441,
+            0.2774
+          ],
+          [
+            0.3404,
+            0.243
+          ],
+          [
+            0.3369,
+            0.2085
+          ],
+          [
+            0.3336,
+            0.1741,
             1
           ],
           [
-            0.1078,
-            0.1086
+            0.2886,
+            0.164
           ],
           [
-            -0.0293,
-            0.0622
+            0.2442,
+            0.1539
           ],
           [
-            -0.091,
-            0.017
+            0.2005,
+            0.1439
           ],
           [
-            -0.08,
-            0.0043
+            0.1575,
+            0.1338
+          ],
+          [
+            0.1151,
+            0.1237
+          ],
+          [
+            0.0733,
+            0.1136
+          ],
+          [
+            0.0321,
+            0.1036
+          ],
+          [
+            0.0,
+            0.103,
+            1
+          ],
+          [
+            -0.1,
+            0.0934941540023934
           ]
         ],
         "confidence": "medium",
@@ -1503,7 +1608,7 @@
         "color": "white",
         "points": [
           [
-            0.6329,
+            0.6168,
             1.06
           ],
           [
@@ -1512,25 +1617,97 @@
           ],
           [
             1.1,
-            0.3034
+            0.3155319300730737
           ],
           [
-            0.9534,
-            0.3034,
+            1.0,
+            0.3045,
             1
           ],
           [
-            0.6717,
-            0.2491,
+            0.9476,
+            0.3053
+          ],
+          [
+            0.8951,
+            0.2951
+          ],
+          [
+            0.8435,
+            0.2849
+          ],
+          [
+            0.7928,
+            0.2747
+          ],
+          [
+            0.7429,
+            0.2645
+          ],
+          [
+            0.6938,
+            0.2543,
             1
+          ],
+          [
+            0.6921,
+            0.2949
+          ],
+          [
+            0.6903,
+            0.3356
+          ],
+          [
+            0.6884,
+            0.3763
+          ],
+          [
+            0.6863,
+            0.417
+          ],
+          [
+            0.684,
+            0.4576
+          ],
+          [
+            0.6815,
+            0.4983
+          ],
+          [
+            0.6789,
+            0.539
+          ],
+          [
+            0.676,
+            0.5797
+          ],
+          [
+            0.6728,
+            0.6204
+          ],
+          [
+            0.6694,
+            0.661
+          ],
+          [
+            0.6656,
+            0.7017
+          ],
+          [
+            0.6613,
+            0.7424
           ],
           [
             0.6566,
-            0.2926
+            0.7831
           ],
           [
-            0.6329,
-            0.9921
+            0.6514,
+            0.8238
+          ],
+          [
+            0.6454,
+            0.8644
           ]
         ],
         "confidence": "medium",
@@ -1544,34 +1721,94 @@
         "color": "navy",
         "points": [
           [
-            -0.08,
+            -0.1,
             1.06
           ],
           [
-            0.3021,
+            0.3024,
             1.06
           ],
           [
-            0.3021,
-            0.9903
+            0.2802,
+            0.8612
+          ],
+          [
+            0.2763,
+            0.8267
+          ],
+          [
+            0.2728,
+            0.7921
+          ],
+          [
+            0.2696,
+            0.7575
+          ],
+          [
+            0.2668,
+            0.7229
+          ],
+          [
+            0.2641,
+            0.6883
+          ],
+          [
+            0.2617,
+            0.6537
+          ],
+          [
+            0.2595,
+            0.6191
+          ],
+          [
+            0.2574,
+            0.5845
+          ],
+          [
+            0.2555,
+            0.55
+          ],
+          [
+            0.2537,
+            0.5154
+          ],
+          [
+            0.252,
+            0.4808
+          ],
+          [
+            0.2505,
+            0.4462
           ],
           [
             0.249,
-            0.4185
+            0.4116
           ],
           [
-            0.2397,
-            0.348,
+            0.2477,
+            0.377
+          ],
+          [
+            0.2464,
+            0.3424,
             1
           ],
           [
-            0.0423,
-            0.4268,
+            0.1694,
+            0.3746
+          ],
+          [
+            0.088,
+            0.4069
+          ],
+          [
+            0.0,
+            0.4416,
             1
           ],
           [
-            -0.08,
-            0.4271
+            -0.1,
+            0.4390719637121664
           ]
         ],
         "confidence": "medium",
@@ -1585,25 +1822,86 @@
         "color": "navy",
         "points": [
           [
-            0.9641,
-            1.06
-          ],
-          [
-            1.1,
-            1.06
-          ],
-          [
-            1.1,
-            0.6455
-          ],
-          [
-            0.7711,
-            0.4252,
+            0.7837,
+            0.4201,
             1
           ],
           [
-            0.9641,
-            0.9939
+            0.7855,
+            0.4607
+          ],
+          [
+            0.7874,
+            0.5012
+          ],
+          [
+            0.7895,
+            0.5417
+          ],
+          [
+            0.7917,
+            0.5822
+          ],
+          [
+            0.7942,
+            0.6228
+          ],
+          [
+            0.7969,
+            0.6633
+          ],
+          [
+            0.7999,
+            0.7038
+          ],
+          [
+            0.8032,
+            0.7443
+          ],
+          [
+            0.8068,
+            0.7849
+          ],
+          [
+            0.8109,
+            0.8254
+          ],
+          [
+            0.8155,
+            0.8659
+          ],
+          [
+            0.8377,
+            1.06
+          ],
+          [
+            1.1,
+            1.06
+          ],
+          [
+            1.1,
+            0.5764105936031743
+          ],
+          [
+            1.0,
+            0.5637,
+            1
+          ],
+          [
+            0.9505,
+            0.5452
+          ],
+          [
+            0.9049,
+            0.5139
+          ],
+          [
+            0.862,
+            0.4827
+          ],
+          [
+            0.8217,
+            0.4514
           ]
         ],
         "confidence": "medium",
@@ -1617,22 +1915,72 @@
         "color": "red",
         "points": [
           [
-            1.1,
-            0.5757
-          ],
-          [
-            1.1,
-            0.4712
-          ],
-          [
-            0.7698,
-            0.316,
+            0.7821,
+            0.325,
             1
           ],
           [
-            0.957,
-            0.5626,
+            0.8084,
+            0.3581
+          ],
+          [
+            0.8362,
+            0.3913
+          ],
+          [
+            0.8658,
+            0.4244
+          ],
+          [
+            0.8972,
+            0.4576
+          ],
+          [
+            0.9307,
+            0.4908
+          ],
+          [
+            0.9665,
+            0.5239
+          ],
+          [
+            1.0,
+            0.5445,
             1
+          ],
+          [
+            1.1,
+            0.5570749250517029
+          ],
+          [
+            1.1,
+            0.47724178815469726
+          ],
+          [
+            1.0,
+            0.4652,
+            1
+          ],
+          [
+            0.9679,
+            0.4444
+          ],
+          [
+            0.9372,
+            0.4116
+          ],
+          [
+            0.9082,
+            0.3788
+          ],
+          [
+            0.881,
+            0.346,
+            1
+          ],
+          [
+            0.8311,
+            0.3355
           ]
         ],
         "confidence": "medium",
@@ -1646,22 +1994,47 @@
         "color": "red",
         "points": [
           [
-            0.0449,
-            0.3167,
+            0.025,
+            0.3192,
             1
           ],
           [
-            0.2384,
-            0.2096,
+            0.1029,
+            0.2856
+          ],
+          [
+            0.1765,
+            0.2519
+          ],
+          [
+            0.2463,
+            0.2183,
             1
           ],
           [
-            0.0378,
-            0.2373,
+            0.1926,
+            0.2075
+          ],
+          [
+            0.1398,
+            0.1967,
             1
+          ],
+          [
+            0.0857,
+            0.2241
+          ],
+          [
+            0.0292,
+            0.2516,
+            1
+          ],
+          [
+            0.0271,
+            0.2854
           ]
         ],
-        "confidence": "low",
+        "confidence": "medium",
         "sourceRefs": [
           0
         ]
@@ -1671,22 +2044,22 @@
         "color": "navy",
         "points": [
           [
-            0.002,
-            0.2059,
+            0.0,
+            0.223,
             1
           ],
           [
-            0.0896,
-            0.1765,
+            0.087,
+            0.1827,
             1
           ],
           [
-            -0.0052,
-            0.1662,
+            0.0,
+            0.1716,
             1
           ]
         ],
-        "confidence": "low",
+        "confidence": "medium",
         "sourceRefs": [
           0
         ]
@@ -1900,5 +2273,5 @@
       }
     }
   ],
-  "notes": "A government jet flown by Titan Airways for the UK government; commonest is off (KRH is Titan's VIP designator, and Titan's own aircraft don't wear this). Drawn on shapes/A21N.json from a level left-side photo of 2025, the hidden parts and the right side from a 2026 photo from below; the two agree to about 0.1 m where both show the ribbons. The right side is the left mirrored (checked). The fin is drawn as the photo's flag shapes (navy and white over a red base), each read at 20 px rows: the narrow red saltire pieces and navy triangle at the fin's root are about 0.3-0.5 m and drawn as small triangles. Uncertain: the tail cone's flag (mostly behind the tailplane; its arms are carried up to the white top in straight lines, from the bits that show above the tailplane on the left), where the red band's back edge runs behind the tailplane fairing, the ribbons' cut ends across door 4 (the door frame breaks them), and the sharklets' bands (read off small views, not fitted). The pinstripe's front end is a point under door 1."
+  "notes": "A government jet flown by Titan Airways for the UK government; commonest is off (KRH is Titan's VIP designator, and Titan's own aircraft don't wear this). Drawn on shapes/A21N.json from a level left-side photo of 2025, the hidden parts and the right side from a 2026 photo from below; the two agree to about 0.1 m where both show the ribbons. The right side is the left mirrored (checked). The fin is drawn as the photo's flag shapes (navy and white over a red base). Retraced 2026-12-18 (the owner found the flag a little small and cropped): its corners read off the 2025 photo (row scans every 15 px, 4x crops) and placed against the photo's own leading and trailing edges rather than the fitted outline (the A21N fin's outline sits about 20 px off the photo's), so the leading-edge navy runs as deep as on the jet, with the white saltire arm and its red diamond below it, and each straight edge sampled every 20 px so it stays straight. The red band's forward edge was retraced the same day from both photos (they agree within 0.01): one straight slant to the belly, where it had turned back aft halfway down. Uncertain: the tail cone's flag (mostly behind the tailplane; its arms are carried up to the white top in straight lines, from the bits that show above the tailplane on the left), where the red band's back edge runs behind the tailplane fairing, the ribbons' cut ends across door 4 (the door frame breaks them), and the sharklets' bands (read off small views, not fitted). The pinstripe's front end is a point under door 1."
 }

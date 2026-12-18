@@ -613,17 +613,23 @@ The part spaces are [COORDINATES.md](COORDINATES.md)'s. On a shape they sit like
   40%.
 - **Cockpit:** each pane where it's measured, by height. The windshield is the pane reaching nearest the outline's top.
   That's not always the foremost, since the C-17's chin window is further forward. It meets its twin along a center post
-  on the nose's centerline, which from the side is the crown's outline. Its forward edge's points within 12 cm of the
-  crown sit on it, so around the fuselage the two windshields meet in the middle. Drawings place the panes only roughly
-  up there (Boeing's up to 20 cm low). Over an upper deck the outline's top is the hump's crown. `build.py` applies
-  this. `windshieldTolerance` in a recipe widens it, since the 747 sheet draws its windshield up to 18 cm low.
-  `tools/trace/windshield.py` runs after `smooth.py` and finishes it where the glass still stops short of the crown. The
-  post goes onto the outline. That's the pane's edge rising steeply from its foremost point to where its top edge levels
-  off. Its points up to 25 cm under the outline are lifted (the 737 Classic sheets draw it 0.16-0.23 m low), with the
-  outline's own points between so it follows the curve. `tools/validate.py` checks that the glass reaches the crown
-  (within 0.02 of the fuselage texture's height). Until 2026-11-18, 27 shapes fell short of it. A point further under
-  than 25 cm isn't on the post (the ATRs' drawn front edge runs down the nose's side). It stays, and there the two
-  windshields meet at the post's top only.
+  on the nose's centerline, which from the side is the crown's outline. The post is the pane's edge rising steeply from
+  its foremost point to where its top edge levels off. `tools/trace/windshield.py` puts it on the outline (`build.py`
+  runs it, and it runs again after `smooth.py`). Drawings place the panes only roughly up there. Boeing's draw the
+  737s' 0.06-0.2 m low and the 747's up to 18 cm low. Where the glass stops short of the crown, the post's points up
+  to 25 cm under the outline are lifted onto it, with the outline's own points between so it follows the curve. The
+  rest of the pane is raised as the post was, by height from its foot's lift to its top's, so its top and bottom edges
+  stay as level as drawn. The drawn foot's corner, just aft of the foot and lower, goes with the foot. The next panes'
+  glass by the windshield's edge is raised as much, less further out, so the frame between them stays as drawn. Where
+  the windshields meet already, the post's points within 3 cm of the outline are only seated on it. Over an upper deck
+  the outline's top is the hump's crown. `tools/validate.py` checks that the glass reaches the crown (within 0.02 of
+  the fuselage texture's height). A point further under than 25 cm isn't lifted. It stays, and there the two
+  windshields meet at the post's top only. So do they where the glass reaches the crown at the post's top but the
+  drawn post runs down the nose under it, as it's only seated then (the 727s', 737-200's and A400M's, an arch head-on).
+  Every shape was re-run from its drawn panes on 2026-12-18.
+  Post points are rounded up onto the outline, never under it. The texture's height is an arcsine of it, steepest at
+  the crown, so a post point 0.3 mm under it put a gap of 0.015 of the texture's height between the two windshields
+  head-on (the 737-900ER's teardrop, 2026-12-18). `tools/export_shapes.py` does the same on its centimeters.
   A pane's edges are straight from the side. The renderer steps along each one in meters (5 cm at most) before taking it
   into fuselage space. That space's mapping bends an edge drawn between two corners near the crown. The C-130J's
   windshield's bottom edge, from its post on the crown back to its aft corner, bowed up to 0.16 m.

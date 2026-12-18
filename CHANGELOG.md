@@ -3,6 +3,110 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.18
+
+Compared with 2026.12.17.4. Totals: 489 schemes (469 drawn) from 244 airlines. 1786 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Changes 2 schemes (the fields that differ):
+  - `CLX/standard` Cargolux (cube tail): sources, types
+  - `KRH/united-kingdom` United Kingdom government A321neo (G-GBNI): description, sources, fuselage, fin, notes
+
+### Shapes
+
+- Changes `A20N` Airbus A320neo with sharklets: cockpit.
+- Changes `A21N` Airbus A321neo (ACF) with sharklets: cockpit.
+- Changes `A306` Airbus A300-600F: cockpit.
+- Changes `A30B` Airbus A300B4: cockpit.
+- Changes `A319` Airbus A319-100 with sharklets: cockpit.
+- Changes `A320` Airbus A320-200 with sharklets: cockpit.
+- Changes `A321` Airbus A321-200 with sharklets (CFM56): cockpit.
+- Changes `A333` Airbus A330-300: cockpit.
+- Changes `A338` Airbus A330-800: cockpit.
+- Changes `A339` Airbus A330-900: cockpit.
+- Changes `A343` Airbus A340-300: cockpit.
+- Changes `A346` Airbus A340-600: cockpit.
+- Changes `A359` Airbus A350-900: cockpit.
+- Changes `A35K-freighter` Airbus A350F: cockpit.
+- Changes `A35K` Airbus A350-1000: cockpit.
+- Changes `A388` Airbus A380-800: cockpit.
+- Changes `A400` Airbus A400M Atlas: cockpit.
+- Changes `AT43` ATR 42-300 (42-200/-300/-320): cockpit.
+- Changes `AT46` ATR 42-600: cockpit.
+- Changes `AT73` ATR 72-200 (72-201/-202, 72-211/-212): cockpit.
+- Changes `AT76` ATR 72-600: cockpit.
+- Changes `B37M` Boeing 737-7 (737 MAX 7): cockpit.
+- Changes `B38M` Boeing 737-8 (737 MAX 8): cockpit.
+- Changes `B39M` Boeing 737-9 (737 MAX 9): cockpit.
+- Changes `B3XM` Boeing 737-10 (737 MAX 10): cockpit.
+- Changes `B462` British Aerospace BAe 146-200: cockpit.
+- Changes `B712` Boeing 717-200: cockpit.
+- Changes `B732` Boeing 737-200: cockpit.
+- Changes `B733` Boeing 737-300: cockpit.
+- Changes `B734` Boeing 737-400: cockpit.
+- Changes `B735` Boeing 737-500: cockpit.
+- Changes `B736` Boeing 737-600: cockpit.
+- Changes `B737` Boeing 737-700 (with winglets): cockpit.
+- Changes `B738` Boeing 737-800 with winglets: cockpit.
+- Changes `B739` Boeing 737-900ER with winglets: cockpit.
+- Changes `B742` Boeing 747-200: cockpit.
+- Changes `B744-passenger` Boeing 747-400: cockpit.
+- Changes `B744` Boeing 747-400F: cockpit.
+- Changes `B748-passenger` Boeing 747-8 Intercontinental: cockpit.
+- Changes `B748` Boeing 747-8F: cockpit.
+- Changes `B74S` Boeing 747SP: cockpit.
+- Changes `B752` Boeing 757-200 (PW2000 nacelles), plain wingtips: cockpit.
+- Changes `B762` Boeing 767-200 (passenger), plain wingtips: cockpit.
+- Changes `B763-passenger` Boeing 767-300ER (passenger), plain wingtips: cockpit.
+- Changes `B763` Boeing 767-300 Freighter: cockpit.
+- Changes `B778` Boeing 777-8: cockpit.
+- Changes `B779` Boeing 777-9: cockpit.
+- Changes `B77L` Boeing 777F: cockpit.
+- Changes `B77W` Boeing 777-300ER: cockpit.
+- Changes `B788` Boeing 787-8: cockpit.
+- Changes `B789` Boeing 787-9: cockpit.
+- Changes `B78X` Boeing 787-10: cockpit.
+- Changes `BCS1` Airbus A220-100: cockpit.
+- Changes `BCS3` Airbus A220-300: cockpit.
+- Changes `C17` Boeing (McDonnell Douglas) C-17A Globemaster III: cockpit.
+- Changes `C30J` Lockheed Martin C-130J Hercules: cockpit.
+- Changes `CN35` Airbus (CASA) CN-235: cockpit.
+- Changes `CRJ2` Mitsubishi (Bombardier) CRJ200: cockpit.
+- Changes `CRJ7` Mitsubishi (Bombardier) CRJ700: cockpit.
+- Changes `CRJ9` Mitsubishi (Bombardier) CRJ900: cockpit.
+- Changes `CVLT` Convair 580: cockpit.
+- Changes `DC10` McDonnell Douglas DC-10-30: cockpit.
+- Changes `DC91` McDonnell Douglas DC-9-10: cockpit.
+- Changes `DC93` McDonnell Douglas DC-9-30: cockpit.
+- Changes `DC95` McDonnell Douglas DC-9-50: cockpit.
+- Changes `DH8D` De Havilland Canada Dash 8-400: cockpit.
+- Changes `E135-erj140` Embraer ERJ-140: cockpit.
+- Changes `E135` Embraer ERJ-135: cockpit.
+- Changes `E145` Embraer ERJ-145: cockpit.
+- Changes `E170` Embraer 170: cockpit.
+- Changes `E190` Embraer 190: cockpit.
+- Changes `E195` Embraer 195: cockpit.
+- Changes `E275` Embraer 175-E2: cockpit.
+- Changes `E290` Embraer 190-E2: cockpit.
+- Changes `E295` Embraer 195-E2: cockpit.
+- Changes `E45X` Embraer ERJ-145XR: cockpit.
+- Changes `E75L` Embraer 175 with the enhanced wingtip: cockpit.
+- Changes `L101-500` Lockheed L-1011-500 TriStar: cockpit.
+- Changes `L101` Lockheed L-1011-1 TriStar: cockpit.
+- Changes `MD11-passenger` McDonnell Douglas MD-11: cockpit.
+- Changes `MD11` McDonnell Douglas MD-11F: cockpit.
+- Changes `MD82` McDonnell Douglas MD-80 (MD-81, MD-82, MD-83, MD-88): cockpit.
+- Changes `MD90` McDonnell Douglas MD-90: cockpit.
+
+### Format
+
+- Changes the viewer (`examples/svg-viewer/src`): `three/measured-model.ts`.
+
+### Docs and tools
+
+- Changes `docs/SHAPES.md`, `tools/export_shapes.py`, `tools/trace/README.md`, `tools/trace/build.py`, `tools/trace/windshield.py`.
+
 ## 2026.12.17.4
 
 Compared with 2026.12.17.3. Totals: 489 schemes (469 drawn) from 244 airlines. 1786 tagged airframes. 89 shapes.

@@ -458,8 +458,16 @@ if out['cockpit']['windows']:
     # further forward); windshield.py, after smooth.py, puts its post on the outline where it's further under.
     i = min(range(len(out['cockpit']['windows'])),
             key=lambda k: min(outline_top(x) - z for x, z in out['cockpit']['windows'][k]))
-    out['cockpit']['windows'][i] = [[x, round(outline_top(x), 3)] if 0 <= outline_top(x) - z <= tol else [x, z]
-                                    for x, z in out['cockpit']['windows'][i]]
+    # Where the glass stops short of the crown (the pane drawn low: Boeing's), windshield.py's meet raises the pane
+    # with its post, so its top and bottom edges stay level as drawn. Lifting only the points near the crown here
+    # first left the top edge falling away from the post (a light wedge between the windshields head-on).
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from windshield import meet, REACH
+    if not meet(out, reach=max(REACH, tol)):
+        # Rounded up: a point rounded under the crown sits off the centerline (docs/SHAPES.md, Cockpit).
+        out['cockpit']['windows'][i] = [[x, math.ceil(round(outline_top(x) * 1000, 6)) / 1000]
+                                        if 0 <= outline_top(x) - z <= tol else [x, z]
+                                        for x, z in out['cockpit']['windows'][i]]
 
 # Checks: the printed dimensions against the shape.
 span = 2 * max([y for y, z in tip_line] + [y for y, x in out['wing']['leading'] + out['wing']['trailing']])

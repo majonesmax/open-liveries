@@ -361,7 +361,12 @@ export function buildMeasuredAircraft(
       const bottom = belly(x);
       const widest = widestAt(x);
       const angle = v * 2 * Math.PI; // 0 at the belly, π at the crown
-      const c = Math.cos(angle);
+      // The widest line's rows are on it, on both sides: cos(3π/2) comes out a hair below zero where cos(π/2) is a hair
+      // above, and that put the right side's widest row on the upper deck (a 747-400's, 0.6 m up) while its texture row
+      // stayed the widest's, so the band of paint above it on the right was squeezed to nothing: the tops or bottoms of
+      // titles there cut off (the owner: Cargolux's 747-400F at MSP, 2026-12-18).
+      const cosine = Math.cos(angle);
+      const c = Math.abs(cosine) < 1e-9 ? 0 : cosine;
       const y = c > 0 ? widest - (widest - bottom) * c : widest - (top - widest) * c;
       const lateral = half(x) * Math.sin(angle);
       if (c > 0 && fairingAt) {

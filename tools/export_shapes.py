@@ -32,7 +32,9 @@ the landing gear); not the sources, checks or notes, which stay in the shapes.
 Usage: .venv/bin/python -I tools/export_shapes.py OUT.json"""
 
 import argparse
+import itertools
 import json
+import math
 import sys
 from pathlib import Path
 from typing import Any
@@ -139,6 +141,40 @@ def windows(row: dict[str, Any]) -> dict[str, Any]:
 
 
 DOOR_KINDS = {"door": "d", "exit": "e", "cargo": "c"}
+POST = 0.005  # m: a cockpit pane's point this near the outline's top is on the windshields' center post
+
+
+def at(points: list[tuple[float, float]], x: float) -> float:
+    """A line's z at x, straight between its points (as the app reads them)."""
+    points = sorted(points)
+    if x <= points[0][0]:
+        return points[0][1]
+    for (x0, z0), (x1, z1) in itertools.pairwise(points):
+        if x <= x1:
+            return z0 + (z1 - z0) * (x - x0) / ((x1 - x0) or 1)
+    return points[-1][1]
+
+
+def post_up(pane: list[int], fuselage: dict[str, Any], out: dict[str, Any]) -> list[int]:
+    """A cockpit pane's points on the windshields' center post (on the outline's top in the shape: docs/SHAPES.md,
+    Cockpit) put on the exported outline's top or above it, rounded up. In whole centimeters on the thinned crown, a
+    point rounded under it sat off the centerline, and the two windshields didn't meet in the middle there."""
+    lines = [[tuple(p) for p in fuselage["crown"]]]
+    exported = [list(zip(out["crown"][::2], out["crown"][1::2], strict=True))]
+    if fuselage.get("hump"):
+        lines.append([tuple(p) for p in fuselage["hump"]["crown"]])
+        exported.append(list(zip(out["hump"]["crown"][::2], out["hump"]["crown"][1::2], strict=True)))
+
+    def top(x: float, sets: list[list[tuple[float, float]]]) -> float:  # the outline's top: over a deck, the deck's
+        return max(at(line, x) for line in sets if line is sets[0] or min(line)[0] <= x <= max(line)[0])
+
+    result = list(pane)
+    for i in range(0, len(pane), 2):
+        x, z = pane[i] / 100, pane[i + 1] / 100
+        if abs(top(x, lines) - z) <= POST + 0.005:  # within POST, give or take the centimeter it was rounded by
+            up = max(math.ceil(top(pane[i], exported) - 1e-9), math.ceil(top(x, lines) * 100 - 1e-9))
+            result[i + 1] = max(pane[i + 1], up)
+    return result
 
 
 def compact(shape: dict[str, Any]) -> dict[str, Any]:
@@ -197,7 +233,7 @@ def compact(shape: dict[str, Any]) -> dict[str, Any]:
         out["doors"] = doors
     panes = shape.get("cockpit", {}).get("windows", [])
     if panes:
-        out["cockpit"] = [flat([*pane, pane[0]], SMALL)[:-2] for pane in panes]
+        out["cockpit"] = [post_up(flat([*pane, pane[0]], SMALL)[:-2], fuselage, out) for pane in panes]
     if shape.get("gear"):
         out["gear"] = {"g": cm(shape["gear"]["ground"]), "legs": [leg(g) for g in shape["gear"]["legs"]]}
     return out
