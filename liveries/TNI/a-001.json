@@ -1,0 +1,1410 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "a-001",
+  "airline": "TNI",
+  "name": "Indonesian presidential BBJ2 (A-001, 2026 scheme)",
+  "kind": "standard",
+  "commonest": false,
+  "from": "2026",
+  "confidence": "low",
+  "drawnOn": "B738",
+  "description": "Indonesia's presidential Boeing 737-800 BBJ2, A-001, flown by the Indonesian Air Force, in its white scheme of 2026 (it was blue until 2021, then red over white). White overall. A red band level just over the cabin windows from behind the flight deck to the tail cone, and a thin dark line under the windows. 'REPUBLIK INDONESIA' in dark serif capitals above the forward windows with the gold Garuda Pancasila just ahead of it, 'A-001' small over the aft windows. The red-and-white national flag mid-fin. White nacelles, the winglets' tips red.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:President_Prabowo_aircraft_escorted_by_fighters_9_April_2026_(4).jpg",
+      "title": "A-001 escorted by F-16s, 2026-04-09, right side from a little above (Indonesian Air Force, Ministry of State Secretariat of Indonesia, public domain)",
+      "accessed": "2026-12-17",
+      "note": "The measuring photo (960 px wide, so about 22 px a meter): flipped nose-left and fitted to shapes/B738.json (tools/photo_trace.py: nose, fin tip, doors 1 and 2, crown and belly at 11 m; within 18 px). The red band level just over the windows (0.83 to 1.04 m above the centerline) from 2.4 m back (behind the flight deck's side windows) to the tail cone; the thin dark line under the windows (about 0.40 m up); 'REPUBLIK INDONESIA' 7.1-13.7 m back with the Garuda Pancasila just ahead of it, 'A-001' over the windows aft (29.0-30.2 m), the flag mid-fin. The lower body is in deep shade here, white in the other photos."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:President_Prabowo_aircraft_escorted_by_fighters_9_April_2026_(3).jpg",
+      "title": "A-001 escorted by F-16s, 2026-04-09, right side, farther (Indonesian Air Force, Ministry of State Secretariat of Indonesia, public domain)",
+      "accessed": "2026-12-17",
+      "note": "The same scheme from level: white overall, the red band and dark line, the flag on the fin, white nacelles."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Foto_Pesawat_RI_1_di_Bandara_Supadio_pada_kunjungannya_ke_Kalimantan_Barat_pada_tanggal_22_Agustus_2026_03.jpg",
+      "title": "A-001 at Pontianak Supadio, 2026-08-22, right side, far and hazy (Asleep15, CC BY 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The newest open photo: still white with the red band in August 2026 (detail not readable)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-800_BBJ2_A-001_Indonesia_040226.jpg",
+      "title": "A-001 from below, 2026-02-04 (Jauhsekali, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The underside white (the earlier red-and-white scheme had a red belly): the white scheme was on by February 2026."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F4"
+    },
+    "red": {
+      "hex": "#B01A2E",
+      "official": false,
+      "name": "the band's red (reads #3A0918 in the photo's shade)"
+    },
+    "dark": {
+      "hex": "#1F2633",
+      "official": false,
+      "name": "the thin line under the windows (dark navy or black: too thin to tell)"
+    },
+    "ink": {
+      "hex": "#2A2A2E",
+      "official": false,
+      "name": "the titles' dark gray"
+    },
+    "gold": {
+      "hex": "#B8962E",
+      "official": false,
+      "name": "the Garuda's gold"
+    },
+    "wingGray": {
+      "hex": "#C4C8CC",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C7CACE",
+      "official": false,
+      "name": "the engine inlets' bare metal lip"
+    },
+    "flagRed": {
+      "hex": "#FF0000",
+      "name": "the Indonesian flag's red"
+    },
+    "flagWhite": {
+      "hex": "#FFFFFF"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "the red band just over the windows, nose to tail",
+        "color": "red",
+        "points": [
+          [
+            0.06418,
+            0.64049,
+            1
+          ],
+          [
+            0.07733,
+            0.54333
+          ],
+          [
+            0.09048,
+            0.49802
+          ],
+          [
+            0.10363,
+            0.46982
+          ],
+          [
+            0.11678,
+            0.44445
+          ],
+          [
+            0.12993,
+            0.42747
+          ],
+          [
+            0.14308,
+            0.40837
+          ],
+          [
+            0.15623,
+            0.39369
+          ],
+          [
+            0.16938,
+            0.38383
+          ],
+          [
+            0.18254,
+            0.37165
+          ],
+          [
+            0.19569,
+            0.36603
+          ],
+          [
+            0.20884,
+            0.36144
+          ],
+          [
+            0.22199,
+            0.35648
+          ],
+          [
+            0.23514,
+            0.35628
+          ],
+          [
+            0.24829,
+            0.35628
+          ],
+          [
+            0.26144,
+            0.35628
+          ],
+          [
+            0.27459,
+            0.35628
+          ],
+          [
+            0.28774,
+            0.35628
+          ],
+          [
+            0.30089,
+            0.35628
+          ],
+          [
+            0.31405,
+            0.35628
+          ],
+          [
+            0.3272,
+            0.35628
+          ],
+          [
+            0.34035,
+            0.35628
+          ],
+          [
+            0.3535,
+            0.35628
+          ],
+          [
+            0.36665,
+            0.35628
+          ],
+          [
+            0.3798,
+            0.35628
+          ],
+          [
+            0.39295,
+            0.35628
+          ],
+          [
+            0.4061,
+            0.35628
+          ],
+          [
+            0.41925,
+            0.35628
+          ],
+          [
+            0.4324,
+            0.35628
+          ],
+          [
+            0.44555,
+            0.35628
+          ],
+          [
+            0.45871,
+            0.35628
+          ],
+          [
+            0.47186,
+            0.35628
+          ],
+          [
+            0.48501,
+            0.35628
+          ],
+          [
+            0.49816,
+            0.35628
+          ],
+          [
+            0.51131,
+            0.35628
+          ],
+          [
+            0.52446,
+            0.35628
+          ],
+          [
+            0.53761,
+            0.35628
+          ],
+          [
+            0.55076,
+            0.35628
+          ],
+          [
+            0.56391,
+            0.35628
+          ],
+          [
+            0.57706,
+            0.35628
+          ],
+          [
+            0.59022,
+            0.35605
+          ],
+          [
+            0.60337,
+            0.35568
+          ],
+          [
+            0.61652,
+            0.35531
+          ],
+          [
+            0.62967,
+            0.35494
+          ],
+          [
+            0.64282,
+            0.35457
+          ],
+          [
+            0.65597,
+            0.3542
+          ],
+          [
+            0.66912,
+            0.35383
+          ],
+          [
+            0.68227,
+            0.35333
+          ],
+          [
+            0.69542,
+            0.35071
+          ],
+          [
+            0.70857,
+            0.3475
+          ],
+          [
+            0.72173,
+            0.34311
+          ],
+          [
+            0.73488,
+            0.3384
+          ],
+          [
+            0.74803,
+            0.33261
+          ],
+          [
+            0.76118,
+            0.32616
+          ],
+          [
+            0.77433,
+            0.3189
+          ],
+          [
+            0.78748,
+            0.3123
+          ],
+          [
+            0.80063,
+            0.30462
+          ],
+          [
+            0.81378,
+            0.29537
+          ],
+          [
+            0.82693,
+            0.28474
+          ],
+          [
+            0.84008,
+            0.27318
+          ],
+          [
+            0.85324,
+            0.2588
+          ],
+          [
+            0.86639,
+            0.24155
+          ],
+          [
+            0.87954,
+            0.22245
+          ],
+          [
+            0.89269,
+            0.20109
+          ],
+          [
+            0.90584,
+            0.17613
+          ],
+          [
+            0.91899,
+            0.1465
+          ],
+          [
+            0.93214,
+            0.11125
+          ],
+          [
+            0.94529,
+            0.06887
+          ],
+          [
+            0.95844,
+            0.02179
+          ],
+          [
+            0.97159,
+            -0.01614
+          ],
+          [
+            0.98369,
+            -0.01944,
+            1
+          ],
+          [
+            0.98369,
+            -0.24445,
+            1
+          ],
+          [
+            0.97159,
+            -0.19112
+          ],
+          [
+            0.95844,
+            -0.12747
+          ],
+          [
+            0.94529,
+            -0.06635
+          ],
+          [
+            0.93214,
+            -0.01415
+          ],
+          [
+            0.91899,
+            0.02873
+          ],
+          [
+            0.90584,
+            0.06445
+          ],
+          [
+            0.89269,
+            0.09433
+          ],
+          [
+            0.87954,
+            0.11978
+          ],
+          [
+            0.86639,
+            0.14244
+          ],
+          [
+            0.85324,
+            0.16283
+          ],
+          [
+            0.84008,
+            0.18
+          ],
+          [
+            0.82693,
+            0.19397
+          ],
+          [
+            0.81378,
+            0.20682
+          ],
+          [
+            0.80063,
+            0.21802
+          ],
+          [
+            0.78748,
+            0.22735
+          ],
+          [
+            0.77433,
+            0.23542
+          ],
+          [
+            0.76118,
+            0.24383
+          ],
+          [
+            0.74803,
+            0.25128
+          ],
+          [
+            0.73488,
+            0.25795
+          ],
+          [
+            0.72173,
+            0.26338
+          ],
+          [
+            0.70857,
+            0.26843
+          ],
+          [
+            0.69542,
+            0.27213
+          ],
+          [
+            0.68227,
+            0.27514
+          ],
+          [
+            0.66912,
+            0.27571
+          ],
+          [
+            0.65597,
+            0.27614
+          ],
+          [
+            0.64282,
+            0.27656
+          ],
+          [
+            0.62967,
+            0.27699
+          ],
+          [
+            0.61652,
+            0.27742
+          ],
+          [
+            0.60337,
+            0.27784
+          ],
+          [
+            0.59022,
+            0.27827
+          ],
+          [
+            0.57706,
+            0.27853
+          ],
+          [
+            0.56391,
+            0.27853
+          ],
+          [
+            0.55076,
+            0.27853
+          ],
+          [
+            0.53761,
+            0.27853
+          ],
+          [
+            0.52446,
+            0.27853
+          ],
+          [
+            0.51131,
+            0.27853
+          ],
+          [
+            0.49816,
+            0.27853
+          ],
+          [
+            0.48501,
+            0.27853
+          ],
+          [
+            0.47186,
+            0.27853
+          ],
+          [
+            0.45871,
+            0.27853
+          ],
+          [
+            0.44555,
+            0.27853
+          ],
+          [
+            0.4324,
+            0.27853
+          ],
+          [
+            0.41925,
+            0.27853
+          ],
+          [
+            0.4061,
+            0.27853
+          ],
+          [
+            0.39295,
+            0.27853
+          ],
+          [
+            0.3798,
+            0.27853
+          ],
+          [
+            0.36665,
+            0.27853
+          ],
+          [
+            0.3535,
+            0.27853
+          ],
+          [
+            0.34035,
+            0.27853
+          ],
+          [
+            0.3272,
+            0.27853
+          ],
+          [
+            0.31405,
+            0.27853
+          ],
+          [
+            0.30089,
+            0.27853
+          ],
+          [
+            0.28774,
+            0.27853
+          ],
+          [
+            0.27459,
+            0.27853
+          ],
+          [
+            0.26144,
+            0.27853
+          ],
+          [
+            0.24829,
+            0.27853
+          ],
+          [
+            0.23514,
+            0.27853
+          ],
+          [
+            0.22199,
+            0.2787
+          ],
+          [
+            0.20884,
+            0.28302
+          ],
+          [
+            0.19569,
+            0.28699
+          ],
+          [
+            0.18254,
+            0.29186
+          ],
+          [
+            0.16938,
+            0.30238
+          ],
+          [
+            0.15623,
+            0.31086
+          ],
+          [
+            0.14308,
+            0.32341
+          ],
+          [
+            0.12993,
+            0.33964
+          ],
+          [
+            0.11678,
+            0.35383
+          ],
+          [
+            0.10363,
+            0.3747
+          ],
+          [
+            0.09048,
+            0.39714
+          ],
+          [
+            0.07733,
+            0.43179
+          ],
+          [
+            0.06418,
+            0.50113,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the thin dark line under the windows",
+        "color": "dark",
+        "points": [
+          [
+            0.06418,
+            0.29615,
+            1
+          ],
+          [
+            0.07733,
+            0.25311
+          ],
+          [
+            0.09048,
+            0.23044
+          ],
+          [
+            0.10363,
+            0.21487
+          ],
+          [
+            0.11678,
+            0.19948
+          ],
+          [
+            0.12993,
+            0.18877
+          ],
+          [
+            0.14308,
+            0.1762
+          ],
+          [
+            0.15623,
+            0.1664
+          ],
+          [
+            0.16938,
+            0.15975
+          ],
+          [
+            0.18254,
+            0.15146
+          ],
+          [
+            0.19569,
+            0.1476
+          ],
+          [
+            0.20884,
+            0.14445
+          ],
+          [
+            0.22199,
+            0.14102
+          ],
+          [
+            0.23514,
+            0.14089
+          ],
+          [
+            0.24829,
+            0.14089
+          ],
+          [
+            0.26144,
+            0.14089
+          ],
+          [
+            0.27459,
+            0.14089
+          ],
+          [
+            0.28774,
+            0.14089
+          ],
+          [
+            0.30089,
+            0.14089
+          ],
+          [
+            0.31405,
+            0.14089
+          ],
+          [
+            0.3272,
+            0.14089
+          ],
+          [
+            0.34035,
+            0.14089
+          ],
+          [
+            0.3535,
+            0.14089
+          ],
+          [
+            0.36665,
+            0.14089
+          ],
+          [
+            0.3798,
+            0.14089
+          ],
+          [
+            0.39295,
+            0.14089
+          ],
+          [
+            0.4061,
+            0.14089
+          ],
+          [
+            0.41925,
+            0.14089
+          ],
+          [
+            0.4324,
+            0.14089
+          ],
+          [
+            0.44555,
+            0.14089
+          ],
+          [
+            0.45871,
+            0.14089
+          ],
+          [
+            0.47186,
+            0.14089
+          ],
+          [
+            0.48501,
+            0.14089
+          ],
+          [
+            0.49816,
+            0.14089
+          ],
+          [
+            0.51131,
+            0.14089
+          ],
+          [
+            0.52446,
+            0.14089
+          ],
+          [
+            0.53761,
+            0.14089
+          ],
+          [
+            0.55076,
+            0.14089
+          ],
+          [
+            0.56391,
+            0.14089
+          ],
+          [
+            0.57706,
+            0.14089
+          ],
+          [
+            0.59022,
+            0.14056
+          ],
+          [
+            0.60337,
+            0.14002
+          ],
+          [
+            0.61652,
+            0.13949
+          ],
+          [
+            0.62967,
+            0.13895
+          ],
+          [
+            0.64282,
+            0.13841
+          ],
+          [
+            0.65597,
+            0.13788
+          ],
+          [
+            0.66912,
+            0.13734
+          ],
+          [
+            0.68227,
+            0.13662
+          ],
+          [
+            0.69542,
+            0.13283
+          ],
+          [
+            0.70857,
+            0.12817
+          ],
+          [
+            0.72173,
+            0.12179
+          ],
+          [
+            0.73488,
+            0.11493
+          ],
+          [
+            0.74803,
+            0.10648
+          ],
+          [
+            0.76118,
+            0.09703
+          ],
+          [
+            0.77433,
+            0.08628
+          ],
+          [
+            0.78748,
+            0.07535
+          ],
+          [
+            0.80063,
+            0.06273
+          ],
+          [
+            0.81378,
+            0.04765
+          ],
+          [
+            0.82693,
+            0.03032
+          ],
+          [
+            0.84008,
+            0.0114
+          ],
+          [
+            0.85324,
+            -0.01164
+          ],
+          [
+            0.86639,
+            -0.03884
+          ],
+          [
+            0.87954,
+            -0.06939
+          ],
+          [
+            0.89269,
+            -0.10413
+          ],
+          [
+            0.90584,
+            -0.14559
+          ],
+          [
+            0.91899,
+            -0.19626
+          ],
+          [
+            0.93214,
+            -0.25902
+          ],
+          [
+            0.94529,
+            -0.33911
+          ],
+          [
+            0.95844,
+            -0.44454
+          ],
+          [
+            0.97159,
+            -0.60184
+          ],
+          [
+            0.98369,
+            -0.94845,
+            1
+          ],
+          [
+            0.97159,
+            -0.69575
+          ],
+          [
+            0.95844,
+            -0.50217
+          ],
+          [
+            0.94529,
+            -0.38488
+          ],
+          [
+            0.93214,
+            -0.2984
+          ],
+          [
+            0.91899,
+            -0.23152
+          ],
+          [
+            0.90584,
+            -0.17794
+          ],
+          [
+            0.89269,
+            -0.13431
+          ],
+          [
+            0.87954,
+            -0.09788
+          ],
+          [
+            0.86639,
+            -0.06594
+          ],
+          [
+            0.85324,
+            -0.03756
+          ],
+          [
+            0.84008,
+            -0.01353
+          ],
+          [
+            0.82693,
+            0.00621
+          ],
+          [
+            0.81378,
+            0.02427
+          ],
+          [
+            0.80063,
+            0.03999
+          ],
+          [
+            0.78748,
+            0.05313
+          ],
+          [
+            0.77433,
+            0.06452
+          ],
+          [
+            0.76118,
+            0.07564
+          ],
+          [
+            0.74803,
+            0.08542
+          ],
+          [
+            0.73488,
+            0.09416
+          ],
+          [
+            0.72173,
+            0.10125
+          ],
+          [
+            0.70857,
+            0.10784
+          ],
+          [
+            0.69542,
+            0.11265
+          ],
+          [
+            0.68227,
+            0.11656
+          ],
+          [
+            0.66912,
+            0.1173
+          ],
+          [
+            0.65597,
+            0.11786
+          ],
+          [
+            0.64282,
+            0.11842
+          ],
+          [
+            0.62967,
+            0.11897
+          ],
+          [
+            0.61652,
+            0.11952
+          ],
+          [
+            0.60337,
+            0.12008
+          ],
+          [
+            0.59022,
+            0.12063
+          ],
+          [
+            0.57706,
+            0.12097
+          ],
+          [
+            0.56391,
+            0.12097
+          ],
+          [
+            0.55076,
+            0.12097
+          ],
+          [
+            0.53761,
+            0.12097
+          ],
+          [
+            0.52446,
+            0.12097
+          ],
+          [
+            0.51131,
+            0.12097
+          ],
+          [
+            0.49816,
+            0.12097
+          ],
+          [
+            0.48501,
+            0.12097
+          ],
+          [
+            0.47186,
+            0.12097
+          ],
+          [
+            0.45871,
+            0.12097
+          ],
+          [
+            0.44555,
+            0.12097
+          ],
+          [
+            0.4324,
+            0.12097
+          ],
+          [
+            0.41925,
+            0.12097
+          ],
+          [
+            0.4061,
+            0.12097
+          ],
+          [
+            0.39295,
+            0.12097
+          ],
+          [
+            0.3798,
+            0.12097
+          ],
+          [
+            0.36665,
+            0.12097
+          ],
+          [
+            0.3535,
+            0.12097
+          ],
+          [
+            0.34035,
+            0.12097
+          ],
+          [
+            0.3272,
+            0.12097
+          ],
+          [
+            0.31405,
+            0.12097
+          ],
+          [
+            0.30089,
+            0.12097
+          ],
+          [
+            0.28774,
+            0.12097
+          ],
+          [
+            0.27459,
+            0.12097
+          ],
+          [
+            0.26144,
+            0.12097
+          ],
+          [
+            0.24829,
+            0.12097
+          ],
+          [
+            0.23514,
+            0.12097
+          ],
+          [
+            0.22199,
+            0.1211
+          ],
+          [
+            0.20884,
+            0.12442
+          ],
+          [
+            0.19569,
+            0.12747
+          ],
+          [
+            0.18254,
+            0.1312
+          ],
+          [
+            0.16938,
+            0.13923
+          ],
+          [
+            0.15623,
+            0.14566
+          ],
+          [
+            0.14308,
+            0.15514
+          ],
+          [
+            0.12993,
+            0.16727
+          ],
+          [
+            0.11678,
+            0.17757
+          ],
+          [
+            0.10363,
+            0.19233
+          ],
+          [
+            0.09048,
+            0.20711
+          ],
+          [
+            0.07733,
+            0.22842
+          ],
+          [
+            0.06418,
+            0.26868,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "confidence": "low",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "areas": [
+      {
+        "name": "red tip",
+        "color": "red",
+        "points": [
+          [
+            -0.1,
+            0.55
+          ],
+          [
+            1.1,
+            0.55
+          ],
+          [
+            1.1,
+            1.1
+          ],
+          [
+            -0.1,
+            1.1
+          ]
+        ]
+      }
+    ],
+    "confidence": "low",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "pylon": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "TNI/garuda-pancasila",
+      "place": "fuselage",
+      "at": [
+        0.16228,
+        0.49379
+      ],
+      "height": 0.2887,
+      "colors": [
+        "gold"
+      ],
+      "description": "The Garuda Pancasila, Indonesia's national emblem, in gold just ahead of the title: the golden Garuda with spread wings, the shield on its breast and the 'Bhinneka Tunggal Ika' scroll in its talons. Too small in the open photos to trace: an app should use the official emblem.",
+      "reference": "https://commons.wikimedia.org/wiki/File:National_emblem_of_Indonesia_Garuda_Pancasila.svg",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "TNI/flag-indonesia",
+      "place": "fin",
+      "at": [
+        0.445,
+        0.465
+      ],
+      "height": 0.065,
+      "colors": [
+        "flagRed",
+        "flagWhite"
+      ],
+      "description": "The flag of Indonesia mid-fin: red over white, with a thin gray border on the white.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "REPUBLIK INDONESIA",
+      "place": "fuselage",
+      "at": [
+        0.18622,
+        0.40429
+      ],
+      "height": 0.1736,
+      "length": 0.1744,
+      "color": "ink",
+      "style": "Dark serif capitals above the forward windows, aft of the Garuda.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Times New Roman",
+          "Georgia",
+          "Libre Caslon Text"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "A-001",
+      "registration": true,
+      "place": "fuselage",
+      "at": [
+        0.76381,
+        0.46435
+      ],
+      "height": 0.1538,
+      "length": 0.0295,
+      "color": "ink",
+      "style": "The serial small in dark sans capitals over the aft windows.",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "OL's key TNI (Tentara Nasional Indonesia) for the Indonesian Air Force's VVIP jets: no ICAO designator for them was found, and A-001 wasn't in the adsb.lol dumps of 2026-12-12 or 12-13. Drawn on shapes/B738.json from a 960 px government photo of April 2026 (about 22 px a meter), so every height is good to about 0.05 m and the band's ends are rough. Only the right side is in the 2026 photos: the left is assumed the same design mirrored (Garuda forward of the title). The thin line under the windows may be navy or black. Not drawn: a small mark low on the side under the wing (in shade, unreadable), stencils. The earlier schemes (blue to 2021, red and white 2021-2025) aren't drawn."
+}

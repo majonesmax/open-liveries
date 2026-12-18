@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/airframes.schema.json",
+  "airline": "CCA",
+  "airframes": [
+    {
+      "registration": "B-2479",
+      "hex": "780d29",
+      "type": "B748",
+      "livery": "standard",
+      "from": "2014",
+      "lastSeen": "2026-12-13",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PRC_President_Xi_Jinping_arrives_at_Joint_Base_Andrews_for_state_visit_B-2479.jpg",
+          "title": "Air China 747-8 B-2479 at Joint Base Andrews, 2026-09-23, right side (Daniel Walderbach, public domain)",
+          "accessed": "2026-12-17",
+          "note": "The 747-8's measuring photo: level and side-on, flipped nose-left and fitted to shapes/B748-passenger.json (tools/photo_trace.py: nose, tail cone, fin tip, crown and belly; within 9 px of 1920). The fit pitches about 1° (the window row, level on the jet and level in the photo, rises 0.7 m in it from 18 to 52 m), so heights are read against the window row and the photo's scale (23.7 px/m): the broad band 0.46 m below the centerline to 0.30 m above, wrapping the windows; the thin line 0.60-0.87 m up; the flag, 'AIR CHINA', the Chinese name, the Star Alliance star and the registration. Lengths along the body from the fit."
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:B-2479@PEK_(20231113095412).jpg",
+          "title": "B-2479 landing at Beijing Capital, 2023-11-13, left side (N509FZ, CC BY-SA 4.0)",
+          "accessed": "2026-12-17",
+          "note": "The left side: the same layout, flag, 'AIR CHINA' and the Chinese name in the same order from the nose."
+        }
+      ],
+      "hexSource": "adsb.lol globe_history_2026 (ODbL), 2026-12-13 prod dump: seen as this jet, callsign CCA022; tar1090-db agrees (tar1090-db: 'Air China (Govt. VIP Plane)')",
+      "status": "active: Air China's 747-8 used for China's state flights; seen near Miami 2026-12-13.",
+      "notes": "Wears Air China's standard scheme; OL draws it on the 747-8 through the scheme's B748-passenger type entry. Flies state missions under CCA callsigns (CCA022 on 2026-12-13)."
+    }
+  ]
+}

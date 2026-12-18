@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/airframes.schema.json",
+  "airline": "TNI",
+  "airframes": [
+    {
+      "registration": "A-001",
+      "hex": "8a0002",
+      "type": "B738",
+      "livery": "a-001",
+      "from": "2026",
+      "lastSeen": "2026-08-22",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:President_Prabowo_aircraft_escorted_by_fighters_9_April_2026_(4).jpg",
+          "title": "A-001 escorted by F-16s, 2026-04-09, right side from a little above (Indonesian Air Force, Ministry of State Secretariat of Indonesia, public domain)",
+          "accessed": "2026-12-17",
+          "note": "The measuring photo (960 px wide, so about 22 px a meter): flipped nose-left and fitted to shapes/B738.json (tools/photo_trace.py: nose, fin tip, doors 1 and 2, crown and belly at 11 m; within 18 px). The red band level just over the windows (0.83 to 1.04 m above the centerline) from 2.4 m back (behind the flight deck's side windows) to the tail cone; the thin dark line under the windows (about 0.40 m up); 'REPUBLIK INDONESIA' 7.1-13.7 m back with the Garuda Pancasila just ahead of it, 'A-001' over the windows aft (29.0-30.2 m), the flag mid-fin. The lower body is in deep shade here, white in the other photos."
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Foto_Pesawat_RI_1_di_Bandara_Supadio_pada_kunjungannya_ke_Kalimantan_Barat_pada_tanggal_22_Agustus_2026_03.jpg",
+          "title": "A-001 at Pontianak Supadio, 2026-08-22, right side, far and hazy (Asleep15, CC BY 4.0)",
+          "accessed": "2026-12-17",
+          "note": "The newest open photo: still white with the red band in August 2026 (detail not readable)."
+        }
+      ],
+      "hexSource": "tar1090-db (wiedehopf/tar1090-db aircraft.csv, the database readsb ships): 'A-001', B738; not seen in the adsb.lol 2026-12-12 or 2026-12-13 dumps",
+      "status": "active: the Indonesian president's jet; in this white scheme from at least February 2026 (newest open photo 2026-08-22). Not seen in the dumps of the summit days.",
+      "notes": "A Boeing 737-800 BBJ2 (Indonesian Air Force, Skadron Udara 17). Blue until 2021, red over white 2021-2025, white from 2026. Government jet: keep it off the specials finder."
+    }
+  ]
+}

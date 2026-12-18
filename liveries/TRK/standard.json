@@ -1,0 +1,640 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "TRK",
+  "name": "Türkiye Cumhuriyeti (Turkish government 747-8)",
+  "kind": "standard",
+  "commonest": true,
+  "from": "2018",
+  "confidence": "medium",
+  "drawnOn": "B748",
+  "description": "The Turkish government's 747-8 TC-TRK, in the flag's red and white. White above, red below. Forward of the wing the red's top runs level under the windows with two thin red pinstripes between it and the window row. Behind the wing the pinstripes widen into two red stripes and, with the red body's top, sweep up to the tail in three white lines that run into the red fin. 'TÜRKİYE CUMHURİYETİ' (Republic of Türkiye) in black serif capitals above the forward windows behind a small Turkish flag. The fin red with the flag's white crescent and star. 'TC-TRK' small above the windows aft. White nacelles, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:TC-TRK@PEK_(20190702141621).jpg",
+      "title": "TC-TRK landing at Beijing Capital, 2019-07-02, left side (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The measuring photo: telephoto, nearly side-on from a little below, fitted to shapes/B748-passenger.json (tools/photo_trace.py: nose, tail cone, fin tip, doors 1 and 5; within 11 px of 1920). The fit tilts (the window row, level on the jet, reads from 0.10 m low at 12 m to 0.45 m high at 64 m), so every height is corrected by the window row. Forward of the wing: the red lower body's top 0.78 m below the centerline, two red pinstripes over it under the windows (0.25-0.37 m and 0.49-0.61 m below). Aft of the wing the pinstripes widen into two red stripes and, with the body's top, sweep up to the tail, read at eight stations from 44 to 64 m; the title, the flag, 'TC-TRK', and the fin's crescent and star."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:TC-TRK@PEK_(20190702141620).jpg",
+      "title": "TC-TRK landing at Beijing Capital, 2019-07-02, left side (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The same approach a moment apart: a check on the stripes' sweep behind the wing."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Turkey_Government,_TC-TRK,_Boeing_747-8ZV_(BBJ).jpg",
+      "title": "TC-TRK at Istanbul, 2020-02-07, left side on the ground (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2026-12-17",
+      "note": "Level, from the ground: the same layout; the red over the whole lower body, the white stripes rising into the red fin."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Turkish_Government_Boeing_747-8_%27TC-TRK%27_approaching_King_Abdulaziz_International_Airport,_Jeddah_during_Erdogans_first_visit_to_Saudi_Arabia_since_2018.jpg",
+      "title": "TC-TRK approaching Jeddah, 2022-04-28, from above (Elias ef55, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The newest open photo, from above and far: still red and white in 2022 (detail not readable)."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F2F2F4"
+    },
+    "red": {
+      "hex": "#D10A1E",
+      "official": false,
+      "name": "the body's and fin's red (sampled #CA0415 in sun to #A00010 in shade; the flag's red is #E30A17)"
+    },
+    "black": {
+      "hex": "#16161A",
+      "name": "the title's black"
+    },
+    "wingGray": {
+      "hex": "#B9BEC3",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C7CACE",
+      "official": false,
+      "name": "the engine inlets' bare metal lip"
+    },
+    "flagRed": {
+      "hex": "#E30A17",
+      "name": "the Turkish flag's red"
+    },
+    "flagWhite": {
+      "hex": "#FFFFFF"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "the red lower body: level under the windows forward, dipping a little behind the wing, then sweeping up to the tail cone's top",
+        "color": "red",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.08084,
+            -0.20193
+          ],
+          [
+            0.16168,
+            -0.13269
+          ],
+          [
+            0.24252,
+            -0.12315
+          ],
+          [
+            0.32336,
+            -0.12649
+          ],
+          [
+            0.36378,
+            -0.12922
+          ],
+          [
+            0.43115,
+            -0.1566
+          ],
+          [
+            0.49852,
+            -0.20919
+          ],
+          [
+            0.55241,
+            -0.24606
+          ],
+          [
+            0.59216,
+            -0.25884
+          ],
+          [
+            0.64686,
+            -0.2699
+          ],
+          [
+            0.70183,
+            -0.26829
+          ],
+          [
+            0.75707,
+            -0.27644
+          ],
+          [
+            0.78469,
+            -0.25992
+          ],
+          [
+            0.81231,
+            -0.28664
+          ],
+          [
+            0.83455,
+            -0.25942
+          ],
+          [
+            0.85705,
+            -0.18169
+          ],
+          [
+            0.90946,
+            0.02376
+          ],
+          [
+            0.96335,
+            0.31552
+          ],
+          [
+            0.98356,
+            0.45797
+          ],
+          [
+            0.98356,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            -1.0
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "the upper red stripe: a thin pinstripe just under the windows forward, widening and sweeping up behind the wing to the crown ahead of the fin",
+        "color": "red",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.08084,
+            -0.09598
+          ],
+          [
+            0.16168,
+            -0.03706
+          ],
+          [
+            0.24252,
+            -0.02886
+          ],
+          [
+            0.32336,
+            -0.03174
+          ],
+          [
+            0.36378,
+            -0.0341
+          ],
+          [
+            0.43115,
+            -0.02666
+          ],
+          [
+            0.49852,
+            -0.00817
+          ],
+          [
+            0.55241,
+            0.00492
+          ],
+          [
+            0.59391,
+            0.00746
+          ],
+          [
+            0.64902,
+            0.05779
+          ],
+          [
+            0.70426,
+            0.13374
+          ],
+          [
+            0.75977,
+            0.26687
+          ],
+          [
+            0.78752,
+            0.34064
+          ],
+          [
+            0.81528,
+            0.46464
+          ],
+          [
+            0.83266,
+            1.0
+          ],
+          [
+            0.86634,
+            1.0
+          ],
+          [
+            0.85934,
+            0.76954
+          ],
+          [
+            0.83697,
+            0.36058
+          ],
+          [
+            0.81474,
+            0.251
+          ],
+          [
+            0.78698,
+            0.19681
+          ],
+          [
+            0.75923,
+            0.14759
+          ],
+          [
+            0.70358,
+            0.01696
+          ],
+          [
+            0.64834,
+            -0.05009
+          ],
+          [
+            0.59337,
+            -0.08161
+          ],
+          [
+            0.55241,
+            -0.07827
+          ],
+          [
+            0.49852,
+            -0.07184
+          ],
+          [
+            0.43115,
+            -0.06202
+          ],
+          [
+            0.36378,
+            -0.05549
+          ],
+          [
+            0.32336,
+            -0.05306
+          ],
+          [
+            0.24252,
+            -0.05008
+          ],
+          [
+            0.16168,
+            -0.05856
+          ],
+          [
+            0.08084,
+            -0.11963
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "the lower red stripe: a pinstripe forward, widening and sweeping up behind the wing to the crown under the fin",
+        "color": "red",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.08084,
+            -0.14344
+          ],
+          [
+            0.16168,
+            -0.08013
+          ],
+          [
+            0.24252,
+            -0.07136
+          ],
+          [
+            0.32336,
+            -0.07443
+          ],
+          [
+            0.36378,
+            -0.07695
+          ],
+          [
+            0.43115,
+            -0.09003
+          ],
+          [
+            0.49852,
+            -0.11311
+          ],
+          [
+            0.55241,
+            -0.1288
+          ],
+          [
+            0.59297,
+            -0.13496
+          ],
+          [
+            0.6478,
+            -0.12946
+          ],
+          [
+            0.70305,
+            -0.0746
+          ],
+          [
+            0.75856,
+            0.00407
+          ],
+          [
+            0.78631,
+            0.04495
+          ],
+          [
+            0.81407,
+            0.07798
+          ],
+          [
+            0.8363,
+            0.14434
+          ],
+          [
+            0.85866,
+            0.26388
+          ],
+          [
+            0.89598,
+            0.52101
+          ],
+          [
+            0.91889,
+            0.85501
+          ],
+          [
+            0.91889,
+            1.0
+          ],
+          [
+            0.94584,
+            1.0
+          ],
+          [
+            0.94584,
+            0.665
+          ],
+          [
+            0.90272,
+            0.29648
+          ],
+          [
+            0.85799,
+            0.06955
+          ],
+          [
+            0.83562,
+            -0.02528
+          ],
+          [
+            0.81339,
+            -0.08112
+          ],
+          [
+            0.78564,
+            -0.08987
+          ],
+          [
+            0.75788,
+            -0.13
+          ],
+          [
+            0.70237,
+            -0.17136
+          ],
+          [
+            0.6474,
+            -0.19938
+          ],
+          [
+            0.59256,
+            -0.1969
+          ],
+          [
+            0.55241,
+            -0.18709
+          ],
+          [
+            0.49852,
+            -0.15956
+          ],
+          [
+            0.43115,
+            -0.11973
+          ],
+          [
+            0.36378,
+            -0.09849
+          ],
+          [
+            0.32336,
+            -0.09589
+          ],
+          [
+            0.24252,
+            -0.09271
+          ],
+          [
+            0.16168,
+            -0.10179
+          ],
+          [
+            0.08084,
+            -0.16746
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "red",
+    "fillet": "red",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "pylon": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "TRK/crescent-star",
+      "place": "fin",
+      "at": [
+        0.58,
+        0.53
+      ],
+      "height": 0.38,
+      "colors": [
+        "flagWhite"
+      ],
+      "description": "The Turkish flag's white crescent and five-pointed star on the red fin, in the flag's own proportions (the crescent opening toward the star, the star toward the trailing edge on the left side). Drawn the same way round on the right: no open photo shows that side.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "TRK/flag",
+      "place": "fuselage",
+      "at": [
+        0.14255,
+        0.36594
+      ],
+      "height": 0.238,
+      "colors": [
+        "flagRed",
+        "flagWhite"
+      ],
+      "description": "The Turkish flag, small, ahead of the title, the crescent toward the nose.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "TÜRKİYE CUMHURİYETİ",
+      "place": "fuselage",
+      "at": [
+        0.16168,
+        0.24597
+      ],
+      "height": 0.3003,
+      "length": 0.2241,
+      "color": "black",
+      "style": "'Republic of Türkiye' in black serif capitals above the forward windows, with the Turkish dotted capital İ.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Times New Roman",
+          "Libre Caslon Text",
+          "Georgia"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "TC-TRK",
+      "registration": true,
+      "place": "fuselage",
+      "at": [
+        0.64134,
+        0.16354
+      ],
+      "height": 0.0889,
+      "length": 0.0193,
+      "color": "black",
+      "style": "The registration in small dark capitals above the windows behind the wing.",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "A government VIP jet, drawn like any livery. Drawn on shapes/B748-passenger.json: TC-TRK is a 747-8 BBJ, given to Türkiye by Qatar and flown for the Turkish presidency since 2018. Measured on one left-side photo of 2019, checked on the 2020 ground photo; no open photo of the right side, so it's the left mirrored. The fit tilts aft, so heights are corrected by the window row. Uncertain: the stripes' course behind the wing root (24-44 m), hidden in every open photo and drawn as a smooth dip between the measured forward and aft values (low there); where the three white lines end under the tailplane (extrapolated along their slope, low); the crescent's orientation on the right side. Not drawn: the large crescent and star on the belly (seen from below) and 'TC-TRK' under the left wing. No open photo is newer than 2022: the scheme is assumed unchanged (it was seen flying under TRK1 in December 2026)."
+}

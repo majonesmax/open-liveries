@@ -1,0 +1,1203 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "presidential-flight",
+  "airline": "AUH",
+  "name": "UAE Presidential Flight 787-9 (A6-PFG)",
+  "kind": "standard",
+  "commonest": false,
+  "from": "2021",
+  "confidence": "medium",
+  "drawnOn": "B789",
+  "description": "The UAE Presidential Flight's 787-9s (A6-PFG, callsign AUH06). White, with one red cheatline from under the windscreen along the window row's foot, sloping gently down to a point just aft of door 4. Above the forward windows the country's name in Arabic, 'الإمارات العربية المتحدة', in black angular slanted letters, then the UAE's golden emblem (the falcon) aft of door 2, and 'UNITED ARAB EMIRATES' in black italic condensed serif capitals. The UAE flag (red hoist band; green, white and black stripes) on the fin, its ends swept with the fin, a small gold emblem on its white stripe, and the registration above it. The doors are outlined in thin red; a small gold emblem on each engine.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A6-PFE@PEK_(20220204110007).jpg",
+      "title": "A6-PFE on approach at Beijing Capital, 2022-02-04, right side from below (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The measuring photo (a sister ship in the same scheme then): flipped nose-left and fitted to shapes/B789.json (nose, tail cone, fin tip, doors 1 and 4, crown and belly at 16.6 and 48.3 m; camera 13° below). It is a front three-quarter view, so lengths along the fuselage were corrected to the door centers (doors 1, 2 and 4; within about 0.3 m between them). Read column by column every 50 px: the red cheatline from under the windscreen to a point by door 4 (hidden by the engine and wing from about 24 to 36 m). The fin's flag read corner by corner in fin space; the titles, emblem and registration placed by probe."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A6-PFG_B787_UNITED_ARAB_EMIRATES_(51650838179).jpg",
+      "title": "A6-PFG at Glasgow Prestwick, 2021-11-02, right side (Jonathan Payne, CC BY 2.0)",
+      "accessed": "2026-12-17",
+      "note": "The aircraft itself, the right side from the front quarter on the ground: the same scheme. The Arabic title is read here and on the Beijing photo; the English title's aft end (hidden by the engine on the Beijing photo) placed by the doors on this one. Shows the cheatline unbroken over the wing root and the 'A6-PFG' on the fin. No name under the windscreen (A6-PFE carried 'Abu Dhabi' there)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A6-PFE_B787_PRESIDENTIAL_FLIGHT_(53895990023).jpg",
+      "title": "A6-PFE at Glasgow Prestwick, 2024-08-01, left side (Jonathan Payne, CC BY-SA 2.0)",
+      "accessed": "2026-12-17",
+      "note": "A6-PFE in Etihad's colors by 2024: this scheme now flies on A6-PFG (and A6-PFH, per ADS-B), not A6-PFE. Not measured."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F5F5F5"
+    },
+    "red": {
+      "hex": "#B81C3A",
+      "official": false,
+      "name": "the cheatline red (sampled #A61B39-#AB233D on the shaded side)"
+    },
+    "flagRed": {
+      "hex": "#EF3340",
+      "name": "UAE flag red"
+    },
+    "flagGreen": {
+      "hex": "#009739",
+      "name": "UAE flag green"
+    },
+    "flagWhite": {
+      "hex": "#FFFFFF"
+    },
+    "flagBlack": {
+      "hex": "#000000"
+    },
+    "ink": {
+      "hex": "#1A1A1C",
+      "official": false,
+      "name": "the titles' black"
+    },
+    "gold": {
+      "hex": "#C9A042",
+      "official": false,
+      "name": "the emblem's gold"
+    },
+    "wingGray": {
+      "hex": "#D8DADC",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C7CACE",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "the red cheatline at the window row's foot, from under the windscreen to a point aft of door 4 (its hidden span over the wing root joined smoothly; it runs unbroken there on the Prestwick photo)",
+        "color": "red",
+        "points": [
+          [
+            0.02345,
+            0.31897,
+            1
+          ],
+          [
+            0.04967,
+            0.10504
+          ],
+          [
+            0.05774,
+            0.09498
+          ],
+          [
+            0.06581,
+            0.09055
+          ],
+          [
+            0.07387,
+            0.08934
+          ],
+          [
+            0.08194,
+            0.08514
+          ],
+          [
+            0.09001,
+            0.08127
+          ],
+          [
+            0.09808,
+            0.07046
+          ],
+          [
+            0.10615,
+            0.07106
+          ],
+          [
+            0.11422,
+            0.07882
+          ],
+          [
+            0.12228,
+            0.07816
+          ],
+          [
+            0.13035,
+            0.07517
+          ],
+          [
+            0.13842,
+            0.07035
+          ],
+          [
+            0.14649,
+            0.06887
+          ],
+          [
+            0.15456,
+            0.07035
+          ],
+          [
+            0.16263,
+            0.06754
+          ],
+          [
+            0.1707,
+            0.06656
+          ],
+          [
+            0.17876,
+            0.06665
+          ],
+          [
+            0.18683,
+            0.0668
+          ],
+          [
+            0.1949,
+            0.06695
+          ],
+          [
+            0.20297,
+            0.0671
+          ],
+          [
+            0.21104,
+            0.06725
+          ],
+          [
+            0.21911,
+            0.06513
+          ],
+          [
+            0.22717,
+            0.06371
+          ],
+          [
+            0.23524,
+            0.06386
+          ],
+          [
+            0.24331,
+            0.06542
+          ],
+          [
+            0.25138,
+            0.06784
+          ],
+          [
+            0.25945,
+            0.06602
+          ],
+          [
+            0.26752,
+            0.06557
+          ],
+          [
+            0.27558,
+            0.07027
+          ],
+          [
+            0.28365,
+            0.07243
+          ],
+          [
+            0.29172,
+            0.07258
+          ],
+          [
+            0.29979,
+            0.07272
+          ],
+          [
+            0.30786,
+            0.07286
+          ],
+          [
+            0.31593,
+            0.073
+          ],
+          [
+            0.324,
+            0.07315
+          ],
+          [
+            0.33206,
+            0.07329
+          ],
+          [
+            0.34013,
+            0.07343
+          ],
+          [
+            0.3482,
+            0.07357
+          ],
+          [
+            0.35627,
+            0.07197
+          ],
+          [
+            0.36434,
+            0.07001
+          ],
+          [
+            0.37241,
+            0.07028
+          ],
+          [
+            0.38047,
+            0.07055
+          ],
+          [
+            0.38854,
+            0.07082
+          ],
+          [
+            0.39661,
+            0.07109
+          ],
+          [
+            0.40468,
+            0.07136
+          ],
+          [
+            0.41275,
+            0.07163
+          ],
+          [
+            0.42082,
+            0.0719
+          ],
+          [
+            0.42888,
+            0.07217
+          ],
+          [
+            0.43695,
+            0.07244
+          ],
+          [
+            0.44502,
+            0.07271
+          ],
+          [
+            0.45309,
+            0.07298
+          ],
+          [
+            0.46116,
+            0.07325
+          ],
+          [
+            0.46923,
+            0.07352
+          ],
+          [
+            0.4773,
+            0.07379
+          ],
+          [
+            0.48536,
+            0.07405
+          ],
+          [
+            0.49343,
+            0.07432
+          ],
+          [
+            0.5015,
+            0.07459
+          ],
+          [
+            0.50957,
+            0.07486
+          ],
+          [
+            0.51764,
+            0.07513
+          ],
+          [
+            0.52571,
+            0.0754
+          ],
+          [
+            0.53377,
+            0.07567
+          ],
+          [
+            0.54184,
+            0.07594
+          ],
+          [
+            0.54991,
+            0.07621
+          ],
+          [
+            0.55798,
+            0.07648
+          ],
+          [
+            0.56605,
+            0.07675
+          ],
+          [
+            0.57412,
+            0.07702
+          ],
+          [
+            0.58218,
+            0.07729
+          ],
+          [
+            0.59025,
+            0.07756
+          ],
+          [
+            0.59832,
+            0.07783
+          ],
+          [
+            0.60639,
+            0.0781
+          ],
+          [
+            0.61446,
+            0.07826
+          ],
+          [
+            0.62253,
+            0.07782
+          ],
+          [
+            0.6306,
+            0.07362
+          ],
+          [
+            0.63866,
+            0.07097
+          ],
+          [
+            0.64673,
+            0.07112
+          ],
+          [
+            0.6548,
+            0.07254
+          ],
+          [
+            0.66287,
+            0.07485
+          ],
+          [
+            0.67094,
+            0.07539
+          ],
+          [
+            0.67901,
+            0.07534
+          ],
+          [
+            0.68707,
+            0.07114
+          ],
+          [
+            0.69514,
+            0.06812
+          ],
+          [
+            0.70321,
+            0.06827
+          ],
+          [
+            0.71128,
+            0.06962
+          ],
+          [
+            0.71935,
+            0.07216
+          ],
+          [
+            0.72742,
+            0.0717
+          ],
+          [
+            0.73548,
+            0.06938
+          ],
+          [
+            0.74355,
+            0.06788
+          ],
+          [
+            0.75162,
+            0.06563
+          ],
+          [
+            0.75969,
+            0.06381
+          ],
+          [
+            0.76776,
+            0.05788
+          ],
+          [
+            0.77583,
+            0.04722
+          ],
+          [
+            0.7839,
+            0.03694
+          ],
+          [
+            0.79196,
+            0.0318
+          ],
+          [
+            0.80003,
+            0.01901
+          ],
+          [
+            0.8081,
+            0.0126
+          ],
+          [
+            0.81617,
+            0.00488
+          ],
+          [
+            0.82424,
+            -0.00314
+          ],
+          [
+            0.83231,
+            -0.01235
+          ],
+          [
+            0.84005,
+            -0.01906
+          ],
+          [
+            0.85922,
+            -0.04474,
+            1
+          ],
+          [
+            0.84002,
+            -0.08357
+          ],
+          [
+            0.83229,
+            -0.09654
+          ],
+          [
+            0.82422,
+            -0.10728
+          ],
+          [
+            0.81615,
+            -0.09976
+          ],
+          [
+            0.80808,
+            -0.09205
+          ],
+          [
+            0.80002,
+            -0.0812
+          ],
+          [
+            0.79195,
+            -0.06511
+          ],
+          [
+            0.78388,
+            -0.05582
+          ],
+          [
+            0.77581,
+            -0.04372
+          ],
+          [
+            0.76774,
+            -0.03439
+          ],
+          [
+            0.75967,
+            -0.02845
+          ],
+          [
+            0.75161,
+            -0.02576
+          ],
+          [
+            0.74354,
+            -0.02462
+          ],
+          [
+            0.73547,
+            -0.02457
+          ],
+          [
+            0.7274,
+            -0.02015
+          ],
+          [
+            0.71933,
+            -0.0182
+          ],
+          [
+            0.71126,
+            -0.02067
+          ],
+          [
+            0.7032,
+            -0.01993
+          ],
+          [
+            0.69513,
+            -0.0159
+          ],
+          [
+            0.68706,
+            -0.01185
+          ],
+          [
+            0.67899,
+            -0.00779
+          ],
+          [
+            0.67092,
+            -0.01568
+          ],
+          [
+            0.66285,
+            -0.02231
+          ],
+          [
+            0.65478,
+            -0.02036
+          ],
+          [
+            0.64672,
+            -0.01925
+          ],
+          [
+            0.63865,
+            -0.01939
+          ],
+          [
+            0.63058,
+            -0.01687
+          ],
+          [
+            0.62251,
+            -0.01283
+          ],
+          [
+            0.61444,
+            -0.01599
+          ],
+          [
+            0.60637,
+            -0.01992
+          ],
+          [
+            0.59831,
+            -0.01993
+          ],
+          [
+            0.59024,
+            -0.01994
+          ],
+          [
+            0.58217,
+            -0.01995
+          ],
+          [
+            0.5741,
+            -0.01996
+          ],
+          [
+            0.56603,
+            -0.01998
+          ],
+          [
+            0.55796,
+            -0.01999
+          ],
+          [
+            0.5499,
+            -0.02
+          ],
+          [
+            0.54183,
+            -0.02001
+          ],
+          [
+            0.53376,
+            -0.02002
+          ],
+          [
+            0.52569,
+            -0.02004
+          ],
+          [
+            0.51762,
+            -0.02005
+          ],
+          [
+            0.50955,
+            -0.02006
+          ],
+          [
+            0.50148,
+            -0.02007
+          ],
+          [
+            0.49342,
+            -0.02008
+          ],
+          [
+            0.48535,
+            -0.0201
+          ],
+          [
+            0.47728,
+            -0.02011
+          ],
+          [
+            0.46921,
+            -0.02012
+          ],
+          [
+            0.46114,
+            -0.02013
+          ],
+          [
+            0.45307,
+            -0.02014
+          ],
+          [
+            0.44501,
+            -0.02016
+          ],
+          [
+            0.43694,
+            -0.02017
+          ],
+          [
+            0.42887,
+            -0.02018
+          ],
+          [
+            0.4208,
+            -0.02019
+          ],
+          [
+            0.41273,
+            -0.02021
+          ],
+          [
+            0.40466,
+            -0.02022
+          ],
+          [
+            0.3966,
+            -0.02023
+          ],
+          [
+            0.38853,
+            -0.02024
+          ],
+          [
+            0.38046,
+            -0.02025
+          ],
+          [
+            0.37239,
+            -0.02027
+          ],
+          [
+            0.36432,
+            -0.02028
+          ],
+          [
+            0.35625,
+            -0.02242
+          ],
+          [
+            0.34818,
+            -0.02343
+          ],
+          [
+            0.34012,
+            -0.01939
+          ],
+          [
+            0.33205,
+            -0.01887
+          ],
+          [
+            0.32398,
+            -0.02317
+          ],
+          [
+            0.31591,
+            -0.02342
+          ],
+          [
+            0.30784,
+            -0.02145
+          ],
+          [
+            0.29977,
+            -0.01949
+          ],
+          [
+            0.29171,
+            -0.01861
+          ],
+          [
+            0.28364,
+            -0.02531
+          ],
+          [
+            0.27557,
+            -0.02915
+          ],
+          [
+            0.2675,
+            -0.02929
+          ],
+          [
+            0.25943,
+            -0.0278
+          ],
+          [
+            0.25136,
+            -0.02575
+          ],
+          [
+            0.2433,
+            -0.02371
+          ],
+          [
+            0.23523,
+            -0.02412
+          ],
+          [
+            0.22716,
+            -0.02863
+          ],
+          [
+            0.21909,
+            -0.03164
+          ],
+          [
+            0.21102,
+            -0.03396
+          ],
+          [
+            0.20295,
+            -0.03193
+          ],
+          [
+            0.19488,
+            -0.03057
+          ],
+          [
+            0.18682,
+            -0.03071
+          ],
+          [
+            0.17875,
+            -0.02949
+          ],
+          [
+            0.17068,
+            -0.02739
+          ],
+          [
+            0.16261,
+            -0.02438
+          ],
+          [
+            0.15454,
+            -0.021
+          ],
+          [
+            0.14647,
+            -0.02482
+          ],
+          [
+            0.13841,
+            -0.02595
+          ],
+          [
+            0.13034,
+            -0.0244
+          ],
+          [
+            0.12227,
+            -0.02092
+          ],
+          [
+            0.1142,
+            -0.01749
+          ],
+          [
+            0.10613,
+            -0.01487
+          ],
+          [
+            0.09806,
+            -0.01107
+          ],
+          [
+            0.09,
+            -0.00261
+          ],
+          [
+            0.08193,
+            0.00333
+          ],
+          [
+            0.07386,
+            0.01059
+          ],
+          [
+            0.06579,
+            0.01689
+          ],
+          [
+            0.05772,
+            0.03192
+          ],
+          [
+            0.04965,
+            0.0568
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "flag: red hoist band",
+        "color": "flagRed",
+        "points": [
+          [
+            0.187,
+            0.534,
+            1
+          ],
+          [
+            0.343,
+            0.534,
+            1
+          ],
+          [
+            0.309,
+            0.352,
+            1
+          ],
+          [
+            0.171,
+            0.352,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "flag: green stripe",
+        "color": "flagGreen",
+        "points": [
+          [
+            0.343,
+            0.534,
+            1
+          ],
+          [
+            0.858,
+            0.531,
+            1
+          ],
+          [
+            0.8303,
+            0.4713,
+            1
+          ],
+          [
+            0.3317,
+            0.4733,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "flag: white stripe",
+        "color": "flagWhite",
+        "points": [
+          [
+            0.3317,
+            0.4733,
+            1
+          ],
+          [
+            0.8303,
+            0.4713,
+            1
+          ],
+          [
+            0.8027,
+            0.4117,
+            1
+          ],
+          [
+            0.3203,
+            0.4127,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "flag: black stripe",
+        "color": "flagBlack",
+        "points": [
+          [
+            0.3203,
+            0.4127,
+            1
+          ],
+          [
+            0.8027,
+            0.4117,
+            1
+          ],
+          [
+            0.775,
+            0.352,
+            1
+          ],
+          [
+            0.309,
+            0.352,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "pylon": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "AUH/emblem-uae",
+      "place": "fuselage",
+      "at": [
+        0.32596,
+        0.46761
+      ],
+      "height": 0.2347,
+      "colors": [
+        "gold",
+        "flagRed",
+        "flagWhite"
+      ],
+      "description": "The emblem of the United Arab Emirates: a golden falcon, wings spread, with a red-and-white disc on its breast (the flag's colors and seven stars for the emirates) and a red scroll below; painted aft of door 2 above the windows, between the two titles.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_United_Arab_Emirates.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "AUH/emblem-uae",
+      "place": "fin",
+      "at": [
+        0.52,
+        0.44
+      ],
+      "height": 0.04,
+      "colors": [
+        "gold",
+        "flagRed",
+        "flagWhite"
+      ],
+      "description": "A small gold UAE emblem on the flag's white stripe.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_United_Arab_Emirates.svg",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "AUH/emblem-uae",
+      "place": "engines",
+      "at": [
+        0.3,
+        0.35
+      ],
+      "height": 0.22,
+      "colors": [
+        "gold",
+        "flagRed",
+        "flagWhite"
+      ],
+      "description": "A small gold UAE emblem on the nacelle's outboard face, toward the inlet.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_United_Arab_Emirates.svg",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "الإمارات العربية المتحدة",
+      "place": "fuselage",
+      "at": [
+        0.12183,
+        0.33499
+      ],
+      "height": 0.1613,
+      "length": 0.1059,
+      "color": "ink",
+      "style": "The country's name in Arabic (al-Imārāt al-ʿArabiyyah al-Muttaḥidah) in black angular, slanted kufi-like letters with tall upright alifs and lams, above the windows from just aft of door 1. The hamza under the first alif can't be made out in the photos.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Kufi"
+        ],
+        "weight": 700,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "UNITED ARAB EMIRATES",
+      "place": "fuselage",
+      "at": [
+        0.34694,
+        0.35268
+      ],
+      "height": 0.1676,
+      "length": 0.1501,
+      "color": "ink",
+      "style": "Black italic condensed serif capitals (high contrast, Bodoni-like) above the windows ahead of the wing. Its aft end is placed from the Prestwick photo by the doors (about ±0.5 m).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Bodoni",
+          "Didot"
+        ],
+        "weight": 400,
+        "slantDeg": 14,
+        "width": "condensed",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "A6-PFG",
+      "registration": true,
+      "place": "fin",
+      "at": [
+        0.12,
+        0.735
+      ],
+      "height": 0.045,
+      "length": 0.36,
+      "color": "ink",
+      "style": "The registration in small black sans capitals across the fin above the flag.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica",
+          "Arial"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "AUH is the UAE Presidential Flight's designator; commonest is off (government VIP aircraft). Both open photos of the scheme show the right side; the left side is drawn as the mirror and isn't seen (the order of the two titles, Arabic forward, is assumed the same there). The measuring photo is of A6-PFE in 2022 (since repainted in Etihad's colors); A6-PFG wears the same scheme on the 2021 photo. The cheatline is hidden by the engine and wing from about 24 to 36 m on the measuring photo and joined smoothly there. The flag is drawn as areas from its four measured corners (about 3.1 m long and 1.6 m tall), the red band about a quarter of its length and the stripes equal, as the flag has them; the thin dark edging round the flag isn't drawn. The doors' thin red outlines aren't drawn (the schema has no door trim). A6-PFE had 'Abu Dhabi' and 'أبوظبي' small under the windscreen; A6-PFG shows nothing there in 2021."
+}

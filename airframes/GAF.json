@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema/airframes.schema.json",
+  "airline": "GAF",
+  "airframes": [
+    {
+      "registration": "10-01",
+      "hex": "3ea12c",
+      "type": "A359",
+      "livery": "flugbereitschaft",
+      "from": "2022",
+      "lastSeen": "2025-12-09",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Konrad_Adenauer_10%2B01.jpg",
+          "title": "10+01 'Konrad Adenauer' on approach, 2023-02-21, left side (WebWusel, CC BY-SA 4.0)",
+          "accessed": "2026-12-17",
+          "note": "The measuring photo: fitted to shapes/A359.json (tools/photo_trace.py: nose, tail cone, fin tip, doors 1 and 4; camera 9° below). The fit reads 0.36 m high against the window row and door sills; heights are corrected by that. The cheatline (black 0.20 to 0.02 m, red to -0.17 m, gold to -0.42 m, its bottom on the door sills), the serial's gap 8.7-10.5 m back, 'BUNDESREPUBLIK' 8.7-17.8 m back (baseline 0.89 m, capitals 0.83 m) and 'DEUTSCHLAND' from 22.0 m, the fin's flag, '01' and 'LUFTWAFFE'."
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:10%2B01@PEK_(20251209082127).jpg",
+          "title": "10+01 at Beijing Capital, 2025-12-09, right side (N509FZ, CC BY-SA 4.0)",
+          "accessed": "2026-12-17",
+          "note": "The newest open photo and the right side: unchanged; 'DEUTSCHLAND' forward between doors 1 and 2 and 'BUNDESREPUBLIK' aft of door 2 (read off by the doors, the view is three-quarter), '10+01' in the cheatline aft of door 1, the winglets in black, red and gold."
+        }
+      ],
+      "hexSource": "tar1090-db (wiedehopf/tar1090-db aircraft.csv, the database readsb ships): the Luftwaffe's 10+01; not seen in the adsb.lol 2026-12-13 dump",
+      "status": "active: newest open photo 2025-12-09 (Beijing).",
+      "notes": "Painted '10+01' (the schema's registration pattern has no '+'). 'Konrad Adenauer', msn 468, ex D-AGVT. Government jet: keep it off the specials finder."
+    },
+    {
+      "registration": "10-02",
+      "hex": "3f5d91",
+      "type": "A359",
+      "livery": "flugbereitschaft",
+      "from": "2023",
+      "lastSeen": "2026-12-13",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941ACJ_(c-n_526,_10%2B02)_2025-05-20_Andre_Gerwing_Collection_ID_023722.jpg",
+          "title": "10+02 'Theodor Heuss', 2025-05-20, left side (Andre Gerwing, CC BY-SA 4.0)",
+          "accessed": "2026-12-17",
+          "note": "The second jet: the same scheme."
+        }
+      ],
+      "hexSource": "adsb.lol globe_history_2026 (ODbL), 2026-12-13 prod dump: seen as this jet, callsign GAF933; tar1090-db agrees; flew to Miami for the G20",
+      "status": "active: seen near Miami 2026-12-13.",
+      "notes": "Painted '10+02'. 'Theodor Heuss' (Commons category), msn 526, ex D-AGAF. Government jet: keep it off the specials finder."
+    },
+    {
+      "registration": "10-03",
+      "hex": "3e854f",
+      "type": "A359",
+      "livery": "flugbereitschaft",
+      "from": "2024-06",
+      "lastSeen": "2026-12-13",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941ACJ_(cn_416,_10%2B03)_2024-07-14_Andre_Gerwing_Collection_ID_020730.jpg",
+          "title": "10+03 'Kurt Schumacher', 2024-07-14, left side (Andre Gerwing, CC BY-SA 4.0)",
+          "accessed": "2026-12-17",
+          "note": "The third jet after its full fit-out: the same sans-serif titles. Before 2024 10+03 had serif titles (Commons 'Luftwaffe (German Air Force) A350-900.jpg', 2020-10-27); that older lettering isn't drawn."
+        },
+        {
+          "url": "https://www.bundeswehr.de/de/organisation/luftwaffe/aktuelles/traditionsreicher-name-fuer-den-neuen-a350-der-flugbereitschaft-des-bmvg-4629556",
+          "title": "Bundeswehr: 'Traditionsreicher Name für den neuen A350 der Flugbereitschaft des BMVg'",
+          "accessed": "2026-12-17",
+          "note": "The government's own page: the A350s carry the names of the Federal Republic's founding fathers, starting with 10+03 'Kurt Schumacher'. Evidence for the names, not measured from."
+        }
+      ],
+      "hexSource": "adsb.lol globe_history_2026 (ODbL), 2026-12-13 prod dump: seen as this jet, callsign GAF901; tar1090-db agrees (not near Miami)",
+      "status": "active: seen 2026-12-13; newest open photo 2026-09-15.",
+      "notes": "Painted '10+03'. 'Kurt Schumacher' (Bundeswehr), msn 416. Flew from 2020 with serif titles; the sans titles drawn here date from its full fit-out (handed over again at ILA, 2024-06-05). Government jet: keep it off the specials finder."
+    }
+  ]
+}

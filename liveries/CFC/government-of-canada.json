@@ -1,0 +1,1781 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "government-of-canada",
+  "airline": "CFC",
+  "name": "Government of Canada (RCAF CC-330 Husky VIP)",
+  "kind": "standard",
+  "commonest": false,
+  "from": "2023",
+  "confidence": "medium",
+  "drawnOn": "A332",
+  "description": "The Royal Canadian Air Force's VIP CC-330 Husky (330002), which flies the prime minister. White above, dark royal blue below. A red swoosh with a white pinstripe under it rises from under the windshield to just below the windows and runs out in a point over the wing; the blue's top follows it. Aft of the wing a second, thinner red stripe and the blue sweep down to the belly short of the tail. 'GOUVERNEMENT DU CANADA', a red maple leaf, and 'GOVERNMENT OF CANADA' in dark serif capitals above the windows. The RCAF roundel (a red maple leaf in white on a blue ring) large on the blue ahead of the wing, 'RCAF (roundel) ARC' small ahead of the last door, the national flag and the Royal Arms by door 1, '002' on the nose. A white fin with a blue band along its trailing edge and a red stripe ahead of it, both sweeping forward at the root; the flag of Canada and '330002' mid-fin. Blue nacelles, white wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Hannover_Airport_Royal_Canadian_Air_Force_Government_of_Canada_Airbus_CC-330_330002_(DSC01087).jpg",
+      "title": "330002 taxiing at Hannover, 2023-10-02, left side (MarcelX42, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The measuring photo: level, side-on, a little from above, fitted to shapes/A332.json (tools/photo_trace.py: nose, fin tip, doors 1 and 4, the crown at 28 m and the belly at 42 m; the window row reads 0.84 m up against the shape's 0.87 m). The red swoosh's and the blue's edges read column by column every 50 px: the red from under the windshield (5.5 m back, low on the side) rising to just under the windows (0.33 m above the centerline at 18-26 m) and running out in a point at 31 m; the white pinstripe and the blue under it; aft of the wing the second red stripe (39-44 m) and the blue's top sweeping down to the belly at 51 m. The fin's red and blue bands read row by row. Titles, roundels, flag, serial and '002' placed by probe."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:330002_A330_GOVERNMENT_OF_CANADA_(53226529806).jpg",
+      "title": "330002 landing, 2023-10-01, left side (Jonathan Payne, CC BY-SA 2.0)",
+      "accessed": "2026-12-17",
+      "note": "A check from a little below: the same lines; the aft red stripe comes out from under the flap fairings, so where it starts is hidden in both photos."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Hannover_Airport_Royal_Canadian_Air_Force_Government_of_Canada_Airbus_CC-330_330002_(DSC00675).jpg",
+      "title": "330002 at Hannover, 2023-10-02, left side, three-quarter (MarcelX42, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The marks close: the flag and the Royal Arms of Canada by door 1, 'The True North Strong and Free' and 'Glorieux et libres' under the windshield, 'RCAF (roundel) ARC' ahead of the last door."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Canadian_Prime_Minister_Justin_Trudeau_arrives_for_NATO_Summit_-_2024_(8523357).jpg",
+      "title": "330002 at Joint Base Andrews, 2024-07-08, left side by the nose (U.S. Air Force photo by Jasmyne Ferber, public domain)",
+      "accessed": "2026-12-17",
+      "note": "The newest open photo: the scheme unchanged in 2024; '002' on the nose, the roundel large on the blue."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F5F6F6"
+    },
+    "blue": {
+      "hex": "#0A3A8E",
+      "official": false,
+      "name": "the lower body's and fin's royal blue (sampled #052C6D in shade to #0B4499 in light)"
+    },
+    "red": {
+      "hex": "#A8172A",
+      "official": false,
+      "name": "the stripes' red (sampled #9A1423)"
+    },
+    "engineBlue": {
+      "hex": "#0E3F8F",
+      "official": false,
+      "name": "the nacelles' blue"
+    },
+    "ink": {
+      "hex": "#2A2A2E",
+      "official": false,
+      "name": "the titles' dark gray"
+    },
+    "wingGray": {
+      "hex": "#E6E8EA",
+      "official": false,
+      "name": "the wings' white-gray"
+    },
+    "lip": {
+      "hex": "#C7CACE",
+      "official": false,
+      "name": "the engine inlets' bare metal lip"
+    },
+    "flagRed": {
+      "hex": "#D52B1E",
+      "name": "the flag of Canada's red"
+    },
+    "flagWhite": {
+      "hex": "#FFFFFF"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "the blue lower body: from the nose's belly, its top under the white pinstripe rising to just under the windows ahead of the wing, then (hidden under the wing) dropping to sweep down to the belly short of the tail",
+        "color": "blue",
+        "points": [
+          [
+            0.04803,
+            -0.97071,
+            1
+          ],
+          [
+            0.04803,
+            -0.97071
+          ],
+          [
+            0.05483,
+            -0.87052
+          ],
+          [
+            0.06163,
+            -0.83633
+          ],
+          [
+            0.06843,
+            -0.77159
+          ],
+          [
+            0.07523,
+            -0.69809
+          ],
+          [
+            0.08203,
+            -0.65736
+          ],
+          [
+            0.08883,
+            -0.63474
+          ],
+          [
+            0.09563,
+            -0.60784
+          ],
+          [
+            0.10243,
+            -0.57256
+          ],
+          [
+            0.10923,
+            -0.54111
+          ],
+          [
+            0.11603,
+            -0.51279
+          ],
+          [
+            0.12283,
+            -0.48636
+          ],
+          [
+            0.12963,
+            -0.4589
+          ],
+          [
+            0.13643,
+            -0.43341
+          ],
+          [
+            0.14323,
+            -0.40619
+          ],
+          [
+            0.15003,
+            -0.38049
+          ],
+          [
+            0.15683,
+            -0.35401
+          ],
+          [
+            0.16363,
+            -0.32953
+          ],
+          [
+            0.17043,
+            -0.30606
+          ],
+          [
+            0.17723,
+            -0.28272
+          ],
+          [
+            0.18403,
+            -0.25981
+          ],
+          [
+            0.19084,
+            -0.23729
+          ],
+          [
+            0.19764,
+            -0.21566
+          ],
+          [
+            0.20444,
+            -0.19444
+          ],
+          [
+            0.21124,
+            -0.1766
+          ],
+          [
+            0.21804,
+            -0.15904
+          ],
+          [
+            0.22484,
+            -0.14602
+          ],
+          [
+            0.23164,
+            -0.13469
+          ],
+          [
+            0.23844,
+            -0.12206
+          ],
+          [
+            0.24524,
+            -0.10898
+          ],
+          [
+            0.25204,
+            -0.10081
+          ],
+          [
+            0.25884,
+            -0.09515
+          ],
+          [
+            0.26564,
+            -0.08623
+          ],
+          [
+            0.27244,
+            -0.0751
+          ],
+          [
+            0.27924,
+            -0.06592
+          ],
+          [
+            0.28604,
+            -0.05849
+          ],
+          [
+            0.29284,
+            -0.05191
+          ],
+          [
+            0.29964,
+            -0.04631
+          ],
+          [
+            0.30644,
+            -0.04217
+          ],
+          [
+            0.31324,
+            -0.04023
+          ],
+          [
+            0.32004,
+            -0.03757
+          ],
+          [
+            0.32684,
+            -0.03355
+          ],
+          [
+            0.33364,
+            -0.0305
+          ],
+          [
+            0.34044,
+            -0.03012
+          ],
+          [
+            0.34724,
+            -0.02902
+          ],
+          [
+            0.35404,
+            -0.02501
+          ],
+          [
+            0.36085,
+            -0.02198
+          ],
+          [
+            0.36765,
+            -0.02369
+          ],
+          [
+            0.37445,
+            -0.0254
+          ],
+          [
+            0.38125,
+            -0.02711
+          ],
+          [
+            0.38805,
+            -0.02882
+          ],
+          [
+            0.39485,
+            -0.03053
+          ],
+          [
+            0.40165,
+            -0.03224
+          ],
+          [
+            0.40845,
+            -0.03542
+          ],
+          [
+            0.41525,
+            -0.03837
+          ],
+          [
+            0.42205,
+            -0.04146
+          ],
+          [
+            0.42885,
+            -0.04495
+          ],
+          [
+            0.43565,
+            -0.04697
+          ],
+          [
+            0.44245,
+            -0.04863
+          ],
+          [
+            0.44925,
+            -0.05029
+          ],
+          [
+            0.45605,
+            -0.05196
+          ],
+          [
+            0.46285,
+            -0.0561
+          ],
+          [
+            0.46965,
+            -0.06144
+          ],
+          [
+            0.47645,
+            -0.0666
+          ],
+          [
+            0.48325,
+            -0.07165
+          ],
+          [
+            0.49005,
+            -0.07671
+          ],
+          [
+            0.49685,
+            -0.08177
+          ],
+          [
+            0.50365,
+            -0.08684
+          ],
+          [
+            0.51045,
+            -0.09191
+          ],
+          [
+            0.51725,
+            -0.10295
+          ],
+          [
+            0.52406,
+            -0.11525
+          ],
+          [
+            0.53086,
+            -0.12759
+          ],
+          [
+            0.53766,
+            -0.13999
+          ],
+          [
+            0.54446,
+            -0.15243
+          ],
+          [
+            0.55126,
+            -0.16505
+          ],
+          [
+            0.55806,
+            -0.18009
+          ],
+          [
+            0.56486,
+            -0.19523
+          ],
+          [
+            0.57166,
+            -0.21048
+          ],
+          [
+            0.57846,
+            -0.22586
+          ],
+          [
+            0.58526,
+            -0.24139
+          ],
+          [
+            0.59206,
+            -0.25638
+          ],
+          [
+            0.59886,
+            -0.26932
+          ],
+          [
+            0.60566,
+            -0.28146
+          ],
+          [
+            0.61246,
+            -0.29372
+          ],
+          [
+            0.61926,
+            -0.30739
+          ],
+          [
+            0.62606,
+            -0.32126
+          ],
+          [
+            0.63286,
+            -0.33133
+          ],
+          [
+            0.63966,
+            -0.33784
+          ],
+          [
+            0.64646,
+            -0.34584
+          ],
+          [
+            0.65326,
+            -0.3542
+          ],
+          [
+            0.66006,
+            -0.36227
+          ],
+          [
+            0.66686,
+            -0.37412
+          ],
+          [
+            0.67366,
+            -0.38823
+          ],
+          [
+            0.68046,
+            -0.40338
+          ],
+          [
+            0.68726,
+            -0.41845
+          ],
+          [
+            0.69407,
+            -0.43226
+          ],
+          [
+            0.70087,
+            -0.44413
+          ],
+          [
+            0.70767,
+            -0.45689
+          ],
+          [
+            0.71447,
+            -0.46724
+          ],
+          [
+            0.72127,
+            -0.47556
+          ],
+          [
+            0.72807,
+            -0.48484
+          ],
+          [
+            0.73487,
+            -0.49144
+          ],
+          [
+            0.74167,
+            -0.49792
+          ],
+          [
+            0.74847,
+            -0.50317
+          ],
+          [
+            0.75527,
+            -0.50863
+          ],
+          [
+            0.76207,
+            -0.51668
+          ],
+          [
+            0.76887,
+            -0.52597
+          ],
+          [
+            0.77567,
+            -0.53324
+          ],
+          [
+            0.78247,
+            -0.54223
+          ],
+          [
+            0.78927,
+            -0.55351
+          ],
+          [
+            0.79607,
+            -0.56738
+          ],
+          [
+            0.80287,
+            -0.57925
+          ],
+          [
+            0.80967,
+            -0.59193
+          ],
+          [
+            0.81647,
+            -0.60514
+          ],
+          [
+            0.82327,
+            -0.61954
+          ],
+          [
+            0.83007,
+            -0.63561
+          ],
+          [
+            0.83687,
+            -0.65322
+          ],
+          [
+            0.84367,
+            -0.67343
+          ],
+          [
+            0.85047,
+            -0.70303
+          ],
+          [
+            0.85728,
+            -0.7382
+          ],
+          [
+            0.86408,
+            -0.79006
+          ],
+          [
+            0.87088,
+            -0.84325
+          ],
+          [
+            0.87768,
+            -0.92431
+          ],
+          [
+            0.87964,
+            -0.96704
+          ],
+          [
+            0.86705,
+            -0.96834,
+            1
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            -1.0
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the red swoosh over the blue, from under the windshield to a point over the wing",
+        "color": "red",
+        "points": [
+          [
+            0.08736,
+            -0.61057,
+            1
+          ],
+          [
+            0.09416,
+            -0.56291
+          ],
+          [
+            0.10096,
+            -0.52296
+          ],
+          [
+            0.10776,
+            -0.48758
+          ],
+          [
+            0.11456,
+            -0.45181
+          ],
+          [
+            0.12136,
+            -0.41932
+          ],
+          [
+            0.12816,
+            -0.39034
+          ],
+          [
+            0.13496,
+            -0.36328
+          ],
+          [
+            0.14176,
+            -0.33851
+          ],
+          [
+            0.14856,
+            -0.31482
+          ],
+          [
+            0.15536,
+            -0.28654
+          ],
+          [
+            0.16216,
+            -0.25923
+          ],
+          [
+            0.16896,
+            -0.23315
+          ],
+          [
+            0.17576,
+            -0.20724
+          ],
+          [
+            0.18256,
+            -0.18161
+          ],
+          [
+            0.18936,
+            -0.15632
+          ],
+          [
+            0.19616,
+            -0.13166
+          ],
+          [
+            0.20297,
+            -0.10748
+          ],
+          [
+            0.20977,
+            -0.08581
+          ],
+          [
+            0.21657,
+            -0.065
+          ],
+          [
+            0.22337,
+            -0.04632
+          ],
+          [
+            0.23017,
+            -0.02966
+          ],
+          [
+            0.23697,
+            -0.015
+          ],
+          [
+            0.24377,
+            -0.00213
+          ],
+          [
+            0.25057,
+            0.00912
+          ],
+          [
+            0.25737,
+            0.01834
+          ],
+          [
+            0.26417,
+            0.02552
+          ],
+          [
+            0.27097,
+            0.02927
+          ],
+          [
+            0.27777,
+            0.03529
+          ],
+          [
+            0.28457,
+            0.04635
+          ],
+          [
+            0.29137,
+            0.05564
+          ],
+          [
+            0.29817,
+            0.0594
+          ],
+          [
+            0.30497,
+            0.06317
+          ],
+          [
+            0.31177,
+            0.06694
+          ],
+          [
+            0.31857,
+            0.07057
+          ],
+          [
+            0.32537,
+            0.07281
+          ],
+          [
+            0.33217,
+            0.07489
+          ],
+          [
+            0.33897,
+            0.07347
+          ],
+          [
+            0.34577,
+            0.07205
+          ],
+          [
+            0.35257,
+            0.07153
+          ],
+          [
+            0.35937,
+            0.07077
+          ],
+          [
+            0.36618,
+            0.06996
+          ],
+          [
+            0.37298,
+            0.06915
+          ],
+          [
+            0.37978,
+            0.06912
+          ],
+          [
+            0.38658,
+            0.06923
+          ],
+          [
+            0.39338,
+            0.06934
+          ],
+          [
+            0.40018,
+            0.06945
+          ],
+          [
+            0.40698,
+            0.06969
+          ],
+          [
+            0.41378,
+            0.0705
+          ],
+          [
+            0.42058,
+            0.07129
+          ],
+          [
+            0.42738,
+            0.07146
+          ],
+          [
+            0.43418,
+            0.07055
+          ],
+          [
+            0.44098,
+            0.06888
+          ],
+          [
+            0.44778,
+            0.06722
+          ],
+          [
+            0.45458,
+            0.06555
+          ],
+          [
+            0.46138,
+            0.06137
+          ],
+          [
+            0.46818,
+            0.0542
+          ],
+          [
+            0.47498,
+            0.04488
+          ],
+          [
+            0.48178,
+            0.03224
+          ],
+          [
+            0.48858,
+            0.022
+          ],
+          [
+            0.49538,
+            0.01668
+          ],
+          [
+            0.50218,
+            0.00993
+          ],
+          [
+            0.50898,
+            -0.00087
+          ],
+          [
+            0.51444,
+            -0.00954
+          ],
+          [
+            0.5327,
+            -0.03665,
+            1
+          ],
+          [
+            0.51444,
+            -0.04732
+          ],
+          [
+            0.50825,
+            -0.05247
+          ],
+          [
+            0.50145,
+            -0.05814
+          ],
+          [
+            0.49465,
+            -0.05452
+          ],
+          [
+            0.48785,
+            -0.04919
+          ],
+          [
+            0.48105,
+            -0.04244
+          ],
+          [
+            0.47425,
+            -0.03529
+          ],
+          [
+            0.46745,
+            -0.02944
+          ],
+          [
+            0.46065,
+            -0.02412
+          ],
+          [
+            0.45385,
+            -0.02059
+          ],
+          [
+            0.44705,
+            -0.01801
+          ],
+          [
+            0.44025,
+            -0.01544
+          ],
+          [
+            0.43345,
+            -0.01287
+          ],
+          [
+            0.42665,
+            -0.01077
+          ],
+          [
+            0.41985,
+            -0.00915
+          ],
+          [
+            0.41305,
+            -0.00806
+          ],
+          [
+            0.40625,
+            -0.00697
+          ],
+          [
+            0.39945,
+            -0.00566
+          ],
+          [
+            0.39265,
+            -0.00486
+          ],
+          [
+            0.38585,
+            -0.00407
+          ],
+          [
+            0.37904,
+            -0.00327
+          ],
+          [
+            0.37224,
+            -0.00247
+          ],
+          [
+            0.36544,
+            -0.00167
+          ],
+          [
+            0.35864,
+            -0.00087
+          ],
+          [
+            0.35184,
+            -0.00014
+          ],
+          [
+            0.34504,
+            4e-05
+          ],
+          [
+            0.33824,
+            -0.00217
+          ],
+          [
+            0.33144,
+            -0.00437
+          ],
+          [
+            0.32464,
+            -0.00658
+          ],
+          [
+            0.31784,
+            -0.00878
+          ],
+          [
+            0.31104,
+            -0.01255
+          ],
+          [
+            0.30424,
+            -0.01631
+          ],
+          [
+            0.29744,
+            -0.02176
+          ],
+          [
+            0.29064,
+            -0.02734
+          ],
+          [
+            0.28384,
+            -0.03292
+          ],
+          [
+            0.27704,
+            -0.03851
+          ],
+          [
+            0.27024,
+            -0.0441
+          ],
+          [
+            0.26344,
+            -0.04969
+          ],
+          [
+            0.25664,
+            -0.05797
+          ],
+          [
+            0.24984,
+            -0.06723
+          ],
+          [
+            0.24304,
+            -0.08018
+          ],
+          [
+            0.23624,
+            -0.09501
+          ],
+          [
+            0.22944,
+            -0.10989
+          ],
+          [
+            0.22264,
+            -0.12499
+          ],
+          [
+            0.21583,
+            -0.1415
+          ],
+          [
+            0.20903,
+            -0.15888
+          ],
+          [
+            0.20223,
+            -0.17794
+          ],
+          [
+            0.19543,
+            -0.19945
+          ],
+          [
+            0.18863,
+            -0.2216
+          ],
+          [
+            0.18183,
+            -0.24438
+          ],
+          [
+            0.17503,
+            -0.26754
+          ],
+          [
+            0.16823,
+            -0.29098
+          ],
+          [
+            0.16143,
+            -0.31466
+          ],
+          [
+            0.15463,
+            -0.33983
+          ],
+          [
+            0.14783,
+            -0.36505
+          ],
+          [
+            0.14103,
+            -0.38578
+          ],
+          [
+            0.13423,
+            -0.40759
+          ],
+          [
+            0.12743,
+            -0.43195
+          ],
+          [
+            0.12063,
+            -0.45754
+          ],
+          [
+            0.11383,
+            -0.48209
+          ],
+          [
+            0.10703,
+            -0.50909
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the thin red stripe aft of the wing, coming out from under the flap fairings and running out in a point ahead of the tail",
+        "color": "red",
+        "points": [
+          [
+            0.64923,
+            -0.3126,
+            1
+          ],
+          [
+            0.65604,
+            -0.30747
+          ],
+          [
+            0.66284,
+            -0.30349
+          ],
+          [
+            0.66964,
+            -0.30409
+          ],
+          [
+            0.67644,
+            -0.32179
+          ],
+          [
+            0.68324,
+            -0.34067
+          ],
+          [
+            0.69004,
+            -0.35277
+          ],
+          [
+            0.69684,
+            -0.36518
+          ],
+          [
+            0.70364,
+            -0.37719
+          ],
+          [
+            0.71044,
+            -0.39068
+          ],
+          [
+            0.71724,
+            -0.39995
+          ],
+          [
+            0.72404,
+            -0.4105
+          ],
+          [
+            0.73084,
+            -0.42101
+          ],
+          [
+            0.73764,
+            -0.43152
+          ],
+          [
+            0.74444,
+            -0.44339
+          ],
+          [
+            0.75124,
+            -0.45571
+          ],
+          [
+            0.75318,
+            -0.45933
+          ],
+          [
+            0.76442,
+            -0.49221,
+            1
+          ],
+          [
+            0.75318,
+            -0.47092
+          ],
+          [
+            0.75124,
+            -0.47039
+          ],
+          [
+            0.74444,
+            -0.46859
+          ],
+          [
+            0.73764,
+            -0.46556
+          ],
+          [
+            0.73084,
+            -0.45947
+          ],
+          [
+            0.72404,
+            -0.45238
+          ],
+          [
+            0.71724,
+            -0.44079
+          ],
+          [
+            0.71044,
+            -0.43084
+          ],
+          [
+            0.70364,
+            -0.41874
+          ],
+          [
+            0.69684,
+            -0.40819
+          ],
+          [
+            0.69004,
+            -0.39722
+          ],
+          [
+            0.68324,
+            -0.38652
+          ],
+          [
+            0.67644,
+            -0.36874
+          ],
+          [
+            0.66964,
+            -0.35228
+          ],
+          [
+            0.66284,
+            -0.33664
+          ],
+          [
+            0.65604,
+            -0.32392
+          ],
+          [
+            0.64923,
+            -0.3126
+          ]
+        ],
+        "smooth": true,
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "the blue band along the fin's trailing edge, widening and sweeping forward at the root",
+        "color": "blue",
+        "points": [
+          [
+            0.8567,
+            1.05
+          ],
+          [
+            0.8567,
+            0.9818
+          ],
+          [
+            0.8478,
+            0.7565
+          ],
+          [
+            0.8369,
+            0.4862
+          ],
+          [
+            0.7904,
+            0.3067
+          ],
+          [
+            0.7318,
+            0.2175
+          ],
+          [
+            0.6882,
+            0.1732
+          ],
+          [
+            0.6426,
+            0.129
+          ],
+          [
+            0.5705,
+            0.0852
+          ],
+          [
+            0.4448,
+            0.0425
+          ],
+          [
+            0.2,
+            0.02
+          ],
+          [
+            -0.13,
+            0.0152
+          ],
+          [
+            -0.3,
+            -0.05
+          ],
+          [
+            1.2,
+            -0.05
+          ],
+          [
+            1.2,
+            1.05
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "the red stripe ahead of the blue, with a white pinstripe between, sweeping forward along the root",
+        "color": "red",
+        "points": [
+          [
+            0.7105,
+            1.05
+          ],
+          [
+            0.7105,
+            0.9828
+          ],
+          [
+            0.7413,
+            0.7575
+          ],
+          [
+            0.7578,
+            0.4872
+          ],
+          [
+            0.7109,
+            0.3078
+          ],
+          [
+            0.6508,
+            0.2187
+          ],
+          [
+            0.6121,
+            0.1744
+          ],
+          [
+            0.552,
+            0.1305
+          ],
+          [
+            0.3162,
+            0.0896
+          ],
+          [
+            0.1246,
+            0.0768
+          ],
+          [
+            0.0,
+            0.07
+          ],
+          [
+            0.12,
+            0.074
+          ],
+          [
+            0.5111,
+            0.0863
+          ],
+          [
+            0.6153,
+            0.1294
+          ],
+          [
+            0.6621,
+            0.1736
+          ],
+          [
+            0.6936,
+            0.2181
+          ],
+          [
+            0.7663,
+            0.307
+          ],
+          [
+            0.8143,
+            0.4865
+          ],
+          [
+            0.8136,
+            0.7568
+          ],
+          [
+            0.8027,
+            0.9822
+          ],
+          [
+            0.8027,
+            1.05
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "engineBlue",
+    "inletLip": "lip",
+    "pylon": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "CFC/rcaf-roundel",
+      "place": "fuselage",
+      "at": [
+        0.17562,
+        -0.25723
+      ],
+      "height": 0.781,
+      "colors": [
+        "blue",
+        "flagWhite",
+        "flagRed"
+      ],
+      "description": "The RCAF roundel large on the blue ahead of the wing: a dark blue ring edged in white round a white disc with a red eleven-point maple leaf.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Roundel_of_Canada.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        3
+      ]
+    },
+    {
+      "mark": "CFC/rcaf-roundel",
+      "place": "fuselage",
+      "at": [
+        0.83679,
+        0.10524
+      ],
+      "height": 0.1899,
+      "colors": [
+        "blue",
+        "flagWhite",
+        "flagRed"
+      ],
+      "description": "A small RCAF roundel between 'RCAF' and 'ARC' ahead of the last door.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Roundel_of_Canada.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "CFC/maple-leaf",
+      "place": "fuselage",
+      "at": [
+        0.4235,
+        0.35892
+      ],
+      "height": 0.0956,
+      "colors": [
+        "flagRed"
+      ],
+      "description": "A small red maple leaf between the French and English titles.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "CFC/flag-canada",
+      "place": "fuselage",
+      "at": [
+        0.10626,
+        0.40221
+      ],
+      "height": 0.0764,
+      "colors": [
+        "flagRed",
+        "flagWhite"
+      ],
+      "description": "A small flag of Canada over door 1.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "CFC/royal-arms-canada",
+      "place": "fuselage",
+      "at": [
+        0.12343,
+        0.39271
+      ],
+      "height": 0.1468,
+      "colors": [
+        "ink",
+        "flagRed"
+      ],
+      "description": "The Royal Arms of Canada small by door 1, aft of the flag, with 'CANADA' under it. Too small in the photos to trace: an app should use the official arms.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Royal_Coat_of_arms_of_Canada.svg",
+      "confidence": "low",
+      "sourceRefs": [
+        2
+      ]
+    },
+    {
+      "mark": "CFC/flag-canada",
+      "place": "fin",
+      "at": [
+        0.361,
+        0.463
+      ],
+      "height": 0.085,
+      "colors": [
+        "flagRed",
+        "flagWhite"
+      ],
+      "description": "The flag of Canada mid-fin (red, white, red, with the red maple leaf), the same on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "GOUVERNEMENT DU CANADA",
+      "place": "fuselage",
+      "at": [
+        0.30109,
+        0.35598
+      ],
+      "height": 0.0955,
+      "length": 0.1163,
+      "color": "ink",
+      "style": "Dark gray serif capitals (Trajan-like) above the windows, the French title forward of the maple leaf.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Trajan Pro",
+          "Times New Roman",
+          "Georgia"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "GOVERNMENT OF CANADA",
+      "place": "fuselage",
+      "at": [
+        0.43081,
+        0.36172
+      ],
+      "height": 0.0956,
+      "length": 0.1025,
+      "color": "ink",
+      "style": "Dark gray serif capitals above the windows, the English title aft of the maple leaf.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Trajan Pro",
+          "Times New Roman",
+          "Georgia"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "RCAF",
+      "place": "fuselage",
+      "at": [
+        0.81231,
+        0.12668
+      ],
+      "height": 0.1239,
+      "length": 0.0182,
+      "color": "ink",
+      "style": "'RCAF' in small dark sans capitals forward of the small roundel.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "ARC",
+      "place": "fuselage",
+      "at": [
+        0.84325,
+        0.05886
+      ],
+      "height": 0.1408,
+      "length": 0.0145,
+      "color": "ink",
+      "style": "'ARC' (Aviation royale canadienne) in small dark sans capitals aft of the small roundel.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "002",
+      "place": "fuselage",
+      "at": [
+        0.04335,
+        -0.269
+      ],
+      "height": 0.1489,
+      "length": 0.0148,
+      "color": "ink",
+      "style": "The serial's last three digits in black sans on the nose.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "330002",
+      "registration": true,
+      "place": "fin",
+      "at": [
+        0.3475,
+        0.3848
+      ],
+      "height": 0.019,
+      "length": 0.18,
+      "color": "ink",
+      "style": "The serial small in gray under the fin's flag.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "A government VIP jet, drawn like any livery; commonest is off so the RCAF's other CC-330s (330003-330005 in gray, which also fly the prime minister at times: 330003 at the 2025 NATO summit) don't fall back to it. Drawn on shapes/A332.json from one left-side photo of 2023, checked on 2023-2024 photos. No open photo of the right side was found: it's assumed the same design mirrored, the French title still forward. Uncertain: where the blue's top runs under the wing and where the aft red stripe starts (both hidden by the wing and flap fairings in every photo; the line is a smooth join), the stripe's ends, the fin bands' forward run along the root (cut off where the fin meets the fuselage), and the small marks by door 1 (described, not traced). Not drawn: the motto under the windshield, too small to set."
+}

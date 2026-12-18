@@ -3,6 +3,67 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.17.4
+
+Compared with 2026.12.17.3. Totals: 489 schemes (469 drawn) from 244 airlines. 1786 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Adds 17 schemes:
+  - `AAG/arg-01` ARG-01 (Argentine presidential 757)
+  - `ASY/kc-30a` RAAF KC-30A (A330 MRTT)
+  - `AUH/presidential-flight` UAE Presidential Flight 787-9 (A6-PFG)
+  - `BRS/vc-1a` República Federativa do Brasil (VC-1A presidential jet)
+  - `CFC/government-of-canada` Government of Canada (RCAF CC-330 Husky VIP)
+  - `CTM/republique-francaise` République Française (French Air and Space Force A330)
+  - `GAF/flugbereitschaft` Flugbereitschaft A350 (German Air Force)
+  - `IAM/voli-di-stato` Repubblica Italiana (Italian Air Force A319CJ state flights)
+  - `IFC/air-india-one` Air India One (Indian Air Force 777-300ER)
+  - `JSD/japanese-air-force-one` Japanese Air Force One (JASDF 777-300ER)
+  - `KAF/code-one` Code One (Republic of Korea presidential 747-8)
+  - `KAL/bound-for-more` Bound for More
+  - `KRH/united-kingdom` United Kingdom government A321neo (G-GBNI)
+  - `RSF/royal-flight-bbj` Saudi royal flight (HZ-101, Boeing BBJ)
+  - `SAM/vc-25b` Air Force One (2026 scheme, 747-8)
+  - `TNI/a-001` Indonesian presidential BBJ2 (A-001, 2026 scheme)
+  - `TRK/standard` Türkiye Cumhuriyeti (Turkish government 747-8)
+- Changes 2 schemes (the fields that differ):
+  - `CCA/standard` Phoenix livery: sources, logos, types
+  - `FDX/standard` FedEx Express (1994 livery): sources, notes, types
+
+### Airframes
+
+- Tags 27 airframes. By airline:
+  - `AAG` Agrupación Aérea Presidencial (Argentina): tags 1 airframe (ARG-01).
+  - `ABX` ABX Air: tags 1 airframe (N371CM).
+  - `ASY` Royal Australian Air Force: tags 1 airframe (A39-007).
+  - `AUH` UAE Presidential Flight: tags 1 airframe (A6-PFG).
+  - `BRS` Brazilian Air Force: tags 1 airframe (2101).
+  - `CCA` Air China: tags 1 airframe (B-2479).
+  - `CFC` Royal Canadian Air Force: tags 1 airframe (330002).
+  - `CTM` French Air and Space Force (COTAM): tags 1 airframe (F-RARF).
+  - `DLH` Lufthansa: tags 1 airframe (D-AIGV).
+  - `GAF` German Air Force (Luftwaffe): tags 3 airframes (10-01, 10-02, 10-03).
+  - `IAM` Italian Air Force: tags 3 airframes (MM62174, MM62209, MM62243).
+  - `IFC` Indian Air Force: tags 2 airframes (K7066, K7067).
+  - `JSD` Japan Air Self-Defense Force: tags 2 airframes (80-1111, 80-1112).
+  - `KAF` Republic of Korea Air Force: tags 1 airframe (22-001).
+  - `KAL` Korean Air: tags 1 airframe (HL8041).
+  - `KRH` Titan Airways (UK government flights): tags 1 airframe (G-GBNI).
+  - `RSF` Royal Saudi Air Force: tags 1 airframe (HZ-101).
+  - `SAM` U.S. Air Force (Special Air Mission): tags 1 airframe (25-3300).
+  - `SKW` SkyWest Airlines: tags 1 airframe (N824SK).
+  - `TNI` Indonesian Air Force: tags 1 airframe (A-001).
+  - `TRK` Government of Türkiye: tags 1 airframe (TC-TRK).
+
+### Airlines and operators
+
+- Adds 15 airlines: `AAG` Agrupación Aérea Presidencial (Argentina), `ASY` Royal Australian Air Force, `AUH` UAE Presidential Flight, `BRS` Brazilian Air Force, `CFC` Royal Canadian Air Force, `CTM` French Air and Space Force (COTAM), `GAF` German Air Force (Luftwaffe), `IAM` Italian Air Force, `IFC` Indian Air Force, `JSD` Japan Air Self-Defense Force, `KAF` Republic of Korea Air Force, `KRH` Titan Airways (UK government flights), `RSF` Royal Saudi Air Force, `TNI` Indonesian Air Force, `TRK` Government of Türkiye.
+
+### Docs and tools
+
+- Changes `README.md`.
+
 ## 2026.12.17.3
 
 Compared with 2026.12.17.2. Totals: 472 schemes (452 drawn) from 229 airlines. 1759 tagged airframes. 89 shapes.

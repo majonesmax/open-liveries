@@ -1,0 +1,1540 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "arg-01",
+  "airline": "AAG",
+  "name": "ARG-01 (Argentine presidential 757)",
+  "kind": "standard",
+  "commonest": false,
+  "from": "2017",
+  "confidence": "medium",
+  "drawnOn": "B752",
+  "description": "Argentina's presidential Boeing 757-200, ARG-01, in the colors of the national flag. The nose and forward body are sky blue down to a thin gold line that sweeps from the belly by the nose gear up to the crown above the wing's root; behind it the middle of the body is white. Aft of the wing the sky blue comes back, rising from the belly to the crown and covering the rear body. The fin carries the flag: sky blue at the top and the root, white between them with the golden Sun of May. 'REPUBLICA ARGENTINA' in dark serif capitals over the forward windows, 'ARG-01' by the rear door, the national arms and the Malvinas outline small under the cockpit.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:ARG-01@PEK_(20230601132606).jpg",
+      "title": "ARG-01 on approach to Beijing Capital, 2023-06-01, left side from below (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The measuring photo: fitted to shapes/B752.json (tools/photo_trace.py: nose, tail cone, fin tip, doors 1 and 4, crown and belly at 11 m; camera 18° below; doors probe within 0.4 m). The gold line read column by column, the rear blue's edge by columns and rows, the fin's bands by columns; the title, 'ARG-01', the Sun, the arms and the islands placed by probe."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:ARG-01@PEK_(20230601132603).jpg",
+      "title": "ARG-01 on approach to Beijing Capital, 2023-06-01, from ahead and below (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The nose and the gold line where it meets the belly, the Sun of May under the center body between the engines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Argentina_Government,_ARG-01,_Boeing_757-256,_ARG-01,_Boeing_757-256_(53815934420).jpg",
+      "title": "ARG-01 at Zurich, 2024-06-15, left side (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2026-12-17",
+      "note": "The newest open photo found: the same scheme in 2024, seen level. Where the rear blue's edge meets the crown (about 33.7 m, scaled between the title's start and 'ARG-01'), which the measuring photo, taken from below, can't show."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F6F7F8"
+    },
+    "skyBlue": {
+      "hex": "#6FB2EA",
+      "official": false,
+      "name": "the flag's sky blue as painted (sampled #5DA8EB to #79B7F0 in light)"
+    },
+    "gold": {
+      "hex": "#D7A55A",
+      "official": false,
+      "name": "the line's gold (sampled #D39F56 to #FFD07C)"
+    },
+    "navy": {
+      "hex": "#2A3442",
+      "official": false,
+      "name": "the titles' dark gray-blue"
+    },
+    "sunGold": {
+      "hex": "#D59A55",
+      "official": false,
+      "name": "the Sun of May's gold, outlined in brown"
+    },
+    "sunBrown": {
+      "hex": "#85562A",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#D3D6DA",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C7CACE",
+      "official": false,
+      "name": "the engine inlets' bare metal lip"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "the sky blue nose and forward body, down to the gold line",
+        "color": "skyBlue",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.01065,
+            -0.94778
+          ],
+          [
+            0.02129,
+            -0.9563
+          ],
+          [
+            0.03194,
+            -0.96267
+          ],
+          [
+            0.04258,
+            -0.96591
+          ],
+          [
+            0.05323,
+            -0.96791
+          ],
+          [
+            0.06387,
+            -0.96909
+          ],
+          [
+            0.06813,
+            -0.96943
+          ],
+          [
+            0.06174,
+            -0.96889
+          ],
+          [
+            0.06813,
+            -0.96943
+          ],
+          [
+            0.07452,
+            -0.96988
+          ],
+          [
+            0.0809,
+            -0.97012
+          ],
+          [
+            0.08729,
+            -0.97033
+          ],
+          [
+            0.09368,
+            -0.97052
+          ],
+          [
+            0.10006,
+            -0.7585
+          ],
+          [
+            0.10645,
+            -0.74053
+          ],
+          [
+            0.11284,
+            -0.72425
+          ],
+          [
+            0.11923,
+            -0.70863
+          ],
+          [
+            0.12561,
+            -0.6894
+          ],
+          [
+            0.132,
+            -0.6657
+          ],
+          [
+            0.13839,
+            -0.64384
+          ],
+          [
+            0.14477,
+            -0.62321
+          ],
+          [
+            0.15116,
+            -0.60254
+          ],
+          [
+            0.15755,
+            -0.57807
+          ],
+          [
+            0.16393,
+            -0.5547
+          ],
+          [
+            0.17032,
+            -0.5321
+          ],
+          [
+            0.17671,
+            -0.51026
+          ],
+          [
+            0.1831,
+            -0.47955
+          ],
+          [
+            0.18948,
+            -0.44791
+          ],
+          [
+            0.19587,
+            -0.41756
+          ],
+          [
+            0.20226,
+            -0.38829
+          ],
+          [
+            0.20864,
+            -0.35622
+          ],
+          [
+            0.21503,
+            -0.32129
+          ],
+          [
+            0.22142,
+            -0.28739
+          ],
+          [
+            0.2278,
+            -0.25434
+          ],
+          [
+            0.23419,
+            -0.22199
+          ],
+          [
+            0.24058,
+            -0.19017
+          ],
+          [
+            0.24697,
+            -0.15884
+          ],
+          [
+            0.25335,
+            -0.11732
+          ],
+          [
+            0.25974,
+            -0.0762
+          ],
+          [
+            0.26613,
+            -0.03546
+          ],
+          [
+            0.27251,
+            0.00512
+          ],
+          [
+            0.2789,
+            0.0483
+          ],
+          [
+            0.28529,
+            0.09312
+          ],
+          [
+            0.29168,
+            0.13858
+          ],
+          [
+            0.29806,
+            0.18494
+          ],
+          [
+            0.30445,
+            0.23334
+          ],
+          [
+            0.31084,
+            0.28556
+          ],
+          [
+            0.31722,
+            0.34029
+          ],
+          [
+            0.32361,
+            0.40039
+          ],
+          [
+            0.33,
+            0.46498
+          ],
+          [
+            0.33638,
+            0.50898
+          ],
+          [
+            0.34277,
+            0.55527
+          ],
+          [
+            0.34916,
+            0.61
+          ],
+          [
+            0.35555,
+            0.67347
+          ],
+          [
+            0.36193,
+            0.74723
+          ],
+          [
+            0.36832,
+            0.84873
+          ],
+          [
+            0.37471,
+            0.94145
+          ],
+          [
+            0.38109,
+            0.94127
+          ],
+          [
+            0.38748,
+            0.97163
+          ],
+          [
+            0.39387,
+            0.97164
+          ],
+          [
+            0.38322,
+            0.97163
+          ],
+          [
+            0.37258,
+            0.97161
+          ],
+          [
+            0.36193,
+            0.9716
+          ],
+          [
+            0.35129,
+            0.97159
+          ],
+          [
+            0.34064,
+            0.97157
+          ],
+          [
+            0.33,
+            0.97156
+          ],
+          [
+            0.31935,
+            0.97156
+          ],
+          [
+            0.30871,
+            0.97156
+          ],
+          [
+            0.29806,
+            0.97156
+          ],
+          [
+            0.28742,
+            0.97156
+          ],
+          [
+            0.27677,
+            0.97156
+          ],
+          [
+            0.26613,
+            0.97156
+          ],
+          [
+            0.25548,
+            0.97155
+          ],
+          [
+            0.24484,
+            0.97155
+          ],
+          [
+            0.23419,
+            0.97155
+          ],
+          [
+            0.22355,
+            0.97155
+          ],
+          [
+            0.2129,
+            0.97155
+          ],
+          [
+            0.20226,
+            0.97155
+          ],
+          [
+            0.19161,
+            0.97155
+          ],
+          [
+            0.18097,
+            0.97155
+          ],
+          [
+            0.17032,
+            0.97155
+          ],
+          [
+            0.15968,
+            0.97153
+          ],
+          [
+            0.14903,
+            0.97147
+          ],
+          [
+            0.13839,
+            0.97136
+          ],
+          [
+            0.12774,
+            0.97122
+          ],
+          [
+            0.1171,
+            0.9711
+          ],
+          [
+            0.10645,
+            0.97083
+          ],
+          [
+            0.09581,
+            0.97057
+          ],
+          [
+            0.08516,
+            0.97026
+          ],
+          [
+            0.07452,
+            0.96988
+          ],
+          [
+            0.06387,
+            0.96909
+          ],
+          [
+            0.05323,
+            0.96791
+          ],
+          [
+            0.04258,
+            0.96591
+          ],
+          [
+            0.03194,
+            0.96267
+          ],
+          [
+            0.02129,
+            0.9563
+          ],
+          [
+            0.01065,
+            0.94778
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the gold line from the belly by the nose gear to the crown above the wing's root",
+        "color": "gold",
+        "points": [
+          [
+            0.06813,
+            -0.96943,
+            1
+          ],
+          [
+            0.06919,
+            -0.96951
+          ],
+          [
+            0.07558,
+            -0.96994
+          ],
+          [
+            0.08197,
+            -0.97016
+          ],
+          [
+            0.08835,
+            -0.97037
+          ],
+          [
+            0.09474,
+            -0.97054
+          ],
+          [
+            0.10113,
+            -0.75539
+          ],
+          [
+            0.10752,
+            -0.73769
+          ],
+          [
+            0.1139,
+            -0.72168
+          ],
+          [
+            0.12029,
+            -0.70605
+          ],
+          [
+            0.12668,
+            -0.68532
+          ],
+          [
+            0.13306,
+            -0.66192
+          ],
+          [
+            0.13945,
+            -0.64035
+          ],
+          [
+            0.14584,
+            -0.61982
+          ],
+          [
+            0.15222,
+            -0.59834
+          ],
+          [
+            0.15861,
+            -0.57413
+          ],
+          [
+            0.165,
+            -0.55088
+          ],
+          [
+            0.17139,
+            -0.52841
+          ],
+          [
+            0.17777,
+            -0.5067
+          ],
+          [
+            0.18416,
+            -0.47417
+          ],
+          [
+            0.19055,
+            -0.44277
+          ],
+          [
+            0.19693,
+            -0.41262
+          ],
+          [
+            0.20332,
+            -0.38351
+          ],
+          [
+            0.20971,
+            -0.35032
+          ],
+          [
+            0.2161,
+            -0.31557
+          ],
+          [
+            0.22248,
+            -0.28182
+          ],
+          [
+            0.22887,
+            -0.24891
+          ],
+          [
+            0.23526,
+            -0.21665
+          ],
+          [
+            0.24164,
+            -0.18492
+          ],
+          [
+            0.24803,
+            -0.15196
+          ],
+          [
+            0.25442,
+            -0.11044
+          ],
+          [
+            0.2608,
+            -0.06939
+          ],
+          [
+            0.26719,
+            -0.02869
+          ],
+          [
+            0.27358,
+            0.01188
+          ],
+          [
+            0.27997,
+            0.05575
+          ],
+          [
+            0.28635,
+            0.10063
+          ],
+          [
+            0.29274,
+            0.14625
+          ],
+          [
+            0.29913,
+            0.19276
+          ],
+          [
+            0.30551,
+            0.24192
+          ],
+          [
+            0.3119,
+            0.29446
+          ],
+          [
+            0.31829,
+            0.35006
+          ],
+          [
+            0.32468,
+            0.4108
+          ],
+          [
+            0.33106,
+            0.47287
+          ],
+          [
+            0.33745,
+            0.51645
+          ],
+          [
+            0.34384,
+            0.56337
+          ],
+          [
+            0.35022,
+            0.61993
+          ],
+          [
+            0.35661,
+            0.68515
+          ],
+          [
+            0.363,
+            0.76124
+          ],
+          [
+            0.36938,
+            0.87303
+          ],
+          [
+            0.37577,
+            0.94142
+          ],
+          [
+            0.38216,
+            0.94124
+          ],
+          [
+            0.38855,
+            0.97163
+          ],
+          [
+            0.39387,
+            0.97164
+          ],
+          [
+            0.40238,
+            0.97165,
+            1
+          ],
+          [
+            0.40026,
+            0.97165
+          ],
+          [
+            0.39387,
+            0.97164
+          ],
+          [
+            0.38748,
+            0.97163
+          ],
+          [
+            0.38109,
+            0.72231
+          ],
+          [
+            0.37471,
+            0.72227
+          ],
+          [
+            0.36832,
+            0.68817
+          ],
+          [
+            0.36193,
+            0.62637
+          ],
+          [
+            0.35555,
+            0.57133
+          ],
+          [
+            0.34916,
+            0.51957
+          ],
+          [
+            0.34277,
+            0.47264
+          ],
+          [
+            0.33638,
+            0.43165
+          ],
+          [
+            0.33,
+            0.39184
+          ],
+          [
+            0.32361,
+            0.33222
+          ],
+          [
+            0.31722,
+            0.27568
+          ],
+          [
+            0.31084,
+            0.22347
+          ],
+          [
+            0.30445,
+            0.1731
+          ],
+          [
+            0.29806,
+            0.126
+          ],
+          [
+            0.29168,
+            0.08052
+          ],
+          [
+            0.28529,
+            0.03563
+          ],
+          [
+            0.2789,
+            -0.00892
+          ],
+          [
+            0.27251,
+            -0.05212
+          ],
+          [
+            0.26613,
+            -0.09296
+          ],
+          [
+            0.25974,
+            -0.1342
+          ],
+          [
+            0.25335,
+            -0.17608
+          ],
+          [
+            0.24697,
+            -0.21865
+          ],
+          [
+            0.24058,
+            -0.251
+          ],
+          [
+            0.23419,
+            -0.28404
+          ],
+          [
+            0.2278,
+            -0.31786
+          ],
+          [
+            0.22142,
+            -0.35268
+          ],
+          [
+            0.21503,
+            -0.38873
+          ],
+          [
+            0.20864,
+            -0.42626
+          ],
+          [
+            0.20226,
+            -0.46114
+          ],
+          [
+            0.19587,
+            -0.49339
+          ],
+          [
+            0.18948,
+            -0.52733
+          ],
+          [
+            0.1831,
+            -0.56337
+          ],
+          [
+            0.17671,
+            -0.59919
+          ],
+          [
+            0.17032,
+            -0.62527
+          ],
+          [
+            0.16393,
+            -0.65298
+          ],
+          [
+            0.15755,
+            -0.6827
+          ],
+          [
+            0.15116,
+            -0.71526
+          ],
+          [
+            0.14477,
+            -0.74439
+          ],
+          [
+            0.13839,
+            -0.77574
+          ],
+          [
+            0.132,
+            -0.81235
+          ],
+          [
+            0.12561,
+            -0.85852
+          ],
+          [
+            0.11923,
+            -0.90826
+          ],
+          [
+            0.11284,
+            -0.97101
+          ],
+          [
+            0.10645,
+            -0.97083
+          ],
+          [
+            0.10006,
+            -0.97068
+          ],
+          [
+            0.09368,
+            -0.97052
+          ],
+          [
+            0.08729,
+            -0.97033
+          ],
+          [
+            0.0809,
+            -0.97012
+          ],
+          [
+            0.07452,
+            -0.96988
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the sky blue rear body, its edge rising from the belly under the wing to the crown ahead of the fin",
+        "color": "skyBlue",
+        "points": [
+          [
+            0.58335,
+            -0.97188,
+            1
+          ],
+          [
+            0.58653,
+            -0.64313
+          ],
+          [
+            0.59291,
+            -0.40787
+          ],
+          [
+            0.5993,
+            -0.16719
+          ],
+          [
+            0.60569,
+            -0.03864
+          ],
+          [
+            0.61208,
+            0.02099
+          ],
+          [
+            0.61846,
+            0.07925
+          ],
+          [
+            0.62485,
+            0.13579
+          ],
+          [
+            0.63124,
+            0.19266
+          ],
+          [
+            0.63762,
+            0.24945
+          ],
+          [
+            0.64401,
+            0.29969
+          ],
+          [
+            0.6504,
+            0.30935
+          ],
+          [
+            0.65679,
+            0.31911
+          ],
+          [
+            0.66317,
+            0.32896
+          ],
+          [
+            0.66956,
+            0.35932
+          ],
+          [
+            0.67595,
+            0.39503
+          ],
+          [
+            0.68233,
+            0.43191
+          ],
+          [
+            0.68872,
+            0.47042
+          ],
+          [
+            0.69511,
+            0.51543
+          ],
+          [
+            0.70149,
+            0.58712
+          ],
+          [
+            0.70788,
+            0.67219
+          ],
+          [
+            0.71427,
+            0.97163
+          ],
+          [
+            0.71748,
+            0.97159
+          ],
+          [
+            0.72812,
+            0.97147
+          ],
+          [
+            0.73877,
+            0.97131
+          ],
+          [
+            0.74941,
+            0.97116
+          ],
+          [
+            0.76006,
+            0.971
+          ],
+          [
+            0.7707,
+            0.97083
+          ],
+          [
+            0.78135,
+            0.97063
+          ],
+          [
+            0.79199,
+            0.97034
+          ],
+          [
+            0.80264,
+            0.97006
+          ],
+          [
+            0.81329,
+            0.96967
+          ],
+          [
+            0.82393,
+            0.96923
+          ],
+          [
+            0.83458,
+            0.96874
+          ],
+          [
+            0.84522,
+            0.96817
+          ],
+          [
+            0.85587,
+            0.96753
+          ],
+          [
+            0.86651,
+            0.96688
+          ],
+          [
+            0.87716,
+            0.96611
+          ],
+          [
+            0.8878,
+            0.96523
+          ],
+          [
+            0.89845,
+            0.96421
+          ],
+          [
+            0.90909,
+            0.96303
+          ],
+          [
+            0.91974,
+            0.96167
+          ],
+          [
+            0.93038,
+            0.96013
+          ],
+          [
+            0.94103,
+            0.95865
+          ],
+          [
+            0.95167,
+            0.95593
+          ],
+          [
+            0.96232,
+            0.95233
+          ],
+          [
+            0.97296,
+            0.94725
+          ],
+          [
+            0.98361,
+            0.93966
+          ],
+          [
+            0.99425,
+            0.92221
+          ],
+          [
+            1.0,
+            0.87083
+          ],
+          [
+            1.0,
+            -0.87083
+          ],
+          [
+            0.99851,
+            -0.90426
+          ],
+          [
+            0.98786,
+            -0.9353
+          ],
+          [
+            0.97722,
+            -0.94449
+          ],
+          [
+            0.96657,
+            -0.95055
+          ],
+          [
+            0.95593,
+            -0.95462
+          ],
+          [
+            0.94528,
+            -0.9577
+          ],
+          [
+            0.93464,
+            -0.95955
+          ],
+          [
+            0.92399,
+            -0.96108
+          ],
+          [
+            0.91335,
+            -0.96251
+          ],
+          [
+            0.9027,
+            -0.96382
+          ],
+          [
+            0.89206,
+            -0.96483
+          ],
+          [
+            0.88141,
+            -0.96578
+          ],
+          [
+            0.87077,
+            -0.96657
+          ],
+          [
+            0.86012,
+            -0.96729
+          ],
+          [
+            0.84948,
+            -0.96792
+          ],
+          [
+            0.83883,
+            -0.96852
+          ],
+          [
+            0.82819,
+            -0.96905
+          ],
+          [
+            0.81754,
+            -0.9695
+          ],
+          [
+            0.8069,
+            -0.9699
+          ],
+          [
+            0.79625,
+            -0.97024
+          ],
+          [
+            0.78561,
+            -0.97051
+          ],
+          [
+            0.77496,
+            -0.97077
+          ],
+          [
+            0.76432,
+            -0.97092
+          ],
+          [
+            0.75367,
+            -0.9711
+          ],
+          [
+            0.74303,
+            -0.97125
+          ],
+          [
+            0.73238,
+            -0.97141
+          ],
+          [
+            0.72174,
+            -0.97155
+          ],
+          [
+            0.71109,
+            -0.97166
+          ],
+          [
+            0.70045,
+            -0.97175
+          ],
+          [
+            0.6898,
+            -0.97183
+          ],
+          [
+            0.67916,
+            -0.97191
+          ],
+          [
+            0.66851,
+            -0.97193
+          ],
+          [
+            0.65787,
+            -0.97195
+          ],
+          [
+            0.64722,
+            -0.97197
+          ],
+          [
+            0.63658,
+            -0.97197
+          ],
+          [
+            0.62593,
+            -0.97194
+          ],
+          [
+            0.61529,
+            -0.97192
+          ],
+          [
+            0.60464,
+            -0.9719
+          ],
+          [
+            0.594,
+            -0.97189
+          ],
+          [
+            0.58335,
+            -0.97188
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "the flag's upper sky blue band, its edge rising slightly toward the trailing edge",
+        "color": "skyBlue",
+        "points": [
+          [
+            -0.3,
+            0.78
+          ],
+          [
+            0.0991,
+            0.8087
+          ],
+          [
+            0.2563,
+            0.8321
+          ],
+          [
+            0.436,
+            0.8482
+          ],
+          [
+            0.6247,
+            0.8642
+          ],
+          [
+            0.8215,
+            0.8802
+          ],
+          [
+            1.3,
+            0.92
+          ],
+          [
+            1.3,
+            1.2
+          ],
+          [
+            -0.3,
+            1.2
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "the flag's lower sky blue band, joining the body's blue at the root",
+        "color": "skyBlue",
+        "points": [
+          [
+            -0.3,
+            -0.2
+          ],
+          [
+            1.3,
+            -0.2
+          ],
+          [
+            1.3,
+            0.266
+          ],
+          [
+            0.9601,
+            0.2654
+          ],
+          [
+            0.7303,
+            0.2629
+          ],
+          [
+            0.5134,
+            0.2456
+          ],
+          [
+            0.3128,
+            0.2191
+          ],
+          [
+            0.1523,
+            0.1704
+          ],
+          [
+            -0.3,
+            0.1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "stabilizer": {
+    "top": "skyBlue",
+    "under": "skyBlue"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "pylon": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "AAG/sol-de-mayo",
+      "place": "fin",
+      "at": [
+        0.56,
+        0.5
+      ],
+      "height": 0.45,
+      "colors": [
+        "sunGold",
+        "sunBrown"
+      ],
+      "description": "The Sun of May from the national flag, centered in the fin's white band about 3.4 m across the rays: a golden disc with a human face (eyes, nose and mouth outlined in brown), ringed by 32 rays alternating straight and wavy, all gold with brown outlines. Too detailed to trace from these photos; drawn after the flag's own sun, the same on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Sol_de_Mayo-Bandera_de_Argentina.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "AAG/escudo",
+      "place": "fuselage",
+      "at": [
+        0.05599,
+        -0.28005
+      ],
+      "height": 0.3715,
+      "colors": [
+        "skyBlue",
+        "white",
+        "gold"
+      ],
+      "description": "The coat of arms of Argentina, small, under the cockpit window: an oval halved sky blue over white, clasped hands holding a pike with a red Phrygian cap, the rising sun above and a laurel wreath around, about 0.6 m tall.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Argentina.svg",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "AAG/malvinas",
+      "place": "fuselage",
+      "at": [
+        0.08048,
+        0.19504
+      ],
+      "height": 0.2204,
+      "colors": [
+        "navy"
+      ],
+      "description": "A small dark outline of the Malvinas (Falkland) Islands with 'ISLAS MALVINAS ARGENTINAS' lettered under it, behind the cockpit at window height. Too small in the photos to read its exact wording.",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "REPUBLICA ARGENTINA",
+      "place": "fuselage",
+      "at": [
+        0.12933,
+        0.31227
+      ],
+      "height": 0.2246,
+      "length": 0.1591,
+      "color": "navy",
+      "style": "'REPUBLICA ARGENTINA' in dark gray-blue serif capitals, widely spaced, over the windows from door 1 to door 2. As painted, without an accent on the U.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Trajan Pro",
+          "Times New Roman"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "ARG-01",
+      "registration": true,
+      "place": "fuselage",
+      "at": [
+        0.83342,
+        0.21289
+      ],
+      "height": 0.2538,
+      "length": 0.0321,
+      "color": "navy",
+      "style": "'ARG-01' in bold dark sans capitals just aft of the rear door at window height.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "A government VIP jet, drawn like any livery; commonest is off. AAG is OL's own key for the Agrupación Aérea Presidencial: the jet flies as ARG01, but ARG is Aerolíneas Argentinas' ICAO designator, so it has a key of its own (seen near Miami as ARG01, 2026-12-13). Measured from a left-side photo of 2023 and checked on a 2024 one. The right side wasn't seen in an open photo: assumed the same, mirrored, with the title reading left to right. The title is painted 'REPUBLICA' without the accent of 'REPÚBLICA'; kept as painted. Uncertain: the gold line's width and its lower end under the nose (in shade), the rear blue's edge under the wing (hidden by the engine and flaps) and where it meets the crown (read off the lower-resolution level photo), the fin bands' slight slant (read from a photo taken 18° below), the small arms and the islands mark. Not drawn: the second Sun of May on the belly between the engines (seen from below in the 2023 photos, not measured), the winglets' sky blue tips with a gold stripe, the small door stencils."
+}

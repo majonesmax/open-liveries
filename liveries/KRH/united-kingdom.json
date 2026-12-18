@@ -1,0 +1,1904 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "united-kingdom",
+  "airline": "KRH",
+  "name": "United Kingdom government A321neo (G-GBNI)",
+  "kind": "standard",
+  "commonest": false,
+  "from": "2023",
+  "confidence": "medium",
+  "drawnOn": "A21N",
+  "description": "The UK government's A321neo G-GBNI, flown for it by Titan Airways (as KRH, Sparrowhawk, on prime ministerial and royal trips). White, with 'UNITED KINGDOM' in gold sans capitals above the forward windows. A thin navy pinstripe starts low under door 1, rises to just under the windows and, under the wing, widens into the lowest of three ribbons that sweep up the rear fuselage: navy, red and navy with white between, cut square by the last door. Behind them the union flag wraps the tail: a broad red band (the St George upright) round the rear fuselage and up the crown into the fin, the fin itself the flag set diagonally (navy, white, the red St George and the counterchanged red saltire), and the tail cone navy with white across the top, a white arm and a white-edged red arm. Small union flags on door 1 and over the windows by the overwing exits; 'G-GBNI' above the rear windows. Sharklets white with a navy trailing band and a red tip. White nacelles.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:G-GBNI_A321_(54684359161).jpg",
+      "title": "G-GBNI on its takeoff run, 2025-07-28, left side (Jonathan Payne, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The measuring photo: level and side-on, fitted to shapes/A21N.json (tools/photo_trace.py: nose, tail cone, fin tip, doors 1 and 4, the crown at 11.7 and 29.7 m; within 35 px of 3840, the doors reading about 0.4 m forward). Read column by column every 50 px: the navy pinstripe from 6 m back (low under door 1) rising to just under the window row at 20-23 m, the three ribbons aft of the wing (navy, red and the broad navy one the pinstripe becomes) and their square-cut ends by the last door; the red band round the rear fuselage and the red carried along the crown ahead of the fin; the fin's union flag read row by row every 20 px; the title, registration and flags placed by probe."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:G-GBNI@PEK_(20260601181400).jpg",
+      "title": "G-GBNI on approach at Beijing Capital, 2026-06-01, right side from below (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The newest open photo and the right side, flipped nose-left and fitted to shapes/A21N.json (nose, tail cone, fin tip, door 4, crown and belly at 12.5 and 30.3 m; within 11 px of 3840; camera 15° below). The right side is the left's design mirrored (the ribbons, band and flag the same way round relative to the nose). Seen from below it shows what the wing and tailplane hide on the left: the pinstripe running on under the wing into the lowest ribbon (24-28 m), and the tail cone's flag below the tailplane (a white arm sloping down and forward, a white-edged red arm sloping down and aft, navy between and aft)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:G-GBNI_-_Airbus_A321-251NX(LR)_-Titan_Airways_STN_310126.jpg",
+      "title": "G-GBNI at London Stansted, 2026-01-31, left side (kitmasterbloke, CC BY 4.0)",
+      "accessed": "2026-12-17",
+      "note": "A check: the same scheme in 2026, the title in gold."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F4F6"
+    },
+    "navy": {
+      "hex": "#0B1D4D",
+      "official": false,
+      "name": "the ribbons' and flag's navy (sampled #07153C in light shade, #193467 in sun)"
+    },
+    "red": {
+      "hex": "#C8102E",
+      "official": false,
+      "name": "the band's and flag's red (sampled #CC0327 in sun, #910F1F in shade): the union flag's red"
+    },
+    "gold": {
+      "hex": "#C4A04A",
+      "official": false,
+      "name": "the title's gold"
+    },
+    "ink": {
+      "hex": "#2A2C30",
+      "official": false,
+      "name": "the registration's dark gray"
+    },
+    "wingGray": {
+      "hex": "#D9DCDF",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C7CACE",
+      "official": false,
+      "name": "the engine inlets' bare metal lip"
+    },
+    "flagBlue": {
+      "hex": "#012169",
+      "name": "the union flag's blue"
+    },
+    "flagRed": {
+      "hex": "#C8102E",
+      "name": "the union flag's red"
+    },
+    "flagWhite": {
+      "hex": "#FFFFFF"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "the navy pinstripe from under door 1, rising to just under the windows and widening under the wing into the lowest ribbon, cut square at the last door",
+        "color": "navy",
+        "points": [
+          [
+            0.0762,
+            -0.29166,
+            1
+          ],
+          [
+            0.0992,
+            -0.34003
+          ],
+          [
+            0.10818,
+            -0.36291
+          ],
+          [
+            0.11717,
+            -0.38249
+          ],
+          [
+            0.12616,
+            -0.3935
+          ],
+          [
+            0.13514,
+            -0.39727
+          ],
+          [
+            0.14413,
+            -0.39652
+          ],
+          [
+            0.15312,
+            -0.38782
+          ],
+          [
+            0.1621,
+            -0.37921
+          ],
+          [
+            0.17109,
+            -0.37068
+          ],
+          [
+            0.18008,
+            -0.34818
+          ],
+          [
+            0.18906,
+            -0.32711
+          ],
+          [
+            0.19805,
+            -0.30809
+          ],
+          [
+            0.20704,
+            -0.28937
+          ],
+          [
+            0.21602,
+            -0.27091
+          ],
+          [
+            0.22501,
+            -0.2527
+          ],
+          [
+            0.234,
+            -0.2347
+          ],
+          [
+            0.24298,
+            -0.2169
+          ],
+          [
+            0.25197,
+            -0.19927
+          ],
+          [
+            0.26096,
+            -0.1818
+          ],
+          [
+            0.26994,
+            -0.16448
+          ],
+          [
+            0.27893,
+            -0.14727
+          ],
+          [
+            0.28792,
+            -0.13018
+          ],
+          [
+            0.29691,
+            -0.11319
+          ],
+          [
+            0.30589,
+            -0.09627
+          ],
+          [
+            0.31488,
+            -0.07943
+          ],
+          [
+            0.32387,
+            -0.06264
+          ],
+          [
+            0.33285,
+            -0.04749
+          ],
+          [
+            0.34184,
+            -0.03558
+          ],
+          [
+            0.35083,
+            -0.0202
+          ],
+          [
+            0.35981,
+            -0.00439
+          ],
+          [
+            0.3688,
+            0.00509
+          ],
+          [
+            0.37779,
+            0.01581
+          ],
+          [
+            0.38677,
+            0.02769
+          ],
+          [
+            0.39576,
+            0.03739
+          ],
+          [
+            0.40475,
+            0.04615
+          ],
+          [
+            0.41373,
+            0.05324
+          ],
+          [
+            0.42272,
+            0.05865
+          ],
+          [
+            0.43171,
+            0.06334
+          ],
+          [
+            0.44069,
+            0.06803
+          ],
+          [
+            0.44968,
+            0.07152
+          ],
+          [
+            0.45867,
+            0.0738
+          ],
+          [
+            0.46765,
+            0.07174
+          ],
+          [
+            0.47664,
+            0.06846
+          ],
+          [
+            0.48563,
+            0.06348
+          ],
+          [
+            0.49461,
+            0.06017
+          ],
+          [
+            0.5036,
+            0.05695
+          ],
+          [
+            0.51259,
+            0.04714
+          ],
+          [
+            0.52157,
+            0.03972
+          ],
+          [
+            0.53056,
+            0.03475
+          ],
+          [
+            0.53955,
+            0.01897
+          ],
+          [
+            0.54853,
+            0.00222
+          ],
+          [
+            0.55752,
+            -0.01283
+          ],
+          [
+            0.56651,
+            -0.02789
+          ],
+          [
+            0.57549,
+            -0.04478
+          ],
+          [
+            0.58448,
+            -0.06931
+          ],
+          [
+            0.59347,
+            -0.09395
+          ],
+          [
+            0.60245,
+            -0.11535
+          ],
+          [
+            0.61144,
+            -0.12387
+          ],
+          [
+            0.62043,
+            -0.13241
+          ],
+          [
+            0.62941,
+            -0.14105
+          ],
+          [
+            0.6384,
+            -0.14995
+          ],
+          [
+            0.64739,
+            -0.15899
+          ],
+          [
+            0.65637,
+            -0.16908
+          ],
+          [
+            0.66536,
+            -0.18173
+          ],
+          [
+            0.67435,
+            -0.19699
+          ],
+          [
+            0.68334,
+            -0.21092
+          ],
+          [
+            0.69232,
+            -0.22477
+          ],
+          [
+            0.70131,
+            -0.23695
+          ],
+          [
+            0.7103,
+            -0.24814
+          ],
+          [
+            0.71928,
+            -0.25831
+          ],
+          [
+            0.72827,
+            -0.2632
+          ],
+          [
+            0.73726,
+            -0.26415
+          ],
+          [
+            0.74624,
+            -0.26418
+          ],
+          [
+            0.75523,
+            -0.25808
+          ],
+          [
+            0.76422,
+            -0.25165
+          ],
+          [
+            0.7732,
+            -0.24113
+          ],
+          [
+            0.78219,
+            -0.2246
+          ],
+          [
+            0.79118,
+            -0.20368
+          ],
+          [
+            0.80016,
+            -0.17038
+          ],
+          [
+            0.80915,
+            -0.13269
+          ],
+          [
+            0.81814,
+            -0.0872
+          ],
+          [
+            0.81952,
+            -0.08016
+          ],
+          [
+            0.83926,
+            0.05288,
+            1
+          ],
+          [
+            0.81639,
+            -0.3398
+          ],
+          [
+            0.80913,
+            -0.35063
+          ],
+          [
+            0.80014,
+            -0.37719
+          ],
+          [
+            0.79116,
+            -0.41824
+          ],
+          [
+            0.78217,
+            -0.43638
+          ],
+          [
+            0.77318,
+            -0.45063
+          ],
+          [
+            0.7642,
+            -0.46063
+          ],
+          [
+            0.75521,
+            -0.46348
+          ],
+          [
+            0.74622,
+            -0.46475
+          ],
+          [
+            0.73724,
+            -0.45569
+          ],
+          [
+            0.72825,
+            -0.44663
+          ],
+          [
+            0.71926,
+            -0.43295
+          ],
+          [
+            0.71028,
+            -0.41394
+          ],
+          [
+            0.70129,
+            -0.39518
+          ],
+          [
+            0.6923,
+            -0.37805
+          ],
+          [
+            0.68332,
+            -0.35934
+          ],
+          [
+            0.67433,
+            -0.34089
+          ],
+          [
+            0.66534,
+            -0.32131
+          ],
+          [
+            0.65636,
+            -0.30998
+          ],
+          [
+            0.64737,
+            -0.30712
+          ],
+          [
+            0.63838,
+            -0.28654
+          ],
+          [
+            0.6294,
+            -0.26402
+          ],
+          [
+            0.62041,
+            -0.2437
+          ],
+          [
+            0.61142,
+            -0.22406
+          ],
+          [
+            0.60244,
+            -0.20463
+          ],
+          [
+            0.59345,
+            -0.185
+          ],
+          [
+            0.58446,
+            -0.16547
+          ],
+          [
+            0.57548,
+            -0.14609
+          ],
+          [
+            0.56649,
+            -0.12959
+          ],
+          [
+            0.5575,
+            -0.11368
+          ],
+          [
+            0.54852,
+            -0.09784
+          ],
+          [
+            0.53953,
+            -0.06401
+          ],
+          [
+            0.53054,
+            -0.03083
+          ],
+          [
+            0.52156,
+            -0.02587
+          ],
+          [
+            0.51257,
+            -0.02333
+          ],
+          [
+            0.50358,
+            -0.0232
+          ],
+          [
+            0.4946,
+            -0.01655
+          ],
+          [
+            0.48561,
+            -0.00991
+          ],
+          [
+            0.47662,
+            -0.00495
+          ],
+          [
+            0.46764,
+            -0.00168
+          ],
+          [
+            0.45865,
+            0.00087
+          ],
+          [
+            0.44966,
+            0.00342
+          ],
+          [
+            0.44067,
+            0.00298
+          ],
+          [
+            0.43169,
+            -0.00049
+          ],
+          [
+            0.4227,
+            -0.00396
+          ],
+          [
+            0.41371,
+            -0.00708
+          ],
+          [
+            0.40473,
+            -0.00934
+          ],
+          [
+            0.39574,
+            -0.01492
+          ],
+          [
+            0.38675,
+            -0.0224
+          ],
+          [
+            0.37777,
+            -0.03429
+          ],
+          [
+            0.36878,
+            -0.04504
+          ],
+          [
+            0.35979,
+            -0.05455
+          ],
+          [
+            0.35081,
+            -0.06619
+          ],
+          [
+            0.34182,
+            -0.07815
+          ],
+          [
+            0.33283,
+            -0.09013
+          ],
+          [
+            0.32385,
+            -0.10378
+          ],
+          [
+            0.31486,
+            -0.11828
+          ],
+          [
+            0.30587,
+            -0.13285
+          ],
+          [
+            0.29689,
+            -0.14749
+          ],
+          [
+            0.2879,
+            -0.16221
+          ],
+          [
+            0.27891,
+            -0.17703
+          ],
+          [
+            0.26993,
+            -0.19256
+          ],
+          [
+            0.26094,
+            -0.21012
+          ],
+          [
+            0.25195,
+            -0.22621
+          ],
+          [
+            0.24297,
+            -0.24153
+          ],
+          [
+            0.23398,
+            -0.257
+          ],
+          [
+            0.22499,
+            -0.27376
+          ],
+          [
+            0.21601,
+            -0.29226
+          ],
+          [
+            0.20702,
+            -0.30878
+          ],
+          [
+            0.19803,
+            -0.32566
+          ],
+          [
+            0.18905,
+            -0.34498
+          ],
+          [
+            0.18006,
+            -0.36642
+          ],
+          [
+            0.17107,
+            -0.38937
+          ],
+          [
+            0.16209,
+            -0.40105
+          ],
+          [
+            0.1531,
+            -0.41045
+          ],
+          [
+            0.14411,
+            -0.41634
+          ],
+          [
+            0.13513,
+            -0.41659
+          ],
+          [
+            0.12614,
+            -0.41289
+          ],
+          [
+            0.11715,
+            -0.40179
+          ],
+          [
+            0.10817,
+            -0.38206
+          ],
+          [
+            0.09918,
+            -0.35906
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the upper navy ribbon, from a point behind the overwing exits up to a square-cut end under the rear windows",
+        "color": "navy",
+        "points": [
+          [
+            0.65235,
+            -0.07807,
+            1
+          ],
+          [
+            0.67539,
+            -0.07609
+          ],
+          [
+            0.68213,
+            -0.07127
+          ],
+          [
+            0.68887,
+            -0.06691
+          ],
+          [
+            0.69561,
+            -0.06098
+          ],
+          [
+            0.70235,
+            -0.05479
+          ],
+          [
+            0.70909,
+            -0.04618
+          ],
+          [
+            0.71583,
+            -0.03619
+          ],
+          [
+            0.72257,
+            -0.02176
+          ],
+          [
+            0.72931,
+            -0.00359
+          ],
+          [
+            0.73605,
+            0.02043
+          ],
+          [
+            0.74279,
+            0.05102
+          ],
+          [
+            0.74953,
+            0.08643
+          ],
+          [
+            0.75627,
+            0.13427
+          ],
+          [
+            0.7621,
+            0.17576
+          ],
+          [
+            0.7762,
+            0.44707,
+            1
+          ],
+          [
+            0.80643,
+            0.41674,
+            1
+          ],
+          [
+            0.79094,
+            0.17906
+          ],
+          [
+            0.78903,
+            0.15579
+          ],
+          [
+            0.78229,
+            0.07642
+          ],
+          [
+            0.77555,
+            0.00591
+          ],
+          [
+            0.76881,
+            -0.02399
+          ],
+          [
+            0.76207,
+            -0.05489
+          ],
+          [
+            0.75533,
+            -0.07711
+          ],
+          [
+            0.74859,
+            -0.10041
+          ],
+          [
+            0.74185,
+            -0.11314
+          ],
+          [
+            0.73511,
+            -0.12455
+          ],
+          [
+            0.72837,
+            -0.13052
+          ],
+          [
+            0.72163,
+            -0.13342
+          ],
+          [
+            0.71489,
+            -0.13276
+          ],
+          [
+            0.70815,
+            -0.12958
+          ],
+          [
+            0.70141,
+            -0.12544
+          ],
+          [
+            0.69467,
+            -0.12057
+          ],
+          [
+            0.68793,
+            -0.11523
+          ],
+          [
+            0.68119,
+            -0.10857
+          ],
+          [
+            0.67445,
+            -0.10258
+          ],
+          [
+            0.66771,
+            -0.09699
+          ],
+          [
+            0.66097,
+            -0.09142
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the red ribbon between the two navy ones, cut square across door 4",
+        "color": "red",
+        "points": [
+          [
+            0.69253,
+            -0.19237,
+            1
+          ],
+          [
+            0.70405,
+            -0.19166
+          ],
+          [
+            0.71079,
+            -0.19134
+          ],
+          [
+            0.71753,
+            -0.19109
+          ],
+          [
+            0.72427,
+            -0.1923
+          ],
+          [
+            0.73101,
+            -0.19353
+          ],
+          [
+            0.73775,
+            -0.18774
+          ],
+          [
+            0.74449,
+            -0.18134
+          ],
+          [
+            0.75124,
+            -0.16838
+          ],
+          [
+            0.75798,
+            -0.15183
+          ],
+          [
+            0.76472,
+            -0.1304
+          ],
+          [
+            0.77146,
+            -0.10204
+          ],
+          [
+            0.7782,
+            -0.07083
+          ],
+          [
+            0.78494,
+            -0.02867
+          ],
+          [
+            0.79168,
+            0.01611
+          ],
+          [
+            0.79842,
+            0.07219
+          ],
+          [
+            0.80516,
+            0.12869
+          ],
+          [
+            0.8119,
+            0.21739
+          ],
+          [
+            0.81699,
+            0.29
+          ],
+          [
+            0.82141,
+            0.40743,
+            1
+          ],
+          [
+            0.83495,
+            0.4012,
+            1
+          ],
+          [
+            0.82314,
+            0.08823,
+            1
+          ],
+          [
+            0.81789,
+            0.02932
+          ],
+          [
+            0.81189,
+            -0.00388
+          ],
+          [
+            0.80515,
+            -0.04017
+          ],
+          [
+            0.79841,
+            -0.07744
+          ],
+          [
+            0.79167,
+            -0.11551
+          ],
+          [
+            0.78493,
+            -0.1399
+          ],
+          [
+            0.77819,
+            -0.16159
+          ],
+          [
+            0.77145,
+            -0.17565
+          ],
+          [
+            0.76471,
+            -0.18814
+          ],
+          [
+            0.75797,
+            -0.19704
+          ],
+          [
+            0.75123,
+            -0.20358
+          ],
+          [
+            0.74449,
+            -0.20744
+          ],
+          [
+            0.73775,
+            -0.20588
+          ],
+          [
+            0.73101,
+            -0.20597
+          ],
+          [
+            0.72427,
+            -0.20466
+          ],
+          [
+            0.71753,
+            -0.20311
+          ],
+          [
+            0.71079,
+            -0.20141
+          ],
+          [
+            0.70405,
+            -0.19978
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the tail cone's navy, behind the red band",
+        "color": "navy",
+        "points": [
+          [
+            0.90709,
+            0.79456,
+            1
+          ],
+          [
+            1.00202,
+            0.91706,
+            1
+          ],
+          [
+            1.00202,
+            -0.91706,
+            1
+          ],
+          [
+            0.87845,
+            -0.96591,
+            1
+          ],
+          [
+            0.88077,
+            -0.87435
+          ],
+          [
+            0.88785,
+            -0.20921
+          ],
+          [
+            0.90486,
+            0.28655
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the white across the tail cone's top",
+        "color": "white",
+        "points": [
+          [
+            0.90541,
+            0.96312,
+            1
+          ],
+          [
+            1.00202,
+            0.91706,
+            1
+          ],
+          [
+            0.99401,
+            0.83333
+          ],
+          [
+            0.9718,
+            0.50984
+          ],
+          [
+            0.95389,
+            0.466
+          ],
+          [
+            0.96391,
+            0.34205
+          ],
+          [
+            0.94948,
+            0.22451
+          ],
+          [
+            0.92929,
+            0.19334
+          ],
+          [
+            0.90683,
+            0.2051,
+            1
+          ],
+          [
+            0.90709,
+            0.79456,
+            1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the white saltire arm sloping down and forward under the tailplane",
+        "color": "white",
+        "points": [
+          [
+            0.90683,
+            0.2051,
+            1
+          ],
+          [
+            0.91489,
+            0.19992,
+            1
+          ],
+          [
+            0.89744,
+            -0.23678
+          ],
+          [
+            0.88818,
+            -0.92339,
+            1
+          ],
+          [
+            0.88077,
+            -0.87435,
+            1
+          ],
+          [
+            0.88785,
+            -0.20921
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "the white saltire arm sloping down and aft under the tailplane",
+        "color": "white",
+        "points": [
+          [
+            0.91489,
+            0.19992,
+            1
+          ],
+          [
+            0.94945,
+            0.17405,
+            1
+          ],
+          [
+            0.9398,
+            -0.05073
+          ],
+          [
+            0.95156,
+            -0.87148
+          ],
+          [
+            0.95806,
+            -0.95373,
+            1
+          ],
+          [
+            0.92087,
+            -0.96102,
+            1
+          ],
+          [
+            0.91575,
+            -0.85043
+          ],
+          [
+            0.9041,
+            -0.26208
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "the red (St Patrick) stripe within it",
+        "color": "red",
+        "points": [
+          [
+            0.92065,
+            0.19746,
+            1
+          ],
+          [
+            0.93361,
+            0.18882,
+            1
+          ],
+          [
+            0.93271,
+            -0.09936
+          ],
+          [
+            0.94605,
+            -0.90567
+          ],
+          [
+            0.95009,
+            -0.95586,
+            1
+          ],
+          [
+            0.93681,
+            -0.95848,
+            1
+          ],
+          [
+            0.93465,
+            -0.78603
+          ],
+          [
+            0.92132,
+            -0.10428
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the broad red band round the rear fuselage (the flag's St George upright), carried forward along the crown to the fin's root",
+        "color": "red",
+        "points": [
+          [
+            0.81105,
+            0.96974
+          ],
+          [
+            0.82306,
+            0.96921
+          ],
+          [
+            0.83506,
+            0.96866
+          ],
+          [
+            0.84707,
+            0.96808
+          ],
+          [
+            0.85907,
+            0.96736
+          ],
+          [
+            0.87108,
+            0.96648
+          ],
+          [
+            0.88308,
+            0.96549
+          ],
+          [
+            0.89509,
+            0.96429
+          ],
+          [
+            0.90709,
+            0.96291
+          ],
+          [
+            0.90709,
+            0.79456,
+            1
+          ],
+          [
+            0.90486,
+            0.28655
+          ],
+          [
+            0.88785,
+            -0.20921
+          ],
+          [
+            0.88077,
+            -0.87435
+          ],
+          [
+            0.87621,
+            -0.96611,
+            1
+          ],
+          [
+            0.83577,
+            -0.96863,
+            1
+          ],
+          [
+            0.81339,
+            -0.48015
+          ],
+          [
+            0.8265,
+            -0.33509
+          ],
+          [
+            0.83816,
+            -0.20487
+          ],
+          [
+            0.84842,
+            -0.02096
+          ],
+          [
+            0.85297,
+            0.23515
+          ],
+          [
+            0.86248,
+            0.72828,
+            1
+          ],
+          [
+            0.84898,
+            0.77786
+          ],
+          [
+            0.83459,
+            0.82849
+          ],
+          [
+            0.82023,
+            0.96933
+          ],
+          [
+            0.8116,
+            0.96972,
+            1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "red",
+    "areas": [
+      {
+        "name": "white: the St George cross's forward edging and the saltire's white, from the leading edge",
+        "color": "white",
+        "points": [
+          [
+            -0.08,
+            1.06
+          ],
+          [
+            0.5717,
+            1.06
+          ],
+          [
+            0.5717,
+            0.9918
+          ],
+          [
+            0.2972,
+            0.16,
+            1
+          ],
+          [
+            0.1078,
+            0.1086
+          ],
+          [
+            -0.0293,
+            0.0622
+          ],
+          [
+            -0.091,
+            0.017
+          ],
+          [
+            -0.08,
+            0.0043
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "white: the St George cross's aft edging and the saltire's white toward the trailing edge",
+        "color": "white",
+        "points": [
+          [
+            0.6329,
+            1.06
+          ],
+          [
+            1.1,
+            1.06
+          ],
+          [
+            1.1,
+            0.3034
+          ],
+          [
+            0.9534,
+            0.3034,
+            1
+          ],
+          [
+            0.6717,
+            0.2491,
+            1
+          ],
+          [
+            0.6566,
+            0.2926
+          ],
+          [
+            0.6329,
+            0.9921
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "navy field along the leading edge's top",
+        "color": "navy",
+        "points": [
+          [
+            -0.08,
+            1.06
+          ],
+          [
+            0.3021,
+            1.06
+          ],
+          [
+            0.3021,
+            0.9903
+          ],
+          [
+            0.249,
+            0.4185
+          ],
+          [
+            0.2397,
+            0.348,
+            1
+          ],
+          [
+            0.0423,
+            0.4268,
+            1
+          ],
+          [
+            -0.08,
+            0.4271
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "navy field along the trailing edge's top",
+        "color": "navy",
+        "points": [
+          [
+            0.9641,
+            1.06
+          ],
+          [
+            1.1,
+            1.06
+          ],
+          [
+            1.1,
+            0.6455
+          ],
+          [
+            0.7711,
+            0.4252,
+            1
+          ],
+          [
+            0.9641,
+            0.9939
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "red saltire stripe (St Patrick) by the trailing edge",
+        "color": "red",
+        "points": [
+          [
+            1.1,
+            0.5757
+          ],
+          [
+            1.1,
+            0.4712
+          ],
+          [
+            0.7698,
+            0.316,
+            1
+          ],
+          [
+            0.957,
+            0.5626,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "red saltire stripe (St Patrick) by the leading edge's root",
+        "color": "red",
+        "points": [
+          [
+            0.0449,
+            0.3167,
+            1
+          ],
+          [
+            0.2384,
+            0.2096,
+            1
+          ],
+          [
+            0.0378,
+            0.2373,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "small navy field at the leading edge's root",
+        "color": "navy",
+        "points": [
+          [
+            0.002,
+            0.2059,
+            1
+          ],
+          [
+            0.0896,
+            0.1765,
+            1
+          ],
+          [
+            -0.0052,
+            0.1662,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "areas": [
+      {
+        "name": "navy band along the trailing edge from the root",
+        "color": "navy",
+        "points": [
+          [
+            0.35,
+            -0.1
+          ],
+          [
+            1.1,
+            -0.1
+          ],
+          [
+            1.1,
+            0.8
+          ],
+          [
+            0.95,
+            0.75
+          ],
+          [
+            0.6,
+            0.3
+          ]
+        ]
+      },
+      {
+        "name": "red stripe up the middle widening to a red tip",
+        "color": "red",
+        "points": [
+          [
+            0.55,
+            0.38
+          ],
+          [
+            0.7,
+            0.55
+          ],
+          [
+            0.9,
+            0.8
+          ],
+          [
+            1.1,
+            0.88
+          ],
+          [
+            1.1,
+            1.1
+          ],
+          [
+            -0.1,
+            1.1
+          ],
+          [
+            -0.1,
+            0.97
+          ],
+          [
+            0.3,
+            0.9
+          ],
+          [
+            0.4,
+            0.72
+          ]
+        ]
+      }
+    ],
+    "confidence": "low",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "pylon": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "KRH/flag-united-kingdom",
+      "place": "fuselage",
+      "at": [
+        0.12222,
+        0.49323
+      ],
+      "height": 0.0975,
+      "colors": [
+        "flagBlue",
+        "flagRed",
+        "flagWhite"
+      ],
+      "description": "A small union flag high on door 1.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "KRH/flag-united-kingdom",
+      "place": "fuselage",
+      "at": [
+        0.48124,
+        0.34046
+      ],
+      "height": 0.0815,
+      "colors": [
+        "flagBlue",
+        "flagRed",
+        "flagWhite"
+      ],
+      "description": "A small union flag over the window row just aft of the overwing exits.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "UNITED KINGDOM",
+      "place": "fuselage",
+      "at": [
+        0.2514,
+        0.27931
+      ],
+      "height": 0.2158,
+      "length": 0.1694,
+      "color": "gold",
+      "style": "Gold sans capitals (Gill Sans-like) above the windows between door 1 and the overwing exits.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Gill Sans",
+          "Johnston",
+          "Helvetica Neue"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "G-GBNI",
+      "registration": true,
+      "place": "fuselage",
+      "at": [
+        0.72703,
+        0.28563
+      ],
+      "height": 0.1289,
+      "length": 0.0285,
+      "color": "ink",
+      "style": "The registration in dark gray sans above the rear windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "A government jet flown by Titan Airways for the UK government; commonest is off (KRH is Titan's VIP designator, and Titan's own aircraft don't wear this). Drawn on shapes/A21N.json from a level left-side photo of 2025, the hidden parts and the right side from a 2026 photo from below; the two agree to about 0.1 m where both show the ribbons. The right side is the left mirrored (checked). The fin is drawn as the photo's flag shapes (navy and white over a red base), each read at 20 px rows: the narrow red saltire pieces and navy triangle at the fin's root are about 0.3-0.5 m and drawn as small triangles. Uncertain: the tail cone's flag (mostly behind the tailplane; its arms are carried up to the white top in straight lines, from the bits that show above the tailplane on the left), where the red band's back edge runs behind the tailplane fairing, the ribbons' cut ends across door 4 (the door frame breaks them), and the sharklets' bands (read off small views, not fitted). The pinstripe's front end is a point under door 1."
+}

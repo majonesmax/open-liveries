@@ -1,0 +1,1165 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "code-one",
+  "airline": "KAF",
+  "name": "Code One (Republic of Korea presidential 747-8)",
+  "kind": "standard",
+  "commonest": true,
+  "from": "2022",
+  "confidence": "medium",
+  "drawnOn": "B748",
+  "description": "The Republic of Korea's presidential 747-8 (Code One, serial 22001). White overall. A red band low on the nose, under the window line, from the nose tip back to a slanted end ahead of door 2; on the same diagonal the blue band starts, wrapping the main deck's windows, and runs level back to the last doors, then sweeps up to the fin and runs up its leading edge with a red stripe ahead of it from the dorsal fillet to the tip. '대한민국' in black lettering above the windows ahead of door 2, a small framed national flag over door 2, then 'KOREA' in black capitals; a small blue roundel over door 1; the presidential seal on door 2. On the fin a framed national flag high toward the trailing edge and '22001' small near the root. White engines, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:22001@PEK_(20260104132033).jpg",
+      "title": "22001 landing at Beijing Capital, 2026-01-04, left side (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The measuring photo: telephoto, nearly side-on from a little below, fitted to shapes/B748-passenger.json (tools/photo_trace.py: nose, tail cone, fin tip, doors 1 and 5; within 14 px of 1920). The red nose band 0.52-1.42 m below the centerline back to a slanted end at 13.4-14.3 m; the blue band 0.42 m either side of the window row from a slanted front at 14.5-15.3 m (the same diagonal as the red's end), level to 54-55 m, then sweeping up to the crown at 61.5-62.4 m and on up the fin behind a red leading-edge stripe that starts on the dorsal fillet at 59.5 m; the titles, the small flags, the roundel over door 1, the fin's flag and '22001'. Aft of 53 m the fit reads about 0.2 m high (the window row, level on the jet, rises in it): the sweep's points are lowered by that."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:22001@PEK_(20260106145654).jpg",
+      "title": "22001 departing Beijing Capital, 2026-01-06, left side from below (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "A check, close: the red band's and blue band's slanted ends on one diagonal, 'KOREA' in black like the Korean title, the framed flag over door 2, the blue roundel over door 1."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Government_of_South_Korea,_22-001,_Boeing_747-8B5_(52660390227).jpg",
+      "title": "22001 taking off, 2023-01-20, right side (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2026-12-17",
+      "note": "The right side: the same bands, the Korean title forward and 'KOREA' aft as on the left, the framed flag on the fin."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:%EC%9D%B4%EC%9E%AC%EB%AA%85_%EB%8C%80%ED%86%B5%EB%A0%B9_%EA%B5%AD%EB%B9%88%EB%B0%A9%EC%A4%91_%EC%9C%84%ED%95%B4_%EC%B6%9C%EA%B5%AD_2026%EB%85%84_1%EC%9B%94_4%EC%9D%BC_(08).jpg",
+      "title": "22001 at door 2, Seoul Air Base, 2026-01-04 (Republic of Korea, KOGL via Commons, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The government's own photo, close: the presidential seal on door 2 (navy disc, two gold phoenixes and a gold mugunghwa, a white ring lettered '대한민국 대통령' and 'THE PRESIDENT OF THE REPUBLIC OF KOREA') and the framed flag above the door. The colors sampled here and in the measuring photo."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:President_Lee_heads_to_Europe_for_G7_summit_-_55323006922.jpg",
+      "title": "22001 at door 2, 2026-06-09 (Republic of Korea, CC BY-SA 4.0)",
+      "accessed": "2026-12-17",
+      "note": "The newest open photo: unchanged in June 2026 ('대한민국' over the band, the framed flag, the blue window band)."
+    },
+    {
+      "url": "https://scramble.nl/military-news/republic-of-korea-air-force-new-code-one",
+      "title": "Scramble: Republic of Korea Air Force new Code One (evidence only)",
+      "accessed": "2026-12-17",
+      "note": "The 747-8 (msn 60410, ex-Korean Air HL7643) as the Air Force's new Code One, serial 22001."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F2F3F5"
+    },
+    "red": {
+      "hex": "#B8141C",
+      "official": false,
+      "name": "the nose band's and fin stripe's red (sampled #A8000A-#C81E28)"
+    },
+    "blue": {
+      "hex": "#1932B4",
+      "official": false,
+      "name": "the window band's blue (sampled #0A1EB4-#283CBE)"
+    },
+    "black": {
+      "hex": "#16181D",
+      "name": "the titles' black"
+    },
+    "wingGray": {
+      "hex": "#B9BEC3",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C7CACE",
+      "official": false,
+      "name": "the engine inlets' bare metal lip"
+    },
+    "flagRed": {
+      "hex": "#CD2E3A",
+      "name": "the Taegukgi's red (the Korean government's standard)"
+    },
+    "flagBlue": {
+      "hex": "#0047A0",
+      "name": "the Taegukgi's blue (the Korean government's standard)"
+    },
+    "flagBlack": {
+      "hex": "#000000"
+    },
+    "frameGray": {
+      "hex": "#9CA3AB",
+      "official": false,
+      "name": "the thin gray frame round the painted flags"
+    },
+    "sealNavy": {
+      "hex": "#16214A",
+      "official": false,
+      "name": "the seal's navy disc"
+    },
+    "sealGold": {
+      "hex": "#B8955A",
+      "official": false,
+      "name": "the seal's gold phoenixes and mugunghwa"
+    },
+    "roundelBlue": {
+      "hex": "#1B2E9E",
+      "official": false,
+      "name": "the roundel over door 1"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "the red band low on the nose, from the tip back to a slanted end ahead of door 2",
+        "color": "red",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1e-05,
+            -1.0
+          ],
+          [
+            0.00043,
+            -1.0
+          ],
+          [
+            0.0005,
+            -0.74594
+          ],
+          [
+            0.00056,
+            -0.65193
+          ],
+          [
+            0.00062,
+            -0.5862
+          ],
+          [
+            0.00069,
+            -0.5354
+          ],
+          [
+            0.00077,
+            -0.50216
+          ],
+          [
+            0.00095,
+            -0.44736
+          ],
+          [
+            0.00104,
+            -0.42356
+          ],
+          [
+            0.00113,
+            -0.40241
+          ],
+          [
+            0.0013,
+            -0.36636
+          ],
+          [
+            0.00148,
+            -0.33664
+          ],
+          [
+            0.00156,
+            -0.32364
+          ],
+          [
+            0.00179,
+            -0.3058
+          ],
+          [
+            0.00201,
+            -0.28699
+          ],
+          [
+            0.00222,
+            -0.27036
+          ],
+          [
+            0.00244,
+            -0.25556
+          ],
+          [
+            0.00265,
+            -0.24228
+          ],
+          [
+            0.00299,
+            -0.23236
+          ],
+          [
+            0.00328,
+            -0.22218
+          ],
+          [
+            0.00386,
+            -0.20443
+          ],
+          [
+            0.00415,
+            -0.19663
+          ],
+          [
+            0.00484,
+            -0.18622
+          ],
+          [
+            0.00546,
+            -0.17589
+          ],
+          [
+            0.00608,
+            -0.16679
+          ],
+          [
+            0.00671,
+            -0.16177
+          ],
+          [
+            0.00764,
+            -0.15088
+          ],
+          [
+            0.00857,
+            -0.14131
+          ],
+          [
+            0.00986,
+            -0.13323
+          ],
+          [
+            0.01116,
+            -0.12624
+          ],
+          [
+            0.0124,
+            -0.12379
+          ],
+          [
+            0.01383,
+            -0.11841
+          ],
+          [
+            0.01526,
+            -0.11361
+          ],
+          [
+            0.01669,
+            -0.10929
+          ],
+          [
+            0.01812,
+            -0.10539
+          ],
+          [
+            0.01878,
+            -0.10299
+          ],
+          [
+            0.02091,
+            -0.09941
+          ],
+          [
+            0.02303,
+            -0.09622
+          ],
+          [
+            0.02516,
+            -0.09335
+          ],
+          [
+            0.02728,
+            -0.09077
+          ],
+          [
+            0.03046,
+            -0.09081
+          ],
+          [
+            0.03552,
+            -0.09274
+          ],
+          [
+            0.03573,
+            -0.09299
+          ],
+          [
+            0.04481,
+            -0.09507
+          ],
+          [
+            0.04799,
+            -0.0975
+          ],
+          [
+            0.0503,
+            -0.10049
+          ],
+          [
+            0.0526,
+            -0.10331
+          ],
+          [
+            0.05424,
+            -0.10615
+          ],
+          [
+            0.05569,
+            -0.10914
+          ],
+          [
+            0.0581,
+            -0.11552
+          ],
+          [
+            0.06041,
+            -0.12352
+          ],
+          [
+            0.06272,
+            -0.13099
+          ],
+          [
+            0.06389,
+            -0.1341
+          ],
+          [
+            0.06585,
+            -0.13983
+          ],
+          [
+            0.06781,
+            -0.14529
+          ],
+          [
+            0.06977,
+            -0.15051
+          ],
+          [
+            0.07173,
+            -0.15549
+          ],
+          [
+            0.07307,
+            -0.1575
+          ],
+          [
+            0.07362,
+            -0.15775
+          ],
+          [
+            0.07424,
+            -0.15823
+          ],
+          [
+            0.07533,
+            -0.15803
+          ],
+          [
+            0.07674,
+            -0.15636
+          ],
+          [
+            0.08382,
+            -0.14447
+          ],
+          [
+            0.08915,
+            -0.13733
+          ],
+          [
+            0.09448,
+            -0.13033
+          ],
+          [
+            0.10678,
+            -0.11741
+          ],
+          [
+            0.11461,
+            -0.11063
+          ],
+          [
+            0.12245,
+            -0.10399
+          ],
+          [
+            0.13492,
+            -0.09578
+          ],
+          [
+            0.15282,
+            -0.08829
+          ],
+          [
+            0.1825,
+            -0.07915
+          ],
+          [
+            0.19254,
+            -0.0777,
+            1
+          ],
+          [
+            0.18068,
+            -0.24501,
+            1
+          ],
+          [
+            0.15282,
+            -0.25628
+          ],
+          [
+            0.13492,
+            -0.26618
+          ],
+          [
+            0.12245,
+            -0.27707
+          ],
+          [
+            0.11461,
+            -0.28593
+          ],
+          [
+            0.10678,
+            -0.29501
+          ],
+          [
+            0.10063,
+            -0.30363
+          ],
+          [
+            0.09448,
+            -0.31246
+          ],
+          [
+            0.08915,
+            -0.32199
+          ],
+          [
+            0.08382,
+            -0.33178
+          ],
+          [
+            0.07674,
+            -0.34821
+          ],
+          [
+            0.07533,
+            -0.35103
+          ],
+          [
+            0.07424,
+            -0.35245
+          ],
+          [
+            0.07362,
+            -0.35284
+          ],
+          [
+            0.07307,
+            -0.35344
+          ],
+          [
+            0.07173,
+            -0.35392
+          ],
+          [
+            0.06389,
+            -0.35116
+          ],
+          [
+            0.06272,
+            -0.35137
+          ],
+          [
+            0.0581,
+            -0.35075
+          ],
+          [
+            0.05569,
+            -0.35211
+          ],
+          [
+            0.05424,
+            -0.35364
+          ],
+          [
+            0.0526,
+            -0.35654
+          ],
+          [
+            0.0503,
+            -0.36174
+          ],
+          [
+            0.04799,
+            -0.3673
+          ],
+          [
+            0.04481,
+            -0.37688
+          ],
+          [
+            0.04254,
+            -0.38658
+          ],
+          [
+            0.04027,
+            -0.39704
+          ],
+          [
+            0.038,
+            -0.40837
+          ],
+          [
+            0.03552,
+            -0.4218
+          ],
+          [
+            0.03425,
+            -0.43045
+          ],
+          [
+            0.03299,
+            -0.43962
+          ],
+          [
+            0.03173,
+            -0.44938
+          ],
+          [
+            0.03046,
+            -0.45979
+          ],
+          [
+            0.02887,
+            -0.47427
+          ],
+          [
+            0.02728,
+            -0.49006
+          ],
+          [
+            0.02622,
+            -0.50414
+          ],
+          [
+            0.02516,
+            -0.51928
+          ],
+          [
+            0.0241,
+            -0.53565
+          ],
+          [
+            0.02303,
+            -0.55341
+          ],
+          [
+            0.02197,
+            -0.57282
+          ],
+          [
+            0.02091,
+            -0.59417
+          ],
+          [
+            0.01984,
+            -0.61787
+          ],
+          [
+            0.01878,
+            -0.6445
+          ],
+          [
+            0.0176,
+            -0.6858
+          ],
+          [
+            0.01707,
+            -0.70686
+          ],
+          [
+            0.01655,
+            -0.73031
+          ],
+          [
+            0.01602,
+            -0.75686
+          ],
+          [
+            0.01549,
+            -0.78773
+          ],
+          [
+            0.01497,
+            -0.82525
+          ],
+          [
+            0.01444,
+            -0.8754
+          ],
+          [
+            0.01392,
+            -1.0
+          ],
+          [
+            1e-05,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "the blue window band: its slanted front on the red band's diagonal, level back to the last doors, then sweeping up to the crown at the fin",
+        "color": "blue",
+        "points": [
+          [
+            0.19469,
+            -0.05962,
+            1
+          ],
+          [
+            0.20614,
+            0.08941,
+            1
+          ],
+          [
+            0.28119,
+            0.08997
+          ],
+          [
+            0.28975,
+            0.0889
+          ],
+          [
+            0.44266,
+            0.08147
+          ],
+          [
+            0.45168,
+            0.0792
+          ],
+          [
+            0.45699,
+            0.07955
+          ],
+          [
+            0.60232,
+            0.07346
+          ],
+          [
+            0.60501,
+            0.07308
+          ],
+          [
+            0.60873,
+            0.07083
+          ],
+          [
+            0.61087,
+            0.07036
+          ],
+          [
+            0.66881,
+            0.07079
+          ],
+          [
+            0.67282,
+            0.07033
+          ],
+          [
+            0.68591,
+            0.06623
+          ],
+          [
+            0.69935,
+            0.05936
+          ],
+          [
+            0.70777,
+            0.05342
+          ],
+          [
+            0.71347,
+            0.04743
+          ],
+          [
+            0.71939,
+            0.0386
+          ],
+          [
+            0.7253,
+            0.02951
+          ],
+          [
+            0.73143,
+            0.02062
+          ],
+          [
+            0.73755,
+            0.01147
+          ],
+          [
+            0.74104,
+            0.0059
+          ],
+          [
+            0.75465,
+            0.03811
+          ],
+          [
+            0.76597,
+            0.05014
+          ],
+          [
+            0.77742,
+            0.08541
+          ],
+          [
+            0.78887,
+            0.12626
+          ],
+          [
+            0.80046,
+            0.16623
+          ],
+          [
+            0.81205,
+            0.25452
+          ],
+          [
+            0.81797,
+            0.32713
+          ],
+          [
+            0.8239,
+            0.46027
+          ],
+          [
+            0.82794,
+            1.0
+          ],
+          [
+            0.84007,
+            1.0
+          ],
+          [
+            0.83522,
+            0.49309
+          ],
+          [
+            0.82902,
+            0.30512
+          ],
+          [
+            0.82296,
+            0.1836
+          ],
+          [
+            0.81717,
+            0.12289
+          ],
+          [
+            0.81124,
+            0.07303
+          ],
+          [
+            0.79965,
+            0.00524
+          ],
+          [
+            0.78806,
+            -0.03985
+          ],
+          [
+            0.77661,
+            -0.0709
+          ],
+          [
+            0.76502,
+            -0.10759
+          ],
+          [
+            0.75371,
+            -0.12351
+          ],
+          [
+            0.73161,
+            -0.14831
+          ],
+          [
+            0.7253,
+            -0.13636
+          ],
+          [
+            0.71939,
+            -0.12454
+          ],
+          [
+            0.71347,
+            -0.11312
+          ],
+          [
+            0.70777,
+            -0.10539
+          ],
+          [
+            0.69935,
+            -0.09774
+          ],
+          [
+            0.68591,
+            -0.08891
+          ],
+          [
+            0.67282,
+            -0.08363
+          ],
+          [
+            0.66881,
+            -0.08302
+          ],
+          [
+            0.61087,
+            -0.08336
+          ],
+          [
+            0.60873,
+            -0.08275
+          ],
+          [
+            0.60501,
+            -0.07988
+          ],
+          [
+            0.60232,
+            -0.07938
+          ],
+          [
+            0.45699,
+            -0.07113
+          ],
+          [
+            0.45168,
+            -0.07128
+          ],
+          [
+            0.44266,
+            -0.06928
+          ],
+          [
+            0.28975,
+            -0.05992
+          ],
+          [
+            0.28119,
+            -0.05856
+          ],
+          [
+            0.19632,
+            -0.05939
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "fillet": "red",
+    "areas": [
+      {
+        "name": "the red stripe along the leading edge, root to tip",
+        "color": "red",
+        "points": [
+          [
+            -0.05,
+            -0.05
+          ],
+          [
+            0.075,
+            -0.05
+          ],
+          [
+            0.12,
+            1.05
+          ],
+          [
+            -0.05,
+            1.05
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "the blue stripe behind it, carrying the window band's sweep up to the tip",
+        "color": "blue",
+        "points": [
+          [
+            0.075,
+            -0.05
+          ],
+          [
+            0.13,
+            -0.05
+          ],
+          [
+            0.19,
+            1.05
+          ],
+          [
+            0.12,
+            1.05
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "pylon": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "KAF/taegukgi",
+      "place": "fin",
+      "at": [
+        0.675,
+        0.52
+      ],
+      "height": 0.26,
+      "colors": [
+        "white",
+        "flagRed",
+        "flagBlue",
+        "flagBlack",
+        "frameGray"
+      ],
+      "description": "The national flag (Taegukgi) in a thin gray frame, high on the fin toward the trailing edge: the red-over-blue taegeuk in the middle of a white field, the four black trigrams at its corners. About 3.3 m wide.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "KAF/taegukgi",
+      "place": "fuselage",
+      "at": [
+        0.3179,
+        0.342
+      ],
+      "height": 0.1948,
+      "colors": [
+        "white",
+        "flagRed",
+        "flagBlue",
+        "flagBlack",
+        "frameGray"
+      ],
+      "description": "The national flag, small and framed, above door 2 between the two titles.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "mark": "KAF/door-1-roundel",
+      "place": "fuselage",
+      "at": [
+        0.1335,
+        0.3181
+      ],
+      "height": 0.228,
+      "colors": [
+        "roundelBlue",
+        "white"
+      ],
+      "description": "A small dark blue roundel with a light rim above door 1, about 0.8 m across. Its design isn't legible in any open photo, so it's described only as a blue disc.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "KAF/presidential-seal",
+      "place": "fuselage",
+      "at": [
+        0.3179,
+        0.05
+      ],
+      "height": 0.153,
+      "colors": [
+        "sealNavy",
+        "sealGold",
+        "white",
+        "black"
+      ],
+      "description": "The seal of the President of the Republic of Korea on door 2's skin, left side only (the boarding door): a navy disc with two gold phoenixes facing each other over a gold mugunghwa, in a white ring lettered '대한민국 대통령' above and 'THE PRESIDENT OF THE REPUBLIC OF KOREA' below, edged in gold. Placed from the close photos of the open door: low, its height on the closed door estimated.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Seal_of_the_President_of_the_Republic_of_Korea.svg",
+      "side": "left",
+      "confidence": "low",
+      "sourceRefs": [
+        3,
+        4
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "대한민국",
+      "place": "fuselage",
+      "at": [
+        0.2252,
+        0.21326
+      ],
+      "height": 0.2884,
+      "length": 0.0652,
+      "color": "black",
+      "style": "'Daehan Minguk' (the Republic of Korea) in black Hangul above the windows, from door 2's forward side back toward it; glyphs about 1.0 m tall, strokes even and squared.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Noto Sans KR",
+          "Apple SD Gothic Neo",
+          "Nanum Gothic"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "KOREA",
+      "place": "fuselage",
+      "at": [
+        0.344,
+        0.21057
+      ],
+      "height": 0.2454,
+      "length": 0.0645,
+      "color": "black",
+      "style": "Black geometric sans capitals, widely spaced, behind door 2.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next",
+          "Futura",
+          "Century Gothic"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "22001",
+      "registration": true,
+      "place": "fin",
+      "at": [
+        0.245,
+        0.06
+      ],
+      "height": 0.035,
+      "length": 0.13,
+      "color": "black",
+      "style": "The serial in small black figures low on the fin, ahead of its middle.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "A government VIP jet, drawn like any livery. Drawn on shapes/B748-passenger.json: 22001 is a 747-8I (msn 60410, built 2017 as Korean Air's HL7643). Measured on one level left-side photo of January 2026 and checked on the 2023 right-side photo and the government's 2025-2026 photos: the right side is the left mirrored, with the Korean title forward on both sides. The bands are level on the jet (constant heights in meters), the blue wrapping the window row; the sweep up to the fin is read off the photo and lowered 0.2 m for the fit's tilt aft (medium-low there). On the fin the red and blue stripes are measured at four heights. The dorsal fillet is red: the fin's red stripe runs forward onto it from about 59.5 m. Uncertain: the roundel over door 1 (not legible: drawn as a plain blue disc), the seal's height on door 2, and whether the fin's flag is reversed on the right (the photos are too small to say; drawn the same way round on both sides)."
+}
