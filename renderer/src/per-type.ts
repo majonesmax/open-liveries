@@ -10,7 +10,8 @@ const PARTS = ['fuselage', 'fin', 'stabilizer', 'wings', 'winglets', 'engines'] 
 
 /**
  * Which of a scheme's `types` entries applies on a shape, by its key: the one keyed by the shape's id, else the first
- * keyed by one of the shape's ICAO types. Undefined on a built-in shape, or where none does.
+ * keyed by one of the shape's ICAO types (a built-in shape's too: they are measured types). Undefined on your own
+ * parametric shape, or where none does.
  */
 export function typeKeyFor(scheme: Livery, shape: AircraftShape | MeasuredShape): string | undefined {
   const types = scheme.types;

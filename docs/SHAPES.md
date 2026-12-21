@@ -8,6 +8,10 @@ as `shape`). See renderer/README.md, "A measured type"._
 The A350F has no designator of its own in what we can read of ICAO Doc 8643 (the 777-8F shares `B778`), so its shape is
 `A35K-freighter`, serving `A35K` for schemes whose `drawnOn` names it.
 
+Three of them are also the renderer's built-in shapes (2026-12-21): `A320` is its narrowbody, `B789` its widebody and
+`E75L` its regional jet, copied into `renderer/src/builtin-shapes.ts`. After changing one of those files, run
+`npm run build` to refresh the copy (`npm test` fails until then).
+
 A scheme says where the paint goes as shares of each part ([COORDINATES.md](COORDINATES.md)). A shape says what the
 parts are on a real type. It's the type's outline in meters, measured from the manufacturer's dimensioned drawings. With
 both a renderer can draw any scheme on any type, from the side, from below or in 3D.

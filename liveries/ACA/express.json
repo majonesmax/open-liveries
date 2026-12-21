@@ -1,0 +1,260 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "express",
+  "airline": "ACA",
+  "name": "Air Canada Express (2017 livery)",
+  "kind": "standard",
+  "from": "2017-02",
+  "confidence": "medium",
+  "drawnOn": "DH8D",
+  "description": "The 2017 livery as Air Canada Express flies it: white over a black belly, the black mask round the cockpit windows, 'AIR CANADA' in black capitals over the forward windows and 'EXPRESS' in smaller black capitals under them, after the small red roundel; the black fin with the red roundel. On the Dash 8-400 the engine nacelles are white (black on the CRJ900s).",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:C-GJZK_@_BOS,_2023-07-27.jpg",
+      "title": "C-GJZK @ BOS, 2023-07-27.jpg (CC BY 2.0, Steve Knight)",
+      "accessed": "2026-12-21",
+      "note": "Jazz Dash 8-400 C-GJZK, left side nearly side-on, Boston 2023-07-27 (hazy, 1489 px): fitted to the DH8D shape (3–8 px): both titles, the small roundel, the belly line, the white nacelles."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:AirCanadaExpressDash8-Q400C-GIJZ_YYJAugust2019.jpg",
+      "title": "AirCanadaExpressDash8-Q400C-GIJZ YYJAugust2019.jpg (CC BY-SA 4.0, Johnnyw3)",
+      "accessed": "2026-12-21",
+      "note": "Dash 8-400 C-GIJZ right side from below, Victoria 2019-08-03: the right side the same (roundel ahead of 'EXPRESS'), white nacelles, black belly."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:C-GJZD_@_YYZ,_2025-10-10.jpg",
+      "title": "C-GJZD @ YYZ, 2025-10-10.jpg (CC BY-SA 4.0, Can Pac Swire)",
+      "accessed": "2026-12-21",
+      "note": "Dash 8-400 C-GJZD, Toronto 2025-10-10: the scheme current in 2025."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_Express_Bombardier_CRJ900_C-FKJZ_departing_Boston_March_2025.jpg",
+      "title": "Air Canada Express Bombardier CRJ900 C-FKJZ departing Boston March 2025.jpg (CC BY 4.0, 4300streetcar)",
+      "accessed": "2026-12-21",
+      "note": "CRJ900 C-FKJZ from below, 2025-03-11: 'EXPRESS' with the small roundel on the CRJ too; black engines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_737-8_MAX_C-FFJG_@YYZ.jpg",
+      "title": "Air Canada 737-8 MAX C-FFJG @YYZ.jpg (CC BY-SA 4.0)",
+      "accessed": "2026-11-13",
+      "note": "C-FFJG left side, 2025-10-13: geometry, titles, roundels, belly."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F7",
+      "official": false
+    },
+    "black": {
+      "hex": "#14171B",
+      "official": false,
+      "name": "Air Canada black"
+    },
+    "red": {
+      "hex": "#D0202E",
+      "official": false,
+      "name": "Air Canada red"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "black belly from just behind the radome to under the tail",
+        "color": "black",
+        "points": [
+          [
+            0.02,
+            -0.61
+          ],
+          [
+            0.76,
+            -0.61
+          ],
+          [
+            0.78,
+            -1
+          ],
+          [
+            0.0,
+            -1
+          ]
+        ],
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "cockpitWindows": {
+      "mask": "black"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "black",
+    "areas": [],
+    "mirrored": false,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      4
+    ],
+    "fillet": "black"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "black",
+    "inner": "black",
+    "confidence": "low",
+    "sourceRefs": [
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "ACA/roundel",
+      "place": "fin",
+      "at": [
+        0.596,
+        0.306
+      ],
+      "height": 0.45,
+      "colors": [
+        "red",
+        "black"
+      ],
+      "description": "The Air Canada roundel: a red ring round a red eleven-point maple leaf, on the black fin, cut slightly by the fin's trailing edge.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Air_Canada_Logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "mark": "ACA/roundel",
+      "place": "fuselage",
+      "at": [
+        0.198,
+        -0.316
+      ],
+      "height": 0.205,
+      "colors": [
+        "red",
+        "white"
+      ],
+      "description": "The roundel small, red on white, under the windows just ahead of 'EXPRESS', behind the forward door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "AIR CANADA",
+      "place": "fuselage",
+      "at": [
+        0.184,
+        0.3
+      ],
+      "height": 0.27,
+      "color": "black",
+      "style": "Widely spaced, medium-weight geometric capitals in black over the forward windows, from just behind the forward door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "length": 0.156,
+      "type": {
+        "similar": [
+          "Futura Medium",
+          "Avenir Next Medium"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "EXPRESS",
+      "place": "fuselage",
+      "at": [
+        0.216,
+        -0.4
+      ],
+      "height": 0.19,
+      "color": "black",
+      "style": "The same capitals smaller, under the windows after the small roundel.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "length": 0.081,
+      "type": {
+        "similar": [
+          "Futura Medium",
+          "Avenir Next Medium"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on the Dash 8-400 C-GJZK's left side (2023), a hazy but nearly side-on photo fitted to the DH8D shape; C-GIJZ (2019) shows the right side the same and C-GJZD the scheme in 2025. The fin is ACA/standard's (the Dash 8's T-tail fin measured there is not re-checked here). Some Jazz Dash 8-400s still wore the 2004 pale 'express' scheme in December 2025 (C-GJZF at Boston): that scheme isn't drawn here yet.",
+  "history": "Air Canada Express's version of the 2017 livery, replacing the 2004 scheme with its big lower-case 'express'. Jazz has repainted its fleet into it since 2017; not all of its Dash 8s were done by 2025.",
+  "types": {
+    "CRJ9": {
+      "note": "On the CRJ900s the engines (on the tail) are black, as on the mainline's jets (C-FKJZ, 2025).",
+      "confidence": "medium",
+      "sourceRefs": [
+        3
+      ],
+      "engines": {
+        "cowling": "black",
+        "inletLip": "lip"
+      }
+    }
+  }
+}

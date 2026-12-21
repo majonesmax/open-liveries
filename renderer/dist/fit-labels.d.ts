@@ -49,6 +49,7 @@ export declare function finClearance(g: Geometry, item: Title | Logo): number;
  * swept or proportioned otherwise puts the same shares nearer an edge (Spirit's diagonal name, clear on its A320,
  * would crowd a 747's leading edge). Moved the least it takes, then made smaller (and moved) if that isn't enough, to
  * 30% of its size (a 727's fin, under its T-tail, is half an A320's height; Southwest's long diagonal name needs
- * that).
+ * that). One that runs past an edge where measured (Peach's name, cropped by its fin) runs no further past one here,
+ * grown with the fin: cropped as much, not more (SkyWest's name, measured on a CRJ700, isn't cut in half on a 787).
  */
 export declare function clearOnTheFin<T extends Title | Logo>(measuredItem: T, from: Geometry, to: Geometry): T;

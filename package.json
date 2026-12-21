@@ -4,14 +4,14 @@
   "description": "Build and lint tooling for the renderer (renderer/) and the viewer (examples/svg-viewer). The dataset itself needs none of this.",
   "type": "module",
   "scripts": {
-    "build": "tsc -b",
+    "build": "node tools/builtin-shapes.mjs && tsc -b",
     "test": "tsc -b && node --test \"renderer/test/*.test.mjs\"",
     "lint": "eslint renderer/src examples/svg-viewer/src && tsc -b",
     "render": "node renderer/dist/cli.js",
     "check": "npm run build && node renderer/dist/cli.js --all build/render",
     "format": "prettier --write renderer examples/svg-viewer package.json tsconfig.json tsconfig.base.json eslint.config.js",
     "format:check": "prettier --check renderer examples/svg-viewer package.json tsconfig.json tsconfig.base.json eslint.config.js",
-    "check:built": "tsc -b && git diff --exit-code -- renderer/dist examples/svg-viewer/js"
+    "check:built": "node tools/builtin-shapes.mjs && tsc -b && git diff --exit-code -- renderer/src/builtin-shapes.ts renderer/dist examples/svg-viewer/js"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

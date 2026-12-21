@@ -1,7 +1,8 @@
 # Open Liveries renderer
 
 Draws a scheme from this dataset as SVG from the left, the right or below. It paints on one of three built-in
-aircraft shapes or on yours, described in a few measurements in meters. [GUIDE.md](GUIDE.md) is the way in for
+aircraft shapes (an A320, a 787-9 and an E175, measured), on any measured type from `shapes/`, or on yours,
+described in a few measurements in meters. [GUIDE.md](GUIDE.md) is the way in for
 developers, with recipes. This is the reference. It's also the reference drawing of
 [docs/COORDINATES.md](../docs/COORDINATES.md). When the spec and a picture disagree, one of them has a bug.
 
@@ -42,7 +43,7 @@ node renderer/dist/cli.js liveries/SWA/colorado-one.json > colorado-one.svg     
 node renderer/dist/cli.js liveries/BAW/standard.json --shape widebody --view right > baw.svg
 node renderer/dist/cli.js liveries/DLH/standard.json --shape renderer/examples/quad.json --view below > dlh.svg
 node renderer/dist/cli.js liveries/JBU/standard.json --shape shapes/A320.json > jbu-a320.svg   # a measured type
-node renderer/dist/cli.js --print-shape regional > my-plane.json                        # a shape to start from
+node renderer/dist/cli.js --print-shape regional > e175.json                            # a built-in shape as JSON
 node renderer/dist/cli.js --all build/render          # every drawn scheme, every shape (and shapes/*.json), every view
 ```
 
@@ -52,8 +53,8 @@ node renderer/dist/cli.js --all build/render          # every drawn scheme, ever
 renderSide(scheme, { shape?, side?: 'left' | 'right', logo?, idPrefix?, drawnOn? }): string
 renderBelow(scheme, { shape?, logo?, idPrefix?, drawnOn? }): string
 belowLabelCount(scheme): number           // belly and under-wing titles and logos: is the below view worth showing
-SHAPES                                    // { narrowbody, widebody, regional }
-shapeNamed(name): AircraftShape | undefined  // a built-in shape by a name from elsewhere (a URL, a setting)
+SHAPES                                    // { narrowbody, widebody, regional }: the A320, 787-9 and E175
+shapeNamed(name): MeasuredShape | undefined  // a built-in shape by a name from elsewhere (a URL, a setting)
 NARROWBODY, WIDEBODY, REGIONAL            // the same shapes, by name
 shapeProblems(shape): string[]            // what's wrong with a shape (e.g. one read from JSON); empty if nothing
 isMeasuredShape(json): boolean            // a measured type (shapes/<type>.json) rather than your own numbers
@@ -184,6 +185,27 @@ A third engine on the tail's centerline is `engines[].mount: 'tail'`. That's `sh
 - **Below:** a straight duct's nacelle where it shows past the fuselage, in the fin's base color. An S-duct's intake
   is out of sight on top.
 
+## Built-in shapes
+
+`SHAPES.narrowbody` is the A320-200 (`shapes/A320.json`), `SHAPES.widebody` the 787-9 (`shapes/B789.json`) and
+`SHAPES.regional` the E175 (`shapes/E75L.json`). They are copies of those measured types, built into the renderer so
+drawing on them fetches nothing. Their sources, checks and notes stay in the shape files.
+
+Because they are those types, a scheme's paint for the type applies on them. A scheme's `types.A320` entry shows
+on the narrowbody, `types.B789` on the widebody and `types.E75L` on the regional jet. That is what the drawing
+is, so it's what the airline paints there.
+
+**Changed 2026-12-21.** The three used to be hand-made parametric shapes (`AircraftShape`) with flat sides, a stubby
+nose and a boxy engine, and the widebody and regional jet were a stretched narrowbody. The names and functions are
+the same. What changed for code: they are `MeasuredShape`s now (`isMeasuredShape` is true for them), `name` is the
+type's name ("Airbus A320-200 with sharklets"), `--print-shape` prints a shape file, and pictures on them are a
+little slower to draw (about 25 ms rather than 4 in Node). The old narrowbody is `renderer/examples/narrowbody.json`,
+a parametric shape to start your own from.
+
+Also on 2026-12-21: a fin title or logo that runs past the fin's edge where it was measured (a crop, like Peach's
+name) is now cropped no more on another type. Before, it was left as written, so on a narrower fin it could be cut in
+half.
+
 ## Your own shape
 
 A shape is a JSON object (or a TypeScript `AircraftShape`) in meters:
@@ -244,7 +266,9 @@ wherever the shape puts them.
 ## Layout
 
 - `src/index.ts`: the API above.
-- `src/shape.ts`: the shape type, the built-in shapes and `shapeProblems`.
+- `src/shape.ts`: your own shape's type, the built-in shapes and `shapeProblems`.
+- `src/builtin-shapes.ts`: the built-in shapes' data, generated from `shapes/` by `tools/builtin-shapes.mjs`
+  (`npm run build` runs it). Don't edit it by hand.
 - `src/measured.ts`: a measured type (`shapes/`) laid out as a `Geometry`.
 - `src/geometry.ts`: a shape laid out in pixels, and where each part's coordinates land on it.
 - `src/landmarks.ts`, `src/fit-labels.ts`: a scheme fitted from the type it was measured on to another, and its

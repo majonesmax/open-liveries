@@ -1,0 +1,451 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "dhl",
+  "airline": "SIA",
+  "name": "DHL / Singapore Airlines (777F)",
+  "kind": "standard",
+  "confidence": "high",
+  "drawnOn": "B77L",
+  "description": "The dual DHL and Singapore Airlines scheme on the 777Fs Singapore flies for DHL. Fuselage: white forward with 'SINGAPORE AIRLINES' in large dark-blue capitals over a thin gold rule, the gold Kris bird ahead of it; DHL yellow from just behind the wing to the tail cone, its forward edge one slanting curve from the crown over the wing's trailing edge down to the belly by the wing fairing. Tail: yellow fin with the red 'DHL' wordmark and its speed lines across its middle. Engines white.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Singapore_Airlines_(9V-DHA)_Boeing_777F_at_Sydney_Airport.jpg",
+      "title": "Singapore Airlines (9V-DHA) Boeing 777F at Sydney Airport.jpg (CC BY-SA 3.0 AU, Bidgee)",
+      "accessed": "2026-12-21",
+      "note": "9V-DHA right side, level and side-on at Sydney, 2024-04-16: flipped nose-left and fitted to shapes/B77L.json with photo_trace (nose, tail cone, fin tip and root, door 1; within 11 px, about 0.25 m). The yellow's forward edge, the title, rule, bird and the fin's DHL read off it (measured)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:9V-DHB_(55118594824).jpg",
+      "title": "9V-DHB (55118594824).jpg (CC BY-SA 4.0, Liam Thompson)",
+      "accessed": "2026-12-21",
+      "note": "Sister 9V-DHB left side climbing out of LAX, 2026-02-21: the same scheme from the left, the bird ahead of the title on this side too, 'OPERATED BY' over the title's forward end."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:20250304_Boeing_777-F_of_Singapore_Airlines_(9V-DHA)_on_final_approach_at_SYD.jpg",
+      "title": "20250304 Boeing 777-F of Singapore Airlines (9V-DHA) on final approach at SYD.jpg (CC BY-SA 4.0, Windmemories)",
+      "accessed": "2026-12-21",
+      "note": "9V-DHA on approach to Sydney, 2025-03-04: unchanged."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Singapore_Airlines_Cargo",
+      "title": "Wikipedia: Singapore Airlines Cargo",
+      "accessed": "2026-12-21",
+      "note": "Five 777Fs operated for DHL."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F6",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1F2A5A",
+      "name": "midnight blue",
+      "official": false
+    },
+    "gold": {
+      "hex": "#C9AE72",
+      "name": "Kris bird gold",
+      "official": false
+    },
+    "yellow": {
+      "hex": "#FFCC00",
+      "name": "DHL yellow",
+      "official": false
+    },
+    "red": {
+      "hex": "#D40511",
+      "name": "DHL red",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#BEC2C7",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C8CBCF",
+      "name": "bare metal inlet lip",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "DHL-yellow aft fuselage and tail cone, from the slanting edge behind the wing",
+        "color": "yellow",
+        "smooth": true,
+        "points": [
+          [
+            0.555,
+            -1
+          ],
+          [
+            0.556,
+            -0.8
+          ],
+          [
+            0.5583,
+            -0.606
+          ],
+          [
+            0.5666,
+            -0.5065
+          ],
+          [
+            0.579,
+            -0.436
+          ],
+          [
+            0.5955,
+            -0.359
+          ],
+          [
+            0.6121,
+            -0.263
+          ],
+          [
+            0.6287,
+            -0.14
+          ],
+          [
+            0.6454,
+            0.01
+          ],
+          [
+            0.6601,
+            0.173
+          ],
+          [
+            0.6748,
+            0.38
+          ],
+          [
+            0.6854,
+            0.607
+          ],
+          [
+            0.6927,
+            1
+          ],
+          [
+            1.02,
+            1
+          ],
+          [
+            1.02,
+            -1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "thin gold rule under the title, from the bird to the title's end",
+        "color": "gold",
+        "points": [
+          [
+            0.1651,
+            0.012
+          ],
+          [
+            0.4286,
+            -0.031
+          ],
+          [
+            0.4286,
+            -0.063
+          ],
+          [
+            0.1651,
+            -0.02
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "hidden",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "yellow",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "speed line before 'DHL' 1",
+        "color": "red",
+        "points": [
+          [
+            0.06,
+            0.326
+          ],
+          [
+            0.19,
+            0.326
+          ],
+          [
+            0.19,
+            0.318
+          ],
+          [
+            0.06,
+            0.318
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "speed line before 'DHL' 2",
+        "color": "red",
+        "points": [
+          [
+            0.06,
+            0.313
+          ],
+          [
+            0.19,
+            0.313
+          ],
+          [
+            0.19,
+            0.305
+          ],
+          [
+            0.06,
+            0.305
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "speed line before 'DHL' 3",
+        "color": "red",
+        "points": [
+          [
+            0.06,
+            0.3
+          ],
+          [
+            0.19,
+            0.3
+          ],
+          [
+            0.19,
+            0.292
+          ],
+          [
+            0.06,
+            0.292
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "speed line after 'DHL' 1",
+        "color": "red",
+        "points": [
+          [
+            0.855,
+            0.326
+          ],
+          [
+            0.99,
+            0.326
+          ],
+          [
+            0.99,
+            0.318
+          ],
+          [
+            0.855,
+            0.318
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "speed line after 'DHL' 2",
+        "color": "red",
+        "points": [
+          [
+            0.855,
+            0.313
+          ],
+          [
+            0.99,
+            0.313
+          ],
+          [
+            0.99,
+            0.305
+          ],
+          [
+            0.855,
+            0.305
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "speed line after 'DHL' 3",
+        "color": "red",
+        "points": [
+          [
+            0.855,
+            0.3
+          ],
+          [
+            0.99,
+            0.3
+          ],
+          [
+            0.99,
+            0.292
+          ],
+          [
+            0.855,
+            0.292
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "SIA/kris-bird",
+      "place": "fuselage",
+      "at": [
+        0.1472,
+        0.235
+      ],
+      "height": 0.52,
+      "colors": [
+        "gold",
+        "white"
+      ],
+      "description": "The Singapore Airlines bird in gold on white just behind the forward door, ahead of the title, its foot on the gold rule's line; it faces the nose on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Singapore_Airlines_Logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "SINGAPORE AIRLINES",
+      "place": "fuselage",
+      "at": [
+        0.1694,
+        0.08
+      ],
+      "height": 0.245,
+      "length": 0.2615,
+      "color": "navy",
+      "style": "Dark-blue capitals in Singapore Airlines' lettering, generously spaced, from just behind the bird to ahead of the wing, a thin gold rule under them.",
+      "type": {
+        "similar": [
+          "Futura Medium",
+          "Century Gothic Bold"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "DHL",
+      "place": "fin",
+      "at": [
+        0.17,
+        0.299
+      ],
+      "height": 0.085,
+      "length": 0.66,
+      "color": "red",
+      "style": "The DHL wordmark (heavy, wide, strongly slanted capitals) in red across the fin's middle, three short speed lines either side (drawn as areas).",
+      "type": {
+        "similar": [
+          "Delivery Bold Italic",
+          "Eurostile Extended Black Italic"
+        ],
+        "weight": 900,
+        "slantDeg": 18,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "notes": "Measured on 9V-DHA's right side (2024-04-16, flipped and fitted to shapes/B77L.json), checked on 9V-DHB's left (2026-02-21). The yellow's forward edge runs from the crown at x 0.693 down to the belly at about 0.555, hidden by the wing in its middle (drawn as a smooth curve through the parts in view), close to Kalitta's DHL 777s (CKS/dhl). 'SINGAPORE AIRLINES' runs x 0.169-0.431 over the forward windows' line (the freighter has none), a gold rule under it from x 0.165 to 0.429; the bird ahead of it. On the fin the red 'DHL' spans about x 0.17-0.83 at y 0.30-0.38, the speed lines either side. Not drawn: 'OPERATED BY' in small capitals over the title (over its aft end on the right, its forward end on the left), 'BOEING 777F' and the registration on the yellow.",
+  "history": "New 2026-12-21. 9V-DHA wore it at Sydney in 2024 and 2025, 9V-DHB at Los Angeles in 2026."
+}

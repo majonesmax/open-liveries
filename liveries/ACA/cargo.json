@@ -1,0 +1,298 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "cargo",
+  "airline": "ACA",
+  "name": "Air Canada Cargo (2017 livery, freighters)",
+  "kind": "standard",
+  "from": "2017-02",
+  "confidence": "medium",
+  "drawnOn": "B763",
+  "description": "The 2017 livery on the 767 freighters: white body without cabin windows over a black belly, the black mask round the cockpit windows; 'AIR CANADA' in black capitals and 'CARGO' in a lighter weight, one long line high on the forward body, from over the wing's leading edge forward to behind the cockpit; the small red roundel low behind the forward door; the black fin with the red roundel; black engines.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_Cargo_C-GXHM_Boeing_767-300F.jpg",
+      "title": "Air Canada Cargo C-GXHM Boeing 767-300F.jpg (CC BY-SA 2.0, formulanone)",
+      "accessed": "2026-12-21",
+      "note": "C-GXHM right side, Atlanta, 2023-07-05: flipped and fitted to the 767-300F shape (7–37 px, from ahead and below): the title, the roundel, the belly line."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:C-GXHI_of_Air_Canada_2023-09-13.jpg",
+      "title": "C-GXHI of Air Canada 2023-09-13.jpg (CC BY-SA 4.0)",
+      "accessed": "2026-12-21",
+      "note": "C-GXHI left side in flight, Frankfurt, 2023-09-13: the same title and roundel on the left side (small in the frame)."
+    },
+    {
+      "url": "https://www.aircargonews.net/air-canada-cargo-unveils-new-freighter-livery-as-it-grows-its-fleet/1053137.article",
+      "title": "Air Canada Cargo unveils new freighter livery (Air Cargo News)",
+      "accessed": "2026-12-21",
+      "note": "The freighter livery: the 2017 scheme with 'Air Canada Cargo' titles."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_737-8_MAX_C-FFJG_@YYZ.jpg",
+      "title": "Air Canada 737-8 MAX C-FFJG @YYZ.jpg (CC BY-SA 4.0)",
+      "accessed": "2026-11-13",
+      "note": "C-FFJG left side, 2025-10-13: geometry, titles, roundels, belly."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F7",
+      "official": false
+    },
+    "black": {
+      "hex": "#14171B",
+      "official": false,
+      "name": "Air Canada black"
+    },
+    "red": {
+      "hex": "#D0202E",
+      "official": false,
+      "name": "Air Canada red"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "black belly from behind the radome to ahead of the tail",
+        "color": "black",
+        "points": [
+          [
+            0.051,
+            -0.7
+          ],
+          [
+            0.789,
+            -0.7
+          ],
+          [
+            0.799,
+            -1
+          ],
+          [
+            0.03,
+            -1
+          ]
+        ],
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "cockpitWindows": {
+      "mask": "black"
+    },
+    "windows": "hidden",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "black",
+    "areas": [],
+    "mirrored": false,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ],
+    "fillet": "black"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "black",
+    "inner": "black",
+    "confidence": "medium",
+    "sourceRefs": [
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "black",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "ACA/roundel",
+      "place": "fin",
+      "at": [
+        0.596,
+        0.306
+      ],
+      "height": 0.45,
+      "colors": [
+        "red",
+        "black"
+      ],
+      "description": "The Air Canada roundel: a red ring round a red eleven-point maple leaf, on the black fin, cut slightly by the fin's trailing edge.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Air_Canada_Logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "mark": "ACA/roundel",
+      "place": "fuselage",
+      "at": [
+        0.215,
+        -0.3
+      ],
+      "height": 0.4,
+      "colors": [
+        "red",
+        "white"
+      ],
+      "description": "The roundel small, red on white, low on the body behind the forward door, under the title's forward end.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "AIR CANADA",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.199,
+        0.21
+      ],
+      "height": 0.33,
+      "color": "black",
+      "style": "Widely spaced, medium-weight geometric capitals in black, slightly italic-looking, high on the forward body (no windows under it).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "length": 0.236,
+      "type": {
+        "similar": [
+          "Futura Medium",
+          "Avenir Next Medium"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "CARGO",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.45,
+        0.21
+      ],
+      "height": 0.33,
+      "color": "black",
+      "style": "The same capitals in a lighter weight, after 'AIR CANADA' on the same line.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "length": 0.135,
+      "type": {
+        "similar": [
+          "Futura Book",
+          "Avenir Next Regular"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "AIR CANADA",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.35,
+        0.21
+      ],
+      "height": 0.33,
+      "color": "black",
+      "style": "Widely spaced, medium-weight geometric capitals in black, slightly italic-looking, high on the forward body (no windows under it). On the right it's the aft word.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "length": 0.236,
+      "type": {
+        "similar": [
+          "Futura Medium",
+          "Avenir Next Medium"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "CARGO",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.199,
+        0.21
+      ],
+      "height": 0.33,
+      "color": "black",
+      "style": "The same capitals in a lighter weight, after 'AIR CANADA' on the same line. On the right it's the forward word.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "length": 0.135,
+      "type": {
+        "similar": [
+          "Futura Book",
+          "Avenir Next Regular"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on C-GXHM's right side (767-300F, 2023), flipped and fitted to the 767-300F shape; the photo is from ahead and below, so the title's aft end and the belly line are good to about 1–2% of the length. C-GXHI (2023) shows the left side the same. The fin is ACA/standard's. 'CARGO' is lettered lighter than 'AIR CANADA' (clear on C-GXHM). The line's ends are measured on the right side; the left side's words are laid in the same stretch, reading forward to aft. No Star Alliance mark seen on the freighters. The registration and the small flag aft aren't drawn.",
+  "history": "Air Canada's freighters, new-built 767-300Fs and converted 767-300ERs (BDSF, ex-Rouge and mainline), in the 2017 livery with cargo titles."
+}

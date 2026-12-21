@@ -1,0 +1,1046 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "abu-dhabi-grand-prix",
+  "airline": "ETD",
+  "name": "Formula 1 Etihad Airways Abu Dhabi Grand Prix",
+  "kind": "special",
+  "from": "2018-11",
+  "confidence": "medium",
+  "drawnOn": "B789",
+  "description": "Silver-gray all over, with a broad red band from the nose to the last door under the windows carrying the Formula 1 logo forward (its bars cut by white slants) and 'Formula 1 / <year> Etihad Airways / Abu Dhabi Grand Prix' in white behind it, 'etihad.com' aft of the wing; a red stripe along the crown from over the wing to the fin; a dark gray wedge over the rear windows; the rear fuselage and fin tiled in white, light and mid gray and charcoal triangles (the Facets of Abu Dhabi pattern in grays). 'ETIHAD' in charcoal over the forward windows with the Arabic name ahead of it and the gold UAE emblem aft.",
+  "sources": [
+    {
+      "url": "https://www.thenationalnews.com/lifestyle/travel/etihad-unveils-special-formula-one-livery-on-boeing-787-ahead-of-abu-dhabi-grand-prix-1.794554",
+      "title": "Etihad unveils special Formula One livery on Boeing 787 ahead of Abu Dhabi Grand Prix (The National, November 2018)",
+      "accessed": "2026-12-21",
+      "note": "Painted on a 787-9 for the race's tenth year, 2018. Evidence only."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A6-BLV_JFK_Taxiing_In_EY_B787_9_Abu_Dhabi_Grand_Prix_Beacon_Small_(52602300197).png",
+      "title": "A6-BLV taxiing in at JFK, 2023-01-02 (Mark Bess, CC BY-SA 2.0)",
+      "accessed": "2026-12-21",
+      "note": "The measuring photo: right side, side-on, flipped nose-left and fitted to shapes/B789.json (nose, tail cone, fin tip, doors 1 and 4; within about 0.2 m). Every edge, title and logo placed by probe. Its colors are graded warm (the red reads orange)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A6-BLV_-_Boeing_787-9_Dreamliner_-_Etihad_Airways_(Abu_Dhabi_Grand_Prix_Livery)_-_39676_-_VGHS.jpg",
+      "title": "A6-BLV at Dhaka, 2021-12-17 (Md Shaifuzzaman Ayon, CC BY-SA 4.0)",
+      "accessed": "2026-12-21",
+      "note": "Right side, landing: the red's true hue, the same layout with '2021' titles."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Etihad_Airways_(Abu_Dhabi_Grand_Prix_Livery),_A6-BLV,_Boeing_787-9_Dreamliner_(53213449093).jpg",
+      "title": "A6-BLV at Frankfurt, 2023-08-17 (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2026-12-21",
+      "note": "Right side from above: the red stripe along the crown, the fin's gray facets."
+    }
+  ],
+  "palette": {
+    "silver": {
+      "hex": "#C9CCCF",
+      "name": "silver-gray body",
+      "official": false
+    },
+    "red": {
+      "hex": "#D8282F",
+      "name": "Formula 1 red",
+      "official": false
+    },
+    "white": {
+      "hex": "#EEF0F1",
+      "official": false
+    },
+    "lightGray": {
+      "hex": "#B8BCC1",
+      "official": false
+    },
+    "midGray": {
+      "hex": "#8C9198",
+      "official": false
+    },
+    "darkGray": {
+      "hex": "#6B7077",
+      "official": false
+    },
+    "charcoal": {
+      "hex": "#363B43",
+      "official": false
+    },
+    "ink": {
+      "hex": "#2A2E35",
+      "name": "charcoal titles",
+      "official": false
+    },
+    "titleGold": {
+      "hex": "#B88B3E",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#BFC2C4",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CCCF",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "silver",
+    "areas": [
+      {
+        "name": "red band under the windows, nose to last door",
+        "color": "red",
+        "points": [
+          [
+            0.098,
+            0.072
+          ],
+          [
+            0.4293,
+            0.052
+          ],
+          [
+            0.7674,
+            0.048
+          ],
+          [
+            0.7256,
+            -0.3835
+          ],
+          [
+            0.5596,
+            -0.3841
+          ],
+          [
+            0.2217,
+            -0.325
+          ],
+          [
+            0.2153,
+            -0.397
+          ],
+          [
+            0.15,
+            -0.415
+          ],
+          [
+            0.142,
+            -0.365
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Formula 1 logo: slanted gap cutting its bars",
+        "color": "silver",
+        "points": [
+          [
+            0.1132,
+            0.0594
+          ],
+          [
+            0.119,
+            0.0549
+          ],
+          [
+            0.1529,
+            -0.4176
+          ],
+          [
+            0.1471,
+            -0.418
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Formula 1 logo: gap between its upper and lower bars",
+        "color": "silver",
+        "points": [
+          [
+            0.1273,
+            -0.1168
+          ],
+          [
+            0.2167,
+            -0.1242
+          ],
+          [
+            0.2167,
+            -0.1548
+          ],
+          [
+            0.13,
+            -0.1489
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "red stripe along the crown, from over the wing to the fin",
+        "color": "red",
+        "points": [
+          [
+            0.357,
+            1
+          ],
+          [
+            0.396,
+            0.74
+          ],
+          [
+            0.5588,
+            0.623
+          ],
+          [
+            0.7212,
+            0.625
+          ],
+          [
+            0.8202,
+            0.7705
+          ],
+          [
+            0.84,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          3
+        ]
+      },
+      {
+        "name": "dark gray wedge over the rear windows",
+        "color": "darkGray",
+        "points": [
+          [
+            0.5688,
+            0.5944
+          ],
+          [
+            0.7667,
+            0.6338
+          ],
+          [
+            0.7671,
+            0.0481
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "mid-gray facet behind the band",
+        "color": "midGray",
+        "points": [
+          [
+            0.738,
+            -0.0896
+          ],
+          [
+            0.7675,
+            0.039
+          ],
+          [
+            0.8299,
+            -0.7116
+          ],
+          [
+            0.8,
+            -1
+          ],
+          [
+            0.7,
+            -1
+          ],
+          [
+            0.7256,
+            -0.3835
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "light gray facet under the fin's root",
+        "color": "lightGray",
+        "points": [
+          [
+            0.7667,
+            0.6338
+          ],
+          [
+            0.8202,
+            0.7705
+          ],
+          [
+            0.8775,
+            0.9069
+          ],
+          [
+            0.8168,
+            0.074
+          ],
+          [
+            0.7675,
+            0.039
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "white facet round the aft door",
+        "color": "white",
+        "points": [
+          [
+            0.7675,
+            0.039
+          ],
+          [
+            0.8168,
+            0.074
+          ],
+          [
+            0.8299,
+            -0.7116
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "white facet under the fin",
+        "color": "white",
+        "points": [
+          [
+            0.8775,
+            0.9069
+          ],
+          [
+            0.9348,
+            0.3928
+          ],
+          [
+            0.8642,
+            -0.0356
+          ],
+          [
+            0.8168,
+            0.074
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "mid-gray facet low behind the aft door",
+        "color": "midGray",
+        "points": [
+          [
+            0.8168,
+            0.074
+          ],
+          [
+            0.8642,
+            -0.0356
+          ],
+          [
+            0.8763,
+            -1
+          ],
+          [
+            0.8,
+            -1
+          ],
+          [
+            0.8299,
+            -0.7116
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "charcoal tail cone",
+        "color": "charcoal",
+        "points": [
+          [
+            0.8642,
+            -0.0356
+          ],
+          [
+            0.9348,
+            0.3928
+          ],
+          [
+            0.96,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            0.8763,
+            -1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "silver"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "lightGray",
+    "areas": [
+      {
+        "name": "white leading-edge strip",
+        "color": "white",
+        "points": [
+          [
+            -0.05,
+            -0.05
+          ],
+          [
+            0.085,
+            -0.05
+          ],
+          [
+            0.085,
+            1.05
+          ],
+          [
+            -0.05,
+            1.05
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "dark gray facet under the tip, trailing half",
+        "color": "darkGray",
+        "points": [
+          [
+            1.07,
+            0.994
+          ],
+          [
+            1.0188,
+            0.5427
+          ],
+          [
+            0.38,
+            0.6587
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "charcoal sliver behind the leading edge, high",
+        "color": "charcoal",
+        "points": [
+          [
+            0.1055,
+            0.7794
+          ],
+          [
+            0.38,
+            0.6587
+          ],
+          [
+            0.0992,
+            0.6153
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "big white facet mid-fin at the trailing edge",
+        "color": "white",
+        "points": [
+          [
+            0.38,
+            0.6587
+          ],
+          [
+            1.0188,
+            0.5427
+          ],
+          [
+            1.0191,
+            0.4174
+          ],
+          [
+            0.8514,
+            0.3444
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "mid-gray facet across the middle",
+        "color": "midGray",
+        "points": [
+          [
+            0.0992,
+            0.6153
+          ],
+          [
+            0.38,
+            0.6587
+          ],
+          [
+            0.8514,
+            0.3444
+          ],
+          [
+            0.7042,
+            0.3011
+          ],
+          [
+            0.3317,
+            0.4787
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "white triangle low in the middle",
+        "color": "white",
+        "points": [
+          [
+            0.3317,
+            0.4787
+          ],
+          [
+            0.7042,
+            0.3011
+          ],
+          [
+            0.2661,
+            0.3852
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "small charcoal triangle at the leading edge",
+        "color": "charcoal",
+        "points": [
+          [
+            0.1089,
+            0.4421
+          ],
+          [
+            0.2661,
+            0.3852
+          ],
+          [
+            0.0901,
+            0.3601
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "charcoal triangle low at the trailing edge",
+        "color": "charcoal",
+        "points": [
+          [
+            0.7042,
+            0.3011
+          ],
+          [
+            0.8514,
+            0.3444
+          ],
+          [
+            1.0095,
+            0.1417
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "mid-gray facet low on the trailing edge",
+        "color": "midGray",
+        "points": [
+          [
+            0.8514,
+            0.3444
+          ],
+          [
+            1.0191,
+            0.4174
+          ],
+          [
+            1.0095,
+            0.1417
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "dark gray facet low in the middle",
+        "color": "darkGray",
+        "points": [
+          [
+            0.2661,
+            0.3852
+          ],
+          [
+            0.7042,
+            0.3011
+          ],
+          [
+            0.7359,
+            0.1484
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "mid-gray facet over the root, forward",
+        "color": "midGray",
+        "points": [
+          [
+            0.2661,
+            0.3852
+          ],
+          [
+            0.7359,
+            0.1484
+          ],
+          [
+            0.3851,
+            0.1893
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "mid-gray facet at the leading edge, low",
+        "color": "midGray",
+        "points": [
+          [
+            0.1113,
+            0.3168
+          ],
+          [
+            0.3851,
+            0.1893
+          ],
+          [
+            0.1016,
+            0.1596
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "big charcoal triangle at the root, forward",
+        "color": "charcoal",
+        "points": [
+          [
+            0.1016,
+            0.1596
+          ],
+          [
+            0.3851,
+            0.1893
+          ],
+          [
+            0.4728,
+            -0.043
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "white facet at the root",
+        "color": "white",
+        "points": [
+          [
+            0.3851,
+            0.1893
+          ],
+          [
+            0.7359,
+            0.1484
+          ],
+          [
+            0.4728,
+            -0.043
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      }
+    ],
+    "mirrored": true,
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "silver",
+    "inletLip": "lip",
+    "confidence": "low",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "ETD/uae-emblem",
+      "place": "fuselage",
+      "at": [
+        0.366,
+        0.405
+      ],
+      "height": 0.27,
+      "colors": [
+        "titleGold"
+      ],
+      "description": "The Emblem of the United Arab Emirates (a falcon with spread wings round a disc), in gold, just aft of 'ETIHAD'.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_United_Arab_Emirates.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "ETD/uae-flag",
+      "place": "fuselage",
+      "at": [
+        0.0784,
+        0.124
+      ],
+      "height": 0.1,
+      "colors": [
+        "#EF3340",
+        "#009739",
+        "#FFFFFF",
+        "#000000"
+      ],
+      "description": "A small UAE flag (red bar at the hoist; green, white, black stripes) by the forward door, below the cockpit windows' line.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Emirates.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "mark": "ETD/formula-1",
+      "licensed": "Formula One",
+      "place": "fuselage",
+      "at": [
+        0.155,
+        -0.17
+      ],
+      "height": 0.49,
+      "colors": [
+        "red"
+      ],
+      "description": "The Formula 1 logo, red, at the front of the red band: its long upper bar runs on as the band, its lower bar stops under the titles, both cut by a white slant, with a small 'TM' below.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "ETIHAD",
+      "place": "fuselage",
+      "at": [
+        0.1763,
+        0.27
+      ],
+      "height": 0.243,
+      "length": 0.158,
+      "color": "ink",
+      "style": "The Etihad wordmark, wide rounded geometric capitals, in charcoal (not the standard scheme's gold) over the forward windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Medium",
+          "Gotham Medium"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "الاتحاد",
+      "place": "fuselage",
+      "at": [
+        0.1201,
+        0.3
+      ],
+      "height": 0.2,
+      "length": 0.041,
+      "color": "ink",
+      "style": "'Al Ittihad' in the geometric Arabic matching the wordmark, in charcoal, just ahead of it.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Noto Kufi Arabic Medium",
+          "Geeza Pro"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "Formula 1",
+      "place": "fuselage",
+      "at": [
+        0.2202,
+        -0.111
+      ],
+      "height": 0.068,
+      "length": 0.033,
+      "color": "white",
+      "style": "Formula 1's own bold rounded sans in white, the first of three lines on the red band, set toward the nose.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Formula1 Display Bold",
+          "Titillium Web Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "2026 Etihad Airways",
+      "place": "fuselage",
+      "at": [
+        0.2202,
+        -0.208
+      ],
+      "height": 0.071,
+      "length": 0.094,
+      "color": "white",
+      "style": "The same lettering, the second line; the year is the current season's (2021 and 2023 on the photos, 2026 by December 2026).",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Formula1 Display Bold",
+          "Titillium Web Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "Abu Dhabi Grand Prix",
+      "place": "fuselage",
+      "at": [
+        0.2204,
+        -0.306
+      ],
+      "height": 0.07,
+      "length": 0.094,
+      "color": "white",
+      "style": "The same lettering, the third line.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Formula1 Display Bold",
+          "Titillium Web Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "etihad.com",
+      "place": "fuselage",
+      "at": [
+        0.6182,
+        -0.197
+      ],
+      "height": 0.092,
+      "length": 0.053,
+      "color": "white",
+      "style": "Bold lowercase in white on the red band aft of the wing.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Demi Bold",
+          "Gotham Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.75
+      }
+    },
+    {
+      "text": "A6-BLV",
+      "place": "fuselage",
+      "at": [
+        0.8198,
+        -0.06
+      ],
+      "height": 0.09,
+      "length": 0.025,
+      "color": "white",
+      "registration": true,
+      "style": "Bold sans capitals in white behind the aft door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Drawn on the 787-9 from A6-BLV's right side (JFK, January 2023), checked on Dhaka 2021 and Frankfurt 2023 (both right side). No open photo of the left side was found: drawn the same, with the titles covering the same stretches. The rear fuselage's facets are simplified to the biggest; the fin's facets (white, light, mid and dark gray, charcoal; 14 of them) are traced corner by corner off the JFK photo's right face (each corner placed by probe in fin space) and mirrored on the left face, which no open photo shows. The fin's tip and the facets under the root fairing are simplified. The year in the second title line changes each season. Wing-to-body fairing and lower engine detail (dark gray chevrons) aren't drawn. The lower belly darkens toward the tail on the photos (shading or a darker gray, not drawn).",
+  "history": "Painted in 2018 for the tenth Abu Dhabi Grand Prix, the race's title partner then Etihad; the titles have been updated with each year's race since (2020, 2021, 2023 seen; '2026' on a December 2026 photo, lead)."
+}

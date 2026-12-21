@@ -7,6 +7,7 @@ import * as api from '../dist/index.js';
 const root = new URL('../../', import.meta.url);
 const scheme = (ref) => JSON.parse(readFileSync(new URL(`liveries/${ref}.json`, root)));
 const shape = (id) => JSON.parse(readFileSync(new URL(`shapes/${id}.json`, root)));
+const example = (name) => JSON.parse(readFileSync(new URL(`renderer/examples/${name}.json`, root)));
 const svgOk = (svg) => {
   assert.match(svg, /^<svg [^>]*viewBox="[\d. -]+"/);
   assert.doesNotMatch(svg, /NaN|undefined|Infinity/);
@@ -42,7 +43,12 @@ test('exports exactly the documented API', () => {
 
 test('renderSide and renderBelow draw a scheme on built-in and measured shapes', () => {
   const s = scheme('BAW/standard');
-  for (const options of [{}, { shape: api.WIDEBODY, side: 'right' }, { shape: shape('A320') }])
+  for (const options of [
+    {},
+    { shape: api.WIDEBODY, side: 'right' },
+    { shape: shape('A320') },
+    { shape: example('narrowbody') },
+  ])
     svgOk(api.renderSide(s, options));
   svgOk(api.renderBelow(s));
   svgOk(api.renderBelow(scheme('AIC/standard'), { shape: api.WIDEBODY }));
@@ -63,10 +69,13 @@ test('shapes: built-in by name, problems found, measured ones told apart', () =>
   assert.equal(api.shapeNamed('widebody'), api.WIDEBODY);
   assert.equal(api.shapeNamed('no-such-shape'), undefined);
   assert.deepEqual(Object.keys(api.SHAPES).sort(), ['narrowbody', 'regional', 'widebody']);
-  for (const s of Object.values(api.SHAPES)) assert.deepEqual(api.shapeProblems(s), []);
+  for (const s of Object.values(api.SHAPES)) assert.deepEqual(api.measuredShapeProblems(s), []);
+  assert.equal(api.SHAPES.narrowbody, api.NARROWBODY);
   assert.ok(api.shapeProblems({}).length > 0);
+  assert.deepEqual(api.shapeProblems(example('narrowbody')), []);
   assert.ok(api.isMeasuredShape(shape('A320')));
-  assert.ok(!api.isMeasuredShape(api.NARROWBODY));
+  assert.ok(api.isMeasuredShape(api.NARROWBODY), 'the built-ins are measured types');
+  assert.ok(!api.isMeasuredShape(example('narrowbody')));
   for (const f of readdirSync(new URL('shapes/', root)))
     assert.deepEqual(api.measuredShapeProblems(shape(f.replace('.json', ''))), [], f);
   assert.ok(api.measuredShapeProblems({}).length > 0);

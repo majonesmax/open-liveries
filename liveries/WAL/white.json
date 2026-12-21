@@ -1,0 +1,70 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "white",
+  "airline": "WAL",
+  "name": "All white (no titles)",
+  "kind": "standard",
+  "confidence": "high",
+  "drawnOn": "A320",
+  "description": "An all-white A320 with no titles: fuselage, fin and engines white. How Fly2Sky's LZ-FSJ flies for World Atlantic (2026).",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:LZ-FSJ_A320_Fly2Sky_OPO_01.jpg",
+      "title": "LZ-FSJ A320 Fly2Sky OPO 01.jpg (Commons, CC BY-SA 4.0, Porto 2026-08-03)",
+      "accessed": "2026-12-21",
+      "note": "Three-quarter front at OPO: all white, no titles, white engines; only the registration aft."
+    },
+    {
+      "url": "https://www.planespotters.net/photo/2000539/",
+      "title": "planespotters.net photo 2000539 of LZ-FSJ (reference photo, not openly licensed)",
+      "accessed": "2026-12-21",
+      "note": "Evidence only: a recent upload (late 2026), all white, the registration aft the only marking. No open photo found yet."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F6",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "confidence": "high",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "titles": [],
+  "logos": [],
+  "notes": "Only the registration is painted; not drawn. A wet-leased Fly2Sky A320 in World Atlantic's service. Look for an open photo to raise the confidence.",
+  "history": "Seen all white at Porto in August 2026 and with World Atlantic in the US in December 2026."
+}

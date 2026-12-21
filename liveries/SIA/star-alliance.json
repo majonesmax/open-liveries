@@ -1,0 +1,315 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "star-alliance",
+  "airline": "SIA",
+  "name": "Star Alliance (Singapore Airlines, white fin)",
+  "kind": "alliance",
+  "confidence": "high",
+  "drawnOn": "B77W",
+  "description": "Fuselage: all white. Titles: very large, thin, widely spaced 'STAR ALLIANCE' in dark navy capitals from just behind the forward door to over the wing, the windows through their lower half; a small Singapore flag aft of it, high over the wing. The Singapore Airlines lockup (the gold Kris bird, then 'SINGAPORE AIRLINES' on two lines over a thin navy rule) small and low under the forward windows; the small grey Star Alliance star behind the cockpit. Tail: a white fin (no black, unlike most members' alliance jets) with the Star Alliance star in grey, its five faceted triangles shaded dark, large across the fin's lower middle. White engines.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Singapore_Airlines_Boeing_777-312ER_9V-SWM_@_WSSS_2024-06-05.jpg",
+      "title": "(SGP-Singapore) Singapore Airlines Boeing 777-312ER 9V-SWM @ WSSS 2024-06-05.jpg (CC BY 2.0, S5A-0043)",
+      "accessed": "2026-12-21",
+      "note": "9V-SWM left side, level and side-on at Changi, 2024-06-05: fitted to shapes/B77W.json with photo_trace (nose, fin tip and root, doors 1 and 5; within 12 px, about 0.25 m). 'STAR ALLIANCE', the flag, the Singapore Airlines lockup, the cockpit star and the fin's star read off it (measured)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Singapore_Airlines_Boeing_777-312ER_9V-SWJ_@_WSSS_2026-02-07.jpg",
+      "title": "(SGP-Singapore) Singapore Airlines Boeing 777-312ER 9V-SWJ @ WSSS 2026-02-07.jpg (CC BY 4.0)",
+      "accessed": "2026-12-21",
+      "note": "Sister 9V-SWJ right side climbing out, 2026-02-07: the same white fin and grey star; on the right the flag is aft of the title and the bird forward of 'SINGAPORE AIRLINES', as on the left."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:9V-SWI_@_Singapore_Changi.jpg",
+      "title": "9V-SWI @ Singapore Changi.jpg (CC BY 2.0)",
+      "accessed": "2026-12-21",
+      "note": "Sister 9V-SWI left side at Changi, 2023-03-16: the same scheme."
+    },
+    {
+      "url": "https://www.staralliance.com/en/about",
+      "title": "Star Alliance: about",
+      "accessed": "2026-12-02",
+      "note": "Singapore Airlines is a member; member jets wear the alliance scheme."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F6",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1F2A5A",
+      "name": "midnight blue",
+      "official": false
+    },
+    "gold": {
+      "hex": "#C9AE72",
+      "name": "Kris bird gold",
+      "official": false
+    },
+    "starLit": {
+      "hex": "#8E979E",
+      "name": "the fin star's lit facets",
+      "official": false
+    },
+    "starShade": {
+      "hex": "#2A3138",
+      "name": "the fin star's shaded facets",
+      "official": false
+    },
+    "smallStar": {
+      "hex": "#8E9399",
+      "name": "the cockpit star's grey",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#BEC2C7",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C8CBCF",
+      "name": "bare metal inlet lip",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "thin navy rule under 'SINGAPORE AIRLINES'",
+        "color": "navy",
+        "points": [
+          [
+            0.1402,
+            -0.594
+          ],
+          [
+            0.2076,
+            -0.597
+          ],
+          [
+            0.2076,
+            -0.625
+          ],
+          [
+            0.1402,
+            -0.632
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "pylon": "white",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "SAL/star-alliance",
+      "place": "fin",
+      "at": [
+        0.547,
+        0.291
+      ],
+      "height": 0.43,
+      "colors": [
+        "starLit",
+        "starShade"
+      ],
+      "description": "The Star Alliance star large across the white fin's lower middle: five triangles round a pentagon, each faceted like a low pyramid, in grey with its shaded faces near black. About as wide as the chord there.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Star_Alliance_Logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "SAL/star-alliance",
+      "place": "fuselage",
+      "at": [
+        0.0625,
+        0.25
+      ],
+      "height": 0.16,
+      "colors": [
+        "smallStar",
+        "white"
+      ],
+      "description": "The small grey Star Alliance star just behind the cockpit windows, ahead of the forward door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "SIA/kris-bird",
+      "place": "fuselage",
+      "at": [
+        0.1274,
+        -0.384
+      ],
+      "height": 0.5,
+      "colors": [
+        "gold",
+        "white"
+      ],
+      "description": "The Singapore Airlines bird in gold on white, the lockup's mark ahead of 'SINGAPORE AIRLINES', low under the forward windows; it faces the nose on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Singapore_Airlines_Logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "SIA/singapore-flag",
+      "place": "fuselage",
+      "at": [
+        0.61,
+        0.385
+      ],
+      "height": 0.235,
+      "colors": [
+        "#EF3340",
+        "#FFFFFF"
+      ],
+      "description": "A small Singapore flag (red over white, crescent and five stars) aft of 'STAR ALLIANCE', high over the wing.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "STAR ALLIANCE",
+      "mark": "SAL/wordmark",
+      "place": "fuselage",
+      "at": [
+        0.109,
+        -0.017
+      ],
+      "height": 0.56,
+      "length": 0.456,
+      "color": "navy",
+      "style": "The Star Alliance wordmark in dark navy: very large, thin, widely spaced geometric capitals from just behind the forward door to over the wing, the windows through their lower half.",
+      "type": {
+        "similar": [
+          "Futura Light",
+          "Avenir Next Ultra Light",
+          "Century Gothic"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "SINGAPORE",
+      "place": "fuselage",
+      "at": [
+        0.1446,
+        -0.309
+      ],
+      "height": 0.123,
+      "length": 0.0652,
+      "color": "navy",
+      "style": "The lockup's first line: the Singapore Airlines capitals, small, low under the forward windows aft of the bird.",
+      "type": {
+        "similar": [
+          "Futura Medium",
+          "Century Gothic Bold"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "text": "AIRLINES",
+      "place": "fuselage",
+      "at": [
+        0.145,
+        -0.47
+      ],
+      "height": 0.097,
+      "length": 0.0503,
+      "color": "navy",
+      "style": "The lockup's second line, under 'SINGAPORE', starting with it.",
+      "type": {
+        "similar": [
+          "Futura Medium",
+          "Century Gothic Bold"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "notes": "Measured on 9V-SWM's left side (2024-06-05, fitted to shapes/B77W.json), checked on sisters 9V-SWJ (right side, 2026-02-07) and 9V-SWI (left, 2023-03-16). 'STAR ALLIANCE' runs x 0.109-0.565, baseline just under the window line's bottom, cap height to y about 0.55: a little further forward and lower than on ANA's 787. Its colour reads dark navy on SWM, not the black of other members' alliance jets. The fin is white, the star grey with its shaded facets near black (most members' alliance jets have a black fin and a white star), centred x 0.55, y 0.29 in fin space. The Singapore Airlines lockup (bird, two lines of capitals, a navy rule under them) is low under the forward windows (x 0.117-0.21). Not drawn: the registration (black, aft) and door markings. The lockup's lettering is set as two titles in the stand-in type; the right side is checked only on a small climbing photo.",
+  "history": "New 2026-12-21. Seen on Commons with the white fin on 9V-SWI by 2023-03, 9V-SWM by 2024-06 and 9V-SWJ in 2026 (2026-02-07, 2026-06-19). Earlier black-fin alliance paint on these jets isn't researched here."
+}

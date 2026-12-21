@@ -3,7 +3,7 @@
 A browser of the whole dataset on a computer or a phone ([live](https://majonesmax.github.io/open-liveries/)). It
 has search and filters. Each scheme shows in 3D and drawn from both sides and from below by the
 [renderer](../../renderer/README.md). It's drawn on the type it was measured on where `shapes/` has it (the 737-800,
-the A320), or else on a narrowbody, widebody or regional jet. Each one also lists its parts, titles, logos, palette,
+the A320), or else on a stand-in narrowbody, widebody or regional jet (an A320, a 787-9, an E175). Each one also lists its parts, titles, logos, palette,
 sources and the airframes that wear it. An airline that flies jets in another's paint lists those schemes too, under
 "Also flies in" (Sun Country's Prime Air freighters, SkyWest's Express, Connection and Eagle jets). Its drawing was
 first written from the JSON and [docs/COORDINATES.md](../../docs/COORDINATES.md) alone as a test that the docs are
@@ -24,7 +24,7 @@ only when a panel first shows the model. `examples/three-demo/` sends its old li
 - `src/three/measured-model.ts` builds a measured type from its lines (docs/SHAPES.md). The fuselage is lofted
   round its crown, belly and half-width. The fin has its fillet. Wings, tailplane and wingtip devices sit between
   their measured edges at their heights. Nacelles are turned round their top and bottom.
-- `src/three/model.ts` builds the aircraft from a built-in shape. It lofts round `fuselageProfile` wearing
+- `src/three/model.ts` builds the aircraft from your own parametric shape (the built-in ones are measured types). It lofts round `fuselageProfile` wearing
   `renderTexture(scheme, 'fuselage')` and gives the fin a face each way wearing that side's `renderTexture(scheme,
 'fin')` through `sideProjection`. Wings, tailplane and engines are in the scheme's colors.
 - `src/three/parts.ts`: the airfoil wings (closed at their tips), nacelles (wearing `renderTexture(scheme, 'engine')`) and pylons both use.

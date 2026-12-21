@@ -100,3 +100,18 @@ test("under the fin's root, where the crown falls away, the body's paint shows, 
     assert.equal(paint.at(-1).fill.toUpperCase(), body, `${type}: in the body's own paint there`);
   }
 });
+
+// A fin title past an edge where it was measured (a crop, like Peach's) is cropped as much on another type, not more:
+// SkyWest's name, once measured too big on its CRJ700, was cut in half on the 787's narrower fin.
+test('a cropped fin title is cropped no more on another type', async () => {
+  const { clearOnTheFin, finClearance } = await import('../dist/fit-labels.js');
+  const { layoutMeasured } = await import('../dist/measured.js');
+  const [from, to] = [layoutMeasured(byType('CRJ7')), layoutMeasured(byType('B789'))];
+  const title = { text: 'SkyWest', place: 'fin', at: [0.134, 0.108], height: 0.25, length: 0.95, rotationDeg: 30 };
+  const measured = finClearance(from, title);
+  assert.ok(measured < 0, 'past an edge where measured');
+  assert.ok(finClearance(to, title) < measured * 2, 'as written, much further past one on the 787');
+  const span = (g) => g.finSpan / g.scale;
+  const fitted = clearOnTheFin(title, from, to);
+  assert.ok(finClearance(to, fitted) >= (measured * span(to)) / span(from) - 1e-9);
+});

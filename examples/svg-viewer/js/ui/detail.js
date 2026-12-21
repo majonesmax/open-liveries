@@ -183,7 +183,8 @@ export class DetailPanel {
                 : type && !this.fallback
                     ? `This type (${escapeHtml(type)}) isn’t measured yet.`
                     : 'It isn’t the real type.';
-            notes.push(`Drawn on a simple stand-in. ${why}${more('placeholder')}`);
+            const standIn = shapeNamed(this.shape)?.name.replace(/ with .*/, '');
+            notes.push(`Drawn on a stand-in${standIn ? `, the ${escapeHtml(standIn)}` : ''}. ${why}${more('placeholder')}`);
         }
         if (livery.logos?.length) {
             notes.push('Dashed boxes are logos. Airline logos are trademarks and are described below instead of drawn.' +

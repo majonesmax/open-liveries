@@ -341,17 +341,16 @@ const FIN_MOVES = { reach: [0.3, 0.2], step: [0.03, 0.04] };
  * swept or proportioned otherwise puts the same shares nearer an edge (Spirit's diagonal name, clear on its A320,
  * would crowd a 747's leading edge). Moved the least it takes, then made smaller (and moved) if that isn't enough, to
  * 30% of its size (a 727's fin, under its T-tail, is half an A320's height; Southwest's long diagonal name needs
- * that).
+ * that). One that runs past an edge where measured (Peach's name, cropped by its fin) runs no further past one here,
+ * grown with the fin: cropped as much, not more (SkyWest's name, measured on a CRJ700, isn't cut in half on a 787).
  */
 export function clearOnTheFin(measuredItem, from, to) {
     const measured = finClearance(from, measuredItem);
-    if (measured <= 0)
-        return measuredItem;
     // Lettering that reaches down past the fin's root over a tail engine's fairing where it was measured (TWA's on
     // the 727) has nothing under it on a fin without one: it's lifted to stand on the root, then kept clear as below.
     const lifted = measuredItem.at[1] < 0 && from.measured?.tailEngines?.length && !to.measured?.tailEngines?.length;
     const item = lifted ? { ...measuredItem, at: [measuredItem.at[0], 0] } : measuredItem;
-    const need = measured * FIN_CLEARANCE_KEPT * (finSpanMeters(to) / (finSpanMeters(from) || 1));
+    const need = measured * (measured > 0 ? FIN_CLEARANCE_KEPT : 1) * (finSpanMeters(to) / (finSpanMeters(from) || 1));
     if (finClearance(to, item) >= need)
         return item;
     const moves = [];

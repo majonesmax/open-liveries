@@ -7,7 +7,7 @@
   "from": "2021-04",
   "confidence": "medium",
   "drawnOn": "B738",
-  "description": "White fuselage; a purple sweep rises from the belly behind the wing to the fin, covering the aft fuselage and tail cone; 'avelo' in large purple lower case across the forward windows; the fin purple with Avelo's mark (stacked chevrons in gold, white and teal) and 'avelo' in white; purple engines.",
+  "description": "White fuselage; a purple sweep rises from the belly behind the wing to the fin, covering the aft fuselage and tail cone; 'avelo' in large purple lower case across the forward windows; the fin purple with Avelo's mark (three nested angles pointing forward, gold lowest and largest, then white, then teal at the top, each a level bar and an arm falling aft to the trailing edge) and 'avelo' in white; purple engines.",
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Avelo_Airlines",
@@ -20,6 +20,12 @@
       "title": "Avelo Boeing 737-800 N812VL BWI MD1.jpg (CC BY-SA 4.0)",
       "accessed": "2026-11-13",
       "note": "N812VL left side, 2026-09-24: geometry, titles, fin mark."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-8H4(WL)_(N815VL,_msn_39883,_ln_4078)_(12-4-2025).jpg",
+      "title": "Boeing 737-8H4(WL) (N815VL, msn 39883, ln 4078) (12-4-2025).jpg (CC BY-SA 4.0, ZLEA)",
+      "accessed": "2026-12-21",
+      "note": "N815VL right side, 2025-12-04: the fin mark is mirrored on the right (bars run to the trailing edge, vertices forward)."
     }
   ],
   "palette": {
@@ -121,90 +127,246 @@
     "base": "purple",
     "areas": [
       {
-        "name": "teal bar at the top of the mark",
-        "color": "teal",
-        "points": [
-          [
-            0.972,
-            0.9
-          ],
-          [
-            0.123,
-            0.888
-          ],
-          [
-            0.248,
-            0.829
-          ],
-          [
-            0.957,
-            0.841
-          ]
-        ],
-        "sourceRefs": [
-          1
-        ]
-      },
-      {
-        "name": "white chevron",
-        "color": "white",
-        "points": [
-          [
-            0.946,
-            0.735
-          ],
-          [
-            0.135,
-            0.723
-          ],
-          [
-            0.787,
-            0.221
-          ],
-          [
-            0.876,
-            0.221
-          ],
-          [
-            0.421,
-            0.664
-          ],
-          [
-            0.937,
-            0.676
-          ]
-        ],
-        "sourceRefs": [
-          1
-        ]
-      },
-      {
-        "name": "gold chevron",
+        "name": "gold angle, lowest and largest: a level bar from its forward vertex to the trailing edge, and a long arm from the vertex down and aft to the trailing edge at the root",
         "color": "gold",
         "points": [
           [
-            0.93,
-            0.575
+            0.102,
+            0.576
           ],
           [
-            0.095,
-            0.563
+            1.0,
+            0.576
           ],
           [
-            0.73,
-            0.032
-          ],
-          [
-            0.821,
-            0.032
-          ],
-          [
-            0.353,
+            1.0,
             0.504
           ],
           [
-            0.924,
-            0.516
+            0.31,
+            0.504
+          ],
+          [
+            0.453,
+            0.424
+          ],
+          [
+            0.551,
+            0.367
+          ],
+          [
+            0.654,
+            0.294
+          ],
+          [
+            0.758,
+            0.222
+          ],
+          [
+            0.856,
+            0.15
+          ],
+          [
+            0.942,
+            0.092
+          ],
+          [
+            1.0,
+            0.066
+          ],
+          [
+            1.0,
+            -0.0
+          ],
+          [
+            0.96,
+            -0.0
+          ],
+          [
+            0.905,
+            0.048
+          ],
+          [
+            0.849,
+            0.077
+          ],
+          [
+            0.8,
+            0.106
+          ],
+          [
+            0.724,
+            0.15
+          ],
+          [
+            0.625,
+            0.222
+          ],
+          [
+            0.519,
+            0.294
+          ],
+          [
+            0.406,
+            0.367
+          ],
+          [
+            0.275,
+            0.439
+          ],
+          [
+            0.105,
+            0.518
+          ]
+        ],
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "white angle, nested above the gold: level bar to the trailing edge, arm down and aft to the trailing edge",
+        "color": "white",
+        "points": [
+          [
+            0.124,
+            0.735
+          ],
+          [
+            1.0,
+            0.735
+          ],
+          [
+            1.0,
+            0.649
+          ],
+          [
+            0.387,
+            0.649
+          ],
+          [
+            0.532,
+            0.584
+          ],
+          [
+            0.664,
+            0.511
+          ],
+          [
+            0.781,
+            0.439
+          ],
+          [
+            0.888,
+            0.367
+          ],
+          [
+            1.0,
+            0.291
+          ],
+          [
+            1.0,
+            0.2
+          ],
+          [
+            0.936,
+            0.236
+          ],
+          [
+            0.846,
+            0.294
+          ],
+          [
+            0.735,
+            0.367
+          ],
+          [
+            0.618,
+            0.439
+          ],
+          [
+            0.494,
+            0.511
+          ],
+          [
+            0.345,
+            0.584
+          ],
+          [
+            0.168,
+            0.656
+          ],
+          [
+            0.12,
+            0.67
+          ]
+        ],
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "teal angle at the top: level bar to the trailing edge, arm down and aft to the trailing edge level with the white bar",
+        "color": "teal",
+        "points": [
+          [
+            0.18,
+            0.88
+          ],
+          [
+            1.0,
+            0.88
+          ],
+          [
+            1.0,
+            0.808
+          ],
+          [
+            0.511,
+            0.808
+          ],
+          [
+            0.709,
+            0.728
+          ],
+          [
+            0.85,
+            0.656
+          ],
+          [
+            0.979,
+            0.584
+          ],
+          [
+            1.0,
+            0.573
+          ],
+          [
+            1.0,
+            0.453
+          ],
+          [
+            0.914,
+            0.511
+          ],
+          [
+            0.788,
+            0.584
+          ],
+          [
+            0.647,
+            0.656
+          ],
+          [
+            0.49,
+            0.728
+          ],
+          [
+            0.269,
+            0.8
+          ],
+          [
+            0.171,
+            0.826
           ]
         ],
         "sourceRefs": [
@@ -212,10 +374,11 @@
         ]
       }
     ],
-    "mirrored": false,
-    "confidence": "medium",
+    "mirrored": true,
+    "confidence": "high",
     "sourceRefs": [
-      1
+      1,
+      2
     ]
   },
   "wings": {
@@ -239,26 +402,6 @@
     ]
   },
   "logos": [
-    {
-      "mark": "VXP/chevrons",
-      "place": "fin",
-      "at": [
-        0.644,
-        0.516
-      ],
-      "height": 0.6,
-      "colors": [
-        "gold",
-        "white",
-        "teal"
-      ],
-      "description": "Avelo's mark: stacked open chevrons (a gold one lowest and largest, a white one, a short teal bar at the top) pointing forward, on the aft fin; small on the winglets too.",
-      "reference": "https://commons.wikimedia.org/wiki/File:Avelo_Airlines_logo.svg",
-      "confidence": "medium",
-      "sourceRefs": [
-        1
-      ]
-    },
     {
       "mark": "VXP/us-flag",
       "place": "fuselage",
@@ -337,6 +480,6 @@
       "length": 0.365
     }
   ],
-  "notes": "Drawn from one photo, N812VL (737-800, Sept 2026), left side, slightly from ahead. The belly under the purple sweep isn't seen; it's taken as purple aft of the sweep. Re-checked 2026-11-15 on N812VL against its windows and forward door (the photo is too far ahead of the aircraft for a reliable fit to the measured shape): the title starts about 0.9 m aft of the forward door's middle (x 0.155; it had been drawn over the door) and runs to x 0.378, baseline about 1.4 m under the window line (y -0.29), the l's top y 0.73, lowercase 0.78 of it; the fin title runs from 0.18 to 0.54 of the chord just above the root. The sweep's edge is a gentle curve, now smooth.",
+  "notes": "Drawn from one photo, N812VL (737-800, Sept 2026), left side, slightly from ahead. The belly under the purple sweep isn't seen; it's taken as purple aft of the sweep. Re-checked 2026-11-15 on N812VL against its windows and forward door (the photo is too far ahead of the aircraft for a reliable fit to the measured shape): the title starts about 0.9 m aft of the forward door's middle (x 0.155; it had been drawn over the door) and runs to x 0.378, baseline about 1.4 m under the window line (y -0.29), the l's top y 0.73, lowercase 0.78 of it; the fin title runs from 0.18 to 0.54 of the chord just above the root. The sweep's edge is a gentle curve, now smooth. Fin mark redrawn 2026-12-21 from the same photo at full size, traced in fin space (the fin lined up by its leading and trailing edges, the tip and the fillet's end): three nested angles, gold, white and teal, each a level bar to the trailing edge (tops at y 0.576, 0.735 and 0.88) joined at a forward vertex with a bevelled outer corner to an arm running down and aft to the trailing edge; the teal arm reaches the trailing edge at about the white bar's height. They overlap in that order, teal on top. It had been drawn twice (as fin areas and again as a logo over them), and the teal angle lacked its arm. The arms curve, steepening toward the trailing edge, as the wave-like arms of Avelo's logo do; they're traced as seen. The thin purple lines inside the bands and the fleet number at the tip aren't drawn. The gold arm's last part, behind the tailplane, is carried straight to the root. The right face carries the mark mirrored (N815VL's right side, 2025): it had been drawn unmirrored, pointing aft there.",
   "history": "Replaces Skyarium v1's approximate standard (a few colors from memory)."
 }

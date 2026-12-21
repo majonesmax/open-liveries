@@ -6,7 +6,7 @@
 //   node renderer/dist/cli.js liveries/BAW/standard.json --shape my-plane.json --view below
 //   node renderer/dist/cli.js liveries/BAW/standard.json --shape shapes/A320.json      # a measured type
 //   node renderer/dist/cli.js --all build/render     # every scheme, every shape (and shapes/*.json) and view
-//   node renderer/dist/cli.js --print-shape widebody > my-plane.json            # a starting point for your own
+//   node renderer/dist/cli.js --print-shape widebody > my-plane.json            # a built-in shape (the 787-9) as JSON
 
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -54,13 +54,14 @@ const USAGE = `usage: cli.js SCHEME.json [--shape NAME|FILE.json] [--view left|r
        cli.js --print-shape NAME
 
   SCHEME.json      a scheme from liveries/
-  --shape          narrowbody, widebody or regional, or a shape file: your own or a measured type (shapes/A320.json)
+  --shape          narrowbody (the A320), widebody (the 787-9) or regional (the E175), or a shape file: your own
+                   or a measured type (shapes/A359.json)
   --view           left (default), right or below
   --shade          light the side view as profile art: the fuselage and nacelles shaded round
   --handles        mark where each fuselage and fin title and logo landed, for an editor (side views)
   --all OUT_DIR    every drawn scheme on every shape (and shapes/*.json) in every view, as files under OUT_DIR
   --root DIR       the dataset's root for --all (default: .)
-  --print-shape    a built-in shape as JSON, to start your own from`;
+  --print-shape    a built-in shape as JSON (a measured type, as in shapes/)`;
 
 function renderAll(root: string, out: string): number {
   let files = 0;

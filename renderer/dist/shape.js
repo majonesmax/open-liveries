@@ -1,132 +1,20 @@
 // What the renderer paints a scheme onto: an aircraft described by a handful of measurements in meters. A scheme
 // places everything as shares of each part (docs/COORDINATES.md), so any shape takes any scheme. Positions along
 // the aircraft are meters back from the nose; heights are meters up from the fuselage's centerline (negative is
-// below it); lateral distances are meters out from the centerline.
-/** About a 737-800 or A320: the shape the viewer has always drawn. */
-export const NARROWBODY = {
-    name: 'narrowbody',
-    fuselage: {
-        length: 39.5,
-        radius: 2.0,
-        nose: { crown: 5.5, belly: 3.2, tip: -0.2 },
-        tail: { crownFrom: 33.2, crownEnd: 0.72, bellyFrom: 27.6, bellyEnd: 0.42 },
-    },
-    cabin: {
-        from: 4.5,
-        to: 31.6,
-        pitch: 0.49,
-        doors: [
-            [4.55, 5.1],
-            [31.85, 32.6],
-        ],
-    },
-    cockpit: { from: 2.3, to: 3.6 },
-    fin: { rootLeading: 31.6, rootTrailing: 38.9, tipLeading: 36.9, tipTrailing: 40.3, height: 4.9 },
-    stabilizer: {
-        rootLeading: 34.2,
-        rootTrailing: 39.1,
-        tipLeading: 37.1,
-        tipTrailing: 39.5,
-        span: 7.2,
-        height: 0.25,
-        dihedralDeg: 4,
-    },
-    wing: {
-        rootLeading: 14.6,
-        rootTrailing: 20.9,
-        tipLeading: 23.7,
-        tipTrailing: 26.3,
-        span: 17.9,
-        height: -1.1,
-        dihedralDeg: 3,
-    },
-    winglet: { height: 2.2, sweep: 1.4, tipChord: 0.6 },
-    engines: [{ front: 11.6, back: 17.0, radius: 0.83, height: -2.7, out: 4.9 }],
-};
-/** About a 787-9 or A350-900: a longer, fatter fuselage, raked wingtips, big engines. */
-export const WIDEBODY = {
-    name: 'widebody',
-    fuselage: {
-        length: 62.8,
-        radius: 2.9,
-        nose: { crown: 8.0, belly: 4.6, tip: -0.2 },
-        tail: { crownFrom: 52.5, crownEnd: 0.7, bellyFrom: 45.0, bellyEnd: 0.4 },
-    },
-    cabin: {
-        from: 6.6,
-        to: 52.0,
-        pitch: 0.62,
-        doors: [
-            [6.6, 7.7],
-            [17.5, 18.6],
-            [34.0, 35.1],
-            [48.5, 49.6],
-        ],
-    },
-    cockpit: { from: 3.4, to: 5.3 },
-    fin: { rootLeading: 50.5, rootTrailing: 61.6, tipLeading: 58.6, tipTrailing: 63.8, height: 9.6 },
-    stabilizer: {
-        rootLeading: 54.6,
-        rootTrailing: 62.0,
-        tipLeading: 60.4,
-        tipTrailing: 63.4,
-        span: 10.0,
-        height: 0.4,
-        dihedralDeg: 5,
-    },
-    wing: {
-        rootLeading: 22.6,
-        rootTrailing: 33.2,
-        tipLeading: 38.4,
-        tipTrailing: 40.6,
-        span: 30.0,
-        height: -1.7,
-        dihedralDeg: 3,
-    },
-    engines: [{ front: 19.2, back: 26.6, radius: 1.65, height: -3.9, out: 9.8 }],
-};
-/** About an E175 or CRJ900 (a wing-engined one): short, slim, a tall fin. */
-export const REGIONAL = {
-    name: 'regional',
-    fuselage: {
-        length: 31.7,
-        radius: 1.5,
-        nose: { crown: 4.3, belly: 2.5, tip: -0.2 },
-        tail: { crownFrom: 26.5, crownEnd: 0.72, bellyFrom: 22.0, bellyEnd: 0.42 },
-    },
-    cabin: {
-        from: 3.8,
-        to: 25.4,
-        pitch: 0.5,
-        doors: [
-            [3.8, 4.6],
-            [25.6, 26.35],
-        ],
-    },
-    cockpit: { from: 1.8, to: 2.9 },
-    fin: { rootLeading: 24.6, rootTrailing: 30.6, tipLeading: 29.4, tipTrailing: 32.6, height: 5.6 },
-    stabilizer: {
-        rootLeading: 27.4,
-        rootTrailing: 31.2,
-        tipLeading: 30.4,
-        tipTrailing: 32.2,
-        span: 5.2,
-        height: 0.3,
-        dihedralDeg: 4,
-    },
-    wing: {
-        rootLeading: 11.6,
-        rootTrailing: 16.8,
-        tipLeading: 19.4,
-        tipTrailing: 21.0,
-        span: 13.0,
-        height: -0.85,
-        dihedralDeg: 3,
-    },
-    winglet: { height: 1.6, sweep: 1.0, tipChord: 0.45 },
-    engines: [{ front: 10.0, back: 13.8, radius: 0.7, height: -2.05, out: 3.6 }],
-};
-/** The shapes that come with the renderer, by name. */
+// below it); lateral distances are meters out from the centerline. The built-in shapes are measured types (a
+// MeasuredShape, measured.ts); this parametric kind is for your own.
+import { A320, B789, E75L } from './builtin-shapes.js';
+/** About a 737-800 or an A320: the A320-200, measured (shapes/A320.json). The shape drawn when none is given. */
+export const NARROWBODY = A320;
+/** About a 787-9 or an A350-900: the 787-9, measured (shapes/B789.json). */
+export const WIDEBODY = B789;
+/** About an E175 or a CRJ900: the E175 with the enhanced wingtip, measured (shapes/E75L.json). */
+export const REGIONAL = E75L;
+/**
+ * The shapes that come with the renderer, by name: real outlines of three common types, copied from shapes/ when the
+ * renderer is built (tools/builtin-shapes.mjs), so drawing on them fetches nothing. They are those types, so a
+ * scheme's paint for the type (its `types`, `A320` on the narrowbody, say) applies on them too.
+ */
 export const SHAPES = {
     narrowbody: NARROWBODY,
     widebody: WIDEBODY,

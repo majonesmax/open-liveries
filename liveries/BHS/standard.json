@@ -1,0 +1,2006 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "BHS",
+  "name": "Bahamasair",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "B737",
+  "description": "White, with a blue belly from just behind the radome to under the tail, its top edge level about halfway down the side and sweeping down into the belly behind the wing. 'Bahamasair' in a soft bold serif over the forward windows, 'Bahamas' in blue and 'air' in orange. A white fin carrying the tail mark: a diagonal trail of coloured dots, rings and drops (bronze, grey-blue, teal, cyan, blue, periwinkle, maroon, red, orange, pink and green) rising toward the trailing edge to a large gold ring. Blue nacelles with 'BAHAMASAIR.COM' in white. White winglets with the tail mark small.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:C6-BFA_B737-700,_Bahamasair,_Fort_Lauderdale_02-20-26_(55148441999).jpg",
+      "title": "C6-BFA B737-700, Bahamasair, Fort Lauderdale 02-20-26 (55148441999).jpg (CC BY 4.0, Flickr import)",
+      "accessed": "2026-12-21",
+      "note": "C6-BFA (737-700) right side on approach to Fort Lauderdale, 2026-02-20, sunlit: measured. Flipped nose-left and fitted to shapes/B737.json (nose, fin tip, both doors, the crown and belly ahead of the wing; within 27 px, camera 9° below). The belly band's edge traced, the title's ends, baseline and heights, the tail mark's dots, rings and drops read off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Commercial_flight_UP207_NAS_to_FLL_airplane_C6-BFR_ATR_72-600.jpg",
+      "title": "Commercial flight UP207 NAS to FLL airplane C6-BFR ATR 72-600.jpg (CC0)",
+      "accessed": "2026-12-21",
+      "note": "C6-BFR (ATR 72-600) from straight below, 2021-11-09: the belly blue from behind the nose to under the tail, blue nacelles, white wings and tailplane."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Commercial_flight_UP141_FPO_to_FLL_airplane_C6-BFW_ATR_72-600.jpg",
+      "title": "Commercial flight UP141 FPO to FLL airplane C6-BFW ATR 72-600.jpg (CC0)",
+      "accessed": "2026-12-21",
+      "note": "C6-BFW (ATR 72-600) from straight below, in sun (undated upload): the same belly blue (about half way up each side, as on the 737) and blue nacelles."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Bahamasair_Logo.svg",
+      "title": "Bahamasair Logo.svg (public domain)",
+      "accessed": "2026-12-21",
+      "note": "The airline's sans-serif wordmark, blue 'bahamas' and orange 'air' (#1F6BA6, #F2734A). The aircraft carry a serif 'Bahamasair' instead; only its two colours are used here, as a check on the photo's."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:C6-BFQ_(32883583533).jpg",
+      "title": "C6-BFQ (32883583533).jpg (CC BY-SA 2.0, Alec Wilson)",
+      "accessed": "2026-12-21",
+      "note": "C6-BFQ (ATR 72-600) left side taxiing at Fort Lauderdale, 2017-02-11: white with the blue belly, blue nacelles with 'www.bahamasair.com' in white, the tail mark on the fin, and no title on the forward fuselage."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "belly": {
+      "hex": "#1F4F9E",
+      "official": false,
+      "name": "the belly"
+    },
+    "nacelle": {
+      "hex": "#1565B0",
+      "official": false,
+      "name": "the nacelles"
+    },
+    "titleBlue": {
+      "hex": "#1F6BA6",
+      "official": true,
+      "name": "'Bahamas' (the wordmark's blue)"
+    },
+    "titleOrange": {
+      "hex": "#F2734A",
+      "official": true,
+      "name": "'air' (the wordmark's orange)"
+    },
+    "gold": {
+      "hex": "#E7B107",
+      "official": false
+    },
+    "orange": {
+      "hex": "#EEA235",
+      "official": false
+    },
+    "vermilion": {
+      "hex": "#D9602C",
+      "official": false
+    },
+    "pink": {
+      "hex": "#C96B88",
+      "official": false
+    },
+    "red": {
+      "hex": "#CB1B17",
+      "official": false
+    },
+    "maroon": {
+      "hex": "#9B1A40",
+      "official": false
+    },
+    "periwinkle": {
+      "hex": "#77AAE3",
+      "official": false
+    },
+    "cyan": {
+      "hex": "#4FC5F0",
+      "official": false
+    },
+    "blue": {
+      "hex": "#3183DB",
+      "official": false
+    },
+    "paleBlue": {
+      "hex": "#93BECF",
+      "official": false
+    },
+    "teal": {
+      "hex": "#3FA39E",
+      "official": false
+    },
+    "bronze": {
+      "hex": "#A8700F",
+      "official": false
+    },
+    "green": {
+      "hex": "#6E9A4A",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "blue belly from behind the radome, level along the side, sweeping down into the belly behind the wing",
+        "color": "belly",
+        "points": [
+          [
+            0.047,
+            -0.69,
+            1
+          ],
+          [
+            0.08,
+            -0.55
+          ],
+          [
+            0.12,
+            -0.5
+          ],
+          [
+            0.33,
+            -0.5
+          ],
+          [
+            0.49,
+            -0.52
+          ],
+          [
+            0.57,
+            -0.51
+          ],
+          [
+            0.65,
+            -0.55
+          ],
+          [
+            0.68,
+            -0.59
+          ],
+          [
+            0.71,
+            -0.61
+          ],
+          [
+            0.76,
+            -0.72
+          ],
+          [
+            0.795,
+            -0.86
+          ],
+          [
+            0.815,
+            -1
+          ],
+          [
+            0.047,
+            -1
+          ]
+        ],
+        "smooth": true
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "rudder": "white",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "tail mark: the gold ring with a pointed top corner (the largest)",
+        "color": "gold",
+        "points": [
+          [
+            0.251,
+            0.562,
+            1
+          ],
+          [
+            0.462,
+            0.568
+          ],
+          [
+            0.553,
+            0.564
+          ],
+          [
+            0.645,
+            0.547
+          ],
+          [
+            0.72,
+            0.519
+          ],
+          [
+            0.767,
+            0.486
+          ],
+          [
+            0.783,
+            0.452
+          ],
+          [
+            0.767,
+            0.422
+          ],
+          [
+            0.726,
+            0.401
+          ],
+          [
+            0.666,
+            0.392
+          ],
+          [
+            0.594,
+            0.396
+          ],
+          [
+            0.517,
+            0.414
+          ],
+          [
+            0.444,
+            0.441
+          ],
+          [
+            0.386,
+            0.474
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: inside of the gold ring with a pointed top corner",
+        "color": "white",
+        "points": [
+          [
+            0.33,
+            0.544,
+            1
+          ],
+          [
+            0.49,
+            0.548
+          ],
+          [
+            0.558,
+            0.545
+          ],
+          [
+            0.628,
+            0.532
+          ],
+          [
+            0.686,
+            0.511
+          ],
+          [
+            0.724,
+            0.485
+          ],
+          [
+            0.737,
+            0.458
+          ],
+          [
+            0.727,
+            0.435
+          ],
+          [
+            0.695,
+            0.419
+          ],
+          [
+            0.647,
+            0.412
+          ],
+          [
+            0.59,
+            0.415
+          ],
+          [
+            0.529,
+            0.428
+          ],
+          [
+            0.473,
+            0.45
+          ],
+          [
+            0.429,
+            0.475
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: orange drop over it",
+        "color": "orange",
+        "points": [
+          [
+            0.251,
+            0.568,
+            1
+          ],
+          [
+            0.184,
+            0.605
+          ],
+          [
+            0.164,
+            0.619
+          ],
+          [
+            0.16,
+            0.631
+          ],
+          [
+            0.175,
+            0.64
+          ],
+          [
+            0.207,
+            0.644
+          ],
+          [
+            0.25,
+            0.642
+          ],
+          [
+            0.296,
+            0.635
+          ],
+          [
+            0.339,
+            0.623
+          ],
+          [
+            0.37,
+            0.61
+          ],
+          [
+            0.386,
+            0.596
+          ],
+          [
+            0.385,
+            0.583
+          ],
+          [
+            0.368,
+            0.575
+          ],
+          [
+            0.339,
+            0.571
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: small orange-red ring at the top",
+        "color": "vermilion",
+        "points": [
+          [
+            0.384,
+            0.609,
+            1
+          ],
+          [
+            0.331,
+            0.639
+          ],
+          [
+            0.316,
+            0.651
+          ],
+          [
+            0.316,
+            0.661
+          ],
+          [
+            0.331,
+            0.668
+          ],
+          [
+            0.359,
+            0.671
+          ],
+          [
+            0.396,
+            0.67
+          ],
+          [
+            0.435,
+            0.664
+          ],
+          [
+            0.47,
+            0.655
+          ],
+          [
+            0.495,
+            0.643
+          ],
+          [
+            0.507,
+            0.631
+          ],
+          [
+            0.504,
+            0.621
+          ],
+          [
+            0.488,
+            0.614
+          ],
+          [
+            0.462,
+            0.611
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: inside of the small orange-red ring at top",
+        "color": "white",
+        "points": [
+          [
+            0.394,
+            0.62,
+            1
+          ],
+          [
+            0.36,
+            0.64
+          ],
+          [
+            0.35,
+            0.647
+          ],
+          [
+            0.35,
+            0.654
+          ],
+          [
+            0.36,
+            0.659
+          ],
+          [
+            0.378,
+            0.661
+          ],
+          [
+            0.402,
+            0.66
+          ],
+          [
+            0.427,
+            0.656
+          ],
+          [
+            0.45,
+            0.65
+          ],
+          [
+            0.466,
+            0.642
+          ],
+          [
+            0.474,
+            0.635
+          ],
+          [
+            0.473,
+            0.628
+          ],
+          [
+            0.463,
+            0.623
+          ],
+          [
+            0.445,
+            0.621
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: pink dot under it",
+        "color": "pink",
+        "points": [
+          [
+            0.51,
+            0.591
+          ],
+          [
+            0.516,
+            0.585
+          ],
+          [
+            0.515,
+            0.579
+          ],
+          [
+            0.506,
+            0.575
+          ],
+          [
+            0.493,
+            0.574
+          ],
+          [
+            0.475,
+            0.574
+          ],
+          [
+            0.457,
+            0.578
+          ],
+          [
+            0.44,
+            0.583
+          ],
+          [
+            0.427,
+            0.589
+          ],
+          [
+            0.42,
+            0.596
+          ],
+          [
+            0.421,
+            0.601
+          ],
+          [
+            0.429,
+            0.605
+          ],
+          [
+            0.443,
+            0.607
+          ],
+          [
+            0.461,
+            0.606
+          ],
+          [
+            0.481,
+            0.603
+          ],
+          [
+            0.498,
+            0.598
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: red ring drop",
+        "color": "red",
+        "points": [
+          [
+            0.193,
+            0.466,
+            1
+          ],
+          [
+            0.122,
+            0.508
+          ],
+          [
+            0.099,
+            0.525
+          ],
+          [
+            0.095,
+            0.539
+          ],
+          [
+            0.109,
+            0.549
+          ],
+          [
+            0.141,
+            0.554
+          ],
+          [
+            0.185,
+            0.552
+          ],
+          [
+            0.233,
+            0.543
+          ],
+          [
+            0.277,
+            0.53
+          ],
+          [
+            0.31,
+            0.514
+          ],
+          [
+            0.328,
+            0.498
+          ],
+          [
+            0.328,
+            0.483
+          ],
+          [
+            0.312,
+            0.473
+          ],
+          [
+            0.282,
+            0.469
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: inside of the red ring drop",
+        "color": "white",
+        "points": [
+          [
+            0.2,
+            0.481,
+            1
+          ],
+          [
+            0.152,
+            0.509
+          ],
+          [
+            0.137,
+            0.521
+          ],
+          [
+            0.135,
+            0.53
+          ],
+          [
+            0.144,
+            0.537
+          ],
+          [
+            0.166,
+            0.54
+          ],
+          [
+            0.195,
+            0.539
+          ],
+          [
+            0.227,
+            0.533
+          ],
+          [
+            0.257,
+            0.524
+          ],
+          [
+            0.28,
+            0.513
+          ],
+          [
+            0.292,
+            0.502
+          ],
+          [
+            0.293,
+            0.492
+          ],
+          [
+            0.282,
+            0.485
+          ],
+          [
+            0.262,
+            0.483
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: maroon dot, large",
+        "color": "maroon",
+        "points": [
+          [
+            0.36,
+            0.43
+          ],
+          [
+            0.37,
+            0.419
+          ],
+          [
+            0.37,
+            0.409
+          ],
+          [
+            0.359,
+            0.402
+          ],
+          [
+            0.341,
+            0.399
+          ],
+          [
+            0.316,
+            0.401
+          ],
+          [
+            0.29,
+            0.406
+          ],
+          [
+            0.264,
+            0.415
+          ],
+          [
+            0.244,
+            0.426
+          ],
+          [
+            0.232,
+            0.437
+          ],
+          [
+            0.231,
+            0.447
+          ],
+          [
+            0.241,
+            0.454
+          ],
+          [
+            0.26,
+            0.457
+          ],
+          [
+            0.286,
+            0.456
+          ],
+          [
+            0.315,
+            0.45
+          ],
+          [
+            0.341,
+            0.441
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: maroon dot, middle",
+        "color": "maroon",
+        "points": [
+          [
+            0.386,
+            0.38
+          ],
+          [
+            0.391,
+            0.375
+          ],
+          [
+            0.391,
+            0.369
+          ],
+          [
+            0.386,
+            0.366
+          ],
+          [
+            0.376,
+            0.364
+          ],
+          [
+            0.364,
+            0.365
+          ],
+          [
+            0.351,
+            0.368
+          ],
+          [
+            0.338,
+            0.373
+          ],
+          [
+            0.328,
+            0.378
+          ],
+          [
+            0.323,
+            0.384
+          ],
+          [
+            0.323,
+            0.389
+          ],
+          [
+            0.328,
+            0.393
+          ],
+          [
+            0.338,
+            0.394
+          ],
+          [
+            0.351,
+            0.394
+          ],
+          [
+            0.364,
+            0.391
+          ],
+          [
+            0.377,
+            0.386
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: maroon dot, small",
+        "color": "maroon",
+        "points": [
+          [
+            0.378,
+            0.345
+          ],
+          [
+            0.382,
+            0.341
+          ],
+          [
+            0.382,
+            0.338
+          ],
+          [
+            0.378,
+            0.335
+          ],
+          [
+            0.372,
+            0.334
+          ],
+          [
+            0.363,
+            0.334
+          ],
+          [
+            0.354,
+            0.336
+          ],
+          [
+            0.346,
+            0.34
+          ],
+          [
+            0.339,
+            0.344
+          ],
+          [
+            0.336,
+            0.348
+          ],
+          [
+            0.336,
+            0.351
+          ],
+          [
+            0.339,
+            0.354
+          ],
+          [
+            0.346,
+            0.355
+          ],
+          [
+            0.354,
+            0.355
+          ],
+          [
+            0.364,
+            0.353
+          ],
+          [
+            0.372,
+            0.349
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: periwinkle dot",
+        "color": "periwinkle",
+        "points": [
+          [
+            0.144,
+            0.483
+          ],
+          [
+            0.158,
+            0.472
+          ],
+          [
+            0.16,
+            0.463
+          ],
+          [
+            0.151,
+            0.456
+          ],
+          [
+            0.132,
+            0.453
+          ],
+          [
+            0.105,
+            0.454
+          ],
+          [
+            0.076,
+            0.46
+          ],
+          [
+            0.046,
+            0.469
+          ],
+          [
+            0.022,
+            0.479
+          ],
+          [
+            0.006,
+            0.491
+          ],
+          [
+            0.001,
+            0.5
+          ],
+          [
+            0.01,
+            0.507
+          ],
+          [
+            0.03,
+            0.51
+          ],
+          [
+            0.058,
+            0.509
+          ],
+          [
+            0.09,
+            0.503
+          ],
+          [
+            0.12,
+            0.494
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: cyan ring drop",
+        "color": "cyan",
+        "points": [
+          [
+            0.168,
+            0.323,
+            1
+          ],
+          [
+            0.091,
+            0.376
+          ],
+          [
+            0.066,
+            0.396
+          ],
+          [
+            0.06,
+            0.414
+          ],
+          [
+            0.075,
+            0.427
+          ],
+          [
+            0.109,
+            0.433
+          ],
+          [
+            0.156,
+            0.43
+          ],
+          [
+            0.208,
+            0.42
+          ],
+          [
+            0.256,
+            0.403
+          ],
+          [
+            0.292,
+            0.383
+          ],
+          [
+            0.311,
+            0.363
+          ],
+          [
+            0.311,
+            0.345
+          ],
+          [
+            0.295,
+            0.332
+          ],
+          [
+            0.263,
+            0.326
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: inside of the cyan ring drop",
+        "color": "white",
+        "points": [
+          [
+            0.175,
+            0.341,
+            1
+          ],
+          [
+            0.122,
+            0.377
+          ],
+          [
+            0.106,
+            0.391
+          ],
+          [
+            0.103,
+            0.404
+          ],
+          [
+            0.113,
+            0.412
+          ],
+          [
+            0.136,
+            0.416
+          ],
+          [
+            0.168,
+            0.414
+          ],
+          [
+            0.203,
+            0.407
+          ],
+          [
+            0.235,
+            0.396
+          ],
+          [
+            0.26,
+            0.382
+          ],
+          [
+            0.273,
+            0.368
+          ],
+          [
+            0.274,
+            0.356
+          ],
+          [
+            0.263,
+            0.347
+          ],
+          [
+            0.241,
+            0.343
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: blue dot",
+        "color": "blue",
+        "points": [
+          [
+            0.118,
+            0.34
+          ],
+          [
+            0.127,
+            0.332
+          ],
+          [
+            0.129,
+            0.325
+          ],
+          [
+            0.123,
+            0.319
+          ],
+          [
+            0.111,
+            0.317
+          ],
+          [
+            0.094,
+            0.318
+          ],
+          [
+            0.075,
+            0.322
+          ],
+          [
+            0.057,
+            0.329
+          ],
+          [
+            0.042,
+            0.337
+          ],
+          [
+            0.032,
+            0.345
+          ],
+          [
+            0.029,
+            0.353
+          ],
+          [
+            0.035,
+            0.358
+          ],
+          [
+            0.047,
+            0.36
+          ],
+          [
+            0.065,
+            0.359
+          ],
+          [
+            0.084,
+            0.355
+          ],
+          [
+            0.103,
+            0.348
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: pale blue-grey drop",
+        "color": "paleBlue",
+        "points": [
+          [
+            0.176,
+            0.313,
+            1
+          ],
+          [
+            0.231,
+            0.271
+          ],
+          [
+            0.246,
+            0.255
+          ],
+          [
+            0.248,
+            0.24
+          ],
+          [
+            0.238,
+            0.23
+          ],
+          [
+            0.216,
+            0.226
+          ],
+          [
+            0.186,
+            0.228
+          ],
+          [
+            0.151,
+            0.236
+          ],
+          [
+            0.117,
+            0.249
+          ],
+          [
+            0.088,
+            0.265
+          ],
+          [
+            0.071,
+            0.282
+          ],
+          [
+            0.067,
+            0.296
+          ],
+          [
+            0.077,
+            0.306
+          ],
+          [
+            0.101,
+            0.311
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: teal drop",
+        "color": "teal",
+        "points": [
+          [
+            0.177,
+            0.317,
+            1
+          ],
+          [
+            0.236,
+            0.319
+          ],
+          [
+            0.262,
+            0.317
+          ],
+          [
+            0.29,
+            0.311
+          ],
+          [
+            0.316,
+            0.301
+          ],
+          [
+            0.336,
+            0.288
+          ],
+          [
+            0.346,
+            0.275
+          ],
+          [
+            0.346,
+            0.264
+          ],
+          [
+            0.336,
+            0.256
+          ],
+          [
+            0.318,
+            0.252
+          ],
+          [
+            0.294,
+            0.254
+          ],
+          [
+            0.267,
+            0.26
+          ],
+          [
+            0.241,
+            0.271
+          ],
+          [
+            0.221,
+            0.283
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: grey ring",
+        "color": "paleBlue",
+        "points": [
+          [
+            0.267,
+            0.197
+          ],
+          [
+            0.273,
+            0.188
+          ],
+          [
+            0.273,
+            0.18
+          ],
+          [
+            0.265,
+            0.174
+          ],
+          [
+            0.253,
+            0.171
+          ],
+          [
+            0.237,
+            0.173
+          ],
+          [
+            0.219,
+            0.177
+          ],
+          [
+            0.203,
+            0.185
+          ],
+          [
+            0.191,
+            0.194
+          ],
+          [
+            0.184,
+            0.203
+          ],
+          [
+            0.181,
+            0.212
+          ],
+          [
+            0.186,
+            0.217
+          ],
+          [
+            0.198,
+            0.22
+          ],
+          [
+            0.216,
+            0.219
+          ],
+          [
+            0.235,
+            0.214
+          ],
+          [
+            0.254,
+            0.207
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: inside of the grey ring",
+        "color": "white",
+        "points": [
+          [
+            0.253,
+            0.197
+          ],
+          [
+            0.257,
+            0.191
+          ],
+          [
+            0.256,
+            0.186
+          ],
+          [
+            0.252,
+            0.182
+          ],
+          [
+            0.244,
+            0.181
+          ],
+          [
+            0.234,
+            0.181
+          ],
+          [
+            0.223,
+            0.184
+          ],
+          [
+            0.213,
+            0.189
+          ],
+          [
+            0.205,
+            0.195
+          ],
+          [
+            0.201,
+            0.201
+          ],
+          [
+            0.2,
+            0.206
+          ],
+          [
+            0.203,
+            0.209
+          ],
+          [
+            0.211,
+            0.211
+          ],
+          [
+            0.221,
+            0.21
+          ],
+          [
+            0.233,
+            0.207
+          ],
+          [
+            0.245,
+            0.202
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: bronze dot",
+        "color": "bronze",
+        "points": [
+          [
+            0.139,
+            0.189
+          ],
+          [
+            0.148,
+            0.177
+          ],
+          [
+            0.148,
+            0.168
+          ],
+          [
+            0.14,
+            0.161
+          ],
+          [
+            0.126,
+            0.158
+          ],
+          [
+            0.107,
+            0.159
+          ],
+          [
+            0.085,
+            0.165
+          ],
+          [
+            0.066,
+            0.174
+          ],
+          [
+            0.05,
+            0.185
+          ],
+          [
+            0.041,
+            0.196
+          ],
+          [
+            0.038,
+            0.205
+          ],
+          [
+            0.043,
+            0.212
+          ],
+          [
+            0.057,
+            0.215
+          ],
+          [
+            0.078,
+            0.214
+          ],
+          [
+            0.102,
+            0.208
+          ],
+          [
+            0.124,
+            0.199
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: green ring drop at the bottom",
+        "color": "green",
+        "points": [
+          [
+            0.229,
+            0.135,
+            1
+          ],
+          [
+            0.274,
+            0.137
+          ],
+          [
+            0.294,
+            0.136
+          ],
+          [
+            0.315,
+            0.13
+          ],
+          [
+            0.335,
+            0.121
+          ],
+          [
+            0.35,
+            0.109
+          ],
+          [
+            0.358,
+            0.097
+          ],
+          [
+            0.358,
+            0.087
+          ],
+          [
+            0.35,
+            0.08
+          ],
+          [
+            0.336,
+            0.077
+          ],
+          [
+            0.317,
+            0.078
+          ],
+          [
+            0.296,
+            0.084
+          ],
+          [
+            0.277,
+            0.094
+          ],
+          [
+            0.262,
+            0.105
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: inside of the green ring drop at bottom",
+        "color": "white",
+        "points": [
+          [
+            0.256,
+            0.125,
+            1
+          ],
+          [
+            0.285,
+            0.127
+          ],
+          [
+            0.298,
+            0.126
+          ],
+          [
+            0.312,
+            0.122
+          ],
+          [
+            0.325,
+            0.116
+          ],
+          [
+            0.334,
+            0.108
+          ],
+          [
+            0.34,
+            0.101
+          ],
+          [
+            0.34,
+            0.094
+          ],
+          [
+            0.335,
+            0.089
+          ],
+          [
+            0.325,
+            0.087
+          ],
+          [
+            0.313,
+            0.088
+          ],
+          [
+            0.3,
+            0.092
+          ],
+          [
+            0.287,
+            0.098
+          ],
+          [
+            0.277,
+            0.106
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: small green ring toward the trailing edge",
+        "color": "green",
+        "points": [
+          [
+            0.891,
+            0.523
+          ],
+          [
+            0.894,
+            0.514
+          ],
+          [
+            0.888,
+            0.506
+          ],
+          [
+            0.875,
+            0.501
+          ],
+          [
+            0.857,
+            0.498
+          ],
+          [
+            0.836,
+            0.499
+          ],
+          [
+            0.815,
+            0.504
+          ],
+          [
+            0.798,
+            0.511
+          ],
+          [
+            0.786,
+            0.52
+          ],
+          [
+            0.782,
+            0.528
+          ],
+          [
+            0.786,
+            0.536
+          ],
+          [
+            0.799,
+            0.542
+          ],
+          [
+            0.818,
+            0.544
+          ],
+          [
+            0.84,
+            0.543
+          ],
+          [
+            0.862,
+            0.538
+          ],
+          [
+            0.88,
+            0.531
+          ]
+        ],
+        "smooth": true
+      },
+      {
+        "name": "tail mark: inside of the small green ring toward trailing edge",
+        "color": "white",
+        "points": [
+          [
+            0.873,
+            0.522
+          ],
+          [
+            0.875,
+            0.516
+          ],
+          [
+            0.872,
+            0.511
+          ],
+          [
+            0.863,
+            0.508
+          ],
+          [
+            0.851,
+            0.506
+          ],
+          [
+            0.837,
+            0.507
+          ],
+          [
+            0.823,
+            0.51
+          ],
+          [
+            0.811,
+            0.514
+          ],
+          [
+            0.803,
+            0.52
+          ],
+          [
+            0.801,
+            0.526
+          ],
+          [
+            0.804,
+            0.531
+          ],
+          [
+            0.812,
+            0.535
+          ],
+          [
+            0.825,
+            0.536
+          ],
+          [
+            0.839,
+            0.536
+          ],
+          [
+            0.854,
+            0.533
+          ],
+          [
+            0.866,
+            0.528
+          ]
+        ],
+        "smooth": true
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "nacelle",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "titles": [
+    {
+      "text": "Bahamasair",
+      "place": "fuselage",
+      "at": [
+        0.193,
+        0.3
+      ],
+      "height": 0.371,
+      "length": 0.203,
+      "color": "titleBlue",
+      "parts": [
+        {
+          "text": "Bahamas",
+          "color": "titleBlue"
+        },
+        {
+          "text": "air",
+          "color": "titleOrange"
+        }
+      ],
+      "style": "A soft, bold serif with bracketed serifs, capital B then lowercase, over the forward windows from just behind the forward door: 'Bahamas' in blue, 'air' in orange.",
+      "type": {
+        "similar": [
+          "Souvenir Demi",
+          "ITC Souvenir Bold",
+          "Cooper Std Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed",
+        "xHeight": 0.7
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "text": "BAHAMASAIR.COM",
+      "place": "engines",
+      "at": [
+        0.22,
+        0.22
+      ],
+      "height": 0.13,
+      "length": 0.42,
+      "color": "white",
+      "style": "Small white sans capitals across the upper middle of each nacelle.",
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "logos": [
+    {
+      "mark": "BHS/dots",
+      "place": "fin",
+      "at": [
+        0.55,
+        0.45
+      ],
+      "height": 0.62,
+      "colors": [
+        "gold",
+        "orange",
+        "red",
+        "maroon",
+        "cyan",
+        "blue",
+        "teal",
+        "green"
+      ],
+      "description": "The tail mark: a trail of coloured dots, rings and drops rising diagonally across the white fin to a large gold ring near the trailing edge. Its pieces are drawn as the fin's areas.",
+      "reference": "https://commons.wikimedia.org/wiki/File:C6-BFA_B737-700,_Bahamasair,_Fort_Lauderdale_02-20-26_(55148441999).jpg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "BHS/dots",
+      "place": "winglets",
+      "at": [
+        0.5,
+        0.6
+      ],
+      "height": 0.3,
+      "colors": [
+        "gold",
+        "red",
+        "cyan",
+        "teal"
+      ],
+      "description": "The tail mark small on the outer face of each winglet.",
+      "reference": "https://commons.wikimedia.org/wiki/File:C6-BFA_B737-700,_Bahamasair,_Fort_Lauderdale_02-20-26_(55148441999).jpg",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "types": {
+    "AT76": {
+      "note": "The ATR 72-600s carry no title on the fuselage's left side (C6-BFQ, 2017), only 'www.bahamasair.com' on the nacelles. The nacelle address is placed by eye from that photo, not measured; the tail mark is the 737's, not refitted to the ATR's fin.",
+      "confidence": "low",
+      "sourceRefs": [
+        4
+      ],
+      "titles": [
+        {
+          "text": "www.bahamasair.com",
+          "place": "engines",
+          "at": [
+            0.12,
+            0.25
+          ],
+          "height": 0.16,
+          "length": 0.55,
+          "color": "white",
+          "style": "Small white lowercase web address along the upper middle of each nacelle.",
+          "type": {
+            "similar": [
+              "Helvetica Neue",
+              "Arial"
+            ],
+            "weight": 600,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "lower"
+          },
+          "confidence": "low",
+          "sourceRefs": [
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "notes": "Measured on C6-BFA (right side, 2026) flipped nose-left and fitted to shapes/B737.json. Only its right side was found: the left is drawn as the mirror (mirrored: true) with the title over the same stretch. The tail mark's pieces are drawn as circles, rings and drops at their measured places and sizes, not traced; no open file of the mark was found, so its shapes are approximate. The ATR 72-600s (C6-BFR 2021, C6-BFW, from below; C6-BFQ 2017, left side) show the same blue belly reaching about halfway up the sides and blue nacelles. They're drawn from this through the landmarks without the fuselage title (types: AT76); their tail mark sits larger and higher on the ATR's fin and isn't refitted. Not drawn: the registration, the small Bahamas flag and 'THE BAHAMAS' tourism sticker behind the wing, and the 'Boeing 737-7B6' badge.",
+  "history": "New 2026-12-21. Bahamasair's scheme on its 737-700s and ATR 72-600s."
+}

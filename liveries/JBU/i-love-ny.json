@@ -1,0 +1,616 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "i-love-ny",
+  "airline": "JBU",
+  "name": "I ♥ Blue York (I LOVE NY)",
+  "kind": "special",
+  "confidence": "medium",
+  "drawnOn": "A320",
+  "from": "2011-02",
+  "commemorates": "JetBlue's co-branding with New York State's I LOVE NEW YORK tourism campaign (Empire State Development), unveiled 2011-02-08.",
+  "description": "Fuselage: white, 'jetBlue' in navy over the forward windows. Tail: white fin carrying the I LOVE NEW YORK logo and the jetBlue wordmark interlocked across the fin and the aft fuselage: a black typewriter-serif 'I', a big red heart and 'NY', the whole logo turned about 35 degrees clockwise, with 'jet' and 'Blue' in large navy lower case running up the tail at about 55 degrees through it ('jet' on the fuselage ahead of the fin root, 'Blue' up the fin to the tip). The right side shows the same picture unreversed, so the logo reads on both sides; there the I LOVE NY letters stand in front and 'Blue' is cut by the leading edge. Engines royal blue with a small 'jetBlue' and I-heart-NY in white and red.",
+  "sources": [
+    {
+      "url": "https://www.prnewswire.com/news-releases/jetblue-airways-introduces-i-heart-blue-york-the-first-aircraft-livery-featuring-the-carriers-co-branded-i-love-new-york-logo-in-partnership-with-empire-state-development-115576184.html",
+      "title": "JetBlue press release: 'I Heart Blue York' (2011-02-08)",
+      "accessed": "2026-12-21",
+      "note": "The co-branded logo, designed with Milton Glaser; JetBlue's logo more prominent on the left side, I LOVE NEW YORK on the right."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N586JB_JetBlue_Airways_Airbus_A320-232_C_N_2160_%22I_Love_Blue_York%22_(6458294777).jpg",
+      "title": "N586JB JetBlue Airways Airbus A320-232 C N 2160 \"I Love Blue York\" (6458294777).jpg (CC BY-SA 4.0)",
+      "accessed": "2026-12-21",
+      "note": "Left side at Las Vegas, 2011-12-03, level: the tail fitted to shapes/A320.json from tail landmarks only (tail cone, fin tip, fin root, aft door; within 14 px). The fin art and the 'jet' and 'NY' lettering measured on it. The photo's forward fuselage doesn't fit the shape (lens or stitching distortion), so the fuselage title isn't measured on it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N586JB_JetBlue_Airways_2004_Airbus_A320-232_C-N_2160_%22I_Love_Blue_York%22_(34474560384).jpg",
+      "title": "N586JB JetBlue Airways 2004 Airbus A320-232 C-N 2160 \"I Love Blue York\" (34474560384).jpg (CC BY-SA 2.0)",
+      "accessed": "2026-12-21",
+      "note": "Right side climbing out of Las Vegas, 2017-05-19: the same picture unreversed (the 'I' at the trailing edge, 'NY' low ahead of the fin root, 'jet' aft)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N586JB_I_Heart_Blue_York_FLL_JTPI_5093_(44747245390).jpg",
+      "title": "N586JB I Heart Blue York FLL JTPI 5093 (44747245390).jpg (CC BY-SA 2.0)",
+      "accessed": "2026-12-21",
+      "note": "2019-01-01, Fort Lauderdale: unchanged; royal blue engines with the small logo."
+    },
+    {
+      "url": "https://flightaware.com/photos/view/6026127-2ceabf8b1507d69bf4a0143f441333277688bf9d",
+      "title": "FlightAware photo, evidence only",
+      "accessed": "2026-12-21",
+      "note": "Submitted 2026-10-07: N586JB still in the scheme, left side."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N586JB_A320_Jetblue_ILOVENY_(5661656438).jpg",
+      "title": "N586JB A320 Jetblue ILOVENY (5661656438).jpg (CC BY-SA 2.0)",
+      "accessed": "2026-12-21",
+      "note": "2011-03-21: newly painted."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#EEF0F3",
+      "official": false
+    },
+    "navy": {
+      "hex": "#14275A",
+      "official": false,
+      "name": "jetBlue navy"
+    },
+    "black": {
+      "hex": "#1A1C20",
+      "official": false,
+      "name": "the logo's black"
+    },
+    "heartRed": {
+      "hex": "#E8301E",
+      "official": false,
+      "name": "the I LOVE NY heart"
+    },
+    "royalBlue": {
+      "hex": "#2A3A9E",
+      "official": false,
+      "name": "engine blue"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false,
+      "name": "polished inlet lip"
+    },
+    "flagRed": {
+      "hex": "#B22234",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      2,
+      3,
+      4
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "rudder": "white",
+    "mirrored": false,
+    "areas": [
+      {
+        "name": "the red heart",
+        "color": "heartRed",
+        "smooth": true,
+        "points": [
+          [
+            0.475,
+            0.026,
+            1
+          ],
+          [
+            0.408,
+            0.106
+          ],
+          [
+            0.36,
+            0.175
+          ],
+          [
+            0.328,
+            0.239
+          ],
+          [
+            0.337,
+            0.279
+          ],
+          [
+            0.382,
+            0.292
+          ],
+          [
+            0.434,
+            0.283
+          ],
+          [
+            0.479,
+            0.261
+          ],
+          [
+            0.506,
+            0.237,
+            1
+          ],
+          [
+            0.547,
+            0.229
+          ],
+          [
+            0.606,
+            0.213
+          ],
+          [
+            0.658,
+            0.18
+          ],
+          [
+            0.691,
+            0.141
+          ],
+          [
+            0.699,
+            0.096
+          ],
+          [
+            0.679,
+            0.061
+          ],
+          [
+            0.628,
+            0.036
+          ],
+          [
+            0.561,
+            0.025
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2
+        ],
+        "side": "left"
+      },
+      {
+        "name": "the red heart (right side)",
+        "color": "heartRed",
+        "smooth": true,
+        "points": [
+          [
+            0.263,
+            0.026,
+            1
+          ],
+          [
+            0.291,
+            0.106
+          ],
+          [
+            0.335,
+            0.175
+          ],
+          [
+            0.4,
+            0.239
+          ],
+          [
+            0.476,
+            0.279
+          ],
+          [
+            0.544,
+            0.292
+          ],
+          [
+            0.58,
+            0.283
+          ],
+          [
+            0.587,
+            0.261
+          ],
+          [
+            0.575,
+            0.237,
+            1
+          ],
+          [
+            0.603,
+            0.229
+          ],
+          [
+            0.637,
+            0.213
+          ],
+          [
+            0.641,
+            0.18
+          ],
+          [
+            0.619,
+            0.141
+          ],
+          [
+            0.569,
+            0.096
+          ],
+          [
+            0.507,
+            0.061
+          ],
+          [
+            0.427,
+            0.036
+          ],
+          [
+            0.348,
+            0.025
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          2
+        ],
+        "side": "right"
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      2,
+      3
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "royalBlue",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      2,
+      4
+    ]
+  },
+  "logos": [
+    {
+      "mark": "JBU/i-love-ny",
+      "place": "fin",
+      "at": [
+        0.5,
+        0.16
+      ],
+      "height": 0.6,
+      "colors": [
+        "black",
+        "heartRed"
+      ],
+      "description": "The I LOVE NEW YORK logo (Milton Glaser's 'I', heart, 'NY'), turned about 35 degrees clockwise across the fin's lower half and the aft fuselage. Its letters and heart are drawn here as titles and an area: this entry only names it.",
+      "reference": "https://en.wikipedia.org/wiki/I_Love_New_York",
+      "licensed": "New York State (Empire State Development)",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "jetBlue",
+      "place": "fuselage",
+      "at": [
+        0.174,
+        0.0
+      ],
+      "height": 0.76,
+      "length": 0.182,
+      "color": "navy",
+      "style": "The jetBlue wordmark in navy over the forward windows (placed as on JBU/standard: this jet's photos show it the same).",
+      "confidence": "medium",
+      "sourceRefs": [
+        2,
+        4
+      ],
+      "type": {
+        "similar": [
+          "Gotham Rounded Bold",
+          "VAG Rounded Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.72
+      }
+    },
+    {
+      "text": "I",
+      "place": "fin",
+      "at": [
+        0.125,
+        0.217
+      ],
+      "height": 0.264,
+      "rotationDeg": -34,
+      "color": "black",
+      "style": "A heavy typewriter-serif capital (the I LOVE NY logo's), turned about 35 degrees clockwise, low on the fin's leading half.",
+      "confidence": "medium",
+      "sourceRefs": [
+        2
+      ],
+      "type": {
+        "similar": [
+          "American Typewriter Bold",
+          "Rockwell Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "side": "left"
+    },
+    {
+      "text": "I",
+      "place": "fin",
+      "at": [
+        0.707,
+        0.148
+      ],
+      "height": 0.264,
+      "rotationDeg": 34,
+      "color": "black",
+      "style": "The 'I' on the right side, where the picture is unreversed: toward the trailing edge, turned the other way.",
+      "confidence": "low",
+      "sourceRefs": [
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "American Typewriter Bold",
+          "Rockwell Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "side": "right"
+    },
+    {
+      "text": "Blue",
+      "place": "fin",
+      "at": [
+        0.704,
+        0.175
+      ],
+      "height": 0.22,
+      "length": 0.66,
+      "rotationDeg": 55,
+      "color": "navy",
+      "style": "Large navy jetBlue lower case with its capital B, running up the fin from the heart to the tip at about 55 degrees.",
+      "confidence": "medium",
+      "sourceRefs": [
+        2
+      ],
+      "type": {
+        "similar": [
+          "Gotham Rounded Bold",
+          "VAG Rounded Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.72
+      },
+      "side": "left"
+    },
+    {
+      "text": "Blue",
+      "place": "fin",
+      "at": [
+        -0.72,
+        0.639
+      ],
+      "height": 0.22,
+      "length": 0.83,
+      "rotationDeg": -55,
+      "color": "navy",
+      "style": "'Blue' on the right side, the picture unreversed: it runs from above the heart up and forward off the leading edge, so only 'Bl' shows.",
+      "confidence": "low",
+      "sourceRefs": [
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Gotham Rounded Bold",
+          "VAG Rounded Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.72
+      },
+      "side": "right"
+    },
+    {
+      "text": "jet",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.841,
+        0.024
+      ],
+      "height": 0.64,
+      "length": 0.049,
+      "rotationDeg": 39,
+      "color": "navy",
+      "style": "Large navy jetBlue lower case on the aft fuselage ahead of the fin root, rising toward the heart.",
+      "confidence": "medium",
+      "sourceRefs": [
+        2
+      ],
+      "type": {
+        "similar": [
+          "Gotham Rounded Bold",
+          "VAG Rounded Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.72
+      }
+    },
+    {
+      "text": "NY",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.885,
+        0.654
+      ],
+      "height": 0.77,
+      "length": 0.079,
+      "rotationDeg": -30,
+      "color": "black",
+      "style": "The logo's 'NY' in black typewriter serif, falling aft across the fin root, the stabilizer's root and the tail cone.",
+      "confidence": "low",
+      "sourceRefs": [
+        2
+      ],
+      "type": {
+        "similar": [
+          "American Typewriter Bold",
+          "Rockwell Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "NY",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.815,
+        0.1
+      ],
+      "height": 0.77,
+      "length": 0.079,
+      "rotationDeg": 30,
+      "color": "black",
+      "style": "The logo's 'NY' on the right side: the left side's picture unreversed, so it sits low ahead of the fin root.",
+      "confidence": "low",
+      "sourceRefs": [
+        3
+      ],
+      "type": {
+        "similar": [
+          "American Typewriter Bold",
+          "Rockwell Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "jet",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.889,
+        0.68
+      ],
+      "height": 0.64,
+      "length": 0.049,
+      "rotationDeg": -39,
+      "color": "navy",
+      "style": "'jet' on the right side: the left side's picture unreversed, so it falls aft below the fin.",
+      "confidence": "low",
+      "sourceRefs": [
+        3
+      ],
+      "type": {
+        "similar": [
+          "Gotham Rounded Bold",
+          "VAG Rounded Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.72
+      }
+    },
+    {
+      "text": "jetBlue",
+      "place": "engines",
+      "at": [
+        0.43,
+        0.0
+      ],
+      "height": 0.25,
+      "length": 0.36,
+      "color": "white",
+      "style": "A small white 'jetBlue' with a red heart along the cowling (the engine's mini I-heart-NY not drawn).",
+      "confidence": "medium",
+      "sourceRefs": [
+        4
+      ],
+      "type": {
+        "similar": [
+          "Gotham Rounded Bold",
+          "VAG Rounded Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.72
+      }
+    }
+  ],
+  "notes": "The tail is measured on N586JB's left side (2011-12-03), its fit taken from tail landmarks only; the right side is the same picture unreversed (fin `mirrored` false) and its lettering is placed by reflecting the left side's in metres about the heart's middle (33.2 m back), which runs 'Blue' off the leading edge as the photo shows, checked by eye against the 2017 right-side photo (low confidence). The fuselage 'jetBlue' is placed as on JBU/standard because this photo's forward fuselage is distorted. The I LOVE NY logo is New York State's: its letters and heart are drawn as lettering and a simple shape, and the logo entry carries `licensed`. The name 'I ♥ Blue York' under the cockpit, the small logos on the engines and the registration aren't drawn. Still worn: a photo submitted 2026-10-07. The right side's heart is the left's flipped about its own centre, so the picture reads unreversed (one shared outline drew a mirror heart, sheared by the fin's sweep)."
+}

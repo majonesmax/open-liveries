@@ -1,0 +1,934 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "brooklyn-nets",
+  "airline": "JBU",
+  "name": "Brooklyn Nets (BK Blue)",
+  "kind": "special",
+  "confidence": "medium",
+  "drawnOn": "A320",
+  "from": "2018",
+  "commemorates": "JetBlue's partnership with the Brooklyn Nets (official airline), unveiled 2018-11-01.",
+  "description": "Fuselage: white ahead, black behind a straight diagonal that rises from the lower side under the wing root to the crown just ahead of the aft door; the belly black nose to tail. A grey Brooklyn skyline (the Barclays Center roof among the towers) runs along the lower forward fuselage from the nose to the engine. Titles: 'jetBlue' in black over the forward windows; 'BROOKLYN' in white distressed stencil capitals on the black under the rear windows; 'Spread Love' in pale cream script along the lower left side and belly. Tail: black fin with the Nets' roundel in white: a thin ring, 'NETS' in tall condensed capitals across its upper part and a white basketball with a black 'B' below. Engines black with 'jetblue.com' in white.",
+  "sources": [
+    {
+      "url": "https://airlinegeeks.com/2018/11/02/jetblue-unveils-brooklyn-nets-special-livery/",
+      "title": "AirlineGeeks: JetBlue Unveils Brooklyn Nets Special Livery (2018-11-02)",
+      "accessed": "2026-12-21",
+      "note": "Unveiled 2018-11-01 on N633JB 'BK Blue'."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N_2671_%22BK_Blue%22_%22Brooklyn_Net%22_Spread_Love.jpg",
+      "title": "N 2671 \"BK Blue\" \"Brooklyn Net\" Spread Love.jpg (CC BY-SA 2.0)",
+      "accessed": "2026-12-21",
+      "note": "N633JB left side taxiing, 2021-01-04, level and side-on: fitted to shapes/A320.json (nose, tail, fin tip, both doors; within 7 px, camera level). Everything measured on it but the skyline's towers and the belly script."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_(Brooklyn_Nets_Livery),_N633JB,_Airbus_A320-232_(49593711017).jpg",
+      "title": "JetBlue Airways (Brooklyn Nets Livery), N633JB, Airbus A320-232 (49593711017).jpg (CC BY-SA 2.0)",
+      "accessed": "2026-12-21",
+      "note": "Left side from below on approach, 2019-07-19: fitted to shapes/A320.json (camera 19 degrees below). The skyline's towers traced off it (their heights corrected to the level photo's band), the 'Spread Love' belly script read off it; the fin roundel and titles agree with the level photo within 0.02."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:N633JB_-_KHPN_-_10-5-23.jpg",
+      "title": "N633JB - KHPN - 10-5-23.jpg (CC BY-SA 4.0)",
+      "accessed": "2026-12-21",
+      "note": "Left side landing at White Plains, 2023-05-10: the same scheme (the newest open photo)."
+    },
+    {
+      "url": "https://flightaware.com/photos/view/308507-ce239dbf677120278c33bbe1dcc4c198ed44bb72",
+      "title": "FlightAware photo, evidence only",
+      "accessed": "2026-12-21",
+      "note": "Submitted 2026-12-20: N633JB still in the Nets scheme, left side."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#EEF0F3",
+      "official": false
+    },
+    "black": {
+      "hex": "#16181C",
+      "official": false,
+      "name": "Nets black"
+    },
+    "skyline": {
+      "hex": "#8C9195",
+      "official": false,
+      "name": "skyline grey"
+    },
+    "cream": {
+      "hex": "#CDC4A2",
+      "official": false,
+      "name": "'Spread Love' script"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false,
+      "name": "polished inlet lip"
+    },
+    "flagRed": {
+      "hex": "#B22234",
+      "official": false
+    },
+    "navy": {
+      "hex": "#14275A",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "the grey skyline along the lower forward fuselage (towers simplified to blocks)",
+        "color": "skyline",
+        "points": [
+          [
+            0.018,
+            -1,
+            1
+          ],
+          [
+            0.018,
+            -0.729,
+            1
+          ],
+          [
+            0.04,
+            -0.594,
+            1
+          ],
+          [
+            0.04,
+            -0.442,
+            1
+          ],
+          [
+            0.048,
+            -0.458,
+            1
+          ],
+          [
+            0.048,
+            -0.513,
+            1
+          ],
+          [
+            0.061,
+            -0.514,
+            1
+          ],
+          [
+            0.061,
+            -0.363,
+            1
+          ],
+          [
+            0.067,
+            -0.367,
+            1
+          ],
+          [
+            0.066,
+            -0.512,
+            1
+          ],
+          [
+            0.083,
+            -0.505,
+            1
+          ],
+          [
+            0.084,
+            -0.412,
+            1
+          ],
+          [
+            0.091,
+            -0.413,
+            1
+          ],
+          [
+            0.09,
+            -0.503,
+            1
+          ],
+          [
+            0.093,
+            -0.502,
+            1
+          ],
+          [
+            0.094,
+            -0.328,
+            1
+          ],
+          [
+            0.103,
+            -0.332,
+            1
+          ],
+          [
+            0.103,
+            -0.285,
+            1
+          ],
+          [
+            0.117,
+            -0.293,
+            1
+          ],
+          [
+            0.116,
+            -0.503,
+            1
+          ],
+          [
+            0.124,
+            -0.504,
+            1
+          ],
+          [
+            0.125,
+            -0.387,
+            1
+          ],
+          [
+            0.134,
+            -0.388,
+            1
+          ],
+          [
+            0.134,
+            -0.504,
+            1
+          ],
+          [
+            0.153,
+            -0.503,
+            1
+          ],
+          [
+            0.154,
+            -0.3,
+            1
+          ],
+          [
+            0.163,
+            -0.299,
+            1
+          ],
+          [
+            0.163,
+            -0.354,
+            1
+          ],
+          [
+            0.185,
+            -0.349,
+            1
+          ],
+          [
+            0.186,
+            -0.294,
+            1
+          ],
+          [
+            0.212,
+            -0.288,
+            1
+          ],
+          [
+            0.211,
+            -0.488,
+            1
+          ],
+          [
+            0.218,
+            -0.486,
+            1
+          ],
+          [
+            0.219,
+            -0.243,
+            1
+          ],
+          [
+            0.224,
+            -0.241,
+            1
+          ],
+          [
+            0.223,
+            -0.373,
+            1
+          ],
+          [
+            0.232,
+            -0.37,
+            1
+          ],
+          [
+            0.232,
+            -0.316,
+            1
+          ],
+          [
+            0.242,
+            -0.313,
+            1
+          ],
+          [
+            0.242,
+            -0.39,
+            1
+          ],
+          [
+            0.251,
+            -0.388,
+            1
+          ],
+          [
+            0.25,
+            -0.477,
+            1
+          ],
+          [
+            0.252,
+            -0.476,
+            1
+          ],
+          [
+            0.253,
+            -0.311,
+            1
+          ],
+          [
+            0.261,
+            -0.309,
+            1
+          ],
+          [
+            0.261,
+            -0.385,
+            1
+          ],
+          [
+            0.278,
+            -0.381,
+            1
+          ],
+          [
+            0.278,
+            -0.337,
+            1
+          ],
+          [
+            0.291,
+            -0.334,
+            1
+          ],
+          [
+            0.291,
+            -0.367,
+            1
+          ],
+          [
+            0.314,
+            -0.362,
+            1
+          ],
+          [
+            0.313,
+            -0.461,
+            1
+          ],
+          [
+            0.338,
+            -0.455,
+            1
+          ],
+          [
+            0.4,
+            -0.455,
+            1
+          ],
+          [
+            0.4,
+            -1,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "the black belly and aft fuselage behind the diagonal",
+        "color": "black",
+        "points": [
+          [
+            0.03,
+            -1,
+            1
+          ],
+          [
+            0.037,
+            -0.8
+          ],
+          [
+            0.0655,
+            -0.764
+          ],
+          [
+            0.136,
+            -0.668
+          ],
+          [
+            0.206,
+            -0.648
+          ],
+          [
+            0.305,
+            -0.62
+          ],
+          [
+            0.4115,
+            -0.595,
+            1
+          ],
+          [
+            0.5933,
+            0.072
+          ],
+          [
+            0.7722,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          2
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      2,
+      3,
+      4
+    ]
+  },
+  "fin": {
+    "base": "black",
+    "rudder": "black",
+    "mirrored": false,
+    "areas": [
+      {
+        "name": "the roundel's thin white ring",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            1.129,
+            0.403
+          ],
+          [
+            1.128,
+            0.289
+          ],
+          [
+            1.083,
+            0.186
+          ],
+          [
+            1.006,
+            0.104
+          ],
+          [
+            0.906,
+            0.05
+          ],
+          [
+            0.788,
+            0.031
+          ],
+          [
+            0.656,
+            0.047
+          ],
+          [
+            0.511,
+            0.098
+          ],
+          [
+            0.36,
+            0.178
+          ],
+          [
+            0.206,
+            0.28
+          ],
+          [
+            0.059,
+            0.393
+          ],
+          [
+            -0.064,
+            0.506
+          ],
+          [
+            -0.137,
+            0.609
+          ],
+          [
+            -0.13,
+            0.692
+          ],
+          [
+            -0.018,
+            0.745
+          ],
+          [
+            0.195,
+            0.765
+          ],
+          [
+            0.466,
+            0.749
+          ],
+          [
+            0.732,
+            0.698
+          ],
+          [
+            0.94,
+            0.618
+          ],
+          [
+            1.071,
+            0.516
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "black inside the ring",
+        "color": "black",
+        "smooth": true,
+        "points": [
+          [
+            1.103,
+            0.403
+          ],
+          [
+            1.104,
+            0.294
+          ],
+          [
+            1.063,
+            0.197
+          ],
+          [
+            0.99,
+            0.118
+          ],
+          [
+            0.894,
+            0.067
+          ],
+          [
+            0.781,
+            0.049
+          ],
+          [
+            0.653,
+            0.064
+          ],
+          [
+            0.515,
+            0.113
+          ],
+          [
+            0.369,
+            0.189
+          ],
+          [
+            0.223,
+            0.285
+          ],
+          [
+            0.085,
+            0.393
+          ],
+          [
+            -0.029,
+            0.501
+          ],
+          [
+            -0.094,
+            0.599
+          ],
+          [
+            -0.083,
+            0.677
+          ],
+          [
+            0.024,
+            0.728
+          ],
+          [
+            0.223,
+            0.747
+          ],
+          [
+            0.475,
+            0.731
+          ],
+          [
+            0.722,
+            0.683
+          ],
+          [
+            0.919,
+            0.607
+          ],
+          [
+            1.045,
+            0.51
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "the white basketball (the 'B' and seams on it are the mark's)",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.903,
+            0.273
+          ],
+          [
+            0.912,
+            0.221
+          ],
+          [
+            0.899,
+            0.173
+          ],
+          [
+            0.869,
+            0.136
+          ],
+          [
+            0.823,
+            0.111
+          ],
+          [
+            0.766,
+            0.102
+          ],
+          [
+            0.703,
+            0.109
+          ],
+          [
+            0.635,
+            0.133
+          ],
+          [
+            0.57,
+            0.17
+          ],
+          [
+            0.509,
+            0.217
+          ],
+          [
+            0.462,
+            0.268
+          ],
+          [
+            0.433,
+            0.321
+          ],
+          [
+            0.427,
+            0.368
+          ],
+          [
+            0.449,
+            0.406
+          ],
+          [
+            0.499,
+            0.431
+          ],
+          [
+            0.571,
+            0.44
+          ],
+          [
+            0.655,
+            0.432
+          ],
+          [
+            0.742,
+            0.409
+          ],
+          [
+            0.815,
+            0.372
+          ],
+          [
+            0.871,
+            0.325
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      2,
+      3
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "black",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      2,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "JBU/nets-roundel",
+      "place": "fin",
+      "at": [
+        0.67,
+        0.27
+      ],
+      "height": 0.34,
+      "colors": [
+        "white",
+        "black"
+      ],
+      "description": "The Brooklyn Nets' basketball: a white ball with black seams and a black block 'B' across it, low in the white ring under 'NETS' (the ring, the ball's disc and the lettering are drawn as areas and a title, so this is only the B and the seams). The same way round on the right side, so 'NETS' reads (assumed: no open right-side photo).",
+      "reference": "https://en.wikipedia.org/wiki/Brooklyn_Nets",
+      "confidence": "medium",
+      "sourceRefs": [
+        2,
+        3
+      ]
+    },
+    {
+      "mark": "JBU/us-flag",
+      "place": "fuselage",
+      "at": [
+        0.7,
+        0.42
+      ],
+      "height": 0.13,
+      "colors": [
+        "flagRed",
+        "white",
+        "navy"
+      ],
+      "description": "A small US flag ahead of the registration over the rear windows, on the black.",
+      "confidence": "medium",
+      "sourceRefs": [
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "jetBlue",
+      "place": "fuselage",
+      "at": [
+        0.182,
+        0.01
+      ],
+      "height": 0.42,
+      "length": 0.146,
+      "color": "black",
+      "style": "The jetBlue wordmark in black over the forward windows behind the door.",
+      "confidence": "high",
+      "sourceRefs": [
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Gotham Rounded Bold",
+          "VAG Rounded Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.72
+      }
+    },
+    {
+      "text": "BROOKLYN",
+      "place": "fuselage",
+      "at": [
+        0.657,
+        -0.315
+      ],
+      "height": 0.206,
+      "length": 0.087,
+      "color": "white",
+      "style": "White condensed stencil capitals, distressed (worn-looking gaps), on the black under the rear windows.",
+      "confidence": "high",
+      "sourceRefs": [
+        2
+      ],
+      "type": {
+        "similar": [
+          "Stencil",
+          "DIN Condensed",
+          "Barlow Condensed"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "NETS",
+      "place": "fin",
+      "at": [
+        0.088,
+        0.467
+      ],
+      "height": 0.24,
+      "length": 0.92,
+      "color": "white",
+      "style": "The Nets' tall condensed capitals in white across the upper part of the ring.",
+      "confidence": "medium",
+      "sourceRefs": [
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "DIN Condensed",
+          "Barlow Condensed"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "Spread Love",
+      "place": "belly",
+      "at": [
+        0.244,
+        -0.85
+      ],
+      "height": 0.3,
+      "length": 0.42,
+      "color": "cream",
+      "side": "left",
+      "style": "Large flowing pale cream script along the lower left side and belly, from under the wing's leading edge to the aft door, reading nose to tail.",
+      "confidence": "low",
+      "sourceRefs": [
+        3
+      ],
+      "type": {
+        "similar": [
+          "Brush Script MT",
+          "Snell Roundhand"
+        ],
+        "weight": 400,
+        "slantDeg": 15,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "jetblue.com",
+      "place": "engines",
+      "at": [
+        0.43,
+        0.0
+      ],
+      "height": 0.25,
+      "length": 0.36,
+      "color": "white",
+      "style": "Bold rounded lower case along the cowling's side.",
+      "confidence": "high",
+      "sourceRefs": [
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Gotham Rounded Bold",
+          "VAG Rounded Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.72
+      }
+    }
+  ],
+  "notes": "Measured on N633JB's left side taxiing, 2021-01-04 (level, side-on), with the 2019-07-19 approach photo for the skyline's towers and the belly script; the newest open photo (2023-05-10) and a photo submitted 2026-12-20 show the same. The skyline is simplified to blocks at about half-meter scale and its finer detail (the Barclays Center roof, water towers) is left out. The ring, the ball's disc and 'NETS' are drawn so the fin reads right without the team's mark. 'BK Blue' under the cockpit, the small I-love-NY badge and the registration aren't drawn. No open right-side photo: the right side is assumed to match. 'Spread Love' is low confidence: only seen from below on the left side."
+}

@@ -1,0 +1,830 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "centenary",
+  "airline": "QFA",
+  "name": "Qantas 100 (centenary, 2019)",
+  "kind": "special",
+  "from": "2019-10",
+  "confidence": "medium",
+  "drawnOn": "B789",
+  "description": "The 2016 scheme's red fin and white flying kangaroo over a white body, with the red carried forward along the lower fuselage: it starts under the forward cabin, sweeps up to the window line at the wing and rises steeply behind the last door to meet the fin, where a thin white swoosh crosses it. A huge red '100' behind the forward door, its second zero holding the flying kangaroo, then 'QANTAS' in medium gray; above the rear windows a row of every Qantas logo since 1920; 'QANTAS TIME CAPSULE TOWARDS 2120' and 'qantas.com/100' small under the rear windows.",
+  "sources": [
+    {
+      "url": "https://www.flightglobal.com/fleets/qantas-debuts-centenary-livery-on-newest-787/134838.article",
+      "title": "Qantas debuts centenary livery on newest 787 (FlightGlobal)",
+      "accessed": "2026-12-21",
+      "note": "Unveiled 15 October 2019 at Everett on VH-ZNJ 'Longreach', the 10th Qantas 787-9: the '100' with the flying kangaroo and each Qantas logo since 1920 on the fuselage. Evidence only."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Qantas_B787-938,_VH-ZNJ,_named_Longreach,_MSN_929_(10_2019),_as_QF_15_Brisbane_(BNE)_-_Los_Angeles_(LAX),_Flight_time_12_21_(55280801343).jpg",
+      "title": "Qantas B787-938 VH-ZNJ at LAX, 2026-04-30 (CC0)",
+      "accessed": "2026-12-21",
+      "note": "The measuring photo: left side, side-on from a little above, fitted to shapes/B789.json (nose, tail cone, fin tip, doors 1 and 4; about 0.7 m out at the ends). The red's edge, the swoosh, the tail cone and every title and logo placed by probe."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Qantas_VH-ZNJ_(100Th_Anniversary_Livery)_Boeing_787-9_Dreamliner_Sydney_Kingsford_Smith_International_Airport_(SYD_YSSY)_(52283842877).jpg",
+      "title": "Qantas VH-ZNJ (100th Anniversary Livery) at Sydney, 2022-08-13 (Mitchul Hope, CC BY-SA 2.0)",
+      "accessed": "2026-12-21",
+      "note": "Right side on take-off: the same red sweep, '100' forward of 'QANTAS' (reading 'QANTAS 100' from that side), the logo row and small titles mirrored."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Qantas_Airways_(100th_Anniversary_Livery)_-_Boeing_787-9_Dreamliner_-_VH-ZNJ_(55208678981).jpg",
+      "title": "Qantas Airways (100th Anniversary Livery) VH-ZNJ at Auckland, 2026-04-14 (Umedha Hettigoda, CC BY-SA 4.0)",
+      "accessed": "2026-12-21",
+      "note": "Left side, level, 2026-04-14: the scheme unchanged; checked against the drawing."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F2F3F5",
+      "official": false
+    },
+    "red": {
+      "hex": "#E0001B",
+      "name": "Qantas red",
+      "official": false
+    },
+    "ink": {
+      "hex": "#2B2D33",
+      "name": "near-black small lettering",
+      "official": false
+    },
+    "cone": {
+      "hex": "#C9CCD0",
+      "name": "light gray tail cone",
+      "official": false
+    },
+    "cowl": {
+      "hex": "#E1E3E6",
+      "official": false
+    },
+    "metal": {
+      "hex": "#B4B8BD",
+      "official": false
+    },
+    "wing": {
+      "hex": "#C9CCD0",
+      "official": false
+    },
+    "titleGray": {
+      "hex": "#767B85",
+      "name": "QANTAS title gray (medium, cool)",
+      "official": false
+    },
+    "logoGray": {
+      "hex": "#9DA2AA",
+      "name": "gray of the 1930s wings",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1F2A44",
+      "name": "dark outline of the 1968-style roundel",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "red lower fuselage, sweeping up into the tail",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.115,
+            -1
+          ],
+          [
+            0.1194,
+            -0.9
+          ],
+          [
+            0.1411,
+            -0.4722
+          ],
+          [
+            0.1629,
+            -0.3272
+          ],
+          [
+            0.1957,
+            -0.1977
+          ],
+          [
+            0.2319,
+            -0.1029
+          ],
+          [
+            0.2652,
+            -0.0519
+          ],
+          [
+            0.2946,
+            -0.0146
+          ],
+          [
+            0.37,
+            -0.04
+          ],
+          [
+            0.44,
+            -0.06
+          ],
+          [
+            0.497,
+            -0.07
+          ],
+          [
+            0.534,
+            -0.141
+          ],
+          [
+            0.5708,
+            -0.1674
+          ],
+          [
+            0.6261,
+            -0.1958
+          ],
+          [
+            0.6628,
+            -0.1751
+          ],
+          [
+            0.6994,
+            -0.1086
+          ],
+          [
+            0.7358,
+            0.0279
+          ],
+          [
+            0.754,
+            0.0824
+          ],
+          [
+            0.7764,
+            0.2437
+          ],
+          [
+            0.8008,
+            0.4812
+          ],
+          [
+            0.8171,
+            0.6805
+          ],
+          [
+            0.8304,
+            0.9322
+          ],
+          [
+            0.835,
+            1
+          ],
+          [
+            0.944,
+            1
+          ],
+          [
+            0.9338,
+            0.1445,
+            1
+          ],
+          [
+            0.9255,
+            -0.6252
+          ],
+          [
+            0.922,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "thin white swoosh across the red under the fin",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.8213,
+            0.0649,
+            1
+          ],
+          [
+            0.8402,
+            0.1474
+          ],
+          [
+            0.8728,
+            0.3796
+          ],
+          [
+            0.9055,
+            0.8057
+          ],
+          [
+            0.912,
+            1
+          ],
+          [
+            0.9,
+            1
+          ],
+          [
+            0.8725,
+            0.5513
+          ],
+          [
+            0.8399,
+            0.269
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "light gray tail cone",
+        "color": "cone",
+        "points": [
+          [
+            0.944,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            0.922,
+            -1
+          ],
+          [
+            0.9255,
+            -0.6252
+          ],
+          [
+            0.9338,
+            0.1445
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "logo row: the red roundel (1944-47 Kangaroo Service disc)",
+        "color": "red",
+        "points": [
+          [
+            0.5355,
+            0.433
+          ],
+          [
+            0.5349,
+            0.4759
+          ],
+          [
+            0.533,
+            0.5122
+          ],
+          [
+            0.5303,
+            0.5365
+          ],
+          [
+            0.527,
+            0.545
+          ],
+          [
+            0.5237,
+            0.5365
+          ],
+          [
+            0.521,
+            0.5122
+          ],
+          [
+            0.5191,
+            0.4759
+          ],
+          [
+            0.5185,
+            0.433
+          ],
+          [
+            0.5191,
+            0.3901
+          ],
+          [
+            0.521,
+            0.3538
+          ],
+          [
+            0.5237,
+            0.3295
+          ],
+          [
+            0.527,
+            0.321
+          ],
+          [
+            0.5303,
+            0.3295
+          ],
+          [
+            0.533,
+            0.3538
+          ],
+          [
+            0.5349,
+            0.3901
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          3
+        ]
+      },
+      {
+        "name": "logo row: the red 1984 tail triangle",
+        "color": "red",
+        "points": [
+          [
+            0.6529,
+            0.5389
+          ],
+          [
+            0.6547,
+            0.3663
+          ],
+          [
+            0.668,
+            0.3652
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          3
+        ]
+      },
+      {
+        "name": "logo row: the red 2007 tail triangle",
+        "color": "red",
+        "points": [
+          [
+            0.6977,
+            0.5346
+          ],
+          [
+            0.6992,
+            0.3721
+          ],
+          [
+            0.7125,
+            0.371
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          3
+        ]
+      },
+      {
+        "name": "logo row: the red 2016 tail triangle",
+        "color": "red",
+        "points": [
+          [
+            0.7455,
+            0.5552
+          ],
+          [
+            0.7478,
+            0.3632
+          ],
+          [
+            0.7629,
+            0.3624
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          3
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "red",
+    "rudder": "red",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "wings": {
+    "top": "wing",
+    "under": "wing"
+  },
+  "engines": {
+    "cowling": "cowl",
+    "inletLip": "metal",
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "QFA/kangaroo",
+      "place": "fin",
+      "at": [
+        0.6,
+        0.44
+      ],
+      "height": 0.9,
+      "colors": [
+        "white"
+      ],
+      "description": "The 2016 flying kangaroo in white on the red fin: leaping forward, head and ear low toward the leading edge, the hind leg down to the root, the long tail sweeping up and aft to the trailing edge near the tip, where the fin's edge cuts it. Facing forward on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Qantas_Airways_logo_2016.svg",
+      "side": "both",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "QFA/kangaroo",
+      "place": "fuselage",
+      "at": [
+        0.213,
+        0.22
+      ],
+      "height": 0.56,
+      "colors": [
+        "red"
+      ],
+      "description": "The 2016 flying kangaroo in red, inside the second zero of '100' (the zero is its ring): head and forepaw low at the ring's forward edge, the hind leg streaking out of the ring down and forward, the long tail out through its top and aft toward 'QANTAS'. Facing forward on both sides (mirrored on the right, as on the 2022 photo).",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "mark": "QFA/roundel",
+      "place": "fuselage",
+      "at": [
+        0.045,
+        0.02
+      ],
+      "height": 0.3,
+      "colors": [
+        "red",
+        "white"
+      ],
+      "description": "The small red ring with the red kangaroo under the cockpit windows, the aircraft's name 'Longreach' small under it.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "mark": "QFA/emblem-1930s-wings",
+      "place": "fuselage",
+      "at": [
+        0.483,
+        0.44
+      ],
+      "height": 0.1,
+      "colors": [
+        "logoGray",
+        "red"
+      ],
+      "description": "The 1930s Qantas Empire Airways wings: spread gray wings round a small red centre badge. One of the row of Qantas logos since 1920 over the rear windows. Art: approximate (no traced art).",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ]
+    },
+    {
+      "mark": "QFA/kangaroo-service-1944",
+      "place": "fuselage",
+      "at": [
+        0.527,
+        0.433
+      ],
+      "height": 0.2,
+      "colors": [
+        "white"
+      ],
+      "description": "The white leaping kangaroo of the 1944-47 Kangaroo Service on the red disc drawn under it. One of the row of Qantas logos since 1920 over the rear windows. Art: approximate (no traced art).",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ]
+    },
+    {
+      "mark": "QFA/winged-kangaroo-1947",
+      "place": "fuselage",
+      "at": [
+        0.578,
+        0.466
+      ],
+      "height": 0.14,
+      "colors": [
+        "red"
+      ],
+      "description": "The 1947 winged kangaroo, a red line drawing of a kangaroo with a wing, leaping forward. One of the row of Qantas logos since 1920 over the rear windows. Art: approximate (no traced art).",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ]
+    },
+    {
+      "mark": "QFA/roundel-1968",
+      "place": "fuselage",
+      "at": [
+        0.6145,
+        0.47
+      ],
+      "height": 0.15,
+      "colors": [
+        "navy"
+      ],
+      "description": "A thin dark ring round a leaping kangaroo, 'QANTAS' small under it (the late-1960s roundel). One of the row of Qantas logos since 1920 over the rear windows. Art: approximate (no traced art).",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ]
+    },
+    {
+      "mark": "QFA/kangaroo-1984",
+      "place": "fuselage",
+      "at": [
+        0.66,
+        0.43
+      ],
+      "height": 0.1,
+      "colors": [
+        "white"
+      ],
+      "description": "The 1984 white kangaroo, wingless, on the red triangle tail drawn under it; 'QANTAS' small below. One of the row of Qantas logos since 1920 over the rear windows. Art: approximate (no traced art).",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ]
+    },
+    {
+      "mark": "QFA/kangaroo-2007",
+      "place": "fuselage",
+      "at": [
+        0.704,
+        0.43
+      ],
+      "height": 0.1,
+      "colors": [
+        "white"
+      ],
+      "description": "The 2007 white kangaroo, sleeker, on the red triangle tail drawn under it; 'QANTAS' small below. One of the row of Qantas logos since 1920 over the rear windows. Art: approximate (no traced art).",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ]
+    },
+    {
+      "mark": "QFA/kangaroo",
+      "place": "fuselage",
+      "at": [
+        0.754,
+        0.44
+      ],
+      "height": 0.11,
+      "colors": [
+        "white"
+      ],
+      "description": "The 2016 white kangaroo on the red triangle tail drawn under it, the last of the row; 'QANTAS' small below. One of the row of Qantas logos since 1920 over the rear windows. Art: exact: the traced 2016 kangaroo.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "100",
+      "place": "fuselage",
+      "at": [
+        0.112,
+        -0.08
+      ],
+      "height": 0.537,
+      "length": 0.117,
+      "color": "red",
+      "style": "Huge red outline-free numerals: a plain serifed 1 and two round zeros, heavy and geometric, behind the forward door across the windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Montserrat Bold",
+          "Gotham Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "QANTAS",
+      "place": "fuselage",
+      "at": [
+        0.242,
+        0.297
+      ],
+      "height": 0.203,
+      "length": 0.152,
+      "color": "titleGray",
+      "style": "The 2016 QANTAS wordmark, wide geometric capitals, right after the '100', over the windows, in a medium cool gray (measured on four photos 2022-2026 against the white: about half as light as the white; one sunlit, contrasty photo makes it near black).",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Qantas Sans (custom)",
+          "Montserrat Bold",
+          "Gotham Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "QANTAS TIME CAPSULE TOWARDS 2120",
+      "place": "fuselage",
+      "at": [
+        0.569,
+        0.09
+      ],
+      "height": 0.056,
+      "length": 0.12,
+      "color": "ink",
+      "style": "Small plain capitals under the rear windows, behind the third door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "qantas.com/100",
+      "place": "fuselage",
+      "at": [
+        0.57,
+        -0.036
+      ],
+      "height": 0.085,
+      "length": 0.05,
+      "color": "ink",
+      "style": "Small plain lowercase under the capsule line.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.75
+      }
+    },
+    {
+      "text": "VH-ZNJ",
+      "place": "fuselage",
+      "at": [
+        0.71,
+        0.079
+      ],
+      "height": 0.056,
+      "length": 0.023,
+      "color": "ink",
+      "registration": true,
+      "style": "Small capitals after an Australian flag, on the capsule line.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue",
+          "Arial"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "QANTAS LTD",
+      "place": "fuselage",
+      "at": [
+        0.411,
+        0.406
+      ],
+      "height": 0.044,
+      "length": 0.038,
+      "color": "ink",
+      "style": "The 1920s 'Q.A.N.T.A.S. LTD' lettering, small, angular hand-drawn capitals, at the head of the logo row just ahead of the wing's root (left side; hidden by the wing in side views from above).",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Broadway",
+          "Bauhaus 93"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Drawn on the 787-9 from VH-ZNJ's left side (2026-04-30, LAX), checked on the right (2022) and the left again (Auckland, 2026-04-14). The red's top edge is hidden by the engine and wing from about 0.30 to 0.50 and is joined straight through there. The fin is the 2016 scheme's (from liveries/QFA/standard.json). The logo row over the rear windows, forward to aft: 'QANTAS LTD' lettering (1920s), the 1930s wings, the red Kangaroo Service disc (1944), the 1947 winged kangaroo, the late-1960s ring, then the red triangle tails of 1984, 2007 and 2016, each with 'QANTAS' small under it. The red disc and triangles are drawn as areas (simple shapes, measured); the kangaroos and emblems in them are marks: the 2016 kangaroo is the traced one, the older ones are described only (approximate). The small 'QANTAS' under each tail, a small red 'QANTAS' wordmark aft of 'QANTAS' and 'Longreach' under the nose roundel aren't drawn.",
+  "history": "Painted at Everett for delivery in late 2019 for the airline's 100th year (2020); still worn in 2026."
+}

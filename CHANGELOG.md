@@ -3,6 +3,73 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.21
+
+Compared with 2026.12.18. Totals: 501 schemes (481 drawn) from 246 airlines. 1833 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Adds 12 schemes:
+  - `ACA/cargo` Air Canada Cargo (2017 livery, freighters)
+  - `ACA/express` Air Canada Express (2017 livery)
+  - `BHS/standard` Bahamasair
+  - `ETD/abu-dhabi-grand-prix` Formula 1 Etihad Airways Abu Dhabi Grand Prix
+  - `FWI/standard` Air Caraïbes (2019)
+  - `QFA/centenary` Qantas 100 (centenary, 2019)
+  - `RAM/classic` Classic livery (thin cheatline)
+  - `SIA/dhl` DHL / Singapore Airlines (777F)
+  - `SIA/star-alliance` Star Alliance (Singapore Airlines, white fin)
+  - `UAL/star-wars-rise-of-skywalker` Star Wars: The Rise of Skywalker
+  - `VOZ/150th-737` 150th Boeing 737 (Virgin Blue red retro, 2026)
+  - `WAL/white` All white (no titles)
+- Changes 5 schemes (the fields that differ):
+  - `ASA/star-wars-transport-to-the-disneyland` Star Wars Transport to the Disneyland Resort (Galaxy's Edge): description, sources, palette, fuselage, fin, notes
+  - `ASA/x-at-kw-ani` Xáat Kwáani ("Salmon People"): notes, palette, fuselage, fin, titles
+  - `QFA/standard` 2016 livery: sources, types
+  - `SKW/skywest` SkyWest Airlines (own colors): titles
+  - `VXP/standard` Avelo (2021 launch livery): description, sources, fin, logos, notes
+
+### Airframes
+
+- Tags 51 airframes. Moves 2 airframes to another scheme. Updates the records of 2 airframes. By airline:
+  - `AAL` American Airlines: tags 1 airframe (N973AN).
+  - `ABX` ABX Air: tags 2 airframes (N363CM, N390CM).
+  - `ACA` Air Canada: tags 4 airframes (C-GHLU, C-GJZG, C-GXHI, C-GXHM).
+  - `AIC` Air India: tags 1 airframe (VT-ALO).
+  - `ANA` All Nippon Airways: tags 3 airframes (JA614A, JA872A, JA899A).
+  - `ATN` Air Transport International: tags 1 airframe (N307AZ).
+  - `BHS` Bahamasair: tags 4 airframes (C6-BFA, C6-BFQ, C6-BFR, C6-BFW).
+  - `CKS` Kalitta Air: tags 1 airframe (N701CK).
+  - `CSZ` Shenzhen Airlines: tags 2 airframes (B-6296, B-6297).
+  - `DLA` Air Dolomiti: tags 2 airframes (I-ADJN, I-ADJT).
+  - `DLH` Lufthansa: tags 5 airframes (D-AIBH, D-AILX, D-AIRP, D-AIUA, D-AIZH). Updates the records of 1 airframe.
+  - `ETD` Etihad Airways: tags 1 airframe (A6-BLV).
+  - `FWI` Air Caraïbes: tags 2 airframes (F-HSIS, F-HTOO).
+  - `GEC` Lufthansa Cargo: moves 1 airframe to another scheme (D-ALFB to `GEC/standard`).
+  - `JBU` JetBlue: tags 4 airframes (N586JB, N633JB, N646JB, N983JT).
+  - `QFA` Qantas: tags 3 airframes (VH-OGA, VH-OGB, VH-ZNJ).
+  - `RAM` Royal Air Maroc: tags 4 airframes (CN-RGO, CN-RGP, CN-RGQ, CN-RGR).
+  - `SIA` Singapore Airlines: tags 6 airframes (9V-DHA, 9V-DHB, 9V-DHD, 9V-SWI, 9V-SWJ, 9V-SWM).
+  - `SKW` SkyWest Airlines: moves 1 airframe to another scheme (N165SY to `UAL/express-2010`).
+  - `UAL` United Airlines: tags 3 airframes (N36272, N47517, N68843). Updates the records of 1 airframe.
+  - `VOZ` Virgin Australia: tags 1 airframe (VH-8VI).
+  - `WAL` World Atlantic Airlines: tags 1 airframe (LZ-FSJ).
+
+### Airlines and operators
+
+- Adds 2 airlines: `BHS` Bahamasair, `FWI` Air Caraïbes.
+- Removes 1 operator: `LXJ`.
+- Moves 1 operator to another scheme: `JZA` to `ACA/express`.
+
+### Format
+
+- Changes the renderer (`renderer/src`): `builtin-shapes.ts`, `cli.ts`, `fit-labels.ts`, `per-type.ts`, `shape.ts`.
+- Changes the viewer (`examples/svg-viewer/src`): `ui/detail.ts`.
+
+### Docs and tools
+
+- Changes `.prettierignore`, `README.md`, `docs/SHAPES.md`, `leads.tsv`, `package.json`, `tools/builtin-shapes.mjs`.
+
 ## 2026.12.18
 
 Compared with 2026.12.17.4. Totals: 489 schemes (469 drawn) from 244 airlines. 1786 tagged airframes. 89 shapes.

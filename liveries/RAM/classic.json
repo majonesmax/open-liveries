@@ -1,0 +1,690 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "classic",
+  "airline": "RAM",
+  "name": "Classic livery (thin cheatline)",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "E190",
+  "description": "All white, with a thin green line over a thin red line running the length of the body under the windows, from the nose to under the tailplane. White fin with a slender red arc, thick over the top and tapering to a point down the trailing side, rising from the top point of the green outlined star of Morocco's flag low on the fin. 'الخطوط الملكية المغربية' in red over the forward windows on the left side, 'royal air maroc' in bold red lower case on the right. A small Moroccan flag ahead of the aft door. White engines.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Royal_Air_Maroc,_CN-RGR,_Embraer_ERJ-190AR_(26308838710).jpg",
+      "title": "Royal Air Maroc, CN-RGR, Embraer ERJ-190AR (26308838710).jpg (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2026-12-21",
+      "note": "E190 CN-RGR left side, nearly side-on, 2016-04-07: fitted to the E190 shape (0–2 px): the cheatline, the fin's arc and star, the Arabic title, the flag."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:CN-RGR24032015LHR_(16933676431).jpg",
+      "title": "CN-RGR24032015LHR (16933676431).jpg (CC BY-SA 2.0, John Taggart)",
+      "accessed": "2026-12-21",
+      "note": "CN-RGR right side at Heathrow, 2015-03-24: flipped and fitted (5–46 px, a close wide view) for the right side's 'royal air maroc' title; the fin mirrored."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Royal_Air_Maroc",
+      "title": "Wikipedia: Royal Air Maroc",
+      "accessed": "2026-12-21",
+      "note": "The airline; the Dreamliner livery (RAM/standard) came with the 787s."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F2F3F5",
+      "official": false
+    },
+    "red": {
+      "hex": "#C8102E",
+      "official": false,
+      "name": "Moroccan red"
+    },
+    "green": {
+      "hex": "#0A6B3A",
+      "official": false,
+      "name": "flag green"
+    },
+    "wingGray": {
+      "hex": "#C4C8CD",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "thin green line under the windows, nose to tail",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.0,
+            -0.111
+          ],
+          [
+            0.0769,
+            -0.111
+          ],
+          [
+            0.1483,
+            -0.091
+          ],
+          [
+            0.2198,
+            -0.059
+          ],
+          [
+            0.327,
+            -0.026
+          ],
+          [
+            0.4343,
+            -0.018
+          ],
+          [
+            0.5059,
+            -0.036
+          ],
+          [
+            0.6132,
+            -0.035
+          ],
+          [
+            0.6848,
+            -0.05
+          ],
+          [
+            0.7563,
+            -0.101
+          ],
+          [
+            0.8278,
+            -0.194
+          ],
+          [
+            0.8635,
+            -0.244
+          ],
+          [
+            0.908,
+            -0.272
+          ],
+          [
+            0.9436,
+            -0.277
+          ],
+          [
+            0.957,
+            -0.238
+          ],
+          [
+            0.9571,
+            -0.393
+          ],
+          [
+            0.9438,
+            -0.416
+          ],
+          [
+            0.9081,
+            -0.377
+          ],
+          [
+            0.8636,
+            -0.324
+          ],
+          [
+            0.8279,
+            -0.26
+          ],
+          [
+            0.7564,
+            -0.151
+          ],
+          [
+            0.6849,
+            -0.095
+          ],
+          [
+            0.6133,
+            -0.079
+          ],
+          [
+            0.506,
+            -0.08
+          ],
+          [
+            0.4344,
+            -0.061
+          ],
+          [
+            0.3271,
+            -0.07
+          ],
+          [
+            0.2199,
+            -0.104
+          ],
+          [
+            0.1484,
+            -0.135
+          ],
+          [
+            0.077,
+            -0.164
+          ],
+          [
+            0.0,
+            -0.164
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "thin red line just under the green, nose to tail",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.0,
+            -0.223
+          ],
+          [
+            0.0772,
+            -0.223
+          ],
+          [
+            0.1485,
+            -0.191
+          ],
+          [
+            0.22,
+            -0.14
+          ],
+          [
+            0.3272,
+            -0.118
+          ],
+          [
+            0.4345,
+            -0.109
+          ],
+          [
+            0.5061,
+            -0.116
+          ],
+          [
+            0.6134,
+            -0.126
+          ],
+          [
+            0.685,
+            -0.138
+          ],
+          [
+            0.7565,
+            -0.214
+          ],
+          [
+            0.828,
+            -0.315
+          ],
+          [
+            0.8637,
+            -0.416
+          ],
+          [
+            0.9083,
+            -0.523
+          ],
+          [
+            0.9527,
+            -0.576
+          ],
+          [
+            0.9529,
+            -0.871
+          ],
+          [
+            0.9084,
+            -0.675
+          ],
+          [
+            0.8638,
+            -0.511
+          ],
+          [
+            0.8281,
+            -0.387
+          ],
+          [
+            0.7566,
+            -0.268
+          ],
+          [
+            0.6851,
+            -0.184
+          ],
+          [
+            0.6136,
+            -0.171
+          ],
+          [
+            0.5062,
+            -0.161
+          ],
+          [
+            0.4346,
+            -0.154
+          ],
+          [
+            0.3273,
+            -0.163
+          ],
+          [
+            0.2201,
+            -0.185
+          ],
+          [
+            0.1486,
+            -0.237
+          ],
+          [
+            0.0773,
+            -0.279
+          ],
+          [
+            0.0,
+            -0.279
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "slender red arc from the star's top point up over the fin and down its trailing side to a fine point",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.384,
+            0.36,
+            1
+          ],
+          [
+            0.336,
+            0.398
+          ],
+          [
+            0.302,
+            0.436
+          ],
+          [
+            0.283,
+            0.473
+          ],
+          [
+            0.277,
+            0.507
+          ],
+          [
+            0.28,
+            0.538
+          ],
+          [
+            0.293,
+            0.567
+          ],
+          [
+            0.31,
+            0.594
+          ],
+          [
+            0.336,
+            0.622
+          ],
+          [
+            0.373,
+            0.649
+          ],
+          [
+            0.431,
+            0.674
+          ],
+          [
+            0.515,
+            0.69
+          ],
+          [
+            0.623,
+            0.692
+          ],
+          [
+            0.739,
+            0.673
+          ],
+          [
+            0.836,
+            0.634
+          ],
+          [
+            0.899,
+            0.581
+          ],
+          [
+            0.931,
+            0.528
+          ],
+          [
+            0.942,
+            0.482
+          ],
+          [
+            0.941,
+            0.443
+          ],
+          [
+            0.934,
+            0.411
+          ],
+          [
+            0.925,
+            0.384
+          ],
+          [
+            0.918,
+            0.36
+          ],
+          [
+            0.91,
+            0.337
+          ],
+          [
+            0.899,
+            0.316
+          ],
+          [
+            0.889,
+            0.294
+          ],
+          [
+            0.874,
+            0.273
+          ],
+          [
+            0.857,
+            0.25
+          ],
+          [
+            0.829,
+            0.214
+          ],
+          [
+            0.795,
+            0.163,
+            1
+          ],
+          [
+            0.845,
+            0.264
+          ],
+          [
+            0.861,
+            0.299
+          ],
+          [
+            0.865,
+            0.308
+          ],
+          [
+            0.872,
+            0.329
+          ],
+          [
+            0.877,
+            0.347
+          ],
+          [
+            0.882,
+            0.368
+          ],
+          [
+            0.884,
+            0.39
+          ],
+          [
+            0.884,
+            0.415
+          ],
+          [
+            0.881,
+            0.443
+          ],
+          [
+            0.871,
+            0.475
+          ],
+          [
+            0.85,
+            0.509
+          ],
+          [
+            0.817,
+            0.543
+          ],
+          [
+            0.77,
+            0.573
+          ],
+          [
+            0.713,
+            0.596
+          ],
+          [
+            0.651,
+            0.608
+          ],
+          [
+            0.591,
+            0.608
+          ],
+          [
+            0.538,
+            0.598
+          ],
+          [
+            0.497,
+            0.582
+          ],
+          [
+            0.467,
+            0.561
+          ],
+          [
+            0.447,
+            0.539
+          ],
+          [
+            0.434,
+            0.517
+          ],
+          [
+            0.426,
+            0.495
+          ],
+          [
+            0.421,
+            0.472
+          ],
+          [
+            0.418,
+            0.451
+          ],
+          [
+            0.417,
+            0.425
+          ],
+          [
+            0.416,
+            0.412
+          ],
+          [
+            0.418,
+            0.364,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "RAM/star",
+      "place": "fin",
+      "at": [
+        0.44,
+        0.256
+      ],
+      "height": 0.29,
+      "colors": [
+        "green"
+      ],
+      "description": "The green interlaced five-pointed star of Morocco's flag, outlined, low on the fin toward the leading edge, the red arc's forward end touching its top point.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "RAM/morocco-flag",
+      "place": "fuselage",
+      "at": [
+        0.728,
+        0.352
+      ],
+      "height": 0.11,
+      "colors": [
+        "red",
+        "green"
+      ],
+      "description": "A small flag of Morocco above the windows just ahead of the aft door.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "الخطوط الملكية المغربية",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.175,
+        0.385
+      ],
+      "height": 0.13,
+      "length": 0.144,
+      "color": "red",
+      "style": "Red Arabic over the forward windows, from about a meter behind the forward door; the left side's only title.",
+      "type": {
+        "similar": [
+          "Noto Naskh Arabic Bold",
+          "Amiri Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "text": "royal air maroc",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.189,
+        0.46
+      ],
+      "height": 0.15,
+      "length": 0.15,
+      "color": "red",
+      "style": "Bold, wide, widely spaced red lower case over the forward windows on the right side; the right side's only title.",
+      "type": {
+        "similar": [
+          "ITC Avant Garde Gothic Demi",
+          "Century Gothic Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.6
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ]
+    }
+  ],
+  "notes": "Measured on CN-RGR (E190): the left side from a near side-on photo (2016) fitted to the E190 shape, the right side's title from a closer, wider-angle photo (2015) whose fit is looser (title start and length good to about 0.01). The cheatline is two thin lines (about 9 cm each, a white gap of about 10 cm between) traced along their edges; they run on under the tailplane, in its shadow, to about 95% of the length. The arc's inner edge is traced from a 1200-pixel photo and smoothed. The registration and the 'Embraer 190' by the cockpit aren't drawn. Year introduced not found in a source.",
+  "history": "Royal Air Maroc's scheme before the Dreamliner livery (RAM/standard). Its E190s kept it (CN-RGR in it in 2015, 2016 and on a spotter photo of about 2025)."
+}

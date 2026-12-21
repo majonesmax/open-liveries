@@ -52,8 +52,9 @@ goes. Then it draws the plane.
   one that day. Their notes are generated from the data by `tools/release_notes.py`.
 - `docs/UPDATING.md`: where the data comes from and how it's kept current. `CONTRIBUTING.md` covers how to add or fix
   a scheme and the sourcing rules.
-- `renderer/`: draws a scheme as SVG from either side or below. It draws on a built-in narrowbody, widebody or
-  regional jet, or on your own aircraft described in a few measurements. It has no dependencies and runs in a
+- `renderer/`: draws a scheme as SVG from either side or below. It draws on any measured type, on a built-in
+  narrowbody, widebody or regional jet (an A320, a 787-9 and an E175), or on your own aircraft described in a few
+  measurements. It has no dependencies and runs in a
   browser, Node or a build step. It also paints textures for 3D models. `renderer/GUIDE.md` is the developer's guide
   with recipes. Its README is the reference for the API and shape format.
 - `examples/svg-viewer/`: a browser of the whole dataset. It has search and filters and shows each scheme in 3D

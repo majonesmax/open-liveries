@@ -1,4 +1,4 @@
-// Every scheme draws on every built-in shape, and one scheme on every measured shape in every view, with no NaN or
+// Every scheme draws on every built-in shape and on a parametric one of your own (renderer/examples), and one scheme on every measured shape in every view, with no NaN or
 // missing number in the markup. A cut-down `npm run check` (which renders everything on everything) for npm test.
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
@@ -12,10 +12,13 @@ const schemes = readdirSync(new URL('liveries/', root)).flatMap((airline) =>
 );
 const broken = (svg) => /NaN|undefined|Infinity/.test(svg);
 
-test('every scheme on every built-in shape', () => {
+test('every scheme on every built-in shape, and a parametric one', () => {
   const bad = [];
   for (const scheme of schemes)
-    for (const [name, shape] of Object.entries(SHAPES))
+    for (const [name, shape] of [
+      ...Object.entries(SHAPES),
+      ['narrowbody.json', read('renderer/examples/narrowbody.json')],
+    ])
       if (broken(renderSide(scheme, { shape })) || broken(renderSide(scheme, { shape, side: 'right' })))
         bad.push(`${scheme.airline}/${scheme.id} on ${name}`);
   assert.deepEqual(bad, []);

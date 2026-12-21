@@ -106,16 +106,17 @@ index's `drawn: false`) draws as a plain unpainted plane. Show the airline's def
 
 ### Draw it on the right kind of aircraft
 
-`SHAPES` has `narrowbody` (737, A320), `widebody` (787, A350) and `regional` (E175). Pick by ICAO type designator
+`SHAPES` has `narrowbody` (an A320), `widebody` (a 787-9) and `regional` (an E175), each measured from its maker's
+drawings. Pick by ICAO type designator
 if you have one:
 
 ```ts
 import { SHAPES } from './renderer/dist/index.js';
-import type { AircraftShape } from './renderer/dist/index.js';
+import type { MeasuredShape } from './renderer/dist/index.js';
 
 const WIDEBODIES = /^(B74|B76|B77|B78|A3[3-5]|A38)/;
 const REGIONALS = /^(E1[79]|E7|E29|CRJ|DH8|AT7)/;
-const shapeFor = (type = ''): AircraftShape =>
+const shapeFor = (type = ''): MeasuredShape =>
   WIDEBODIES.test(type) ? SHAPES.widebody : REGIONALS.test(type) ? SHAPES.regional : SHAPES.narrowbody;
 ```
 
@@ -134,10 +135,11 @@ renderSide(scheme, { shape: a321, drawnOn: a320 });
 
 ### Your own aircraft
 
-A shape is about a dozen measurements in meters. Start from the closest built-in one and change what differs:
+A shape is about a dozen measurements in meters. Start from `renderer/examples/narrowbody.json` and change what
+differs:
 
 ```sh
-node renderer/dist/cli.js --print-shape widebody > a330.json      # then edit it
+cp renderer/examples/narrowbody.json a330.json      # then edit it
 node renderer/dist/cli.js liveries/AFR/standard.json --shape a330.json > check.svg
 ```
 
@@ -226,7 +228,7 @@ an `<img>` uses the fonts on the viewer's machine.
 `schemeOn(scheme, shape)`. On a measured type it carries the scheme's paint for that type (`types`), which the
 pictures and textures already use. The layouts are in [README.md › In 3D](README.md#in-3d).
 
-The worked example is `examples/svg-viewer/src/three/`. Its `model.ts` builds an aircraft on a built-in shape and
+The worked example is `examples/svg-viewer/src/three/`. Its `model.ts` builds an aircraft on your own parametric shape and
 `measured-model.ts` builds one on a measured type. They share airfoil wings, textured nacelles and pylons from
 `parts.ts`. On a rear-engined type (the 717) it builds the nacelles beside the tail on their stub pylons, colored by
 `stubPylonColor`, and the tailplane on top of the fin. A tail engine (the MD-11's or the 727's) is a nacelle or
@@ -256,8 +258,8 @@ async function svgToCanvas(svg: string, width: number): Promise<HTMLCanvasElemen
 | Type             | What it is                                                                                                         |
 | ---------------- | ------------------------------------------------------------------------------------------------------------------ |
 | `Livery`         | A scheme file, as parsed JSON (modeled on `schema/livery.schema.json`).                                            |
-| `AircraftShape`  | A shape in meters, like `NARROWBODY`, `WIDEBODY`, `REGIONAL` or yours.                                             |
-| `MeasuredShape`  | A measured type read from `shapes/<type>.json`.                                                                    |
+| `AircraftShape`  | Your own shape in meters (`renderer/examples/narrowbody.json`).                                                    |
+| `MeasuredShape`  | A measured type read from `shapes/<type>.json`, or a built-in one (`NARROWBODY`, `WIDEBODY`, `REGIONAL`).          |
 | `Shape`          | Either of the two.                                                                                                 |
 | `RenderOptions`  | `{ shape?, logo?, idPrefix?, drawnOn? }`, plus `side?` for `renderSide` and `renderTexture`.                       |
 | `LogoPainter`    | `(logo, box, view) => string \| undefined`.                                                                        |
