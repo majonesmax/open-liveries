@@ -1,0 +1,14 @@
+{
+  "_about": "The MD-11's lower winglet, a small fin under the front of the tip, from Boeing's MD-11 Airplane Characteristics (Rev E) 2.2 (page index 13, a picture: layers.py --mode image --unrotate --rotate 180 at scale 4, clip 95,250,520,475), read on that raster's crop (1120,400)-(1250,540) zoomed 6x. The sheet's trace was rescaled (its printed length, then its views to each other), so the fin is set in proportion to the upper winglet in the same picture: x by the upper winglet's root (zoomed 170 to 455 px: the shape's 42.57 m to 43.817 m), heights by its height (330 zoomed px: the shape's 1.9 m), from the wing's underside at the tip. About 0.43 m deep and 0.5 m long at its root. Head-on a plate square to the span.",
+  "source": "Boeing, MD-11 Airplane Characteristics for Airport Planning (Rev E), 2.2 General Airplane Dimensions",
+  "kind": "winglet",
+  "as": "default.lower",
+  "pointsPerMeter": 173.7,
+  "side": { "affine": { "x": [[170, 42.57], [455, 43.817]], "z": [585, -0.028] } },
+  "lower": {
+    "leading": [[150, 585], [172, 620], [195, 655]],
+    "trailing": [[265, 585], [268, 620], [270, 660]],
+    "vertical": true
+  },
+  "onto": ["shapes/MD11.json", "shapes/MD11-passenger.json"]
+}

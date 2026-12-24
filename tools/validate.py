@@ -437,6 +437,36 @@ def check_shape(path: Path, validator: Draft202012Validator) -> list[str]:
     return problems
 
 
+def check_wingtips(shapes: list[Path], airlines: dict[str, Any]) -> list[str]:
+    """wingtips.json: its schema, its airlines being here, and each pick naming a tip the type's shape has."""
+    path = ROOT / "wingtips.json"
+    if not path.exists():
+        return []
+    picks = load_json(path)
+    problems = schema_problems(schema("wingtips.schema.json"), picks, "wingtips.json")
+    tips: dict[str, set[str]] = {}
+    for shape_path in shapes:
+        shape = load_json(shape_path)
+        names = {"default", *shape.get("wingtips", {})}
+        for designator in shape.get("types", []):
+            tips.setdefault(designator, set()).update(names)
+
+    def check(where: str, designator: str, tip: str) -> None:
+        if designator not in tips:
+            problems.append(f"wingtips.json: {where}: {designator} has no measured shape")
+        elif tip not in tips[designator]:
+            problems.append(f"wingtips.json: {where}: {designator}'s shape has no wingtip {tip!r}")
+
+    for code, types in picks.get("airlines", {}).items():
+        if code not in airlines["airlines"]:
+            problems.append(f"wingtips.json: airline {code} isn't in airlines.json")
+        for designator, pick in types.items():
+            check(code, designator, pick.get("tip", ""))
+    for registration, pick in picks.get("airframes", {}).items():
+        check(registration, pick.get("type", ""), pick.get("tip", ""))
+    return problems
+
+
 def main() -> int:
     argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter).parse_args()
     airlines = load_json(ROOT / "airlines.json")
@@ -464,6 +494,8 @@ def main() -> int:
     shapes = sorted((ROOT / "shapes").glob("*.json"))
     for path in shapes:
         problems += check_shape(path, shape_schema)
+
+    problems += check_wingtips(shapes, airlines)
 
     for line in problems:
         print(line)

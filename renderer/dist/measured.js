@@ -455,11 +455,27 @@ function layoutSurfaces(f) {
             point: (x, yy) => lerpPoint(edge(tipLeading, rootL, yy), edge(tipTrailing, rootT, yy, thickness), x),
         };
     }
+    // Its part below the wing, the same way down: each edge from its root (on the wing's underside, `thickness` below
+    // its line) to its lowest point.
+    let wingletLower;
+    const lower = wingtip?.lower;
+    if (lower && lower.leading.length > 1 && lower.trailing.length > 1) {
+        const lead = byHeight(lower.leading);
+        const trail = byHeight(lower.trailing);
+        const rootZ = Math.max(maxOf(lead, 0), maxOf(trail, 0));
+        const bottomZ = Math.min(minOf(lead, 0), minOf(trail, 0));
+        const edge = (line, yy) => {
+            const z = lerp(rootZ, bottomZ, clamp(yy, 0, 1));
+            return [px(at(line, z)), y(z) + thickness * Math.max(0, 1 - clamp(yy, 0, 1) / 0.2)];
+        };
+        wingletLower = { point: (x, yy) => lerpPoint(edge(lead, yy), edge(trail, yy), x) };
+    }
     return {
         wingSide: surfaceSide(wing, wingZ),
         fairingsSide: (wing.fairings ?? []).map(fairingSide),
         stabilizerSide: surfaceSide(stabilizer, stabZ),
         ...(winglet ? { winglet } : {}),
+        ...(wingletLower ? { wingletLower } : {}),
     };
 }
 /**

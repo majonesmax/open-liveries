@@ -97,6 +97,11 @@ export interface MeasuredShape {
         leading: Line;
         trailing: Line;
         front?: Line;
+        lower?: {
+            leading: Line;
+            trailing: Line;
+            front?: Line;
+        };
     };
     engines: {
         x: [number, number];

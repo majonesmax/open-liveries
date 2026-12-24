@@ -119,6 +119,9 @@ export interface Geometry {
   fairingsSide: Point[][];
   stabilizerSide: Point[];
   winglet?: { height: number; chord: number; point: (x: number, y: number) => Point };
+  /** A measured wingtip's part below the wing (the 737 MAX's blade, a fence's lower half): x the share of its chord,
+   *  y the share of its depth from the wing down. */
+  wingletLower?: { point: (x: number, y: number) => Point };
   bellyPoint: (x: number, y: number, half: Half) => Point;
   wingUnderPoint: (x: number, y: number, half: Half) => Point;
   wingUnderSpan: number;

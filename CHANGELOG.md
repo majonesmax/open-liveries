@@ -3,6 +3,42 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.23
+
+Compared with 2026.12.21.2. Totals: 501 schemes (481 drawn) from 246 airlines. 1833 tagged airframes. 89 shapes.
+
+### Shapes
+
+- Changes `A319` Airbus A319-100 with sharklets: wingtips.
+- Changes `A320` Airbus A320-200 with sharklets: wingtips.
+- Changes `A321` Airbus A321-200 with sharklets (CFM56): wingtips.
+- Changes `A388` Airbus A380-800: wingtip.
+- Changes `B37M` Boeing 737-7 (737 MAX 7): wingtip.
+- Changes `B38M` Boeing 737-8 (737 MAX 8): wingtip.
+- Changes `B39M` Boeing 737-9 (737 MAX 9): wingtip.
+- Changes `B3XM` Boeing 737-10 (737 MAX 10): wingtip.
+- Changes `B737` Boeing 737-700 (with winglets): wingtips.
+- Changes `B738` Boeing 737-800 with winglets: wingtips.
+- Changes `B739` Boeing 737-900ER with winglets: wingtips.
+- Changes `B752` Boeing 757-200 (PW2000 nacelles), plain wingtips: wingtips.
+- Changes `B753` Boeing 757-300 (PW2000 nacelles), plain wingtips: wingtips.
+- Changes `B763-passenger` Boeing 767-300ER (passenger), plain wingtips: wingtips.
+- Changes `B763` Boeing 767-300 Freighter: wingtips.
+- Changes `MD11-passenger` McDonnell Douglas MD-11: wingtip.
+- Changes `MD11` McDonnell Douglas MD-11F: wingtip.
+
+### Format
+
+- Adds to `schema/shape.schema.json`: `$defs/wingtip`, `$defs/wingtip/front`, `$defs/wingtip/kind`, `$defs/wingtip/leading`, `$defs/wingtip/lower`, `$defs/wingtip/lower/front`, `$defs/wingtip/lower/leading`, `$defs/wingtip/lower/trailing`, `$defs/wingtip/source`, `$defs/wingtip/trailing`, `wingtips`.
+- Removes from `schema/shape.schema.json`: `wingtip/front`, `wingtip/kind`, `wingtip/leading`, `wingtip/trailing`.
+- Adds `schema/wingtips.schema.json`.
+- Changes the renderer (`renderer/src`): `geometry.ts`, `measured.ts`, `side.ts`.
+- Changes the viewer (`examples/svg-viewer/src`): `three/measured-model.ts`.
+
+### Docs and tools
+
+- Changes `docs/SHAPES.md`, `docs/WINGTIPS.md`, `tools/builtin-shapes.mjs`, `tools/export_shapes.py`, `tools/trace/b38m/front.anchors.json`, `tools/trace/b38m/recipe.json`, `tools/trace/b38m/side.anchors.json`, `tools/trace/lowerblade.py`, `tools/trace/tipdevice.py`, `tools/trace/tips/737NG-split.json`, `tools/trace/tips/757-blended.json`, `tools/trace/tips/767-blended.json`, `tools/trace/tips/A320-fence.json`, `tools/trace/tips/A388-fence-lower.json`, `tools/trace/tips/MD11-lower.json`, `tools/validate.py`, `wingtips.json`.
+
 ## 2026.12.21.2
 
 Compared with 2026.12.21. Totals: 501 schemes (481 drawn) from 246 airlines. 1833 tagged airframes. 89 shapes.

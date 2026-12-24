@@ -91,6 +91,10 @@ every shape:
   m with its ends held (the plan's width, the fin's, wings', tailplane's, wingtip's and engines'). Then it thins them
   back to 5 mm. No line moved more than 10 cm past the nose tip's first meter. The tip itself is now round where the
   drawings had it flat.
+- **A wingtip device can go below the wing, and can differ by airframe.** `wingtip.lower` is its part under the wing
+  (the MAX's blade, the A380's and A320ceo's fences, the MD-11's small fin); `wingtips` holds the other devices a type
+  flies with by name (the 737NG's `split`, the A320ceo's `fence`, the 757's and 767's `blended`), picked per airline
+  and airframe in `wingtips.json`. How each was measured: docs/WINGTIPS.md.
 - **A wingtip device starts on the wing's tip.** The wing ends where the front view shows the device leaving it. The
   plan's edges beyond that are the device's own, seen from above, and are cut there. The device's side-view edges start
   on the wing's tip edges at the wing's height and follow the side drawing above their lowest quarter, where it shows

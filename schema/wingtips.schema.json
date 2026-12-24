@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/majonesmax/open-liveries/main/schema/wingtips.schema.json",
+  "title": "Open Liveries wingtip picks",
+  "description": "Which of a type's wingtips (its shape's `wingtip`, or one of its `wingtips` variants) a plane flies with (docs/WINGTIPS.md): an airline's usual one per type, and a registration's own where it differs. A plane is drawn with its registration's, else its airline's, else the shape's default.",
+  "type": "object",
+  "required": ["airlines", "airframes"],
+  "additionalProperties": false,
+  "$defs": {
+    "source": {
+      "type": "object",
+      "required": ["url", "accessed"],
+      "additionalProperties": false,
+      "properties": {
+        "url": { "type": "string", "format": "uri" },
+        "accessed": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "note": { "type": "string" }
+      }
+    },
+    "pick": {
+      "type": "object",
+      "required": ["tip", "confidence", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "tip": { "description": "The variant's name in the type's shape (`wingtips`), or `default`.", "type": "string" },
+        "confidence": { "enum": ["high", "medium", "low"] },
+        "sources": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/source" } },
+        "note": { "type": "string" }
+      }
+    }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "airlines": {
+      "description": "By airline ICAO code, then type designator: the tip most of that airline's airframes of the type fly with.",
+      "type": "object",
+      "propertyNames": { "pattern": "^[A-Z]{3}$" },
+      "additionalProperties": { "type": "object", "propertyNames": { "pattern": "^[A-Z0-9]{2,4}$" }, "additionalProperties": { "$ref": "#/$defs/pick" } }
+    },
+    "airframes": {
+      "description": "By registration: a plane whose tip differs from its airline's (a retrofit, a late delivery).",
+      "type": "object",
+      "additionalProperties": {
+        "allOf": [{ "$ref": "#/$defs/pick" }],
+        "type": "object",
+        "required": ["type"],
+        "properties": { "type": { "type": "string", "pattern": "^[A-Z0-9]{2,4}$" } },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}

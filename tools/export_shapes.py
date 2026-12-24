@@ -17,7 +17,8 @@ the landing gear); not the sources, checks or notes, which stay in the shapes.
                          "depth", "bend": [y, meters, ...] a wing's depth and its rise in flight,
                          "flaps": {"seg": [[y0, y1, chord %, slots], ...], "det": {setting: degrees}},
                          "slats": [[y0, y1, kind s | k, chord %, angle?], ...]},
-        "tip": {"kind", "le", "te": [x, z, ...], "front": [y, z, ...]},
+        "tip": {"kind", "le", "te": [x, z, ...], "front": [y, z, ...], "lower": {"le", "te", "front"}},
+        "tips": {name: a tip as above},                    the type's other wingtips (docs/WINGTIPS.md)
         "eng": [{"x": [lip, exhaust], "cowl", "y", "top", "bot": [x, z, ...], "m": "fuselage" | "tail" (else wing),
                  "duct": "s", "half": [x, y, ...], "low": n | [x, n, ...], "inlet": [z, width, height], "strut": [x, x],
                  "nozzle": {"top", "bot"}, "pylon": {"le", "te": [y, x, ...], "z": [y, z, ...], "t": thickness},
@@ -177,6 +178,21 @@ def post_up(pane: list[int], fuselage: dict[str, Any], out: dict[str, Any]) -> l
     return result
 
 
+def tip_device(tip: dict[str, Any]) -> dict[str, Any]:
+    """A wingtip device, the default or a variant (`kind` none: a plain tip)."""
+    out: dict[str, Any] = {"kind": tip["kind"]}
+    if tip.get("leading"):
+        out["le"], out["te"] = flat(tip["leading"], SMALL), flat(tip["trailing"], SMALL)
+    if tip.get("front"):
+        out["front"] = flat(tip["front"], SMALL)
+    if tip.get("lower"):
+        lo = tip["lower"]
+        out["lower"] = {"le": flat(lo["leading"], SMALL), "te": flat(lo["trailing"], SMALL)}
+        if lo.get("front"):
+            out["lower"]["front"] = flat(lo["front"], SMALL)
+    return out
+
+
 def compact(shape: dict[str, Any]) -> dict[str, Any]:
     """One shape in the compact form."""
     fuselage = shape["fuselage"]
@@ -213,10 +229,9 @@ def compact(shape: dict[str, Any]) -> dict[str, Any]:
     stabilizer = shape["stabilizer"]
     out["stab"] = surface(stabilizer, stabilizer.get("mount") == "fin")
     if shape.get("wingtip"):
-        tip = shape["wingtip"]
-        out["tip"] = {"kind": tip["kind"], "le": flat(tip["leading"], SMALL), "te": flat(tip["trailing"], SMALL)}
-        if tip.get("front"):
-            out["tip"]["front"] = flat(tip["front"], SMALL)
+        out["tip"] = tip_device(shape["wingtip"])
+    if shape.get("wingtips"):
+        out["tips"] = {name: tip_device(t) for name, t in shape["wingtips"].items()}
     out["eng"] = [engine(e) for e in shape["engines"]]
     cabin = shape.get("cabin", {})
     if cabin.get("windows"):
@@ -281,6 +296,14 @@ def main() -> int:
         "types": types,
         "shapes": shapes,
     }
+    # Which tip a plane flies with (wingtips.json): by registration, then by airline and type; else the default.
+    picks_path = SHAPES.parent / "wingtips.json"
+    if picks_path.exists():
+        picks = load_json(picks_path)
+        out["tipPicks"] = {
+            "airlines": {code: {t: p["tip"] for t, p in by.items()} for code, by in picks["airlines"].items()},
+            "airframes": {reg: p["tip"] for reg, p in picks["airframes"].items()},
+        }
     out_path.write_text(json.dumps(out, separators=(",", ":")) + "\n")
     size = out_path.stat().st_size / 1024
     print(f"{len(shapes)} shapes serving {len(types)} designators → {out_path} ({size:.0f} KB)")

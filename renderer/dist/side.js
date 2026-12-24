@@ -216,9 +216,15 @@ export function drawFinPicture(livery, side, geometry, options = {}) {
 }
 /** The near winglet: its outer face's paint and areas, outlined darker than a wing (it stands in front of the body). */
 function drawWinglet(livery, side, canvas, parts, outlines) {
+    const winglets = livery.winglets ?? {};
+    // Its part below the wing (the 737 MAX's blade, a split scimitar's, a fence's lower half), in the winglet's paint.
+    const lower = parts.geometry.wingletLower;
+    if (lower) {
+        const outline = rect(0, 0, 1, 1).map(([x, y]) => parts.mirror(lower.point(x, y)));
+        canvas.polygon(outline, canvas.color(winglets.outer, NEUTRAL.winglets), canvas.svg, { stroke: OUTLINE_DARK });
+    }
     if (!parts.winglet)
         return;
-    const winglets = livery.winglets ?? {};
     const wingletGroup = svgElement('g', { 'clip-path': canvas.clipTo('wl', outlines.winglet) }, canvas.svg);
     canvas.polygon(outlines.winglet, canvas.color(winglets.outer, NEUTRAL.winglets), wingletGroup);
     drawAreas(winglets.areas, side, [0, 1], parts.winglet, canvas, wingletGroup);

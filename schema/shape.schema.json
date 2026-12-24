@@ -263,37 +263,14 @@
       "$ref": "#/$defs/surface"
     },
     "wingtip": {
-      "description": "A device rising from the wing's tip. Left out: a plain tip.",
+      "description": "A device rising from the wing's tip: the one most of the type's airframes carry. Left out: a plain tip.",
+      "$ref": "#/$defs/wingtip"
+    },
+    "wingtips": {
+      "description": "The other wingtips the type's airframes fly with (docs/WINGTIPS.md), by name: an A320ceo's `fence`, a 737-800's `split` scimitars, a 767's `blended` winglets, `none` for airframes without the default's. Picked per plane by its registration (airframes/), then its airline (airlines.json `wingtips`), else the default.",
       "type": "object",
-      "required": [
-        "kind",
-        "leading",
-        "trailing"
-      ],
-      "additionalProperties": false,
-      "properties": {
-        "kind": {
-          "description": "What the wingtip carries.",
-          "enum": [
-            "winglet",
-            "blended",
-            "sharklet",
-            "split",
-            "fence"
-          ]
-        },
-        "leading": {
-          "description": "Side view: [x, z] from where it leaves the wing to its tip.",
-          "$ref": "#/$defs/line"
-        },
-        "trailing": {
-          "description": "Side view: [x, z] from where it leaves the wing to its tip.",
-          "$ref": "#/$defs/line"
-        },
-        "front": {
-          "description": "Front view: [y, z] of its middle, from the wing to its tip.",
-          "$ref": "#/$defs/line"
-        }
+      "additionalProperties": {
+        "$ref": "#/$defs/wingtip"
       }
     },
     "engines": {
@@ -934,6 +911,66 @@
               }
             }
           }
+        }
+      }
+    },
+    "wingtip": {
+      "description": "A wingtip device (`wingtip`), or one of a type's variants (`wingtips`).",
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "description": "What the wingtip carries.",
+          "enum": [
+            "winglet",
+            "blended",
+            "sharklet",
+            "split",
+            "fence",
+            "none"
+          ]
+        },
+        "leading": {
+          "description": "Side view: [x, z] from where it leaves the wing to its tip.",
+          "$ref": "#/$defs/line"
+        },
+        "trailing": {
+          "description": "Side view: [x, z] from where it leaves the wing to its tip.",
+          "$ref": "#/$defs/line"
+        },
+        "front": {
+          "description": "Front view: [y, z] of its middle, from the wing to its tip.",
+          "$ref": "#/$defs/line"
+        },
+        "lower": {
+          "description": "A part below the wing (docs/WINGTIPS.md): the 737 MAX's lower blade, a fence's lower half. Its lines go down from the wing to its tip, as the upper part's go up.",
+          "type": "object",
+          "required": [
+            "leading",
+            "trailing"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "leading": {
+              "description": "Side view: [x, z] of its forward edge, from the wing down to its tip.",
+              "$ref": "#/$defs/line"
+            },
+            "trailing": {
+              "description": "Side view: [x, z] of its rear edge, from the wing down to its tip.",
+              "$ref": "#/$defs/line"
+            },
+            "front": {
+              "description": "Front view: [y, z] of its middle, from the wing down to its tip.",
+              "$ref": "#/$defs/line"
+            }
+          }
+        },
+        "source": {
+          "description": "Where a variant was measured (the maker's sheet), when it's not the shape's own sources.",
+          "type": "string"
         }
       }
     }

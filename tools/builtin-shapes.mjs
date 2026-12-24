@@ -12,7 +12,8 @@ import { readFileSync, writeFileSync } from 'node:fs';
 export const BUILT_IN = { narrowbody: 'A320', widebody: 'B789', regional: 'E75L' };
 
 const root = new URL('../', import.meta.url);
-const DROP = new Set(['$schema', 'sources', 'confidence', 'checks', 'note', 'notes']);
+// `wingtips`: the variants other airframes fly (docs/WINGTIPS.md); a built-in stands for the type's default.
+const DROP = new Set(['$schema', 'sources', 'confidence', 'checks', 'note', 'notes', 'wingtips']);
 
 /** A shape file as the renderer keeps it: without its provenance and notes. */
 export function forDrawing(value) {

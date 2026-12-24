@@ -655,6 +655,19 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
                 group.add(new THREE.Mesh(surface(point, [2, 16], new THREE.Vector3(0, 0, side)), paint(wingletOuter)));
             }
             group.add(new THREE.Mesh(surface(point, [2, 16], new THREE.Vector3(0, 0, -side)), paint(wingletInner)));
+            // Its part below the wing (docs/WINGTIPS.md: the 737 MAX's lower blade), the same way from the wing down to its
+            // tip, in the winglet's paint (no picture: the schemes' winglet space is the upper part's).
+            const lower = wingtip.lower;
+            if (lower && lower.leading.length > 1 && lower.trailing.length > 1) {
+                const [bottom, rootZ] = ends(lower.leading, 1);
+                const below = (u, v) => {
+                    const z = lerp(rootZ, bottom, v);
+                    const y = lower.front && lower.front.length > 1 ? at(flip(lower.front), z) : span;
+                    return new THREE.Vector3(lerp(at(flip(lower.leading), z), at(flip(lower.trailing), z), u), z + wingLift(span), side * y);
+                };
+                group.add(new THREE.Mesh(surface(below, [2, 8], new THREE.Vector3(0, 0, side)), paint(wingletOuter)));
+                group.add(new THREE.Mesh(surface(below, [2, 8], new THREE.Vector3(0, 0, -side)), paint(wingletInner)));
+            }
         }
         // Engines: turned round the middle of their top and bottom lines, wearing the engine texture; an inlet lip and
         // fan; a pylon up into the wing, as the side view draws it.
