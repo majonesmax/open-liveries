@@ -86,6 +86,20 @@ for f in spec["onto"]:
         if not p:
             continue
         out = {"leading": side_m(p["leading"], spec, side_at), "trailing": side_m(p["trailing"], spec, side_at)}
+        if spec.get("leadingRootAt") is not None:
+            # The plan view's length where the side view's is short (the A320's fence: 1.82 m on sheet 2, its point at
+            # the tip's leading edge; the side view's sketch gives 1.21): the root's leading point put `leadingRootAt`
+            # metres aft of the tip's leading edge, each leading point drawn out from the trailing edge at its height
+            # by the same share, so the trailing edge and the aft end stay as drawn.
+            tr = sorted(out["trailing"], key=lambda q: q[1])
+            def te_x(z):
+                for (xa, za), (xb, zb) in zip(tr, tr[1:]):
+                    if za <= z <= zb:
+                        return xa + (xb - xa) * ((z - za) / (zb - za) if zb != za else 0)
+                return tr[0][0] if z < tr[0][1] else tr[-1][0]
+            rx, rz = out["leading"][0]
+            stretch = (te_x(rz) - (tip_le + spec["leadingRootAt"])) / (te_x(rz) - rx)
+            out["leading"] = [[round(te_x(z) - (te_x(z) - x) * stretch, 3), z] for x, z in out["leading"]]
         if p.get("vertical"):
             zs = [z for x, z in out["leading"] + out["trailing"]]
             out["front"] = [

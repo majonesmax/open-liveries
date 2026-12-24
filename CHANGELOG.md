@@ -3,6 +3,20 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.24
+
+Compared with 2026.12.23. Totals: 501 schemes (481 drawn) from 246 airlines. 1833 tagged airframes. 89 shapes.
+
+### Shapes
+
+- Changes `A319` Airbus A319-100 with sharklets: wingtips.
+- Changes `A320` Airbus A320-200 with sharklets: wingtips.
+- Changes `A321` Airbus A321-200 with sharklets (CFM56): wingtips.
+
+### Docs and tools
+
+- Changes `tools/trace/tipdevice.py`, `tools/trace/tips/A320-fence.json`.
+
 ## 2026.12.23
 
 Compared with 2026.12.21.2. Totals: 501 schemes (481 drawn) from 246 airlines. 1833 tagged airframes. 89 shapes.
