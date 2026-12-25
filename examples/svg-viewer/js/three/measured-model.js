@@ -1261,6 +1261,43 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
             const t = Math.min(Math.abs(y) / (half(x) || 1), 0.95);
             return widest - (widest - belly(x)) * Math.sqrt(1 - t * t);
         };
+        // Gear doors (a standard, docs/SHAPES.md, Gear: no source here prints them), in the underside's paint, inside each
+        // leg's group so they fold with it: the nose well's pair hanging open beside the nose leg, the well's length ahead
+        // of the strut (the leg folds forward into it); and a main leg's strut door, on its outboard side from the wing to
+        // just above the tires.
+        const doorPaint = paint(wingUnder, { side: THREE.DoubleSide });
+        const panel = (dx, dy, x, y, z) => {
+            const m = new THREE.Mesh(new THREE.BoxGeometry(dx, dy, 0.03), doorPaint);
+            m.position.set(x, y, z);
+            return m;
+        };
+        const gearDoors = (leg, side, top) => {
+            const [diameter, width] = leg.tire;
+            const across = leg.wheels === 1 ? width / 2 : (leg.spacing ?? width * 1.2) / 2 + width / 2;
+            if (leg.kind === 'nose') {
+                const length = top.y - gear.ground + 0.3;
+                const deep = Math.min(across + 0.1, 0.45 * (top.y - gear.ground));
+                // Its top edge along the belly between its ends (the belly rises toward the nose), a little into the skin.
+                const aft = top.x + 0.25;
+                const fore = aft - length;
+                return [1, -1].map((s) => {
+                    const z = s * (across + 0.12);
+                    const hAft = underBody(aft, z) + 0.06;
+                    const hFore = underBody(fore, z) + 0.06;
+                    const door = panel(Math.hypot(length, hFore - hAft), deep, (aft + fore) / 2, (hAft + hFore) / 2 - deep / 2, z);
+                    door.rotation.z = Math.atan2(hAft - hFore, length);
+                    return door;
+                });
+            }
+            if (leg.kind !== 'main')
+                return [];
+            const axleTop = gear.ground + 1.25 * diameter;
+            const tall = top.y - axleTop;
+            if (tall < 0.3)
+                return [];
+            const radius = diameter * 0.19;
+            return [panel(0.65 * diameter, tall, top.x, axleTop + tall / 2, side * (leg.y + radius + 0.06))];
+        };
         for (const leg of gear.legs) {
             const onWing = (leg.mount ?? (leg.kind === 'main' ? 'wing' : 'fuselage')) === 'wing';
             // Into the structure a little, so no seam shows where the strut meets it.
@@ -1283,7 +1320,10 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
                     brace.set(top.x - 0.3 * length, underBody(top.x - 0.3 * length, leg.y), leg.y);
                 top.z *= side;
                 brace?.setZ(brace.z * side);
-                group.add(gearLeg(leg, side * leg.y, gear.ground, top, brace));
+                const legGroup = gearLeg(leg, side * leg.y, gear.ground, top, brace);
+                for (const door of gearDoors(leg, side, top))
+                    legGroup.add(door);
+                group.add(legGroup);
             }
         }
     }

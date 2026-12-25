@@ -507,7 +507,10 @@ width] as printed. These are all in the airport-planning documents: the wheelbas
 (2.2), the clearances (2.3) and the landing gear footprint (7.2), which prints the tire sizes and spacings. The nose
 gear's x is the main gear's less the printed wheelbase. The strut hangs from the wing's lower surface over the axle
 (`mount: "wing"`, a main leg's default) or from the belly (`fuselage`, the others'). `top` gives its attachment
-where the drawing shows it raked. Gear doors aren't measured.
+where the drawing shows it raked. Gear doors aren't measured: they're a standard, the same on every shape with gear,
+in the underside's paint. The nose well's two doors hang open beside the nose leg, the well's length ahead of the strut
+(the leg folds forward into it), their top edges along the belly. Each main leg has a strut door on its outboard side,
+from the wing down to just above the tires. They're part of their leg, so a model folding its gear folds them too.
 
 Gear is measured on the fifteen shapes the 1985 broadcast flies, each from its own document's sections (named in its
 source): the 727s, 737-300, 747-100/-200, 747SP, 757-200, MD-80, DC-9-10/-30/-50, DC-10, L-1011-1 and -500, A300B4 and
