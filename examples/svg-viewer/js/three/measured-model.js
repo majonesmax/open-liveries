@@ -581,15 +581,19 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
             }
         }
         // Slats forward and nose down off the leading edge; Krueger flaps swung down and forward from under it.
+        // Out with the flaps: all the way by the takeoff setting (the smallest, if none is named), flush with the wing's
+        // nose at none, so a model built nearly flaps-up (the page's moving model, blended between settings) has them in.
+        const slatTravel = detents.takeoff ?? Math.min(...Object.values(detents).filter((d) => d > 0));
+        const k = Math.min(flapAngle / (slatTravel || 1), 1);
         for (const slat of out) {
-            const angle = ((slat.angle ?? 0) * Math.PI) / 180;
+            const angle = (k * (slat.angle ?? 0) * Math.PI) / 180;
             const size = (y) => slat.chord * chordAt(y)[2];
             if (slat.kind === 'slat') {
                 element(slat.y[0], slat.y[1], size, 0.1, (y, u, w) => {
                     const [leading, , chord] = chordAt(y);
                     const v = size(y) - u; // ahead of its trailing edge
-                    const tx = leading + 0.65 * size(y);
-                    const tz = wingZ(y) - 0.03 * chord;
+                    const tx = leading + (1 - 0.35 * k) * size(y);
+                    const tz = wingZ(y) - 0.03 * k * chord;
                     return [tx - v * Math.cos(angle) - w * Math.sin(angle), tz - v * Math.sin(angle) + w * Math.cos(angle)];
                 });
             }
@@ -700,8 +704,13 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
             for (const panel of spoilerData.panels) {
                 const deg = options.spoilers === 'ground' ? (panel.ground ?? spoilerData.ground ?? 0) : options.spoilers;
                 const up = (deg * Math.PI) / 180;
-                const hingeAt = (y) => at(wing.trailing, y) - panel.front * (at(wing.trailing, y) - at(wing.leading, y));
-                const backAt = (y) => at(wing.trailing, y) - panel.back * (at(wing.trailing, y) - at(wing.leading, y));
+                // Straight edges between the panel's ends, as a real panel's (following the drawn trailing edge, a notch in
+                // it bent the panel: the TriStar's).
+                const share = (y, k) => at(wing.trailing, y) - k * (at(wing.trailing, y) - at(wing.leading, y));
+                const [y0, y1] = panel.y;
+                const straight = (k) => (y) => share(y0, k) + ((share(y1, k) - share(y0, k)) * (y - y0)) / (y1 - y0 || 1);
+                const hingeAt = straight(panel.front);
+                const backAt = straight(panel.back);
                 const place = (u, v, below) => {
                     const y = lerp(panel.y[0], panel.y[1], v);
                     const xh = hingeAt(y);

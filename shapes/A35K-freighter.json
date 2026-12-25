@@ -461,7 +461,13 @@
      "slots": 1
     }
    ],
-   "note": "The inboard flap runs from the body (3.1 m out, the plan's trailing edge's root) past the trailing edge's kink to 10.6 m, the outboard flap from there to the aileron at 20.4 m, as on the A350-900 and A350-1000; this sheet's plan is the A350-1000's wing. 2-2-0 sheet 2's plan draws the A350-900's wing: its trailing edge and the spoilers' and shroud's lines (0.8-0.9 and 1.6-1.9 m ahead of it) land within about 0.1 m of the A350-900 sheet's, row by row from 3 to 28.5 m out, with the same steps (the inboard and outboard flaps meeting at 10.5-10.6 m, the flap and aileron at 20.3-20.6 m). The -1000's trailing-edge extension isn't drawn there, and no source here gives its size, so it isn't in the shape. The chords are the A350-900's (shapes/A359.json), read from below with the flaps up on Starlux A350-900 B-58501 (sources), carried as shares of the chord: the inboard flap 0.14, the outboard 0.195. No openly licensed Commons photo of an A350-1000 from directly below with the flaps up was found: Starlux B-58551's departure photos are oblique, with the chord too foreshortened to read, and Virgin Atlantic G-VPRD's from below on approach have the flaps down. No settings: the AC document prints none and EASA.A.151 (Issue 33) has no VFE table, so the flaps stay up. Single-slotted: as on the A350-900, a reading of Wikipedia (sources). The leading-edge devices are the A350-900's plan strips, carried: the droop nose (drawn as a slat) 4.5-9.8 m and the slats from 11.1 m to 29.1 m. No source here prints their travel, so they stay stowed."
+   "note": "The inboard flap runs from the body (3.1 m out, the plan's trailing edge's root) past the trailing edge's kink to 10.6 m, the outboard flap from there to the aileron at 20.4 m, as on the A350-900 and A350-1000; this sheet's plan is the A350-1000's wing. 2-2-0 sheet 2's plan draws the A350-900's wing: its trailing edge and the spoilers' and shroud's lines (0.8-0.9 and 1.6-1.9 m ahead of it) land within about 0.1 m of the A350-900 sheet's, row by row from 3 to 28.5 m out, with the same steps (the inboard and outboard flaps meeting at 10.5-10.6 m, the flap and aileron at 20.3-20.6 m). The -1000's trailing-edge extension isn't drawn there, and no source here gives its size, so it isn't in the shape. The chords are the A350-900's (shapes/A359.json), read from below with the flaps up on Starlux A350-900 B-58501 (sources), carried as shares of the chord: the inboard flap 0.14, the outboard 0.195. No openly licensed Commons photo of an A350-1000 from directly below with the flaps up was found: Starlux B-58551's departure photos are oblique, with the chord too foreshortened to read, and Virgin Atlantic G-VPRD's from below on approach have the flaps down. No settings: the AC document prints none and EASA.A.151 (Issue 33) has no VFE table, so the flaps stay up. Single-slotted: as on the A350-900, a reading of Wikipedia (sources). The leading-edge devices are the A350-900's plan strips, carried: the droop nose (drawn as a slat) 4.5-9.8 m and the slats from 11.1 m to 29.1 m. No source here prints their travel, so they stay stowed. Settings carried from the A350-900 (not printed for the -1000).",
+   "detents": {
+    "takeoff": 8,
+    "takeoff-14": 14,
+    "approach": 22,
+    "landing": 32
+   }
   },
   "slats": [
    {
@@ -474,7 +480,48 @@
     "kind": "slat",
     "chord": 0.13
    }
-  ]
+  ],
+  "spoilers": {
+   "panels": [
+    {
+     "y": [5.38, 7.48],
+     "front": 0.129,
+     "back": 0.06
+    },
+    {
+     "y": [7.48, 10.02],
+     "front": 0.168,
+     "back": 0.06
+    },
+    {
+     "y": [11.3, 12.22],
+     "front": 0.208,
+     "back": 0.08
+    },
+    {
+     "y": [12.22, 14.18],
+     "front": 0.236,
+     "back": 0.08
+    },
+    {
+     "y": [14.18, 16.12],
+     "front": 0.247,
+     "back": 0.08
+    },
+    {
+     "y": [16.12, 18.0],
+     "front": 0.258,
+     "back": 0.08
+    },
+    {
+     "y": [18.0, 20.86],
+     "front": 0.273,
+     "back": 0.08
+    }
+   ],
+   "ground": 40,
+   "note": "Not measured: carried from the A350-900 (its spans from the AC's Spoilers Extended figure), stretched from root to tip to this wing's span."
+  }
  },
  "stabilizer": {
   "leading": [

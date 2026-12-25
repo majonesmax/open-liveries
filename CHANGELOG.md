@@ -3,6 +3,61 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.24.3
+
+Compared with 2026.12.24.2. Totals: 501 schemes (481 drawn) from 246 airlines. 1833 tagged airframes. 89 shapes.
+
+### Shapes
+
+- Changes `A338` Airbus A330-800: wing.
+- Changes `A343` Airbus A340-300: wing.
+- Changes `A346` Airbus A340-600: wing.
+- Changes `A35K-freighter` Airbus A350F: wing.
+- Changes `A35K` Airbus A350-1000: wing.
+- Changes `A388` Airbus A380-800: wing.
+- Changes `A400` Airbus A400M Atlas: wing.
+- Changes `AN12` Antonov An-12: wing.
+- Changes `AT43` ATR 42-300 (42-200/-300/-320): wing.
+- Changes `AT46` ATR 42-600: wing.
+- Changes `AT73` ATR 72-200 (72-201/-202, 72-211/-212): wing.
+- Changes `AT76` ATR 72-600: wing.
+- Changes `B37M` Boeing 737-7 (737 MAX 7): wing.
+- Changes `B3XM` Boeing 737-10 (737 MAX 10): wing.
+- Changes `B462` British Aerospace BAe 146-200: wing.
+- Changes `B712` Boeing 717-200: wing.
+- Changes `B722-passenger` Boeing 727-200: wing.
+- Changes `B722` Boeing 727-200F: wing.
+- Changes `B732` Boeing 737-200: wing.
+- Changes `B733` Boeing 737-300: wing.
+- Changes `B734` Boeing 737-400: wing.
+- Changes `B735` Boeing 737-500: wing.
+- Changes `B736` Boeing 737-600: wing.
+- Changes `B778` Boeing 777-8: wing.
+- Changes `B779` Boeing 777-9: wing.
+- Changes `C17` Boeing (McDonnell Douglas) C-17A Globemaster III: wing.
+- Changes `C30J` Lockheed Martin C-130J Hercules: wing.
+- Changes `CN35` Airbus (CASA) CN-235: wing.
+- Changes `CVLT` Convair 580: wing.
+- Changes `DC10` McDonnell Douglas DC-10-30: wing.
+- Changes `DC91` McDonnell Douglas DC-9-10: wing.
+- Changes `DC93` McDonnell Douglas DC-9-30: wing.
+- Changes `DC95` McDonnell Douglas DC-9-50: wing.
+- Changes `E275` Embraer 175-E2: wing.
+- Changes `E290` Embraer 190-E2: wing.
+- Changes `E295` Embraer 195-E2: wing.
+- Changes `L101-500` Lockheed L-1011-500 TriStar: wing.
+- Changes `L101` Lockheed L-1011-1 TriStar: wing.
+- Changes `MD82` McDonnell Douglas MD-80 (MD-81, MD-82, MD-83, MD-88): wing.
+- Changes `MD90` McDonnell Douglas MD-90: wing.
+
+### Format
+
+- Changes the viewer (`examples/svg-viewer/src`): `three/measured-model.ts`.
+
+### Docs and tools
+
+- Changes `docs/SHAPES.md`.
+
 ## 2026.12.24.2
 
 Compared with 2026.12.24. Totals: 501 schemes (481 drawn) from 246 airlines. 1833 tagged airframes. 89 shapes.

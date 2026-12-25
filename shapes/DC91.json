@@ -325,10 +325,33 @@
   ],
   "flaps": {
    "segments": [
-    {"y": [1.68, 8.82], "chord": 0.2, "slots": 2}
+    {
+     "y": [1.68, 8.82],
+     "chord": 0.2,
+     "slots": 2
+    }
    ],
-   "detents": {"landing": 50},
-   "note": "The DC-9-32's flap (2.2's plan) on the same inner wing; the DC-9-15 sheet draws its flap ending where the -32's does (within 0.2 m) and its leading edge as one line: no slats. Settings: 3.4's landing chart (DC-9-15: flaps full down, 50). Two slots: NASA CR-4695 (the DC-9-31's)."
+   "detents": {
+    "takeoff": 20,
+    "landing": 50
+   },
+   "note": "The DC-9-32's flap (2.2's plan) on the same inner wing; the DC-9-15 sheet draws its flap ending where the -32's does (within 0.2 m) and its leading edge as one line: no slats. Settings: 3.4's landing chart (DC-9-15: flaps full down, 50). Two slots: NASA CR-4695 (the DC-9-31's). The takeoff setting (20°) is a standard, not printed here."
+  },
+  "spoilers": {
+   "panels": [
+    {
+     "y": [1.98, 5.28],
+     "front": 0.24,
+     "back": 0.05
+    },
+    {
+     "y": [5.36, 8.67],
+     "front": 0.24,
+     "back": 0.05
+    }
+   ],
+   "ground": 45,
+   "note": "Not measured: a standard layout, as no source here prints the spoilers. 2 panels a wing over the flaps' span (ground spoilers and speed brakes); their chord about a fifth of the wing's, the trailing edge over the flap's front. Ground angle 45°, a typical figure."
   }
  },
  "stabilizer": {
