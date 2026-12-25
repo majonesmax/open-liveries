@@ -465,18 +465,53 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
     const fullTravel = Math.max(0, ...Object.values(detents));
     const asked = typeof options.flaps === 'string' ? (detents[options.flaps] ?? 0) : (options.flaps ?? 0);
     const flapAngle = flapData && fullTravel > 0 ? Math.min(Math.max(asked, 0), fullTravel) : 0;
+    const flapShares = { 1: [1], 2: [0.3, 0.7], 3: [0.2, 0.5, 0.3] };
+    /**
+     * A flap panel's elements at a span station (see highLift): each one's leading edge, angle and chord, and where the
+     * shroud's trailing edge (the cut) and the first element's stowed leading edge are.
+     */
+    const flapChain = (segment, y) => {
+        const share = fullTravel > 0 ? flapAngle / fullTravel : 0;
+        const radians = (flapAngle * Math.PI) / 180;
+        const leading = at(wing.leading, y);
+        const trailing = at(wing.trailing, y);
+        const chord = trailing - leading;
+        const shown = segment.chord * chord;
+        const hidden = 0.35 * shown;
+        const flap = shown + hidden;
+        // Stowed: its leading edge inside the wing, `hidden` ahead of the shroud's trailing edge (the cut). Out: still
+        // inside, 5% of the chord ahead of the cut, high enough that its chord line crosses the cut at the wing's middle,
+        // so the flap fills the cove behind the shroud and nothing shows through from below or above.
+        const cut = trailing - shown;
+        const parts = flapShares[segment.slots];
+        const first = radians / parts.length;
+        const stowed = { x: cut - hidden, z: wingZ(y) };
+        const tuck = Math.min(hidden, 0.05 * chord);
+        let x = cut - hidden + share * (hidden - tuck);
+        let z = wingZ(y) + share * tuck * Math.tan(first);
+        const elements = parts.map((p, k) => {
+            const here = { x, z, angle: first * (k + 1), chord: p * flap };
+            x += 0.85 * here.chord * Math.cos(here.angle);
+            z -= 0.85 * here.chord * Math.sin(here.angle) + 0.015 * chord * share;
+            return here;
+        });
+        return { cut, stowed, elements };
+    };
     /**
      * The wing with its flaps (and slats, where their angle is printed) out. The wing is built in pieces between the
      * panels' ends, each cut back by its flap's chord (and its slat's), closed at both ends. Each flap panel is its
      * slots' elements (a vane, the flap, an aft flap), each a thin airfoil turned trailing edge down, more the further
      * aft (the aft one by the setting), the first moved aft and down along the canoes' tracks, each next one tucked
-     * under the one ahead with a slot between. The travel aft (0.7 of the flap's chord at full travel) and the slot's
-     * size are the drawing's convention, not measured.
+     * under the one ahead with a slot between. A flap's front is hidden under the spoilers and shroud when stowed (the
+     * plans' flap line is their trailing edge): each panel is built that much longer forward, inside the wing. Out, it
+     * rolls aft and down until its leading edge is still tucked under the shroud's trailing edge (5% of the wing's chord
+     * ahead of it), so the shroud and spoilers overlap it and no sky shows between them, as from a window seat: the
+     * real slot is a narrow channel under that lip, not a see-through gap. The hidden share (0.35 of the visible flap's
+     * chord), the overlap and the drop are the drawing's convention, not measured.
      */
     const highLift = (side) => {
         const segments = flapData?.segments ?? [];
         const out = (wing.slats ?? []).filter((s) => s.angle !== undefined);
-        const share = flapAngle / fullTravel;
         const [root, span] = ends(wing.leading, 0);
         const chordAt = (y) => {
             const leading = at(wing.leading, y);
@@ -517,7 +552,7 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
                 const y = lerp(y0, y1, v);
                 return { leading: 0, trailing: chord(y), height: 0, out: y };
             };
-            const part = liftingSurface(station, { root: ratio, tip: ratio }, { top: wingUnder, under: wingUnder }, side, 6, true, true);
+            const part = liftingSurface(station, { root: ratio, tip: ratio }, { top: wingTop, under: wingUnder }, side, 6, true, true);
             part.traverse((node) => {
                 if (!(node instanceof THREE.Mesh))
                     return;
@@ -530,23 +565,10 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
             });
             group.add(part);
         };
-        const radians = (flapAngle * Math.PI) / 180;
-        const shares = { 1: [1], 2: [0.3, 0.7], 3: [0.2, 0.5, 0.3] };
         for (const segment of segments) {
-            const parts = shares[segment.slots];
+            const parts = flapShares[segment.slots];
             // Each element's leading edge and angle at a span station.
-            const chain = (y) => {
-                const [, trailing, chord] = chordAt(y);
-                const flap = segment.chord * chord;
-                let x = trailing - flap + share * 0.7 * flap;
-                let z = wingZ(y) - share * 0.12 * flap;
-                return parts.map((p, k) => {
-                    const here = { x, z, angle: (radians * (k + 1)) / parts.length, chord: p * flap };
-                    x += 0.85 * here.chord * Math.cos(here.angle);
-                    z -= 0.85 * here.chord * Math.sin(here.angle) + 0.015 * chord * share;
-                    return here;
-                });
-            };
+            const chain = (y) => flapChain(segment, y).elements;
             for (const k of parts.keys()) {
                 const of = (y) => chain(y)[k] ?? { x: 0, z: 0, angle: 0, chord: 0 };
                 element(segment.y[0], segment.y[1], (y) => of(y).chord, 0.12, (y, u, w) => {
@@ -621,12 +643,78 @@ export function buildMeasuredAircraft(scheme, shape, textures, options = {}) {
             const drop = (wingDepth ? 0.55 * 0.5 * wingRatio(f.y) : 0.05) * chord + f.depth;
             const width = f.width ?? f.depth;
             const along = (t) => t < 0.55 ? Math.sin((t / 0.55) * (Math.PI / 2)) ** 0.7 : Math.cos(((t - 0.55) / 0.45) * (Math.PI / 2)) ** 1.4;
-            const point = (u, v) => {
-                const k = along(u);
-                const a = v * 2 * Math.PI;
-                return new THREE.Vector3(lerp(front, back, u), top - (drop * k) / 2 - ((drop * k) / 2) * Math.cos(a), side * (f.y + ((width * k) / 2) * Math.sin(a)));
+            // With the flaps out, the canoe is two pieces as on the aircraft: ahead of the shroud's trailing edge it stays
+            // on the wing; behind it it rides on the flap's carriage, turned and moved with the main flap element there.
+            const segment = flapAngle > 0 ? (flapData?.segments ?? []).find((s) => f.y >= s.y[0] && f.y <= s.y[1]) : undefined;
+            const chain = segment ? flapChain(segment, f.y) : undefined;
+            const main = chain ? chain.elements[chain.elements.length > 1 ? 1 : 0] : undefined;
+            const split = chain ? Math.min(Math.max((chain.cut - front) / (back - front || 1), 0), 1) : 1;
+            const piece = (u0, u1, moved) => {
+                const point = (uu, v) => {
+                    const u = lerp(u0, u1, uu);
+                    const k = along(u);
+                    const a = v * 2 * Math.PI;
+                    let x = lerp(front, back, u);
+                    let z = top - (drop * k) / 2 - ((drop * k) / 2) * Math.cos(a);
+                    if (moved && chain && main) {
+                        const dx = x - chain.stowed.x, dz = z - chain.stowed.z;
+                        x = main.x + dx * Math.cos(main.angle) + dz * Math.sin(main.angle);
+                        z = main.z - dx * Math.sin(main.angle) + dz * Math.cos(main.angle);
+                    }
+                    return new THREE.Vector3(x, z, side * (f.y + ((width * k) / 2) * Math.sin(a)));
+                };
+                const steps = Math.max(2, Math.round(24 * (u1 - u0)));
+                group.add(new THREE.Mesh(surface(point, [steps, 16], new THREE.Vector3(0, -1, 0)), paint(wingUnder, { side: THREE.DoubleSide })));
             };
-            group.add(new THREE.Mesh(surface(point, [24, 16], new THREE.Vector3(0, -1, 0)), paint(wingUnder, { side: THREE.DoubleSide })));
+            if (split > 0.001)
+                piece(0, split, false);
+            if (split < 0.999)
+                piece(split, 1, true);
+        }
+        // Spoilers (docs/SHAPES.md, Spoilers): thin panels on the wing's upper skin from their hinge line to their trailing
+        // edge, which lies over the flap's front (the lip the flap tucks under). Each follows the skin under it as drawn with
+        // the flaps up (so it stays put as they move), a centimetre above it, and turns up about its hinge.
+        const spoilerData = wing.spoilers;
+        if (options.spoilers !== undefined && spoilerData) {
+            const skin = (y, x) => {
+                const leading = at(wing.leading, y);
+                const trailing = at(wing.trailing, y);
+                const chord = trailing - leading;
+                const r = wingRatio(y);
+                const segment = flapAngle > 0 ? (flapData?.segments ?? []).find((g) => y >= g.y[0] && y <= g.y[1]) : undefined;
+                if (!segment)
+                    return wingZ(y) + halfThickness(Math.min(Math.max((x - leading) / chord, 0), 1), r) * chord;
+                // The fixed wing's piece (cut back by the flap and a slat out ahead) and the flap stowed behind it.
+                const slat = (wing.slats ?? []).find((sl) => sl.angle !== undefined && sl.kind === 'slat' && y >= sl.y[0] && y <= sl.y[1]);
+                const nose = slat?.chord ?? 0;
+                const kept = 1 - segment.chord - nose;
+                const start = leading + nose * chord;
+                const piece = kept * chord;
+                const fixed = wingZ(y) + halfThickness(Math.min(Math.max((x - start) / piece, 0), 1), r / kept) * piece;
+                const chain = flapChain(segment, y);
+                const flapChord = (chain.elements[0]?.chord ?? 0) / flapShares[segment.slots][0];
+                const onFlap = (x - chain.stowed.x) / (flapChord || 1);
+                const flap = onFlap > 0 && onFlap < 1 ? chain.stowed.z + halfThickness(onFlap, 0.12) * flapChord : -Infinity;
+                return x <= chain.cut ? Math.max(fixed, flap) : flap;
+            };
+            for (const panel of spoilerData.panels) {
+                const deg = options.spoilers === 'ground' ? (panel.ground ?? spoilerData.ground ?? 0) : options.spoilers;
+                const up = (deg * Math.PI) / 180;
+                const hingeAt = (y) => at(wing.trailing, y) - panel.front * (at(wing.trailing, y) - at(wing.leading, y));
+                const backAt = (y) => at(wing.trailing, y) - panel.back * (at(wing.trailing, y) - at(wing.leading, y));
+                const place = (u, v, below) => {
+                    const y = lerp(panel.y[0], panel.y[1], v);
+                    const xh = hingeAt(y);
+                    const zh = skin(y, xh) + 0.012;
+                    const x = lerp(xh, backAt(y), u);
+                    const dx = x - xh;
+                    const dz = skin(y, x) + 0.012 - below - zh;
+                    return new THREE.Vector3(xh + dx * Math.cos(up) - dz * Math.sin(up), zh + dx * Math.sin(up) + dz * Math.cos(up), side * y);
+                };
+                const steps = Math.max(2, Math.round((panel.y[1] - panel.y[0]) / 0.5));
+                group.add(new THREE.Mesh(surface((u, v) => place(u, v, 0), [8, steps], new THREE.Vector3(0, 1, 0)), paint(wingTop)));
+                group.add(new THREE.Mesh(surface((u, v) => place(u, v, 0.02), [8, steps], new THREE.Vector3(0, -1, 0)), paint(wingUnder)));
+            }
         }
         lifting(stabilizer, { root: 0.1, tip: 0.08 }, tailTop, tailUnder);
         // A wingtip device: its edges from the side by height, from its root on the wing's tip (docs/SHAPES.md) to its

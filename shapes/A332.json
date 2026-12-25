@@ -404,20 +404,59 @@
           "slots": 1
         }
       ],
-      "note": "The A330-200 has the A330-300's wing, and this sheet's plan (2-2-0 sheet 3) draws its trailing edge the same: the lines ahead of it (the spoilers' and the shroud's), the kink at 9.3 m and the step from the outboard flap to the aileron at 19.6-19.8 m land within 0.02 m of the A330-300 sheet's, row by row out to the tip. So the panels and chords are the A330-300's (shapes/A333.json), carried unchanged: read from below with the flaps up on EVA Air B-16339 and checked on China Airlines B-18315, two A330-300s (sources); they weren't re-read on an A330-200. The inboard flap runs from the body (3.0 m out) to the kink (9.3 m), the outboard flap from there to the aileron (19.7 m). No settings: the AC document prints none (its section 2-3-0 gives the flaps' and slats' ground clearances extended, not their angles) and EASA.A.004 (Issue 69) has no VFE table, so the flaps stay up. Single-slotted: Wikipedia's Flap (aeronautics) names the A330 with the A320 among types without an inboard aileron, whose flap runs continuous and single-slotted; that's a reading, as on the A330-300. The slats are the A330-300's too: this plan's leading-edge strips land on that sheet's within 0.02 m (inboard 3.75-8.8 m, 0.10-0.12 of the chord; outboard 9.6-28.5 m, 0.12 inboard to 0.18 at the tip). No source here prints their travel, so they stay stowed."
+      "detents": {"takeoff": 8, "takeoff-14": 14, "approach": 22, "landing": 32},
+      "note": "The A330-200 has the A330-300's wing, and this sheet's plan (2-2-0 sheet 3) draws its trailing edge the same: the lines ahead of it (the spoilers' and the shroud's), the kink at 9.3 m and the step from the outboard flap to the aileron at 19.6-19.8 m land within 0.02 m of the A330-300 sheet's, row by row out to the tip. So the panels and chords are the A330-300's (shapes/A333.json), carried unchanged: read from below with the flaps up on EVA Air B-16339 and checked on China Airlines B-18315, two A330-300s (sources); they weren't re-read on an A330-200. The inboard flap runs from the body (3.0 m out) to the kink (9.3 m), the outboard flap from there to the aileron (19.7 m). Single-slotted: Wikipedia's Flap (aeronautics) names the A330 with the A320 among types without an inboard aileron, whose flap runs continuous and single-slotted; that's a reading, as on the A330-300. The slats are the A330-300's too: this plan's leading-edge strips land on that sheet's within 0.02 m (inboard 3.75-8.8 m, 0.10-0.12 of the chord; outboard 9.6-28.5 m, 0.12 inboard to 0.18 at the tip). Settings a standard (not measured: the AC document prints none and EASA.A.004 has no VFE table): flaps 8°, 14°, 22° and 32° (CONF 1+F, 2, 3 and FULL) and slats out to 23°, as an A330 pilot gives them (https://www.pprune.org/tech-log/662286-aileron-droop-a330.html)."
     },
     "slats": [
       {
         "y": [3.75, 8.8],
         "kind": "slat",
-        "chord": 0.11
+        "chord": 0.11,
+        "angle": 23
       },
       {
         "y": [9.6, 28.5],
         "kind": "slat",
-        "chord": 0.14
+        "chord": 0.14,
+        "angle": 23
       }
-    ]
+    ],
+    "spoilers": {
+      "panels": [
+        {
+          "y": [3.86, 8.19],
+          "front": 0.177,
+          "back": 0.08
+        },
+        {
+          "y": [8.88, 11.25],
+          "front": 0.274,
+          "back": 0.12
+        },
+        {
+          "y": [11.25, 13.27],
+          "front": 0.287,
+          "back": 0.12
+        },
+        {
+          "y": [13.27, 15.29],
+          "front": 0.304,
+          "back": 0.12
+        },
+        {
+          "y": [15.29, 17.31],
+          "front": 0.317,
+          "back": 0.12
+        },
+        {
+          "y": [17.31, 19.92],
+          "front": 0.332,
+          "back": 0.12
+        }
+      ],
+      "ground": 40,
+      "note": "Ends from 2-3-0's Ground Clearances - Spoilers - Extended figure (FIGURE-2-3-0-991-017-A01, a rear view, vector arrows A-H), scaled by the fuselage's centre and the engine's (9.281 m, shapes/A333.json): 11.40 points a metre, the main gear landing where this shape has it. Spoiler 1 inboard of the engine, 2-6 outboard to the flaps' end. The A330-800/-900's figure (FIGURE-2-3-0-991-042-A01) is the same drawing moved 8.5 points, its larger nacelle where the A330-900's engine is (9.378 m), so the neo's panels are these. Ground angle and panels the A330-300's (shapes/A333.json, the same wing and figure): 40°, each panel's chord solved from the table (mid CG) at that angle; against the table here within 0.12 m rms, the A330-200 sitting lower on its gear. Back lines a standard (not measured), over the flap's front."
+    }
   },
   "stabilizer": {
     "leading": [

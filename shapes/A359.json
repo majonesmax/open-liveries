@@ -489,20 +489,64 @@
           "slots": 1
         }
       ],
-      "note": "2-2-0 sheet 2's plan: the inboard flap from the body (3.0 m out) past the trailing edge's kink (8.3 m) to 10.6 m, behind the engine, the outboard flap from there to the aileron (the flap's strip ends at 20.3 m and the aileron's starts at 20.6 m; the ailerons run to 29.3 m). The plan draws lines 0.8 and 1.6 m ahead of the trailing edge, the spoilers' and the shroud's, so the chords are read from below with the flaps up on Starlux B-58501 (sources), row by row from the flap's front gap to the trailing edge. The inboard flap is a near-constant 1.42 m: 0.13 of the chord at 6.0 m (the fuselage hides it further in), 0.14 at the kink, 0.20 at 10.9 m; over its whole span, with that constant width, its share averages 0.14. The outboard flap reads 0.192-0.203 from 11.9 m to 20.45 m (mean 0.195), the aileron beyond 0.20-0.25. The other wing in the same photo agrees within about 0.02 (inboard 0.13-0.17, outboard 0.19-0.20, aileron 0.21-0.23). In the photo the inboard and outboard flaps meet at 11.1-11.4 m (the plan's 10.6 m) and the flap ends at 20.5-20.7 m (the plan's 20.3-20.6 m), with rows placed along the span by the flap track fairings to about 0.5 m. No settings: the AC document prints none and EASA.A.151 (Issue 33) has no VFE table, so the flaps stay up. Single-slotted: Wikipedia's Airbus A350 calls the flap an advanced dropped-hinge flap like the A380's, which Flap (aeronautics) names among types with a continuous single-slotted flap; that's a reading. The leading-edge devices are the plan's strips: inboard (the droop nose, drawn as a slat here) 4.5-9.8 m, 1.1 m narrowing to 0.9 m deep (0.09-0.10 of the chord), and the slats 11.1-29.1 m, 0.75 m narrowing to 0.5 m (0.10 inboard to 0.19 at the tip). No source here prints their travel, so they stay stowed."
+      "detents": {"takeoff": 8, "takeoff-14": 14, "approach": 22, "landing": 32},
+      "note": "2-2-0 sheet 2's plan: the inboard flap from the body (3.0 m out) past the trailing edge's kink (8.3 m) to 10.6 m, behind the engine, the outboard flap from there to the aileron (the flap's strip ends at 20.3 m and the aileron's starts at 20.6 m; the ailerons run to 29.3 m). The plan draws lines 0.8 and 1.6 m ahead of the trailing edge, the spoilers' and the shroud's, so the chords are read from below with the flaps up on Starlux B-58501 (sources), row by row from the flap's front gap to the trailing edge. The inboard flap is a near-constant 1.42 m: 0.13 of the chord at 6.0 m (the fuselage hides it further in), 0.14 at the kink, 0.20 at 10.9 m; over its whole span, with that constant width, its share averages 0.14. The outboard flap reads 0.192-0.203 from 11.9 m to 20.45 m (mean 0.195), the aileron beyond 0.20-0.25. The other wing in the same photo agrees within about 0.02 (inboard 0.13-0.17, outboard 0.19-0.20, aileron 0.21-0.23). In the photo the inboard and outboard flaps meet at 11.1-11.4 m (the plan's 10.6 m) and the flap ends at 20.5-20.7 m (the plan's 20.3-20.6 m), with rows placed along the span by the flap track fairings to about 0.5 m. Single-slotted: Wikipedia's Airbus A350 calls the flap an advanced dropped-hinge flap like the A380's, which Flap (aeronautics) names among types with a continuous single-slotted flap; that's a reading. The leading-edge devices are the plan's strips: inboard (the droop nose, drawn as a slat here) 4.5-9.8 m, 1.1 m narrowing to 0.9 m deep (0.09-0.10 of the chord), and the slats 11.1-29.1 m, 0.75 m narrowing to 0.5 m (0.10 inboard to 0.19 at the tip). Settings a standard (not measured: the AC document prints none and EASA.A.004 has no VFE table): flaps 8°, 14°, 22° and 32° (CONF 1+F, 2, 3 and FULL) and slats out to 23°, as an A330 pilot gives them (https://www.pprune.org/tech-log/662286-aileron-droop-a330.html). The A350 is given the A330's, as no source here gives its own."
     },
     "slats": [
       {
         "y": [4.5, 9.8],
         "kind": "slat",
-        "chord": 0.1
+        "chord": 0.1,
+        "angle": 23
       },
       {
         "y": [11.1, 29.1],
         "kind": "slat",
-        "chord": 0.13
+        "chord": 0.13,
+        "angle": 23
       }
-    ]
+    ],
+    "spoilers": {
+      "panels": [
+        {
+          "y": [5.24, 7.32],
+          "front": 0.129,
+          "back": 0.06
+        },
+        {
+          "y": [7.32, 9.83],
+          "front": 0.168,
+          "back": 0.06
+        },
+        {
+          "y": [11.09, 12.0],
+          "front": 0.208,
+          "back": 0.08
+        },
+        {
+          "y": [12.0, 13.94],
+          "front": 0.236,
+          "back": 0.08
+        },
+        {
+          "y": [13.94, 15.85],
+          "front": 0.247,
+          "back": 0.08
+        },
+        {
+          "y": [15.85, 17.71],
+          "front": 0.258,
+          "back": 0.08
+        },
+        {
+          "y": [17.71, 20.54],
+          "front": 0.273,
+          "back": 0.08
+        }
+      ],
+      "ground": 40,
+      "note": "Ends from 2-3-0's Ground Clearances - Spoilers - Extended figure (FIGURE-2-3-0-991-004-A01, a rear view drawn as an image under vector arrows A-J), scaled by the fin's centreline and the fan's centre (10.462 m, this shape's engine): 11.54 points a metre, the main gear under arrow A as this shape has it. Spoilers 1-2 inboard of the engine, 3-7 outboard to the flaps' end. Ground angle 40°, the A320 family's (shapes/A320.json): the table gives each panel's raised height, an angle times a chord, and no source here prints the angle, so Airbus's measured one is kept and each panel's chord solved from this figure's table (the MRW forward and aft CG columns' mean), its front line set to it: 0.75-1.1 m, the model then within 0.03 m rms of the table. Back lines a standard (not measured), over the flap's front."
+    }
   },
   "stabilizer": {
     "leading": [

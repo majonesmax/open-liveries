@@ -36,6 +36,18 @@ interface Surface {
         chord: number;
         angle?: number;
     }[];
+    /** A wing's spoiler panels: ends (y), hinge and trailing lines as chord shares ahead of the trailing edge, and how far
+     *  they rise as ground spoilers, degrees, where printed. */
+    spoilers?: {
+        panels: {
+            y: [number, number];
+            front: number;
+            back: number;
+            ground?: number;
+        }[];
+        ground?: number;
+        note?: string;
+    };
 }
 /** A rear-mounted engine's stub pylon: a surface from the fuselage's side to the nacelle, and its thickness. */
 interface Pylon extends Surface {

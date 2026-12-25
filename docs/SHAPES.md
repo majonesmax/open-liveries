@@ -465,10 +465,15 @@ trailing edge) and its `slots`, the elements it opens into (1, 2 for a vane ahea
 without them keeps its flaps up: no setting is guessed. `wing.slats` are the leading-edge devices the plan draws, each
 a `slat` or a `krueger` (a panel swung down and forward from under the leading edge, the 727's and 747's inboard),
 with its ends, chord share and, where a source prints it, the `angle` it turns when out. A device without an angle
-stays drawn stowed. The flaps ride on the fairings: in 3D a flap down moves aft and down along the canoes, its
-elements opening into slots. How far aft (0.7 of the flap's chord at full travel), how the setting is shared among the
-elements (the aft one turned by all of it) and the slots' size are the model's convention, not measurements. Ailerons
-and spoilers aren't modeled.
+stays drawn stowed. The flaps ride on the fairings: in 3D a flap down rolls aft and turns down, its elements
+opening into slots, and each canoe's aft part (behind the shroud's trailing edge) turns and moves with the main flap
+element there, as the carriage fairings do. A flap's front is hidden under the spoilers and shroud: each panel is
+built 0.35 of its drawn chord longer forward, inside the wing, and at any setting its leading edge stays tucked 5% of
+the wing's chord ahead of the shroud's trailing edge, its chord line crossing there at the wing's middle, so nothing
+shows through between them (as from a window seat; the real slot is a narrow channel under the lip). The hidden
+share, the tuck, how the setting is shared among the elements (the aft one turned by all of it) and the slots' size
+are the model's convention, not measurements. Flaps wear the wing's top paint above and its underside's below. Ailerons
+and spoilers are separate (**Spoilers**, below).
 
 Flaps are measured on the 727s, 747-100/-200, 747SP, DC-9s and DC-10, the types the broadcast shows landing. Their
 panels are read off the airport-planning plans (good to about 0.05 of the chord: the scans are coarse and spoilers
@@ -477,6 +482,14 @@ charts' (section 3), with the DC-9-30's approach settings and the DC-10's takeof
 (AAR-95/03, AAR-79-17), as the charts name none. Their slots are from NASA CR-4695 (DC-9, DC-10) and the types'
 published descriptions (727, 747, the 747SP's single-slotted flaps). No source here prints the slats' or Krueger
 flaps' travel, so they stay stowed; the 747's Kruegers aren't drawn on its scan and aren't in the shape.
+
+**Spoilers** (`wing.spoilers`, left out where not measured) are the panels on the wing's upper skin ahead of the flaps:
+each panel's ends (y), its hinge line (`front`) and its trailing edge (`back`), both as shares of the chord ahead of the
+trailing edge, and `ground`, how far they rise as ground spoilers after touchdown. Their trailing edges lie over the
+flaps' front, the lip a flap tucks under. The builder draws them only when asked (`spoilers`: degrees, or `'ground'`),
+thin panels following the skin as drawn with the flaps up, a centimetre above it, turned up about the hinge. The A320's
+are the first: their ends from the rear view of its spoilers-extended clearances figure (2-3-0), their lines from the
+plan, and `ground` the angle that puts the model's raised panels at that figure's printed heights.
 
 **Gear** (`gear`, left out where not measured) is the landing gear down, with the aircraft standing on its wheels.
 Its `ground` is the ground's height (z, so below the centerline). That's a part's height in the shape less its printed

@@ -325,14 +325,67 @@
    {
     "y": [1.99, 4.93],
     "kind": "slat",
-    "chord": 0.1
+    "chord": 0.1,
+    "angle": 20
    },
    {
     "y": [5.82, 15.94],
     "kind": "slat",
-    "chord": 0.17
+    "chord": 0.17,
+    "angle": 20
    }
-  ]
+  ],
+  "flaps": {
+   "segments": [
+    {
+     "y": [1.75, 5.97],
+     "chord": 0.25,
+     "slots": 1
+    },
+    {
+     "y": [5.97, 11.76],
+     "chord": 0.28,
+     "slots": 1
+    }
+   ],
+   "detents": {
+    "takeoff": 10,
+    "approach": 20,
+    "landing": 30
+   },
+   "note": "Ends from FIGURE 1 General aircraft dimensions (Sheet 2 of 2) of the A220 ACP (Oct 2026), its plan's vector lines, scaled by the fuselage (the centreline and the body's side at 1.75 m: 10.57 points a metre, the engine then where this shape has it): the inboard flap from the body to 5.97 m, the outboard flap from there to the aileron (11.76 m). The plan draws the spoilers' and shroud's lines ahead of the trailing edge, which hide the flap's front, so the chords are a standard (not measured), as are the slots and the settings: the A220's five flap positions are printed nowhere here in degrees, so takeoff 10°, approach 20° and landing 30°, typical of the class."
+  },
+  "spoilers": {
+   "panels": [
+    {
+     "y": [4.0, 5.9],
+     "front": 0.3,
+     "back": 0.1
+    },
+    {
+     "y": [6.19, 7.5],
+     "front": 0.3,
+     "back": 0.1
+    },
+    {
+     "y": [7.58, 8.85],
+     "front": 0.3,
+     "back": 0.1
+    },
+    {
+     "y": [8.92, 10.19],
+     "front": 0.3,
+     "back": 0.1
+    },
+    {
+     "y": [10.27, 11.58],
+     "front": 0.3,
+     "back": 0.1
+    }
+   ],
+   "ground": 45,
+   "note": "Ends from FIGURE 1 General aircraft dimensions (Sheet 2 of 2) of the A220 ACP (Oct 2026), its plan's vector lines, scaled by the fuselage (the centreline and the body's side at 1.75 m: 10.57 points a metre, the engine then where this shape has it): spoiler 1 the plan's panel at 4.0-5.9 m, the outboard spoilers' strip from 6.19 to 11.58 m, split in four (a standard: the plan draws the strip's ends, not its panels). The A320's plan likewise draws its spoiler 1 behind the engine, which that type's clearances figure contradicts; nothing here prints the A220's, so the plan's is kept. Chords and the ground angle (45°) a standard (not measured)."
+  }
  },
  "stabilizer": {
   "leading": [

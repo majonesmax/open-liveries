@@ -3,6 +3,72 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.24.2
+
+Compared with 2026.12.24. Totals: 501 schemes (481 drawn) from 246 airlines. 1833 tagged airframes. 89 shapes.
+
+### Shapes
+
+- Changes `A20N` Airbus A320neo with sharklets: wing.
+- Changes `A21N` Airbus A321neo (ACF) with sharklets: wing.
+- Changes `A306` Airbus A300-600F: wing.
+- Changes `A30B` Airbus A300B4: wing.
+- Changes `A319` Airbus A319-100 with sharklets: wing.
+- Changes `A320` Airbus A320-200 with sharklets: wing.
+- Changes `A321` Airbus A321-200 with sharklets (CFM56): wing.
+- Changes `A332` Airbus A330-200: wing.
+- Changes `A333` Airbus A330-300: wing.
+- Changes `A339` Airbus A330-900: wing.
+- Changes `A359` Airbus A350-900: wing.
+- Changes `B38M` Boeing 737-8 (737 MAX 8): wing.
+- Changes `B39M` Boeing 737-9 (737 MAX 9): wing.
+- Changes `B737` Boeing 737-700 (with winglets): wing.
+- Changes `B738` Boeing 737-800 with winglets: wing.
+- Changes `B739` Boeing 737-900ER with winglets: wing.
+- Changes `B742` Boeing 747-200: wing.
+- Changes `B744-passenger` Boeing 747-400: wing.
+- Changes `B744` Boeing 747-400F: wing.
+- Changes `B748-passenger` Boeing 747-8 Intercontinental: wing.
+- Changes `B748` Boeing 747-8F: wing.
+- Changes `B74S` Boeing 747SP: wing.
+- Changes `B752` Boeing 757-200 (PW2000 nacelles), plain wingtips: wing.
+- Changes `B753` Boeing 757-300 (PW2000 nacelles), plain wingtips: wing.
+- Changes `B762` Boeing 767-200 (passenger), plain wingtips: wing.
+- Changes `B763-passenger` Boeing 767-300ER (passenger), plain wingtips: wing.
+- Changes `B763` Boeing 767-300 Freighter: wing.
+- Changes `B772` Boeing 777-200ER: wing.
+- Changes `B77L` Boeing 777F: wing.
+- Changes `B77W` Boeing 777-300ER: wing.
+- Changes `B788` Boeing 787-8: wing.
+- Changes `B789` Boeing 787-9: wing.
+- Changes `B78X` Boeing 787-10: wing.
+- Changes `BCS1` Airbus A220-100: wing.
+- Changes `BCS3` Airbus A220-300: wing.
+- Changes `CRJ2` Mitsubishi (Bombardier) CRJ200: wing.
+- Changes `CRJ7` Mitsubishi (Bombardier) CRJ700: wing.
+- Changes `CRJ9` Mitsubishi (Bombardier) CRJ900: wing.
+- Changes `DH8D` De Havilland Canada Dash 8-400: wing.
+- Changes `E135-erj140` Embraer ERJ-140: wing.
+- Changes `E135` Embraer ERJ-135: wing.
+- Changes `E145` Embraer ERJ-145: wing.
+- Changes `E170` Embraer 170: wing.
+- Changes `E190` Embraer 190: wing.
+- Changes `E195` Embraer 195: wing.
+- Changes `E45X` Embraer ERJ-145XR: wing.
+- Changes `E75L` Embraer 175 with the enhanced wingtip: wing.
+- Changes `MD11-passenger` McDonnell Douglas MD-11: wing.
+- Changes `MD11` McDonnell Douglas MD-11F: wing.
+
+### Format
+
+- Adds to `schema/shape.schema.json`: `$defs/surface/spoilers`, `$defs/surface/spoilers/ground`, `$defs/surface/spoilers/note`, `$defs/surface/spoilers/panels`, `$defs/surface/spoilers/panels[]/back`, `$defs/surface/spoilers/panels[]/front`, `$defs/surface/spoilers/panels[]/ground`, `$defs/surface/spoilers/panels[]/y`.
+- Changes the renderer (`renderer/src`): `builtin-shapes.ts`, `measured.ts`.
+- Changes the viewer (`examples/svg-viewer/src`): `three/measured-model.ts`.
+
+### Docs and tools
+
+- Changes `docs/SHAPES.md`.
+
 ## 2026.12.24
 
 Compared with 2026.12.23. Totals: 501 schemes (481 drawn) from 246 airlines. 1833 tagged airframes. 89 shapes.

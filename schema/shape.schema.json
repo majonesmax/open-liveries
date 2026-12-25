@@ -911,6 +911,64 @@
               }
             }
           }
+        },
+        "spoilers": {
+          "description": "A wing's spoiler panels on its upper surface (docs/SHAPES.md, Spoilers): each panel's ends and its front and back lines, and how far they rise on the ground. Left out: not measured (none drawn).",
+          "type": "object",
+          "required": [
+            "panels"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "panels": {
+              "description": "Each panel, inboard first.",
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "y",
+                  "front",
+                  "back"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "y": {
+                    "description": "Its inboard and outboard ends, meters out from the centerline.",
+                    "$ref": "#/$defs/range"
+                  },
+                  "front": {
+                    "description": "Its hinge line, as a share of the wing's chord ahead of the trailing edge.",
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "maximum": 0.6
+                  },
+                  "back": {
+                    "description": "Its trailing edge, as a share of the wing's chord ahead of the trailing edge (over the flap's front when the flaps are down).",
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 0.5
+                  },
+                  "ground": {
+                    "description": "This panel's ground angle, degrees, where it differs from the wing's (a 737's flight spoilers rise less than its ground spoilers).",
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "maximum": 90
+                  }
+                }
+              }
+            },
+            "ground": {
+              "description": "How far they rise as ground spoilers (lift dumpers) after touchdown, degrees, unless a panel says otherwise. Left out: not printed and no panel's own (drawn down).",
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 90
+            },
+            "note": {
+              "type": "string",
+              "description": "Where the panels and the angle were read."
+            }
+          }
         }
       }
     },
