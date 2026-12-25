@@ -54,6 +54,7 @@ class Fuselage(TypedDict):
     radome: NotRequired[Radome]
     cockpitWindows: NotRequired[CockpitWindows]
     windows: NotRequired[str]
+    windowsCovered: NotRequired[list[list[float]]]
 
 
 class Fin(TypedDict, total=False):

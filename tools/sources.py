@@ -26,6 +26,7 @@ import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import ROOT, request
@@ -34,11 +35,11 @@ STORE = Path(os.environ.get("OL_SOURCES", Path(__file__).resolve().parents[2] / 
 MANIFEST = STORE / "manifest.json"
 
 
-def load() -> list[dict]:
+def load() -> list[dict[str, Any]]:
     return json.loads(MANIFEST.read_text()) if MANIFEST.exists() else []
 
 
-def save(entries: list[dict]) -> None:
+def save(entries: list[dict[str, Any]]) -> None:
     STORE.mkdir(parents=True, exist_ok=True)
     entries.sort(key=lambda e: e["file"])
     MANIFEST.write_text(json.dumps(entries, indent=2, ensure_ascii=False) + "\n")
@@ -98,7 +99,7 @@ def place(url: str, digest: str, named: str = "", ext: str = ".pdf") -> Path:
     return target
 
 
-def keep(file: Path, url: str, title: str = "", via: str = "", name: str = "") -> dict:
+def keep(file: Path, url: str, title: str = "", via: str = "", name: str = "") -> dict[str, Any]:
     """Copy a downloaded document into the store and record it; a file already kept (same SHA-256) is left as is."""
     if not is_whole(file):
         raise SystemExit(f"{file} isn't a whole PDF or an image (a 404 page saved under its name, or cut off?)")
@@ -114,7 +115,7 @@ def keep(file: Path, url: str, title: str = "", via: str = "", name: str = "") -
     target = place(url, digest, name, image_kind(file) or ".pdf")
     target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(file, target)
-    entry = {
+    entry: dict[str, Any] = {
         "file": str(target.relative_to(STORE)),
         "urls": [url] if url else [],
         "title": title,
@@ -180,14 +181,14 @@ def fetch(dry: bool) -> None:
             continue
         with tempfile.TemporaryDirectory() as d:
             tmp = Path(d) / "doc.pdf"
-            via = url
+            via: str | None = url
             if not download(url, tmp):
                 via = archived(url)
                 if not via or not download(via, tmp):
                     print("  not found (dead link, no PDF capture): keep it by hand with `add`")
                     continue
                 print(f"  from the Archive: {via}")
-            keep(tmp, url, title, via)
+            keep(tmp, url, title, via or url)
         time.sleep(2)
 
 

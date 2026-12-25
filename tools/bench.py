@@ -23,7 +23,7 @@ import urllib.parse
 from datetime import date
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from typing import Any
+from typing import Any, cast
 
 import numpy as np
 from PIL import Image, ImageOps
@@ -551,7 +551,7 @@ def do_finjoin(req: dict[str, Any]) -> dict[str, Any]:
         lab_ = np.argmin(d, axis=1)[pt.sure_of(d[None], fixed)[0]]
         if not len(lab_):
             return None, 0.0
-        k = int(np.bincount(lab_, minlength=len(names)).argmax())
+        k = int(np.argmax(np.bincount(lab_, minlength=len(names))))
         return names[k], float((lab_ == k).mean())
 
     out: dict[str, Any] = {}
@@ -648,7 +648,7 @@ def read_text(photo: Path) -> list[dict[str, Any]]:
         OCR.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run(["swiftc", "-O", str(src), "-o", str(OCR)], check=True, capture_output=True, timeout=300)
     r = subprocess.run([str(OCR), str(photo)], check=True, capture_output=True, text=True, timeout=60)
-    return json.loads(r.stdout or "[]")
+    return cast(list[dict[str, Any]], json.loads(r.stdout or "[]"))
 
 
 def _alnum(t: str) -> str:
@@ -806,7 +806,10 @@ def do_find(req: dict[str, Any]) -> dict[str, Any]:
         # Its colour: the commonest named colour in the box that isn't the part's own.
         colour = None
         if fixed is not None:
-            crop = np.asarray(Image.open(photo).convert("RGB").crop(tuple(int(v) for v in box)), dtype=np.float64)
+            crop = np.asarray(
+                Image.open(photo).convert("RGB").crop((int(box[0]), int(box[1]), int(box[2]), int(box[3]))),
+                dtype=np.float64,
+            )
             if crop.size:
                 dd = np.sqrt(((crop[:, :, None, :] - fixed[None, None]) ** 2).sum(-1))
                 lab_ = np.argmin(dd, axis=2)[pt.sure_of(dd, fixed)]
@@ -858,7 +861,7 @@ def do_find(req: dict[str, Any]) -> dict[str, Any]:
             same_paint = same_paint or same_spot
             if gaps[k] < 12 or same_paint:
                 colour = same_paint or list(req["colours"])[k]
-                if twin and not same_paint:
+                if twin and not same_paint and brand is not None:
                     # The lettering is a colour the person named, and the family's title with these words is in a
                     # brand colour: that's the named colour's paint (N547VL's navy photographs grey on an overcast
                     # day; no reading of the photo gets Volaris navy back).
@@ -910,7 +913,7 @@ def do_find(req: dict[str, Any]) -> dict[str, Any]:
     livery = draft_of(
         {**req, "id": "x", "name": "x", "airline": airline or "XXX", "source": {}, "logos": [], "titles": []}
     )
-    found = pt.find_marks(photo, fit, livery, list(req["colours"]), samples_of(req["colours"]), skip)
+    found = pt.find_marks(photo, fit, cast(Any, livery), list(req["colours"]), samples_of(req["colours"]), skip)
     marks = []
     # Paint the drawing doesn't have yet, too big to be a logo (La Compagnie's black sweep under the tail, a fifth of
     # the fuselage): said so, to be added as paint, not offered as a logo. A fin's logo can fill much of it.
@@ -990,7 +993,7 @@ def letters_of(mask: Any) -> tuple[int, int, int, int, Any] | None:
     rs = clean.sum(axis=1)
     band = np.nonzero(rs >= rs.max() / 4)[0]
     lo, hi = int(band.min()), int(band.max())
-    crossing = [c for c in shapes if c[:, 0].max() >= lo and c[:, 0].min() <= hi]
+    crossing = [c for c in shapes if np.max(c[:, 0]) >= lo and np.min(c[:, 0]) <= hi]
     if not crossing:
         return None
     big = max(len(c) for c in crossing)
@@ -1000,22 +1003,28 @@ def letters_of(mask: Any) -> tuple[int, int, int, int, Any] | None:
     keep = [
         c
         for c in crossing
-        if len(c) >= big / 10 and c[:, 0].max() <= hi + 0.6 * band_h and c[:, 0].min() >= lo - 1.4 * band_h
+        if len(c) >= big / 10 and np.max(c[:, 0]) <= hi + 0.6 * band_h and np.min(c[:, 0]) >= lo - 1.4 * band_h
     ] or crossing
     allc = np.concatenate(keep)
-    left, right = allc[:, 1].min(), allc[:, 1].max()
+    left, right = np.min(allc[:, 1]), np.max(allc[:, 1])
     above = [
         c
         for c in shapes
-        if c[:, 0].max() < lo
-        and c[:, 0].min() >= lo - (hi - lo)
+        if np.max(c[:, 0]) < lo
+        and np.min(c[:, 0]) >= lo - (hi - lo)
         and left <= c[:, 1].mean() <= right
         and len(c) >= max(10, big / 100)
     ]
     allc = np.concatenate([allc, *above]) if above else allc
     letters = np.zeros_like(mask)
     letters[allc[:, 0], allc[:, 1]] = True
-    return int(allc[:, 0].min()), int(allc[:, 0].max()) + 1, int(allc[:, 1].min()), int(allc[:, 1].max()) + 1, letters
+    return (
+        int(np.min(allc[:, 0])),
+        int(np.max(allc[:, 0])) + 1,
+        int(np.min(allc[:, 1])),
+        int(np.max(allc[:, 1])) + 1,
+        letters,
+    )
 
 
 def in_front_px(shape: pt.Shape, fit: dict[str, Any], x0: int, y0: int, x1: int, y1: int) -> Any:
@@ -1078,7 +1087,7 @@ def windows_px(shape: pt.Shape, fit: dict[str, Any], x0: int, y0: int, x1: int, 
                 if m.any():
                     scores[(dx, dy)] = float(lum[m].mean())
         if scores:
-            best = min(scores, key=scores.get)
+            best = min(scores, key=lambda k: scores[k])
     return paint(*best)
 
 
@@ -1119,6 +1128,7 @@ def do_mark(req: dict[str, Any]) -> dict[str, Any]:
             dc = np.hypot(lab_[..., 1] - ground[1], lab_[..., 2] - ground[2])
             mask = (dl > 35) | (dc > 20)
         else:
+            assert fixed is not None  # (the test above: without ink, only with the sampled colours)
             d = np.sqrt(((rgb[:, :, None, :] - fixed[None, None, :, :]) ** 2).sum(-1))
             mask = (np.argmin(d, axis=2) == names.index(req["color"])) & pt.sure_of(d, fixed)
         # The cabin windows aren't paint: dark, they read as a dark title's colour and stretch it along the window row
@@ -1163,7 +1173,10 @@ def do_mark(req: dict[str, Any]) -> dict[str, Any]:
     lft, t, r, b = tight
     cx, cy = (lft + r) / 2, (t + b) / 2
     part, _, _ = pt.part_at(shape, fit, (cx, cy))
-    un = lambda x, y: pt.unproject(shape, fit, part, (x, y))  # noqa: E731
+
+    def un(x: float, y: float) -> tuple[float, float]:
+        return pt.unproject(shape, fit, part, (x, y))
+
     top, bottom = un(cx, t)[1], un(cx, b)[1]
     out: dict[str, Any] = {
         "place": part,

@@ -1856,7 +1856,7 @@ def find_marks(
         for cells in merged:
             pts = px[cells[:, 0], cells[:, 1]]
             counts = np.bincount(labels[cells[:, 0], cells[:, 1]][sure[cells[:, 0], cells[:, 1]]], minlength=len(names))
-            named = [names[k] for k in np.argsort(-counts) if counts[k] >= 0.1 * max(1, counts.sum())]
+            named = [names[k] for k in np.argsort(-counts) if counts[k] >= 0.1 * max(1, int(counts.sum()))]
             found.append(
                 {
                     "part": part,

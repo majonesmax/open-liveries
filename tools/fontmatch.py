@@ -100,7 +100,8 @@ def faces() -> list[Face]:
                 ft = ImageFont.truetype(f, 40, index=i)
             except OSError:
                 break
-            family, style = ft.getname()
+            got_family, got_style = ft.getname()
+            family, style = got_family or "", got_style or ""
             if f in system and family not in FAMILIES:
                 if not f.endswith(".ttc"):
                     break
@@ -132,7 +133,8 @@ def css() -> str:
         return ""
     for f in sorted(OPEN.glob("*/*.[ot]tf")):
         ft = ImageFont.truetype(str(f), 40)
-        family, style = ft.getname()
+        got_family, got_style = ft.getname()
+        family, style = got_family or "", got_style or ""
         try:
             axes = {(a.get("name") or b"").decode(): a for a in ft.get_variation_axes()}
         except (OSError, AttributeError):
@@ -214,7 +216,7 @@ def capitals_only(face: Face) -> bool:
         return True
     f = font(face, 100)
     lo, up = f.getbbox("x"), f.getbbox("X")
-    return (lo[3] - lo[1]) >= 0.95 * (up[3] - up[1])
+    return bool((lo[3] - lo[1]) >= 0.95 * (up[3] - up[1]))
 
 
 def rank(text: str, m: Any, unknown: Any, top: int = 4) -> list[dict[str, Any]]:
