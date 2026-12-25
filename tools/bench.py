@@ -1191,8 +1191,8 @@ def do_mark(req: dict[str, Any]) -> dict[str, Any]:
         out["at"] = [round(left[0], 4), round(min(top, bottom), 3)]
         out["length"] = round(abs(right[0] - left[0]), 4)
     else:
-        c = un(cx, cy)
-        out["at"] = [round(c[0], 4), round(c[1], 3)]
+        mid = un(cx, cy)
+        out["at"] = [round(mid[0], 4), round(mid[1], 3)]
     # Its bounds in the part's space: paint read inside a logo is the logo, not paint.
     corners = [un(x, y) for x, y in ((lft, t), (r, t), (r, b), (lft, b))]
     out["bounds"] = [

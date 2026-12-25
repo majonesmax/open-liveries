@@ -1398,7 +1398,7 @@ def placed(to_px_fn: Any, a: XY, b: XY, click_a: XY, click_b: XY) -> Any:
     pa, pb = np.array(to_px_fn(*a)), np.array(to_px_fn(*b))
     ca, cb = np.array(click_a, dtype=np.float64), np.array(click_b, dtype=np.float64)
     u, v = pb - pa, cb - ca
-    s = float(np.linalg.norm(v) / max(np.linalg.norm(u), 1e-6))
+    s = float(np.linalg.norm(v)) / max(float(np.linalg.norm(u)), 1e-6)
     ang = math.atan2(v[1], v[0]) - math.atan2(u[1], u[0])
     rot = np.array([[math.cos(ang), -math.sin(ang)], [math.sin(ang), math.cos(ang)]]) * s
 
