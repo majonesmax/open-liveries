@@ -3,16 +3,26 @@ import type { Area, Livery, Logo, Title } from './scheme.js';
 /** Points over a title's box (its run and cap height) in fuselage space: along its foot, middle and top. */
 export declare function titleBox(t: Title): [number, number][];
 /**
- * The wing's outline from the side (its near half, in front of the body) in fuselage space: where a title would run
- * into it. Both layouts draw the side view linearly, so its pixels map straight back.
+ * The wing's root from the side (its near half, against the body) in fuselage space: where a title would run into
+ * it. Not the outer wing: a dihedral tip shows in front of a widebody's windows from the side, meters off the body,
+ * and taken for the wing it moved nearly every long title onto the nose (United's Star Alliance on a 777, the owner,
+ * 2026-12-26). Both layouts draw the side view linearly, so its pixels map straight back.
  */
 export declare function wingOnBody(g: Geometry): [number, number][];
 /**
- * A title clear of the wing where it was measured stays clear of it (Asiana's, under the windows on its A321neo, on a
- * 747's or an A380's longer wing root): moved forward until it clears, not past the cockpit's end, then made
- * smaller about its start if that isn't enough, to half its size.
+ * Where the body is a full tube from the nose aft: its radius within 3% of the cabin's. A title moved forward stops
+ * there. Ahead of it the body narrows and drops, and the mesh's rows (a share of the way round) draw a title there
+ * smaller and lower than the rest of it.
  */
-export declare function clearOfTheWing(measured: readonly Title[], fitted: Title[], from: Geometry, to: Geometry): Title[];
+export declare function fullBodyFrom(g: Geometry): number;
+/**
+ * A title clear of the wing's root where it was measured stays clear of it (Asiana's, under the windows on its A321neo,
+ * on a 747's or an A380's longer wing root): moved forward until it clears, not onto the nose's taper (or past the
+ * cockpit's end), then made smaller about its middle there if that isn't enough, to half its size. Moved
+ * to the cockpit and shrunk there, as it was until 2026-12-26, a title that only grazed the root came out on the
+ * narrowing nose, its first letters small and low (United's Star Alliance and Finnair's on a 777).
+ */
+export declare function clearOfTheWing(measured: readonly Title[], fitted: Title[], from: Geometry, to: Geometry, areas?: readonly Area[]): Title[];
 /**
  * The topmost area (seen from the left) under all of `points`, by index, if one is: where a title sits on one painted
  * area. An area drawn by `below` or `above` a line isn't counted.
@@ -23,7 +33,7 @@ export declare function areaUnder(areas: readonly Area[], points: readonly [numb
  * fitted body has it running off the area, it's made smaller about the start of its foot until it fits, down to half
  * its size; one that crosses areas on purpose is left as it is.
  */
-export declare function onTheirAreas(scheme: Livery, fitted: Title[], areas: readonly Area[]): Title[];
+export declare function onTheirAreas(scheme: Livery, fitted: Title[], areas: readonly Area[], to?: Geometry): Title[];
 /**
  * Titles fitted one by one can run into each other where they grew (Qantas' name and "Spirit of Australia" on an
  * A380): a fuselage title that followed another on its row, with a gap, keeps that gap (in meters, grown with the

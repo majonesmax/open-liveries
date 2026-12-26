@@ -421,6 +421,21 @@ function layoutSurfaces(f) {
             .reverse()
             .map(([lateral, x]) => [px(x), y(at(z, lateral)) + thickness]),
     ];
+    // The wing's root: each edge out to `reach` from the centerline, ended where it gets there.
+    const upTo = (line, reach) => {
+        const sorted = byFirst(line);
+        const out = sorted.filter(([lateral]) => lateral <= reach);
+        const past = sorted.find(([lateral]) => lateral > reach);
+        if (past && out.length)
+            out.push([reach, at(sorted, reach)]);
+        return out.length > 1 ? out : sorted;
+    };
+    const rootReach = 2 * maxOf(m.fuselage.halfWidth, 1);
+    const wingRoot = {
+        ...wing,
+        leading: upTo(wing.leading, rootReach),
+        trailing: upTo(wing.trailing, rootReach),
+    };
     // A wing's flap track fairings from the side: canoes hanging from its lower surface at their span, deepest a little
     // aft of their middle and rising to a point behind the trailing edge.
     const fairingSide = (fairing) => {
@@ -472,6 +487,7 @@ function layoutSurfaces(f) {
     }
     return {
         wingSide: surfaceSide(wing, wingZ),
+        wingRootSide: surfaceSide(wingRoot, wingZ),
         fairingsSide: (wing.fairings ?? []).map(fairingSide),
         stabilizerSide: surfaceSide(stabilizer, stabZ),
         ...(winglet ? { winglet } : {}),

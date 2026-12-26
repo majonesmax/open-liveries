@@ -347,13 +347,19 @@ export function fitScheme(scheme: Livery, from: Geometry, to: Geometry): Livery 
             scheme.titles,
             offThePaint(
               scheme,
-              onTheirAreas(scheme, spaced(scheme.titles, scheme.titles.map(title), from, to), fuselage?.areas ?? []),
+              onTheirAreas(
+                scheme,
+                spaced(scheme.titles, scheme.titles.map(title), from, to),
+                fuselage?.areas ?? [],
+                to,
+              ),
               fuselage?.areas ?? [],
               from,
               to,
             ),
             from,
             to,
+            fuselage?.areas ?? [],
           ).map((t) => (t.place === 'fin' ? clearOnTheFin(t, from, to) : t)),
         }
       : {}),

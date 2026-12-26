@@ -115,6 +115,12 @@ export interface Geometry {
   engines: EngineGeometry[];
   enginePoint: (engine: EngineGeometry, nx: number, ny: number) => Point;
   wingSide: Point[];
+  /**
+   * The near wing's root from the side: the same band, out to a fuselage half-width beyond the body's side, where it
+   * stands against the body and hides lettering on it. Past that the wing is meters off the body, though a dihedral
+   * tip shows in front of the windows from the side. A built-in shape's is its whole wing.
+   */
+  wingRootSide?: Point[];
   /** The near wing's flap track fairings from the side (a measured shape's; none on a built-in one). */
   fairingsSide: Point[][];
   stabilizerSide: Point[];

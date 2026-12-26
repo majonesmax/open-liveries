@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { areaUnder, finClearance, paintClearance, titleBox, wingOnBody } from '../dist/fit-labels.js';
+import { areaUnder, finClearance, fullBodyFrom, paintClearance, titleBox, wingOnBody } from '../dist/fit-labels.js';
 import { alongBody, fitScheme } from '../dist/landmarks.js';
 import { layoutMeasured } from '../dist/measured.js';
 
@@ -81,6 +81,46 @@ test('a title clear of the wing stays clear of it', () => {
       });
     }
   }
+});
+
+// The wing that keeps titles clear is its root, not the outer wing: a dihedral tip shows in front of a widebody's
+// windows from the side, meters off the body, and taken for the wing it moved United's Star Alliance title onto the
+// 777's nose (2026-12-26).
+test('the wing on the body is its root', () => {
+  for (const id of ['B772', 'B77W', 'B788', 'B789', 'A359', 'A333', 'A320', 'B738']) {
+    const top = Math.max(...wingOnBody(shape(id)).map(([, y]) => y));
+    assert.ok(top < -0.1, `on ${id}: the wing reaches ${top.toFixed(2)} up the side`);
+  }
+});
+
+// No title measured on the full body is moved onto the nose's taper on any type: there the mesh draws its first
+// letters smaller and lower than the rest (the S and T of United's Star Alliance on a 777, Alaska's on an A320).
+test('a title is never moved onto the nose taper', () => {
+  const dir = new URL('liveries/', root);
+  for (const airline of readdirSync(dir))
+    for (const file of readdirSync(new URL(`${airline}/`, dir))) {
+      const s = scheme(`${airline}/${file.replace('.json', '')}`);
+      const fromId = s.drawnOn && byId(s.drawnOn);
+      if (!fromId) continue;
+      const from = shape(fromId);
+      const own = (s.titles ?? []).map((t) => t.place === 'fuselage' && t.length && t.at[0] >= fullBodyFrom(from));
+      if (!own.some(Boolean)) continue;
+      for (const id of shapeIds) {
+        if (id === fromId) continue;
+        const to = shape(id);
+        const X = alongBody(from, to);
+        const fitted = fitScheme(s, from, to).titles;
+        own.forEach((ok, i) => {
+          const at = fitted[i].at[0];
+          // Only a move counts: a start the landmarks put ahead of the taper's end was never moved there.
+          if (ok && at < X(s.titles[i].at[0]) - 1e-6)
+            assert.ok(
+              at >= fullBodyFrom(to) - 1e-6,
+              `${airline}/${file} "${s.titles[i].text}" on ${id}: moved to ${at.toFixed(3)}`,
+            );
+        });
+      }
+    }
 });
 
 /** Fuselage y at fuselage x of a height in meters, on a laid-out shape. */

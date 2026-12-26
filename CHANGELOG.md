@@ -3,6 +3,18 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.26.2
+
+Compared with 2026.12.26. Totals: 501 schemes (481 drawn) from 246 airlines. 1833 tagged airframes. 89 shapes.
+
+### Format
+
+- Changes the renderer (`renderer/src`): `fit-labels.ts`, `geometry.ts`, `landmarks.ts`, `measured.ts`.
+
+### Docs and tools
+
+- Changes `docs/COORDINATES.md`.
+
 ## 2026.12.26
 
 Compared with 2026.12.24.6. Totals: 501 schemes (481 drawn) from 246 airlines. 1833 tagged airframes. 89 shapes.

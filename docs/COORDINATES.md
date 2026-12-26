@@ -293,11 +293,15 @@ shape for the scheme's `drawnOn` (`renderer/src/landmarks.ts`).
   stretched on a short body or squeezed on a long one. A title that followed another on its row keeps the gap between
   them (grown with the body). It's moved aft if the first grew into it. A title on one painted area where it was
   measured stays on it (Sun Country's white name on its orange). Where the fitted area is shorter or slants away sooner,
-  the title is made smaller about its start until it fits, to half its size at most. One on the bare body keeps clear of
+  the title is made smaller about its start until it fits, to half its size at most. If that isn't
+  enough it's moved forward along the area too, not onto the nose's taper. One on the bare body keeps clear of
   the paint by at least half as far as it was (in meters, grown with the body). It's moved away from the nearer paint
   (up to just under an upper deck's windows), then made smaller (American's red name over the tri-color's stripes,
-  between an A380's decks). A title clear of the wing's root from the side where it was measured stays clear of it. It's
-  moved forward (not past the cockpit's end), then made smaller if it must be (Asiana's on a 747 and an A380).
+  between an A380's decks). A title clear of the wing's root from the side where it was measured stays clear of it. The
+  root is the wing out to a fuselage half-width past the body's side. The outer wing shows in front of a widebody's
+  windows from the side but is meters off the body, so it doesn't count. The title is moved forward, never onto the
+  nose's taper or past the cockpit's end, then made smaller there if it must be (Asiana's on a 747 and an A380). A
+  title on one painted area isn't moved off it.
 - **On the fin,** in its own space, lettering and logos keep clear of its edges as where they were measured. They keep
   at least three quarters of their clearance from the leading edge, trailing edge and tip, in meters grown with the fin.
   A logo counts as a disc of its height and a title as its box along its turn. A fin swept or proportioned otherwise

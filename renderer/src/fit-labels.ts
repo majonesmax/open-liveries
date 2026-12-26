@@ -17,13 +17,15 @@ export function titleBox(t: Title): [number, number][] {
 }
 
 /**
- * The wing's outline from the side (its near half, in front of the body) in fuselage space: where a title would run
- * into it. Both layouts draw the side view linearly, so its pixels map straight back.
+ * The wing's root from the side (its near half, against the body) in fuselage space: where a title would run into
+ * it. Not the outer wing: a dihedral tip shows in front of a widebody's windows from the side, meters off the body,
+ * and taken for the wing it moved nearly every long title onto the nose (United's Star Alliance on a 777, the owner,
+ * 2026-12-26). Both layouts draw the side view linearly, so its pixels map straight back.
  */
 export function wingOnBody(g: Geometry): [number, number][] {
   const x0 = g.fuselageX(0);
   const span = g.fuselageX(1) - x0 || 1;
-  return g.wingSide.map(([px, py]): [number, number] => {
+  return (g.wingRootSide ?? g.wingSide).map(([px, py]): [number, number] => {
     const x = (px - x0) / span;
     const { crown, belly } = g.profile(x);
     const r = (crown - belly) / 2 || 1;
@@ -35,27 +37,53 @@ export function wingOnBody(g: Geometry): [number, number][] {
 }
 
 /**
- * A title clear of the wing where it was measured stays clear of it (Asiana's, under the windows on its A321neo, on a
- * 747's or an A380's longer wing root): moved forward until it clears, not past the cockpit's end, then made
- * smaller about its start if that isn't enough, to half its size.
+ * Where the body is a full tube from the nose aft: its radius within 3% of the cabin's. A title moved forward stops
+ * there. Ahead of it the body narrows and drops, and the mesh's rows (a share of the way round) draw a title there
+ * smaller and lower than the rest of it.
  */
-export function clearOfTheWing(measured: readonly Title[], fitted: Title[], from: Geometry, to: Geometry): Title[] {
+export function fullBodyFrom(g: Geometry): number {
+  const cabin = g.shape.fuselage.radius;
+  for (let x = 0; x < 0.5; x += 0.0025) if (fuselageRadiusAt(g, x) >= 0.97 * cabin) return x;
+  return 0;
+}
+
+/**
+ * A title clear of the wing's root where it was measured stays clear of it (Asiana's, under the windows on its A321neo,
+ * on a 747's or an A380's longer wing root): moved forward until it clears, not onto the nose's taper (or past the
+ * cockpit's end), then made smaller about its middle there if that isn't enough, to half its size. Moved
+ * to the cockpit and shrunk there, as it was until 2026-12-26, a title that only grazed the root came out on the
+ * narrowing nose, its first letters small and low (United's Star Alliance and Finnair's on a 777).
+ */
+export function clearOfTheWing(
+  measured: readonly Title[],
+  fitted: Title[],
+  from: Geometry,
+  to: Geometry,
+  areas: readonly Area[] = [],
+): Title[] {
   const wingFrom = wingOnBody(from);
   const wingTo = wingOnBody(to);
   const hits = (wing: [number, number][], t: Title): boolean => titleBox(t).some((p) => inside(p, wing));
   const cockpitEnd = clamp(to.share(to.shape.cockpit.to), 0, 1);
+  const forward = Math.max(cockpitEnd, fullBodyFrom(to));
   return fitted.map((f, i) => {
     const t = measured[i];
     if (t?.place !== 'fuselage' || !t.length || t.rotationDeg || hits(wingFrom, t) || !hits(wingTo, f)) return f;
-    for (let dx = 0.005; f.at[0] - dx >= cockpitEnd; dx += 0.005) {
+    // A title on one painted area stays on it (Sun Country's on its orange), as `onTheirAreas` put it.
+    const on = areaUnder(areas, titleBox(f));
+    const clear = (c: Title): boolean => !hits(wingTo, c) && (on === undefined || areaUnder(areas, titleBox(c)) === on);
+    for (let dx = 0.005; f.at[0] - dx >= forward; dx += 0.005) {
       const c: Title = { ...f, at: [f.at[0] - dx, f.at[1]] };
-      if (!hits(wingTo, c)) return c;
+      if (clear(c)) return c;
     }
-    const start = Math.max(cockpitEnd, Math.min(f.at[0], cockpitEnd + 0.01));
+    // As far forward as it may go, then smaller there: the move takes what it can, so it's made no smaller than it must.
+    const start = Math.min(f.at[0], Math.max(forward, f.at[0] - Math.floor((f.at[0] - forward) / 0.005) * 0.005));
     for (let k = 0.98; k >= 0.5; k -= 0.02) {
       const c: Title = { ...f, height: f.height * k, length: (f.length ?? 0) * k };
       c.at = [start, f.at[1] + (f.height * (1 - k)) / 2];
-      if (!hits(wingTo, c)) return c;
+      if (clear(c)) return c;
+      const here: Title = { ...c, at: [f.at[0], c.at[1]] };
+      if (clear(here)) return here;
     }
     return f;
   });
@@ -82,7 +110,7 @@ export function areaUnder(areas: readonly Area[], points: readonly [number, numb
  * fitted body has it running off the area, it's made smaller about the start of its foot until it fits, down to half
  * its size; one that crosses areas on purpose is left as it is.
  */
-export function onTheirAreas(scheme: Livery, fitted: Title[], areas: readonly Area[]): Title[] {
+export function onTheirAreas(scheme: Livery, fitted: Title[], areas: readonly Area[], to?: Geometry): Title[] {
   const measured = scheme.fuselage?.areas ?? [];
   return fitted.map((f, i) => {
     const t = scheme.titles?.[i];
@@ -96,6 +124,17 @@ export function onTheirAreas(scheme: Livery, fitted: Title[], areas: readonly Ar
       // Kept about its middle up the side, so it stays in the band it was in.
       c.at = [f.at[0], f.at[1] + (f.height * (1 - k)) / 2];
       if (fits(c)) return c;
+    }
+    // Still off it at half its size (an area far shorter on this type): forward along it as well, as little as it
+    // takes and not onto the nose's taper, made smaller only as it must be there.
+    if (to) {
+      const forward = Math.max(clamp(to.share(to.shape.cockpit.to), 0, 1), fullBodyFrom(to));
+      for (let k = 1; k >= 0.5; k -= 0.02)
+        for (let x = f.at[0] - 0.005; x >= forward; x -= 0.005) {
+          const c = { ...f, height: f.height * k, length: (f.length ?? 0) * k };
+          c.at = [x, f.at[1] + (f.height * (1 - k)) / 2];
+          if (fits(c)) return c;
+        }
     }
     return f;
   });

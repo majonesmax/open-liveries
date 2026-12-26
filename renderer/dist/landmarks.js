@@ -330,7 +330,7 @@ export function fitScheme(scheme, from, to) {
             : {}),
         ...(scheme.titles
             ? {
-                titles: clearOfTheWing(scheme.titles, offThePaint(scheme, onTheirAreas(scheme, spaced(scheme.titles, scheme.titles.map(title), from, to), fuselage?.areas ?? []), fuselage?.areas ?? [], from, to), from, to).map((t) => (t.place === 'fin' ? clearOnTheFin(t, from, to) : t)),
+                titles: clearOfTheWing(scheme.titles, offThePaint(scheme, onTheirAreas(scheme, spaced(scheme.titles, scheme.titles.map(title), from, to), fuselage?.areas ?? [], to), fuselage?.areas ?? [], from, to), from, to, fuselage?.areas ?? []).map((t) => (t.place === 'fin' ? clearOnTheFin(t, from, to) : t)),
             }
             : {}),
     };
