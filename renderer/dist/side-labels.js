@@ -89,7 +89,7 @@ function labelGeometry(parts, outlines, engine) {
  * (outboard) engine's labels are drawn last with the winglet's; each one behind it has its labels in `behind`, by
  * engine, to be drawn straight after that engine, so the nearer nacelle covers them as it covers the engine.
  */
-export function drawLabels(livery, side, canvas, parts, outlines, only, finParent) {
+export function drawLabels(livery, side, canvas, parts, outlines, only, finParent, pick) {
     const faceX = finFaceX(livery, side);
     // Each part's layer is made when first drawn on; `finParent` (a tail engine's, clipped to its nacelle) takes the
     // fin's labels in place of the fin's own layer.
@@ -149,7 +149,7 @@ export function drawLabels(livery, side, canvas, parts, outlines, only, finParen
         }, canvas.svg);
     };
     (livery.titles ?? []).forEach((title, i) => {
-        if (!showsOn(title, side) || title.place === 'belly')
+        if (!showsOn(title, side) || title.place === 'belly' || (pick && !pick(title.at)))
             return;
         each(title.place, (g, parent) => {
             const fitted = g.paintedTo !== undefined ? onThePaint(title, g.paintedTo) : title;
@@ -170,7 +170,7 @@ export function drawLabels(livery, side, canvas, parts, outlines, only, finParen
         });
     });
     (livery.logos ?? []).forEach((logo, i) => {
-        if (!showsOn(logo, side) || logo.place === 'belly' || logo.place === 'wingUnder')
+        if (!showsOn(logo, side) || logo.place === 'belly' || logo.place === 'wingUnder' || (pick && !pick(logo.at)))
             return;
         const x = logo.place === 'fin' ? faceX(logo.at[0]) : logo.at[0];
         if (logo.place === 'fuselage' || logo.place === 'fin') {

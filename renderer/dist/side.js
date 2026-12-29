@@ -119,10 +119,13 @@ function drawTailEngines(livery, side, canvas, parts) {
         canvas.polygon(outline, canvas.color(fin.base), group);
         drawAreas(fin.areas, side, [-2, 1.1], onFace, canvas, group, carriedDown, [0, 1]);
         // An S-duct's intake fairing is the fin's foot (the 727's, the L-1011's): the fin's lettering and logos placed low
-        // run on over it (TWA's title, Pan Am's globe and flag). A straight-through nacelle (the MD-11's) is in front of the
-        // fin, and covers it as before.
+        // run on over it (TWA's title, Pan Am's globe and flag). A straight-through nacelle (the MD-11's, the DC-10's) is in
+        // front of the fin and covers it, but the fin's labels placed below its root (y under 0) are on the nacelle itself:
+        // FedEx's 'FedEx' on its MD-11s' tail engine (2026-12-29; it was hidden under the nacelle), KLM's logo there.
         if (tail.duct === 's')
             drawLabels(livery, side, canvas, parts, outlines, 'fin', group);
+        else
+            drawLabels(livery, side, canvas, parts, outlines, 'fin', group, (at) => at[1] < 0);
         if (livery.engines?.inletLip)
             canvas.polygon(tail.lip.map(parts.mirror), canvas.color(livery.engines.inletLip), group);
         if (tail.duct === 's') {

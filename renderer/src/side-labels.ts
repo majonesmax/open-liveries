@@ -126,6 +126,7 @@ export function drawLabels(
   outlines: Outlines,
   only?: LabelPart,
   finParent?: Element,
+  pick?: (at: readonly [number, number]) => boolean,
 ): ((parent: Element) => void)[] & { behind: ((parent: Element) => void)[][] } {
   const faceX = finFaceX(livery, side);
   // Each part's layer is made when first drawn on; `finParent` (a tail engine's, clipped to its nacelle) takes the
@@ -201,7 +202,7 @@ export function drawLabels(
     );
   };
   (livery.titles ?? []).forEach((title, i) => {
-    if (!showsOn(title, side) || title.place === 'belly') return;
+    if (!showsOn(title, side) || title.place === 'belly' || (pick && !pick(title.at))) return;
     each(title.place, (g, parent) => {
       const fitted = g.paintedTo !== undefined ? onThePaint(title, g.paintedTo) : title;
       const placement = {
@@ -221,7 +222,8 @@ export function drawLabels(
     });
   });
   (livery.logos ?? []).forEach((logo, i) => {
-    if (!showsOn(logo, side) || logo.place === 'belly' || logo.place === 'wingUnder') return;
+    if (!showsOn(logo, side) || logo.place === 'belly' || logo.place === 'wingUnder' || (pick && !pick(logo.at)))
+      return;
     const x = logo.place === 'fin' ? faceX(logo.at[0]) : logo.at[0];
     if (logo.place === 'fuselage' || logo.place === 'fin') {
       const g = geometries[0]?.[logo.place];
