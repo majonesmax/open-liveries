@@ -3,6 +3,58 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2026.12.31
+
+Compared with 2026.12.29. Totals: 516 schemes (496 drawn) from 255 airlines. 1857 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Adds 15 schemes:
+  - `AIH/ex-asiana` Ex-Asiana, titles removed
+  - `AKJ/standard` Rising A (2022)
+  - `BAW/oneworld` oneworld (Chatham Dockyard)
+  - `BOX/standard` AeroLogic (white)
+  - `CHG/standard` Challenge Accepted
+  - `CMP/maravillas-de-panama` Maravillas de Panamá (Panamá Vive por Más)
+  - `EMB/profit-hunter-tech-eagle` Profit Hunter: Tech Eagle
+  - `FIA/standard` 2025 livery
+  - `GER/standard` Dots (2026)
+  - `JBU/brooklyn-nets` Brooklyn Nets (BK Blue)
+  - `JBU/i-love-ny` I ♥ Blue York (I LOVE NY)
+  - `KAC/standard` 2016 livery
+  - `MAS/negaraku` Negaraku (Malaysian flag)
+  - `MAS/standard` 2010 livery
+  - `YZR/standard` Suparna red and gold
+- Changes 3 schemes (the fields that differ):
+  - `AIH/standard` AirZeta (2025): notes
+  - `KAL/standard` 2025 livery: notes
+  - `WGN/standard` Western Global: sources, notes, types
+
+### Airframes
+
+- Tags 21 airframes. Moves 1 airframe to another scheme. Updates the records of 1 airframe. By airline:
+  - `AIH` AirZeta: tags 3 airframes (HL7417, HL7421, HL7620).
+  - `BAW` British Airways: tags 3 airframes (G-YMME, G-YMMR, G-YMMU).
+  - `BOX` AeroLogic: tags 9 airframes (D-AALL, D-AALM, D-AALO, D-AALP, D-AALR, D-AALS, D-AALT, D-AALX, D-AALY).
+  - `CFG` Condor: tags 1 airframe (D-AJHW).
+  - `CMP` Copa Airlines: tags 1 airframe (HP-9927CMP).
+  - `EMB` Embraer: tags 1 airframe (PR-ZIQ).
+  - `KAL` Korean Air: updates the records of 1 airframe.
+  - `MAS` Malaysia Airlines: tags 3 airframes (9M-MAC, 9M-MAF, 9M-MAG).
+  - `SKW` SkyWest Airlines: moves 1 airframe to another scheme (N200SY to `UAL/express-2010`).
+
+### Airlines and operators
+
+- Adds 9 airlines: `AKJ` Akasa Air, `BOX` AeroLogic, `CHG` Challenge Airlines (BE), `EMB` Embraer, `FIA` FlyOne, `GER` German Airways, `KAC` Kuwait Airways, `MAS` Malaysia Airlines, `YZR` Suparna Airlines.
+
+### Format
+
+- Adds to `schema/wingtips.schema.json`: `airframes/confidence`, `airframes/note`, `airframes/sources`, `airframes/tip`.
+
+### Docs and tools
+
+- Changes `README.md`, `leads.tsv`, `wingtips.json`.
+
 ## 2026.12.29
 
 Compared with 2026.12.26.2. Totals: 501 schemes (481 drawn) from 246 airlines. 1833 tagged airframes. 89 shapes.

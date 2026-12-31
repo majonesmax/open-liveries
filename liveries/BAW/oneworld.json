@@ -1,0 +1,647 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "oneworld",
+  "airline": "BAW",
+  "name": "oneworld (Chatham Dockyard)",
+  "kind": "alliance",
+  "from": "2023-01",
+  "confidence": "medium",
+  "drawnOn": "B772",
+  "description": "BA's Chatham Dockyard scheme with the big 'BRITISH AIRWAYS' title replaced by the oneworld mark: 'member of' small over a large indigo 'oneworld' ('one' heavy, 'world' lighter) across the forward windows from just behind the forward door to just past the second door; under it, below the windows, the Speedmarque and a smaller 'BRITISH AIRWAYS' in midnight blue with the coat of arms just aft; the indigo oneworld roundel between the cockpit and the forward door. White fuselage over the midnight-blue belly, red tail cone, Union Flag fin and blue engines as the standard.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:G-YMMU(BA-B777-236ER)27L-TAKEOFF.jpg",
+      "title": "G-YMMU(BA-B777-236ER)27L-TAKEOFF.jpg (CC BY-SA 4.0, JCSigma2000)",
+      "accessed": "2026-12-31",
+      "note": "G-YMMU left side climbing out of Heathrow, 2026-09-20: fitted to shapes/B772.json (tools/photo_trace.py, doors pinned, camera 13 deg below, all landmarks within 5 px); every title, logo and the belly line measured off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_777-200ER_G-YMMU_(LHR_20.08.2024).jpg",
+      "title": "Boeing 777-200ER G-YMMU (LHR 20.08.2024).jpg (CC BY-SA 4.0, TK1604)",
+      "accessed": "2026-12-31",
+      "note": "G-YMMU left side on approach, 2024-08-20: the same layout, checked by eye."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:G-YMMU_London_Heathrow_20261121_1.jpg",
+      "title": "G-YMMU London Heathrow 20261121 1.jpg (CC BY 4.0, Z thomas)",
+      "accessed": "2026-12-31",
+      "note": "G-YMMU's right side from ahead at the gate, 2026-11-21: on the right 'world' is forward (its 'd' just behind the forward door) and 'one' aft; the roundel ahead of the door; the Speedmarque under the title. Too oblique to measure."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:G-YMMU_London_Heathrow_20261121_3.jpg",
+      "title": "G-YMMU London Heathrow 20261121 3.jpg (CC BY 4.0, Z thomas)",
+      "accessed": "2026-12-31",
+      "note": "G-YMMU left side at the gate, 2026-11-21: newest photo, still in the scheme."
+    },
+    {
+      "url": "https://www.airhistory.net/registration/G-YMMU",
+      "title": "AirHistory.net G-YMMU (evidence only)",
+      "accessed": "2026-12-31",
+      "note": "Captions (via search): G-YMMU newly painted in oneworld colors in January 2023; G-YMMR in oneworld colors January 2023; G-YMME repainted into it by April 2024. Nothing measured from it."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F2F3F5",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1D2B5E",
+      "name": "midnight blue",
+      "official": false
+    },
+    "red": {
+      "hex": "#D3202F",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC5",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "name": "bare metal inlet lip",
+      "official": false
+    },
+    "oneworld": {
+      "hex": "#1E1B86",
+      "official": false,
+      "name": "oneworld indigo: the titles and roundel on G-YMMU (2026-09-20), brighter and more violet than the belly's midnight blue"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "midnight-blue belly, level under the windows, meeting the belly as the tail sweeps up",
+        "color": "navy",
+        "below": [
+          [
+            0,
+            -0.7
+          ],
+          [
+            0.027,
+            -0.6
+          ],
+          [
+            0.09,
+            -0.375
+          ],
+          [
+            0.15,
+            -0.36
+          ],
+          [
+            0.3,
+            -0.36
+          ],
+          [
+            0.6,
+            -0.36
+          ],
+          [
+            0.73,
+            -0.39
+          ],
+          [
+            0.79,
+            -0.56
+          ],
+          [
+            0.836,
+            -0.87
+          ],
+          [
+            0.844,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "red tail cone",
+        "color": "red",
+        "points": [
+          [
+            0.948,
+            -1
+          ],
+          [
+            0.942,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "upper red band",
+        "color": "red",
+        "points": [
+          [
+            -0.02,
+            0.655,
+            1
+          ],
+          [
+            0.16,
+            0.71
+          ],
+          [
+            0.34,
+            0.76
+          ],
+          [
+            0.57,
+            0.843
+          ],
+          [
+            1.03,
+            0.89,
+            1
+          ],
+          [
+            1.03,
+            0.596,
+            1
+          ],
+          [
+            0.724,
+            0.57
+          ],
+          [
+            0.451,
+            0.532
+          ],
+          [
+            0.224,
+            0.454
+          ],
+          [
+            0.139,
+            0.429
+          ],
+          [
+            0.04,
+            0.392,
+            1
+          ],
+          [
+            -0.02,
+            0.39,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "smooth": true
+      },
+      {
+        "name": "blue band",
+        "color": "navy",
+        "points": [
+          [
+            0.09,
+            0.307,
+            1
+          ],
+          [
+            0.258,
+            0.323
+          ],
+          [
+            0.517,
+            0.386
+          ],
+          [
+            0.785,
+            0.448
+          ],
+          [
+            1.03,
+            0.452,
+            1
+          ],
+          [
+            1.03,
+            0.14,
+            1
+          ],
+          [
+            0.92,
+            0.221
+          ],
+          [
+            0.748,
+            0.259
+          ],
+          [
+            0.516,
+            0.258
+          ],
+          [
+            0.308,
+            0.272
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "smooth": true
+      },
+      {
+        "name": "lower red band",
+        "color": "red",
+        "points": [
+          [
+            -0.02,
+            0.232,
+            1
+          ],
+          [
+            0.291,
+            0.143
+          ],
+          [
+            0.468,
+            0.145
+          ],
+          [
+            0.639,
+            0.128
+          ],
+          [
+            0.841,
+            0.068
+          ],
+          [
+            1.03,
+            0.0,
+            1
+          ],
+          [
+            1.03,
+            -0.1,
+            1
+          ],
+          [
+            0.27,
+            -0.1,
+            1
+          ],
+          [
+            0.27,
+            0.0,
+            1
+          ],
+          [
+            0.15,
+            0.07
+          ],
+          [
+            -0.02,
+            0.14,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "smooth": true
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "engines": {
+    "cowling": "navy",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "titles": [
+    {
+      "text": "member of",
+      "place": "fuselage",
+      "at": [
+        0.13,
+        0.44
+      ],
+      "height": 0.11,
+      "color": "oneworld",
+      "length": 0.041,
+      "style": "Small lowercase geometric sans over the start of 'one', just behind the forward door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Futura Book"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      },
+      "side": "left"
+    },
+    {
+      "text": "one",
+      "place": "fuselage",
+      "at": [
+        0.129,
+        0.085
+      ],
+      "height": 0.41,
+      "color": "oneworld",
+      "length": 0.072,
+      "style": "The oneworld wordmark: 'one' heavy, across the forward windows from just behind the forward door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Heavy",
+          "Futura Heavy"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.85
+      },
+      "side": "left"
+    },
+    {
+      "text": "world",
+      "place": "fuselage",
+      "at": [
+        0.208,
+        0.085
+      ],
+      "height": 0.41,
+      "color": "oneworld",
+      "length": 0.102,
+      "style": "'world' lighter, straight after 'one', running over the second door and ending just past it.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Medium",
+          "Futura Medium"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.85
+      },
+      "side": "left"
+    },
+    {
+      "text": "member of",
+      "place": "fuselage",
+      "at": [
+        0.237,
+        0.44
+      ],
+      "height": 0.11,
+      "color": "oneworld",
+      "length": 0.041,
+      "style": "Small lowercase geometric sans over 'one' (aft on the right).",
+      "confidence": "medium",
+      "sourceRefs": [
+        2
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Futura Book"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      },
+      "side": "right"
+    },
+    {
+      "text": "one",
+      "place": "fuselage",
+      "at": [
+        0.238,
+        0.085
+      ],
+      "height": 0.41,
+      "color": "oneworld",
+      "length": 0.072,
+      "style": "'one' heavy; on the right it's aft, the wordmark reading from its aft end.",
+      "confidence": "medium",
+      "sourceRefs": [
+        2
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Heavy",
+          "Futura Heavy"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.85
+      },
+      "side": "right"
+    },
+    {
+      "text": "world",
+      "place": "fuselage",
+      "at": [
+        0.129,
+        0.085
+      ],
+      "height": 0.41,
+      "color": "oneworld",
+      "length": 0.102,
+      "style": "'world' forward on the right, its 'd' just behind the forward door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        2
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Medium",
+          "Futura Medium"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.85
+      },
+      "side": "right"
+    },
+    {
+      "text": "BRITISH AIRWAYS",
+      "place": "fuselage",
+      "at": [
+        0.15,
+        -0.24
+      ],
+      "height": 0.11,
+      "color": "navy",
+      "length": 0.086,
+      "style": "BA's serif capitals in midnight blue, smaller than the standard's, under the windows below 'one', after the Speedmarque.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Mylius Modern",
+          "Optima",
+          "Trajan Pro"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    }
+  ],
+  "logos": [
+    {
+      "mark": "BAW/speedmarque",
+      "place": "fuselage",
+      "at": [
+        0.154,
+        -0.06
+      ],
+      "height": 0.13,
+      "colors": [
+        "red",
+        "navy"
+      ],
+      "description": "The Speedmarque, small, under the windows ahead of 'BRITISH AIRWAYS' (from about 8 to 11.4 m back), pointing forward on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:British_Airways_Logo.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "BAW/coat-of-arms",
+      "place": "fuselage",
+      "at": [
+        0.247,
+        -0.18
+      ],
+      "height": 0.09,
+      "colors": [
+        "#9AA0A8"
+      ],
+      "description": "The coat of arms in small gray line work just aft of 'BRITISH AIRWAYS'.",
+      "reference": "https://commons.wikimedia.org/wiki/File:British_Airways_coat_of_arms.png",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "ONE/oneworld-roundel",
+      "place": "fuselage",
+      "at": [
+        0.081,
+        0.16
+      ],
+      "height": 0.27,
+      "colors": [
+        "oneworld",
+        "white"
+      ],
+      "description": "The oneworld roundel (indigo disc, white 'oneworld') between the cockpit and the forward door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    }
+  ],
+  "notes": "Seen on BA's 777-200ERs only: G-YMMU (Commons photos 2023-2026), with G-YMMR and G-YMME reported in it by spotters (no open photo of either in the scheme). Drawn from G-YMMU's left side (2026-09-20) fitted to the 777-200 shape; the right side's word order from the 2026-11-21 gate photo, its positions mirrored. The fin, wings, engines and colors other than the oneworld indigo are the standard's (Chatham Dockyard). 'oneworld' letters: 'one' heavy, 'world' a lighter weight; the l and d rise only a little over the x-height (xHeight 0.85, the height being the ascenders'). Registration on the rear fuselage and fin tip not drawn. Measured only on the 777-200; BA's other oneworld jets (747-400s, A319/A320s) are retired or back in the standard.",
+  "history": "BA's 747-400s carried oneworld titles until their 2020 retirement. The 777-200ER scheme appeared in January 2023 (G-YMMU, G-YMMR), G-YMME added by April 2024 (spotter captions)."
+}

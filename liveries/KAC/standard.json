@@ -1,0 +1,1092 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "KAC",
+  "name": "2016 livery",
+  "kind": "standard",
+  "from": "2016",
+  "confidence": "high",
+  "drawnOn": "B77W",
+  "description": "White fuselage with 'KUWAIT' in large navy serif capitals across the forward cabin and the Arabic name 'الكويتية' in navy calligraphy just aft of it, above the windows. The Kuwaiti flag sits behind the cockpit windows. The rear fuselage is navy: its edge falls from the belly ahead of the aft door up to a thin point that reaches forward above the windows, and rises behind the aft door to the fin's root with two blue bands (bright blue, then mid blue) along it. The fin's leading edge is a white wedge, widest at the root. Behind it run the same two blue bands, then a half-tone field that fades from blue at the top to navy at the root, with a darker blue stripe parallel to the bands near the tip. A small white bird on the fin. White engines with a blue-to-navy half-tone sweep over the aft lower cowl and a navy bird on the front. Gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:9K-AOD_-_Boeing_777-369(ER)_-_Kuwait_Airways_-_62562_-_VGHS.jpg",
+      "title": "9K-AOD - Boeing 777-369(ER) - Kuwait Airways - 62562 - VGHS (Md Shaifuzzaman Ayon, CC BY-SA 4.0)",
+      "accessed": "2026-12-31",
+      "note": "Right side, square on, taxiing at Dhaka, 2022-06-02: fitted to the B77W shape (flipped nose left) and every edge, title, flag and fin band measured off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kuwait_Airways_Boeing_777-300ER_9K-AOI_2024-09-19_Munich_Airport_13.jpg",
+      "title": "Kuwait Airways Boeing 777-300ER 9K-AOI 2024-09-19 Munich Airport 13 (Vuxi, CC BY-SA 4.0)",
+      "accessed": "2026-12-31",
+      "note": "Right side, near square on, 2024-09-19: the same rear sweep, fin bands, bird and titles."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kuwait_Airways_Boeing_777-369(ER)_9K-AOE_at_LHR,_Oct_2023.jpg",
+      "title": "Kuwait Airways Boeing 777-369(ER) 9K-AOE at LHR, Oct 2023 (DaHuzyBru, CC BY-SA 4.0)",
+      "accessed": "2026-12-31",
+      "note": "Right side from a little above, 2023-10-05: the check photo (sheet), not measured."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kuwait_Airways_B777-300ER_(9K-AOE)_@_DAC,_May_2021.jpg",
+      "title": "Kuwait Airways B777-300ER (9K-AOE) @ DAC, May 2021 (Md Shaifuzzaman Ayon, CC BY-SA 4.0)",
+      "accessed": "2026-12-31",
+      "note": "Left side, climbing, 2021-05-16: 'KUWAIT' forward and the Arabic aft of it on this side too, and the same rear sweep."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:9K-AOL_LHR_170325.jpg",
+      "title": "9K-AOL LHR 170325 (kitmasterbloke, CC BY 2.0)",
+      "accessed": "2026-12-31",
+      "note": "9K-AOL (the jet seen at Heathrow) from below right after takeoff, 2025-03-17: white belly, the navy tail sweep and the engines' half-tone from below."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:9K-AOJ,_Boeing_777-300ER_of_Kuwait_Airways_at_Shahjalal_International_Airport,_2026_02.jpg",
+      "title": "9K-AOJ, Boeing 777-300ER of Kuwait Airways at Shahjalal International Airport, 2026 02 (CAPTAIN RAJU, CC0)",
+      "accessed": "2026-12-31",
+      "note": "2026-01-29: the scheme still current."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kuwait_Airways_wordmark.svg",
+      "title": "Kuwait Airways wordmark (Commons, public domain text logo, 2016)",
+      "accessed": "2026-12-31",
+      "note": "The lettering of 'KUWAIT' and the Arabic name as painted, and the navy (#20285C in the file)."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F2F4F6",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1E2C5C",
+      "official": false,
+      "name": "Kuwait Airways navy"
+    },
+    "blue": {
+      "hex": "#0A5CAA",
+      "official": false,
+      "name": "mid blue"
+    },
+    "brightBlue": {
+      "hex": "#0B7DCE",
+      "official": false,
+      "name": "bright blue"
+    },
+    "deepBlue": {
+      "hex": "#0B4383",
+      "official": false,
+      "name": "deep blue"
+    },
+    "dots": {
+      "hex": "#14448A",
+      "official": false,
+      "name": "half-tone blue on navy, seen from afar"
+    },
+    "wingGray": {
+      "hex": "#BFC4CA",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    },
+    "flagGreen": {
+      "hex": "#007A3D",
+      "official": false
+    },
+    "flagRed": {
+      "hex": "#CE1126",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "navy rear fuselage: up from the belly ahead of the aft door to a thin point forward above the windows, then back along the window line and up behind the aft door to the fin",
+        "color": "navy",
+        "smooth": true,
+        "points": [
+          [
+            0.8169,
+            -1
+          ],
+          [
+            0.8064,
+            -0.7384
+          ],
+          [
+            0.7884,
+            -0.3691
+          ],
+          [
+            0.7667,
+            -0.0748
+          ],
+          [
+            0.7502,
+            0.0671
+          ],
+          [
+            0.7338,
+            0.2124
+          ],
+          [
+            0.7119,
+            0.4126
+          ],
+          [
+            0.6966,
+            0.6021,
+            1
+          ],
+          [
+            0.7322,
+            0.2596
+          ],
+          [
+            0.7672,
+            0.1866
+          ],
+          [
+            0.795,
+            0.1344
+          ],
+          [
+            0.8062,
+            0.1094
+          ],
+          [
+            0.8201,
+            0.08
+          ],
+          [
+            0.8314,
+            0.1376
+          ],
+          [
+            0.8427,
+            0.2469
+          ],
+          [
+            0.8513,
+            0.3969
+          ],
+          [
+            0.8572,
+            0.6131
+          ],
+          [
+            0.8618,
+            0.9259
+          ],
+          [
+            0.8659,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "mid blue band along the navy's top edge, from behind the wing to the fin's root",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0.795,
+            0.1344,
+            1
+          ],
+          [
+            0.8062,
+            0.1094
+          ],
+          [
+            0.8201,
+            0.08
+          ],
+          [
+            0.8314,
+            0.1376
+          ],
+          [
+            0.8427,
+            0.2469
+          ],
+          [
+            0.8513,
+            0.3969
+          ],
+          [
+            0.8572,
+            0.6131
+          ],
+          [
+            0.8618,
+            0.9259
+          ],
+          [
+            0.8659,
+            1
+          ],
+          [
+            0.879,
+            1
+          ],
+          [
+            0.8711,
+            0.5735
+          ],
+          [
+            0.8636,
+            0.3958
+          ],
+          [
+            0.8539,
+            0.239
+          ],
+          [
+            0.8437,
+            0.1309
+          ],
+          [
+            0.8312,
+            0.063
+          ],
+          [
+            0.82,
+            0.0166
+          ],
+          [
+            0.806,
+            0.08
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "bright blue band outside the mid blue, from the aft door up to the fin's root",
+        "color": "brightBlue",
+        "smooth": true,
+        "points": [
+          [
+            0.814,
+            0.085,
+            1
+          ],
+          [
+            0.8201,
+            0.08
+          ],
+          [
+            0.8314,
+            0.1376
+          ],
+          [
+            0.8427,
+            0.2469
+          ],
+          [
+            0.8513,
+            0.3969
+          ],
+          [
+            0.8572,
+            0.6131
+          ],
+          [
+            0.8618,
+            0.9259
+          ],
+          [
+            0.8659,
+            1
+          ],
+          [
+            0.8695,
+            1
+          ],
+          [
+            0.8655,
+            0.62
+          ],
+          [
+            0.8598,
+            0.4
+          ],
+          [
+            0.8505,
+            0.25
+          ],
+          [
+            0.8381,
+            0.1609
+          ],
+          [
+            0.826,
+            0.085
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "fin": {
+    "base": "navy",
+    "areas": [
+      {
+        "name": "half-tone field behind the bands: dots of blue on navy, blue at the top fading to navy at the root",
+        "color": "dots",
+        "smooth": true,
+        "points": [
+          [
+            0.42,
+            0
+          ],
+          [
+            0.4231,
+            0.0461
+          ],
+          [
+            0.4547,
+            0.1114
+          ],
+          [
+            0.5081,
+            0.2203
+          ],
+          [
+            0.52,
+            0.3292
+          ],
+          [
+            0.4934,
+            0.5469
+          ],
+          [
+            0.491,
+            0.6558
+          ],
+          [
+            0.4884,
+            0.7646
+          ],
+          [
+            0.4442,
+            0.8735
+          ],
+          [
+            0.3283,
+            0.9824
+          ],
+          [
+            0.3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.7,
+            0.78
+          ],
+          "to": [
+            0.7,
+            0.25
+          ],
+          "stops": [
+            [
+              0,
+              "blue"
+            ],
+            [
+              0.55,
+              "dots"
+            ],
+            [
+              1,
+              "navy"
+            ]
+          ]
+        },
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "deep blue stripe parallel to the bands, from the tip fading into the half-tone halfway down",
+        "color": "deepBlue",
+        "smooth": true,
+        "points": [
+          [
+            0.3,
+            1
+          ],
+          [
+            0.58,
+            1
+          ],
+          [
+            0.5929,
+            0.9824
+          ],
+          [
+            0.64,
+            0.8735
+          ],
+          [
+            0.6502,
+            0.7646
+          ],
+          [
+            0.6385,
+            0.6558
+          ],
+          [
+            0.6142,
+            0.5469
+          ],
+          [
+            0.5664,
+            0.438
+          ],
+          [
+            0.53,
+            0.4,
+            1
+          ],
+          [
+            0.4934,
+            0.5469
+          ],
+          [
+            0.491,
+            0.6558
+          ],
+          [
+            0.4884,
+            0.7646
+          ],
+          [
+            0.4442,
+            0.8735
+          ],
+          [
+            0.3283,
+            0.9824
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "mid blue band behind the bright blue",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0.24,
+            0
+          ],
+          [
+            0.2601,
+            0.0461
+          ],
+          [
+            0.2888,
+            0.1114
+          ],
+          [
+            0.3327,
+            0.2203
+          ],
+          [
+            0.3553,
+            0.3292
+          ],
+          [
+            0.3646,
+            0.5469
+          ],
+          [
+            0.3528,
+            0.6558
+          ],
+          [
+            0.305,
+            0.7646
+          ],
+          [
+            0.2483,
+            0.8735
+          ],
+          [
+            0.0285,
+            0.9824
+          ],
+          [
+            0.02,
+            1
+          ],
+          [
+            0.3,
+            1
+          ],
+          [
+            0.3283,
+            0.9824
+          ],
+          [
+            0.4442,
+            0.8735
+          ],
+          [
+            0.4884,
+            0.7646
+          ],
+          [
+            0.491,
+            0.6558
+          ],
+          [
+            0.4934,
+            0.5469
+          ],
+          [
+            0.52,
+            0.3292
+          ],
+          [
+            0.5081,
+            0.2203
+          ],
+          [
+            0.4547,
+            0.1114
+          ],
+          [
+            0.4231,
+            0.0461
+          ],
+          [
+            0.42,
+            0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "bright blue band along the white wedge, root to tip",
+        "color": "brightBlue",
+        "smooth": true,
+        "points": [
+          [
+            0.24,
+            0
+          ],
+          [
+            0.2601,
+            0.0461
+          ],
+          [
+            0.2888,
+            0.1114
+          ],
+          [
+            0.3327,
+            0.2203
+          ],
+          [
+            0.3553,
+            0.3292
+          ],
+          [
+            0.3646,
+            0.5469
+          ],
+          [
+            0.3528,
+            0.6558
+          ],
+          [
+            0.305,
+            0.7646
+          ],
+          [
+            0.2483,
+            0.8735
+          ],
+          [
+            0.0285,
+            0.9824
+          ],
+          [
+            0.02,
+            1
+          ],
+          [
+            0.16,
+            1
+          ],
+          [
+            0.1873,
+            0.9824
+          ],
+          [
+            0.3266,
+            0.8735
+          ],
+          [
+            0.4129,
+            0.7646
+          ],
+          [
+            0.4634,
+            0.6558
+          ],
+          [
+            0.4853,
+            0.5469
+          ],
+          [
+            0.4453,
+            0.3292
+          ],
+          [
+            0.4029,
+            0.2203
+          ],
+          [
+            0.3584,
+            0.1114
+          ],
+          [
+            0.3263,
+            0.0461
+          ],
+          [
+            0.31,
+            0
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "white wedge along the leading edge, widest at the root and narrowing to the tip",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.24,
+            0
+          ],
+          [
+            0.2601,
+            0.0461
+          ],
+          [
+            0.2888,
+            0.1114
+          ],
+          [
+            0.3327,
+            0.2203
+          ],
+          [
+            0.3553,
+            0.3292
+          ],
+          [
+            0.3646,
+            0.5469
+          ],
+          [
+            0.3528,
+            0.6558
+          ],
+          [
+            0.305,
+            0.7646
+          ],
+          [
+            0.2483,
+            0.8735
+          ],
+          [
+            0.0285,
+            0.9824
+          ],
+          [
+            0.02,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "mirrored": true,
+    "fillet": "white",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "areas": [
+      {
+        "name": "bright blue edge of the cowl's sweep",
+        "color": "brightBlue",
+        "smooth": true,
+        "points": [
+          [
+            0.06,
+            -1
+          ],
+          [
+            0.138,
+            -0.96
+          ],
+          [
+            0.304,
+            -0.8
+          ],
+          [
+            0.387,
+            -0.61
+          ],
+          [
+            0.498,
+            -0.22
+          ],
+          [
+            0.581,
+            0.18
+          ],
+          [
+            0.636,
+            0.57
+          ],
+          [
+            0.708,
+            0.9
+          ],
+          [
+            0.72,
+            1
+          ],
+          [
+            0.79,
+            1
+          ],
+          [
+            0.79,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "half-tone sweep over the aft lower cowl, blue at the top fading to navy at the bottom",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0.1,
+            -1
+          ],
+          [
+            0.175,
+            -0.96
+          ],
+          [
+            0.335,
+            -0.8
+          ],
+          [
+            0.418,
+            -0.61
+          ],
+          [
+            0.528,
+            -0.22
+          ],
+          [
+            0.611,
+            0.18
+          ],
+          [
+            0.664,
+            0.57
+          ],
+          [
+            0.733,
+            0.9
+          ],
+          [
+            0.745,
+            1
+          ],
+          [
+            0.79,
+            1
+          ],
+          [
+            0.79,
+            -1
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.5,
+            0.6
+          ],
+          "to": [
+            0.5,
+            -0.8
+          ],
+          "stops": [
+            [
+              0,
+              "blue"
+            ],
+            [
+              0.6,
+              "dots"
+            ],
+            [
+              1,
+              "navy"
+            ]
+          ]
+        },
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2,
+      4
+    ]
+  },
+  "logos": [
+    {
+      "mark": "KAC/bird",
+      "place": "fin",
+      "at": [
+        0.796,
+        0.351
+      ],
+      "height": 0.08,
+      "colors": [
+        "white"
+      ],
+      "description": "The Kuwait Airways bird: a stylized bird in flight seen head-on, two long curved wings drawn as thin tapering white sweeps meeting at a pointed body, facing forward. Small, on the half-tone field a third of the way up near the trailing edge.",
+      "reference": "https://commons.wikimedia.org/wiki/File:9K-AOD_-_Boeing_777-369(ER)_-_Kuwait_Airways_-_62562_-_VGHS.jpg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "KAC/bird",
+      "place": "engines",
+      "at": [
+        0.288,
+        0.18
+      ],
+      "height": 0.39,
+      "colors": [
+        "navy"
+      ],
+      "description": "The bird in navy on the white front of each cowl, facing forward.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "KAC/kuwait-flag",
+      "place": "fuselage",
+      "at": [
+        0.053,
+        0.317
+      ],
+      "height": 0.31,
+      "colors": [
+        "flagGreen",
+        "white",
+        "flagRed",
+        "#111111"
+      ],
+      "description": "The flag of Kuwait (green, white and red bands with a black trapezoid at the hoist, the hoist forward) just behind the cockpit windows.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Kuwait.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "KUWAIT",
+      "mark": "KAC/kuwait-wordmark",
+      "place": "fuselage",
+      "at": [
+        0.1123,
+        -0.142
+      ],
+      "height": 0.646,
+      "length": 0.209,
+      "color": "navy",
+      "style": "Large navy capitals with flared serifs and some stroke contrast, in the wordmark's classical lettering, from behind the forward door to ahead of the wing, across the window line.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "type": {
+        "similar": [
+          "Trajan Pro Bold",
+          "Cinzel Bold",
+          "Optima Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "الكويتية",
+      "mark": "KAC/arabic-wordmark",
+      "place": "fuselage",
+      "at": [
+        0.328,
+        0.2
+      ],
+      "height": 0.39,
+      "length": 0.061,
+      "color": "navy",
+      "style": "The Arabic name in the wordmark's navy calligraphy, just aft of 'KUWAIT' above the windows, about a third its length.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "type": {
+        "similar": [
+          "Aref Ruqaa",
+          "Amiri",
+          "Noto Naskh Arabic"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      }
+    }
+  ],
+  "notes": "Drawn on the B77W shape from 9K-AOD (right side, 2022) fitted with tools/photo_trace.py (doors and fin tip), checked on 9K-AOI (2024) and 9K-AOE (2023). The fin's white wedge looks a shade grayer than the fuselage in the photos; drawn white. The half-tone dots on the fin and engines are gradients. Some jets carry their name in small Arabic and English under the cockpit and occasional anniversary decals; neither is drawn. The fillet ahead of the fin is white. Not yet fitted per type: on the A320neo (9K-AKN, 9K-AKM) the title starts further aft, about a sixth of the way back, and on it and the A330-800 (9K-APF) the navy's point reaches further forward, so those need their own `types` paint from their photos. Some A330-200s still wore the old scheme in 2022 (9K-APA: blue cheatline and 'KUWAIT AIRWAYS' titles); that scheme isn't drawn. The 2016 scheme came in with the 777-300ER and A320neo deliveries and replaced the earlier white scheme with a blue tail and cheatline.",
+  "history": "Replaces nothing: first drawing of Kuwait Airways."
+}

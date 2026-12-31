@@ -1,0 +1,203 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "FIA",
+  "name": "2025 livery",
+  "kind": "standard",
+  "from": "2025-07",
+  "confidence": "medium",
+  "drawnOn": "A320",
+  "description": "White forward fuselage fading through a dotted screen to sky blue at the wing and then deep royal blue aft. A sky-blue sweep rises from the belly behind the wing to the foot of the fin's trailing edge and covers the tail cone. 'FLYONE' in big white bold capitals over the wing. The fin is royal blue with a sky-blue wedge along the trailing edge and 'FLYONE' in white, turned to run up the fin toward the tip. Sky-blue engines, royal-blue sharklets with 'flyone.eu' in white.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-214_(c-n_5581,_ER-00004)_2025-11-06_Andre_Gerwing_Collection_ID_027274.jpg",
+      "title": "Airbus A320-214 (c-n 5581, ER-00004) 2025-11-06 Andre Gerwing Collection ID 027274.jpg (CC BY-SA 4.0, André Gerwing)",
+      "accessed": "2026-12-31",
+      "note": "ER-00004 right side, side-on, 2025-11-06: the fade, the aft sweep, the fin wedge and both titles, measured on the A320 shape. It carries a Titanic Hotels sponsor title on the white forward fuselage, not drawn."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:ER-00001_AYT_26.07.25_(54719068563).jpg",
+      "title": "ER-00001 AYT 26.07.25 (54719068563).jpg (CC BY-SA 4.0, Michael Steffen)",
+      "accessed": "2026-12-31",
+      "note": "ER-00001 (A321) right side, side-on, 2025-07-26 at Antalya: the A321's fade, sweep and titles, measured on the A321 shape. No sponsor title."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:FlyOne_-_ER-00003_-_Airbus_A321-211_-_Amsterdam_Airport_Schiphol_(AMS-EHAM).jpg",
+      "title": "FlyOne - ER-00003 - Airbus A321-211 - Amsterdam Airport Schiphol (AMS-EHAM).jpg (CC BY-SA 4.0, Mitchul Hope)",
+      "accessed": "2026-12-31",
+      "note": "ER-00003 (A321) left side, three-quarter, 2026-02-18: the same paint on the left, the fin title reading up toward the tip, sky-blue engines."
+    },
+    {
+      "url": "https://www.aerotelegraph.com/airlines/flyone-hat-neue-flugzeuge-und-dazu-gleich-eine-neue-lackierung/yrrrvnb",
+      "title": "aeroTELEGRAPH: Flyone hat neue Flugzeuge und dazu gleich eine neue Lackierung (2025-07-29)",
+      "accessed": "2026-12-31",
+      "note": "The new scheme on ER-00001, ER-00004 and ER-00011 (mid-July 2025); the older jets still in the white scheme then."
+    },
+    {
+      "url": "https://www.zbor.md/en/blog/flyone-unveils-three-new-aircraft-with-modern-livery-at-chișinău-international-airport",
+      "title": "zbor.md: FlyOne unveils three new aircraft with modern livery (2025-07-17)",
+      "accessed": "2026-12-31",
+      "note": "Unveiled at Chișinău on 2025-07-15: two A320s and an A321."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-214_(c-n_5581,_ER-00004)_2025-11-06_Andre_Gerwing_Collection_ID_027273.jpg",
+      "title": "Airbus A320-214 (c-n 5581, ER-00004) 2025-11-06 Andre Gerwing Collection ID 027273.jpg (CC BY-SA 4.0, André Gerwing)",
+      "accessed": "2026-12-31",
+      "note": "ER-00004 right side, three-quarter from ahead, 2025-11-06: both sky-blue engines, the sharklet."
+    }
+  ],
+  "palette": {
+    "white": { "hex": "#F3F4F6", "official": false },
+    "pale": { "hex": "#93D2E6", "official": false, "name": "pale end of the fade" },
+    "sky": { "hex": "#0899D2", "official": false, "name": "FlyOne sky blue" },
+    "royal": { "hex": "#05348A", "official": false, "name": "FlyOne royal blue" },
+    "wingGray": { "hex": "#B9BEC6", "official": false },
+    "lip": { "hex": "#C9CDD2", "official": false }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "the fade: white to sky blue over the wing, then royal blue aft (a dotted screen)",
+        "color": "sky",
+        "points": [[0.36, -1], [0.36, 1], [1, 1], [1, -1]],
+        "gradient": { "from": [0.36, 0], "to": [0.61, 0], "stops": [[0, "white"], [0.6, "sky"], [0.85, "sky"], [1, "royal"]] },
+        "sourceRefs": [0, 1, 2]
+      },
+      {
+        "name": "sky-blue sweep from the belly behind the wing up to the fin's trailing foot, over the tail cone",
+        "color": "sky",
+        "points": [[0.769, -1], [0.778, -0.648], [0.809, -0.404], [0.837, -0.128], [0.865, 0.175], [0.887, 0.565], [0.894, 1], [1, 1], [1, -1]],
+        "smooth": true,
+        "sourceRefs": [0, 2]
+      }
+    ],
+    "radome": { "color": "white" },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [0, 1, 2]
+  },
+  "fin": {
+    "base": "royal",
+    "rudder": "royal",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "sky-blue wedge along the trailing edge, from the root to about 70% of the way up",
+        "color": "sky",
+        "points": [[0.66, 0], [0.779, 0.351], [0.854, 0.516], [0.995, 0.71], [1, 0.71], [1, 0]],
+        "sourceRefs": [0, 2]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [0, 2]
+  },
+  "stabilizer": { "top": "wingGray", "under": "wingGray" },
+  "wings": { "top": "wingGray", "under": "wingGray" },
+  "winglets": { "outer": "royal", "inner": "royal", "confidence": "medium", "sourceRefs": [0, 5] },
+  "engines": { "cowling": "sky", "inletLip": "lip", "confidence": "high", "sourceRefs": [0, 1, 2, 5] },
+  "logos": [
+    {
+      "mark": "FIA/flyone-eu",
+      "place": "winglets",
+      "at": [0.5, 0.45],
+      "height": 0.6,
+      "colors": ["white"],
+      "description": "'flyone.eu' in small white lowercase, running up the sharklet's outer face.",
+      "confidence": "medium",
+      "sourceRefs": [0, 1]
+    }
+  ],
+  "titles": [
+    {
+      "text": "FLYONE",
+      "place": "fuselage",
+      "at": [0.444, -0.069],
+      "height": 0.5,
+      "length": 0.209,
+      "color": "white",
+      "style": "Big white bold geometric capitals over the wing, across the window line, where the fade turns royal blue.",
+      "confidence": "medium",
+      "sourceRefs": [0, 2],
+      "type": { "similar": ["Montserrat Bold", "Gotham Bold"], "weight": 700, "slantDeg": 0, "width": "normal", "strokes": "uniform", "case": "upper" }
+    },
+    {
+      "text": "FLYONE",
+      "place": "fin",
+      "at": [0.36, 0],
+      "height": 0.25,
+      "length": 1.2,
+      "rotationDeg": 47,
+      "color": "white",
+      "style": "The same white capitals, large, turned to run from the fin's root up toward the tip, letter tops toward the leading edge.",
+      "confidence": "medium",
+      "sourceRefs": [0, 1, 2],
+      "type": { "similar": ["Montserrat Bold", "Gotham Bold"], "weight": 700, "slantDeg": 0, "width": "normal", "strokes": "uniform", "case": "upper" }
+    }
+  ],
+  "types": {
+    "A321": {
+      "note": "Measured on ER-00001 (2025-07-26): the fade is longer and holds a pale blue before it turns sky blue, the sweep and fin wedge sit a little differently, the title further aft.",
+      "confidence": "medium",
+      "sourceRefs": [1, 2],
+      "fuselage": {
+        "areas": [
+          {
+            "name": "the fade: white to pale blue, sky blue over the wing, then royal blue aft (a dotted screen)",
+            "color": "sky",
+            "points": [[0.37, -1], [0.37, 1], [1, 1], [1, -1]],
+            "gradient": { "from": [0.37, 0], "to": [0.7, 0], "stops": [[0, "white"], [0.04, "pale"], [0.39, "pale"], [0.58, "sky"], [0.79, "sky"], [1, "royal"]] },
+            "sourceRefs": [1, 2]
+          },
+          {
+            "name": "sky-blue sweep from the belly behind the wing up to the fin's trailing foot, over the tail cone",
+            "color": "sky",
+            "points": [[0.774, -1], [0.775, -0.652], [0.83, -0.329], [0.875, 0.091], [0.903, 0.628], [0.911, 1], [1, 1], [1, -1]],
+            "smooth": true,
+            "sourceRefs": [1]
+          }
+        ]
+      },
+      "fin": {
+        "areas": [
+          {
+            "name": "sky-blue wedge along the trailing edge",
+            "color": "sky",
+            "points": [[0.67, 0], [0.778, 0.302], [0.99, 0.635], [1, 0.635], [1, 0]],
+            "sourceRefs": [1]
+          }
+        ]
+      },
+      "titles": [
+        {
+          "text": "FLYONE",
+          "place": "fuselage",
+          "at": [0.527, -0.029],
+          "height": 0.453,
+          "length": 0.156,
+          "color": "white",
+          "style": "Big white bold geometric capitals over the wing, across the window line.",
+          "confidence": "medium",
+          "sourceRefs": [1, 2],
+          "type": { "similar": ["Montserrat Bold", "Gotham Bold"], "weight": 700, "slantDeg": 0, "width": "normal", "strokes": "uniform", "case": "upper" }
+        },
+        {
+          "text": "FLYONE",
+          "place": "fin",
+          "at": [0.36, 0],
+          "height": 0.25,
+          "length": 1.2,
+          "rotationDeg": 47,
+          "color": "white",
+          "style": "The same white capitals, large, turned to run from the fin's root up toward the tip.",
+          "confidence": "medium",
+          "sourceRefs": [1, 2],
+          "type": { "similar": ["Montserrat Bold", "Gotham Bold"], "weight": 700, "slantDeg": 0, "width": "normal", "strokes": "uniform", "case": "upper" }
+        }
+      ]
+    }
+  },
+  "notes": "Drawn on the A320 from ER-00004 (Nov 2025), with an A321 entry from ER-00001 (Jul 2025), checked on ER-00003's left side (Feb 2026). Both measured photos show the right side, flipped. The doors and cockpit windows are outlined in thin royal blue, and the registration with a small Moldovan flag sits over the aft windows: not drawn. ER-00004's Titanic Hotels title is a sponsor's, not part of the scheme. Older jets (ER-00009 in Aug 2025) still wore the earlier white scheme with blue 'FLYONE' titles and a blue tail swoosh, not drawn here. FlyOne Armenia (FIE) has its own paint ('FLYONE ARMENIA' in flag colors, a SIL Capital tail) and isn't this scheme. No current A319 (ER-00002 left by 2019).",
+  "history": "Replaced the white scheme with blue 'FLYONE' titles from July 2025, starting with ER-00001, ER-00004 and ER-00011."
+}

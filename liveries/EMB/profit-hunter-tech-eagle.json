@@ -1,0 +1,486 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "profit-hunter-tech-eagle",
+  "airline": "EMB",
+  "name": "Profit Hunter: Tech Eagle",
+  "kind": "special",
+  "from": "2023-10",
+  "confidence": "medium",
+  "drawnOn": "E295",
+  "description": "Embraer's E195-E2 demonstrator PR-ZIQ. Near-black all over, fin and engines included, covered nose to tail in thin turquoise and gray circuit-board traces. The nose is a cybernetic eagle's head: a turquoise feathered crest over the cockpit roof, a turquoise brow running forward under the windshield to an orange-and-yellow eye ahead of the side windows, and a gold beak outlined round the nose cone. 'PROFIT HUNTER' in big turquoise italic capitals behind door 1 with 'E195-E2' smaller under its end, a big turquoise 'E2' on the fin under the Embraer arrow, a turquoise line up the fin's leading edge, and the arrow again on the black engine cowls.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EMB_195_E2_Embraer_Livery_Profit_Hunter_SBPA_-_53684940809.jpg",
+      "title": "EMB 195 E2 Embraer Livery Profit Hunter SBPA (Rafael Luiz Canossa, CC BY-SA 2.0)",
+      "accessed": "2026-12-31",
+      "note": "PR-ZIQ right side, near level, taxiing at Porto Alegre 2024-04-06. Flipped and fitted to shapes/E295.json (nose, tail, fin tip, fin root, both doors, camera=above, within 13 px). photo_trace fields (black/turquoise/eye) read the crest over the cockpit, refined with trace; probe for the brow, eye, titles, fin 'E2' and arrow."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EMB_195_E2_Embraer_Livery_Profit_Hunter_SBPA.jpg",
+      "title": "EMB 195 E2 Embraer Livery Profit Hunter SBPA (Rafael Luiz Canossa, CC BY-SA 2.0)",
+      "accessed": "2026-12-31",
+      "note": "PR-ZIQ's right side again, from three-quarters ahead, same day: the eagle's face close up (crest, brow, orange-yellow eye, gold beak round the nose cone), the fin and engine marks."
+    },
+    {
+      "url": "https://www.aviacionline.com/tech-eagle-profit-hunter-the-new-livery-for-the-embraer-e195-e2-demonstrator",
+      "title": "Tech Eagle Profit Hunter: the new livery for the Embraer E195-E2 demonstrator (Aviacionline, 2023-10-24)",
+      "accessed": "2026-12-31",
+      "note": "PR-ZIQ repainted at Maastricht (EHBK) from the 'Tech Lion' scheme into the 'Tech Eagle Profit Hunter', a cybernetic eagle; unveiled by Embraer 2023-10-24."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Embraer_%27Profit_Hunter%27_(PR-ZIQ)_Embraer_E195-E2_demonstrator_on_display_at_the_2023_Australian_International_Airshow.jpg",
+      "title": "Embraer 'Profit Hunter' (PR-ZIQ) at the 2023 Australian International Airshow (Bidgee, CC BY-SA 3.0 AU)",
+      "accessed": "2026-12-31",
+      "note": "2023-03-05, left side: the earlier Tech Lion scheme (black with bronze circuit lines and a white line-art lion's head on the nose), for history, and for the left side's layout ('PROFIT HUNTER' and 'E195-E2' behind door 1, 'E2' across the fin, as on the right); not drawn."
+    },
+    {
+      "url": "https://travelradar.aero/?p=81794",
+      "title": "Embraer brings E195-E2 and KC-390 aircraft to the Singapore Airshow (Travel Radar, 2026-01-26)",
+      "accessed": "2026-12-31",
+      "note": "The E195-E2 for Singapore 2026 shown in the Tech Eagle livery (eagle eyes and beak over the cockpit and nose cone). Evidence it still wears it; not measured."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Embraer_logo.svg",
+      "title": "Embraer logo (Commons, public domain)",
+      "accessed": "2026-12-31",
+      "note": "The Embraer arrow, the reference for the fin and engine marks."
+    }
+  ],
+  "palette": {
+    "black": {
+      "hex": "#22262A",
+      "name": "near-black",
+      "official": false
+    },
+    "cyan": {
+      "hex": "#7FD8E6",
+      "name": "turquoise",
+      "official": false
+    },
+    "eye": {
+      "hex": "#F2A81C",
+      "name": "eye orange",
+      "official": false
+    },
+    "beak": {
+      "hex": "#D8B57A",
+      "name": "beak gold",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#C9CDD2",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "name": "bare metal inlet lip",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "black",
+    "areas": [
+      {
+        "name": "the eagle's turquoise crest over the cockpit roof, from the windshield back to above the second side window, its trailing edge feathered",
+        "color": "cyan",
+        "smooth": true,
+        "points": [
+          [
+            0.054,
+            1
+          ],
+          [
+            0.101,
+            1
+          ],
+          [
+            0.1005,
+            0.95
+          ],
+          [
+            0.1,
+            0.68
+          ],
+          [
+            0.0918,
+            0.47,
+            1
+          ],
+          [
+            0.0755,
+            0.575
+          ],
+          [
+            0.068,
+            0.53
+          ],
+          [
+            0.0627,
+            0.52
+          ],
+          [
+            0.0595,
+            0.7
+          ],
+          [
+            0.0585,
+            0.85
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the turquoise brow, a narrow band under the windshield from below the side window forward over the eye (broader seen from ahead)",
+        "color": "cyan",
+        "smooth": true,
+        "points": [
+          [
+            0.0703,
+            0.36
+          ],
+          [
+            0.061,
+            0.447
+          ],
+          [
+            0.0516,
+            0.542
+          ],
+          [
+            0.0461,
+            0.58
+          ],
+          [
+            0.04,
+            0.665
+          ],
+          [
+            0.0333,
+            0.65
+          ],
+          [
+            0.038,
+            0.59
+          ],
+          [
+            0.046,
+            0.47
+          ],
+          [
+            0.0526,
+            0.407
+          ],
+          [
+            0.0609,
+            0.335
+          ],
+          [
+            0.0702,
+            0.283
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "the eagle's eye, orange shading to yellow, a dark pupil",
+        "color": "eye",
+        "smooth": true,
+        "points": [
+          [
+            0.0333,
+            0.6
+          ],
+          [
+            0.037,
+            0.655
+          ],
+          [
+            0.043,
+            0.64
+          ],
+          [
+            0.0471,
+            0.56
+          ],
+          [
+            0.044,
+            0.49
+          ],
+          [
+            0.038,
+            0.475
+          ],
+          [
+            0.034,
+            0.53
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.034,
+            0.56
+          ],
+          "to": [
+            0.047,
+            0.56
+          ],
+          "stops": [
+            [
+              0,
+              "#F7E06A"
+            ],
+            [
+              1,
+              "eye"
+            ]
+          ]
+        },
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "black"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "black",
+    "areas": [
+      {
+        "name": "thin turquoise line up the leading edge",
+        "color": "cyan",
+        "points": [
+          [
+            -0.05,
+            -0.05
+          ],
+          [
+            0.035,
+            -0.05
+          ],
+          [
+            0.035,
+            1.05
+          ],
+          [
+            -0.05,
+            1.05
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "black",
+    "inletLip": "lip",
+    "pylon": "black",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "EMB/tech-eagle-circuits",
+      "place": "fuselage",
+      "at": [
+        0.5,
+        0.1
+      ],
+      "height": 1.9,
+      "colors": [
+        "cyan",
+        "#8E959C"
+      ],
+      "description": "Circuit-board traces over the whole fuselage, nose to tail cone: thin turquoise lines in right angles and 45-degree jogs with square pads, mostly above and through the window line, and finer gray parallel traces between them, bunching into chip outlines on the nose. Linework only; the black under it is the fuselage base.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "EMB/tech-eagle-head",
+      "place": "fuselage",
+      "at": [
+        0.03,
+        0.2
+      ],
+      "height": 1.6,
+      "colors": [
+        "cyan",
+        "eye",
+        "beak",
+        "#8E959C"
+      ],
+      "description": "The cybernetic eagle's head on the nose, over the crest, brow and eye areas: turquoise feather linework in the crest, a dark pupil in the eye, gray circuit linework over the cheek and a gold hooked beak outlined round the front of the nose cone (seen head-on; from the side only its gray outline shows).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "EMB/arrow",
+      "place": "fin",
+      "at": [
+        0.558,
+        0.869
+      ],
+      "height": 0.16,
+      "colors": [
+        "cyan"
+      ],
+      "description": "The Embraer arrow (a swept arrowhead pointing forward) in turquoise near the fin tip, above the 'E2'.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Embraer_logo.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        5
+      ]
+    },
+    {
+      "mark": "EMB/arrow",
+      "place": "engines",
+      "at": [
+        0.42,
+        0.05
+      ],
+      "height": 0.75,
+      "colors": [
+        "cyan"
+      ],
+      "description": "The Embraer arrow in turquoise on the black cowl's outboard side, a little ahead of its middle.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Embraer_logo.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        5
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "PROFIT HUNTER",
+      "place": "fuselage",
+      "at": [
+        0.169,
+        -0.065
+      ],
+      "height": 0.24,
+      "length": 0.115,
+      "color": "cyan",
+      "style": "Big turquoise italic capitals in a squared techno sans just under the windows, from just behind door 1 forward of the wing.",
+      "type": {
+        "similar": [
+          "Exo 2 Bold Italic",
+          "Eurostile Bold Oblique"
+        ],
+        "weight": 700,
+        "slantDeg": 10,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "E195-E2",
+      "place": "fuselage",
+      "at": [
+        0.254,
+        -0.237
+      ],
+      "height": 0.135,
+      "length": 0.031,
+      "color": "cyan",
+      "style": "Smaller turquoise capitals under the end of 'PROFIT HUNTER', ranged to its aft end.",
+      "type": {
+        "similar": [
+          "Exo 2 Bold Italic",
+          "Eurostile Bold Oblique"
+        ],
+        "weight": 500,
+        "slantDeg": 10,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "text": "E2",
+      "place": "fin",
+      "at": [
+        0.357,
+        0.277
+      ],
+      "height": 0.314,
+      "length": 0.556,
+      "color": "cyan",
+      "style": "A big turquoise 'E2' across the fin's middle, upright, in a squared bold sans.",
+      "type": {
+        "similar": [
+          "Exo 2 Bold",
+          "Eurostile Bold Extended"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "notes": "Measured off PR-ZIQ's right side (2024-04-06, flipped and fitted to shapes/E295.json) with photo_trace: fields read the turquoise crest, trace its edges, probe the brow, eye, titles and fin marks; no open photo of the Tech Eagle's left side was found, so the left is taken as the right mirrored (the titles' and fin's places match the Tech Lion's left side, 2023-03-05); the left side's face is unchecked. The brow and eye are smaller than the half-meter field size and are drawn anyway as they make the face; they're low confidence, as the nose curves away from the camera. The beak shows head-on only, so it's left to the head logo's description and the radome stays black. The circuit traces are linework (a logo), not areas. The white door outlines and the registration aren't drawn. Wing and tailplane gray by eye. Callsign: Embraer's ICAO designator is EMB, but demonstrator ferry and tour flights are often flown under the registration, so the airframe tag by its address (e49343) is what finds it.",
+  "history": "New 2026-12-31. PR-ZIQ (E195-E2, c/n 19020041) was Embraer's 'Profit Hunter' demonstrator from 2018: first a 'Tech Lion' scheme (black with bronze circuit lines and a lion's head on the nose, seen 2019 to 2023-03), repainted at Maastricht into the Tech Eagle and unveiled 2023-10-24. Still in it at Porto Alegre 2024-04-06 and in Embraer's Singapore Airshow 2026 publicity. The other E2 demonstrators (the E175-E2 'Shark' and the E190-E2 eagle) aren't drawn."
+}

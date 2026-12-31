@@ -1,0 +1,897 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "negaraku",
+  "airline": "MAS",
+  "name": "Negaraku (Malaysian flag)",
+  "kind": "special",
+  "from": "2017-07-10",
+  "commemorates": "The Negaraku national campaign: the Malaysian flag, the Jalur Gemilang",
+  "confidence": "medium",
+  "drawnOn": "A359",
+  "description": "The 2010 scheme's forward half (white, 'malaysia airlines' over the forward windows, the small flag, no blue blade) with the Jalur Gemilang waving along the rear fuselage. A thin red line starts under the windows behind the first door, dips, and rises into the lowest of four red stripes; with white between them, the stripes swell over the wing root and then run down aft to the belly. Above them a bright blue field covers the crown from over the wing to the tail cone, its lower edge running down parallel to the stripes. On the blue ahead of the aft door, a large yellow crescent and 14-pointed star. White fin with the wau.",
+  "sources": [
+    {
+      "url": "https://www.malaysiaairlines.com/cn/en/news-article/2017/malaysia-airlines-unveils-negaraku-livery-on-b737-800-aircraft.html",
+      "title": "Malaysia Airlines news release: Malaysia Airlines unveils Negaraku livery on B737-800 aircraft (2017)",
+      "accessed": "2026-12-31",
+      "note": "Unveiled on a 737-800 at Sepang on 2017-07-10 for the government's Negaraku campaign, to follow on the A350s. The page refuses automated fetches (403): date and wording from search results."
+    },
+    {
+      "url": "https://worldairlinenews.com/2017/12/23/malaysia-airlines-receives-its-second-airbus-a350-900-in-the-special-negaruki-livery/",
+      "title": "World Airline News (2017-12-23): Malaysia Airlines receives its second Airbus A350-900 in the special Negaraku livery",
+      "accessed": "2026-12-31",
+      "note": "9M-MAC delivered 2017-12-22 to 23 in the Negaraku livery, 'carries the Jalur Gemilang'."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:9M-MAF_(43432987325).jpg",
+      "title": "9M-MAF (43432987325).jpg (CC BY-SA 2.0, Alec Wilson)",
+      "accessed": "2026-12-31",
+      "note": "9M-MAF right side, side-on, Narita 2018-07-16: flipped nose-left and fitted to the A350-900 shape (doors, nose, tail, fin tip; within 9 px). The blue field, the stripes above the wing, the forward red line and the crescent and star measured off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Malaysia_Airlines_9M-MAC_(Negaruku_Livery)_Airbus_A350-941_Sydney_Kingsford_Smith_International_Airport_(SYD_YSSY)_(45490428384).jpg",
+      "title": "Malaysia Airlines 9M-MAC (Negaruku Livery) Airbus A350-941 Sydney (45490428384).jpg (CC BY-SA 2.0, Mitchul Hope)",
+      "accessed": "2026-12-31",
+      "note": "9M-MAC left side, side-on, Sydney 2018-11-27: fitted to the shape (within 15 px). The left side checked against the right, the crescent and star and the fin's wau placed off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:(MYS-Selangor)_Malaysia_Airlines_Airbus_A350-941_9M-MAF_@_WMKK_2025-01-30.jpg",
+      "title": "(MYS-Selangor) Malaysia Airlines Airbus A350-941 9M-MAF @ WMKK 2025-01-30.jpg (CC BY 4.0, S5A-0043)",
+      "accessed": "2026-12-31",
+      "note": "9M-MAF from below on the climb, Kuala Lumpur 2025-01-30: still in the scheme; shows four red stripes on the left side running down to the belly and 'MALAYSIA' under the small flag."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Malaysia_Airlines_(Malaysia_Negaraku_Livery),_9M-MAF,_Airbus_A350-941_(49596974216).jpg",
+      "title": "Malaysia Airlines (Malaysia Negaraku Livery), 9M-MAF, Airbus A350-941 (49596974216).jpg (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2026-12-31",
+      "note": "9M-MAF left side at Heathrow 2020-01-11, a little from ahead (didn't fit the flat shape well): the stripes above the wing on the left side."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:9M-MAC_@_Tokyo_Narita.jpg",
+      "title": "9M-MAC @ Tokyo Narita.jpg (CC BY-SA 2.0, David Chen)",
+      "accessed": "2026-12-31",
+      "note": "9M-MAC right side, Narita 2022-11: the aft stripes clearest (four red, the upper ones running under the blue)."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F7",
+      "official": false
+    },
+    "navy": {
+      "hex": "#14204A",
+      "official": false,
+      "name": "Malaysia Airlines dark blue (the wau's lower half, the blade)"
+    },
+    "red": {
+      "hex": "#D0213A",
+      "official": false,
+      "name": "Malaysia Airlines red"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    },
+    "flagBlue": {
+      "hex": "#0F3A9E",
+      "official": false,
+      "name": "the blue field (a brighter blue than the wau's)"
+    },
+    "yellow": {
+      "hex": "#F2D14A",
+      "official": false,
+      "name": "the crescent and star"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "fourth (lowest) red stripe, from under the wing root down to the belly",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.44,
+            -0.24,
+            1
+          ],
+          [
+            0.488,
+            -0.2
+          ],
+          [
+            0.535,
+            -0.38
+          ],
+          [
+            0.593,
+            -0.63
+          ],
+          [
+            0.615,
+            -1
+          ],
+          [
+            0.597,
+            -1
+          ],
+          [
+            0.575,
+            -0.66
+          ],
+          [
+            0.535,
+            -0.49
+          ],
+          [
+            0.488,
+            -0.3
+          ],
+          [
+            0.455,
+            -0.27
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          4
+        ]
+      },
+      {
+        "name": "third red stripe, the thin line from behind the first door that dips and rises over the wing root, then runs down to the belly",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.1805,
+            -0.158,
+            1
+          ],
+          [
+            0.2098,
+            -0.239
+          ],
+          [
+            0.2391,
+            -0.307
+          ],
+          [
+            0.2686,
+            -0.341
+          ],
+          [
+            0.2981,
+            -0.329
+          ],
+          [
+            0.3218,
+            -0.28
+          ],
+          [
+            0.3457,
+            -0.181
+          ],
+          [
+            0.3696,
+            -0.063
+          ],
+          [
+            0.3935,
+            0.021
+          ],
+          [
+            0.4172,
+            0.073
+          ],
+          [
+            0.4409,
+            0.093
+          ],
+          [
+            0.4645,
+            0.081
+          ],
+          [
+            0.488,
+            0.052
+          ],
+          [
+            0.5347,
+            -0.118
+          ],
+          [
+            0.593,
+            -0.365
+          ],
+          [
+            0.6222,
+            -0.509
+          ],
+          [
+            0.655,
+            -1
+          ],
+          [
+            0.635,
+            -1
+          ],
+          [
+            0.6219,
+            -0.668
+          ],
+          [
+            0.5927,
+            -0.488
+          ],
+          [
+            0.5344,
+            -0.218
+          ],
+          [
+            0.4877,
+            -0.029
+          ],
+          [
+            0.4642,
+            -0.016
+          ],
+          [
+            0.4406,
+            -0.012
+          ],
+          [
+            0.417,
+            -0.007
+          ],
+          [
+            0.3933,
+            -0.027
+          ],
+          [
+            0.3695,
+            -0.111
+          ],
+          [
+            0.3455,
+            -0.232
+          ],
+          [
+            0.3217,
+            -0.325
+          ],
+          [
+            0.2979,
+            -0.386
+          ],
+          [
+            0.2684,
+            -0.399
+          ],
+          [
+            0.239,
+            -0.363
+          ],
+          [
+            0.2097,
+            -0.283
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3,
+          6
+        ]
+      },
+      {
+        "name": "second red stripe, from a point over the wing root, down aft to the belly",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.4116,
+            0.173,
+            1
+          ],
+          [
+            0.4412,
+            0.217
+          ],
+          [
+            0.4649,
+            0.238
+          ],
+          [
+            0.4885,
+            0.225
+          ],
+          [
+            0.512,
+            0.187
+          ],
+          [
+            0.5354,
+            0.132
+          ],
+          [
+            0.553,
+            0.088
+          ],
+          [
+            0.5937,
+            -0.105
+          ],
+          [
+            0.652,
+            -0.38
+          ],
+          [
+            0.6812,
+            -0.525
+          ],
+          [
+            0.722,
+            -1
+          ],
+          [
+            0.7,
+            -1
+          ],
+          [
+            0.6809,
+            -0.659
+          ],
+          [
+            0.6518,
+            -0.483
+          ],
+          [
+            0.5935,
+            -0.196
+          ],
+          [
+            0.5528,
+            0.007
+          ],
+          [
+            0.5352,
+            0.043
+          ],
+          [
+            0.5117,
+            0.104
+          ],
+          [
+            0.4883,
+            0.149
+          ],
+          [
+            0.4647,
+            0.171
+          ],
+          [
+            0.4411,
+            0.167
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3,
+          6
+        ]
+      },
+      {
+        "name": "top red stripe, from a point over the wing root, cresting above the windows and running down under the blue to the belly",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.4177,
+            0.222,
+            1
+          ],
+          [
+            0.4356,
+            0.297
+          ],
+          [
+            0.4534,
+            0.358
+          ],
+          [
+            0.4772,
+            0.421
+          ],
+          [
+            0.5067,
+            0.435
+          ],
+          [
+            0.5361,
+            0.398
+          ],
+          [
+            0.5596,
+            0.344
+          ],
+          [
+            0.583,
+            0.267
+          ],
+          [
+            0.6063,
+            0.173
+          ],
+          [
+            0.6296,
+            0.055
+          ],
+          [
+            0.6528,
+            -0.07
+          ],
+          [
+            0.682,
+            -0.199
+          ],
+          [
+            0.7112,
+            -0.339
+          ],
+          [
+            0.7404,
+            -0.495
+          ],
+          [
+            0.795,
+            -1
+          ],
+          [
+            0.768,
+            -1
+          ],
+          [
+            0.7402,
+            -0.627
+          ],
+          [
+            0.7109,
+            -0.428
+          ],
+          [
+            0.6817,
+            -0.303
+          ],
+          [
+            0.6525,
+            -0.184
+          ],
+          [
+            0.6293,
+            -0.058
+          ],
+          [
+            0.6061,
+            0.084
+          ],
+          [
+            0.5827,
+            0.165
+          ],
+          [
+            0.5593,
+            0.22
+          ],
+          [
+            0.5358,
+            0.268
+          ],
+          [
+            0.5064,
+            0.319
+          ],
+          [
+            0.477,
+            0.344
+          ],
+          [
+            0.4533,
+            0.312
+          ],
+          [
+            0.4355,
+            0.262
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3,
+          6
+        ]
+      },
+      {
+        "name": "blue field over the rear fuselage, from the crown over the wing to the tail cone, its lower edge running down to the belly ahead of the tail",
+        "color": "flagBlue",
+        "smooth": true,
+        "points": [
+          [
+            0.531,
+            1
+          ],
+          [
+            0.775,
+            1
+          ],
+          [
+            0.7846,
+            0.755
+          ],
+          [
+            0.8078,
+            0.504
+          ],
+          [
+            0.8311,
+            0.331
+          ],
+          [
+            0.8542,
+            0.095
+          ],
+          [
+            0.8775,
+            -0.171
+          ],
+          [
+            0.9008,
+            -0.478
+          ],
+          [
+            0.918,
+            -1
+          ],
+          [
+            0.812,
+            -1
+          ],
+          [
+            0.7936,
+            -0.563
+          ],
+          [
+            0.7702,
+            -0.425
+          ],
+          [
+            0.7408,
+            -0.299
+          ],
+          [
+            0.7116,
+            -0.171
+          ],
+          [
+            0.6824,
+            -0.036
+          ],
+          [
+            0.6533,
+            0.099
+          ],
+          [
+            0.6243,
+            0.246
+          ],
+          [
+            0.5952,
+            0.414
+          ],
+          [
+            0.566,
+            0.594
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          2,
+          3,
+          6
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "areas": [],
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      2,
+      3,
+      6
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      2,
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      2,
+      3,
+      6
+    ]
+  },
+  "titles": [
+    {
+      "text": "malaysia",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.157,
+        0.28
+      ],
+      "height": 0.16,
+      "length": 0.104,
+      "color": "navy",
+      "style": "The 'malaysia' half of the wordmark: heavy dark-blue lower case over the forward windows, behind the first door.",
+      "type": {
+        "similar": [
+          "Avenir Next Demi Bold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.65
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "airlines",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.262,
+        0.28
+      ],
+      "height": 0.16,
+      "length": 0.076,
+      "color": "navy",
+      "style": "The 'airlines' half: the same lower case in a light weight, set tight against 'malaysia'.",
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Gotham Book"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.65
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "malaysia",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.23,
+        0.28
+      ],
+      "height": 0.16,
+      "length": 0.106,
+      "color": "navy",
+      "style": "The 'malaysia' half of the wordmark: heavy dark-blue lower case over the forward windows, behind the first door.",
+      "type": {
+        "similar": [
+          "Avenir Next Demi Bold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.65
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "airlines",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.157,
+        0.28
+      ],
+      "height": 0.16,
+      "length": 0.071,
+      "color": "navy",
+      "style": "The 'airlines' half: the same lower case in a light weight, set tight against 'malaysia'.",
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Gotham Book"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.65
+      },
+      "confidence": "high",
+      "sourceRefs": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "MALAYSIA",
+      "place": "fuselage",
+      "at": [
+        0.1235,
+        0.255
+      ],
+      "height": 0.045,
+      "length": 0.022,
+      "color": "navy",
+      "style": "Tiny dark-blue capitals under the flag. In 2025 photos (9M-MAB, 9M-MAF), not in 2018-2020 ones.",
+      "type": {
+        "similar": [
+          "Avenir Next Bold",
+          "Helvetica Neue Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      },
+      "confidence": "low",
+      "sourceRefs": [
+        4
+      ]
+    }
+  ],
+  "logos": [
+    {
+      "mark": "MAS/wau",
+      "place": "fin",
+      "at": [
+        0.58,
+        0.34
+      ],
+      "height": 0.46,
+      "colors": [
+        "red",
+        "navy"
+      ],
+      "description": "The wau (Kelantan moon-kite) logo: a red upper half and a dark-blue lower half split level across the middle, each a swept wing-like shape with three horizontal strokes reaching aft, the white cut-outs between them forming two stylized letters. On the white fin, facing forward on both sides.",
+      "reference": "https://www.malaysiaairlines.com/",
+      "confidence": "high",
+      "sourceRefs": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "mark": "MAS/malaysia-flag",
+      "place": "fuselage",
+      "at": [
+        0.1345,
+        0.405
+      ],
+      "height": 0.156,
+      "colors": [
+        "#CC0001",
+        "#FFFFFF",
+        "#010066",
+        "#FFCC00"
+      ],
+      "description": "A small Jalur Gemilang just ahead of the title: 14 horizontal red and white stripes (red at the top, white at the bottom), a dark-blue canton over the upper half of the hoist with a yellow crescent and a yellow 14-pointed star. Its hoist faces the nose on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mark": "MAS/wau",
+      "place": "winglets",
+      "at": [
+        0.5,
+        0.55
+      ],
+      "height": 0.4,
+      "colors": [
+        "red",
+        "navy"
+      ],
+      "description": "The wau logo, small, on the outer face of each white wingtip.",
+      "confidence": "medium",
+      "sourceRefs": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "mark": "MAS/negaraku-crescent-star",
+      "place": "fuselage",
+      "at": [
+        0.755,
+        0.16
+      ],
+      "height": 0.72,
+      "colors": [
+        "yellow"
+      ],
+      "description": "The flag's crescent and 14-pointed star, large, in yellow on the blue just ahead of the aft door, across the window line. A crescent opening toward a star of 14 thin points; on the left side the crescent is forward and the star aft, on the right the star is forward (the flag shown as from its other face).",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "notes": "The stripes are measured on the right side (9M-MAF, Narita 2018), flipped, and checked on the left (9M-MAC, Sydney 2018). The wing hides the stripes' middle: each is drawn through it as a smooth run between what shows ahead of and behind it. The flag on the fuselage is a waving version with four red stripes a side, not the flag's fourteen: four show from the side and from below (9M-MAF 2025-01-30), the lowest from under the wing root, whose front end is hidden and drawn low. The stripes stop at the belly's centerline, meeting the other side's. The small flag by the title is the real flag (14 stripes). The 2023 rendition on the A330-900s (new type, wau angle) isn't drawn here. Drawn on the A350 only. The A330-300s and 737-800s wear it too (2024-2026 photos), but on the 737 the blue and stripes sit further aft, behind the wing, so these A350 shares don't carry over; each needs its own measuring (`types`).",
+  "history": "New 2026-12-31. Malaysia Airlines' Negaraku livery was unveiled on a 737-800 on 2017-07-10; the A350s followed (9M-MAC delivered in it 2017-12-23; 9M-MAF and 9M-MAG photographed in it from 2018). Wikipedia says it's being rolled out as the fleet's standard."
+}

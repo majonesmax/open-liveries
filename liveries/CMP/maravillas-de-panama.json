@@ -1,0 +1,2756 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "maravillas-de-panama",
+  "airline": "CMP",
+  "name": "Maravillas de Panamá (Panamá Vive por Más)",
+  "kind": "special",
+  "from": "2023-11-29",
+  "commemorates": "Panama's tourism campaign 'Panamá Vive por Más' with the tourism fund PROMTUR",
+  "confidence": "medium",
+  "drawnOn": "B39M",
+  "description": "Copa's globe scheme forward and on the fin, with a mural of Panama's wonders over the rest of the fuselage, different on each side. Forward on both sides: 'CopaAirlines' small in royal blue over the forward windows, a red sunburst (the Visit Panama mark) by it and 'PANAMA' in tall thin navy capitals under the windows with 'LIVE FOR MORE' hand-lettered below. Left side, the city and nature: a cyan sky from just ahead of the wing to the tail cone, with the city's buildings in orange, blue and yellow over the windows ahead of the wing; aft of the wing a lime green hill with white clouds and a zipliner, then a white arc with a green band behind it sweeping from the crown down to the belly, and a surfer on a yellow board with a red rim round the aft door. Right side, culture, land and sea: a yellow Diablico Sucio mask with a red and navy striped tail ahead of the engine, a deep navy harpy eagle with orange flames over the windows ahead of the wing under an orange wave, green jungle with a sea turtle aft of the wing, then a big blue whale along the upper aft fuselage over white, light blue sea below with green bubbles. Navy fin with the gold and white globe, its fillet light blue. 'visitpanama.com' on the engine cowls.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HP-9927CMP_(55040196736).jpg",
+      "title": "HP-9927CMP (55040196736).jpg (CC BY-SA 4.0, Liam Thompson)",
+      "accessed": "2026-12-31",
+      "note": "Left side landing, 2026-01-11, from 7° below: fitted to shapes/B39M.json (nose, tail, fin tip, both doors; within 13 px). The left side's fields, titles and logos probed off it (measured)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HP-9927CMP_MIA_Landing_9_CM_B737_9_Max_Panama_Live_For_More_Beacon_Small_(54463759779).png",
+      "title": "HP-9927CMP MIA Landing 9 CM B737 9 Max Panama Live For More Beacon Small (54463759779).png (CC BY-SA 2.0, Mark Bess)",
+      "accessed": "2026-12-31",
+      "note": "Right side landing at Miami, 2025-04-20, level: flipped and fitted to shapes/B39M.json (within 15 px). The right side's fields, titles and logos probed off it (measured)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HP-9927CMP_@_JFK,_2025-01-15.png",
+      "title": "HP-9927CMP @ JFK, 2025-01-15.png (CC BY-SA 2.0, Mark Bess)",
+      "accessed": "2026-12-31",
+      "note": "Left side at JFK, 2025-01-15: the same left-side art, used as a check."
+    },
+    {
+      "url": "https://aviacionaldia.com/en?p=145893",
+      "title": "Aviación al Día: Copa Airlines and PROMTUR present new aircraft with livery inspired by Panama's wonders (2023-11-29)",
+      "accessed": "2026-12-31",
+      "note": "Unveiled 2023-11-29 at Tocumen with PROMTUR's Panamá Vive por Más campaign; names the art (Diablico Sucio, harpy eagle, whale, sea turtle; skyline, Panamá Viejo, zipline, surfing). It puts them on the opposite sides from the photos; the photos win."
+    },
+    {
+      "url": "https://www.aviacionline.com/copa-unveiled-new-boeing-737-max-9",
+      "title": "Aviacionline: Copa unveiled new Boeing 737 MAX 9 (2023-12-18)",
+      "accessed": "2026-12-31",
+      "note": "Evidence only: the MAX 9 with the Panama wonders livery."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F1F2F3",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1F3393",
+      "official": false
+    },
+    "titleBlue": {
+      "hex": "#2A44B0",
+      "official": false
+    },
+    "gold": {
+      "hex": "#BF9A5A",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC5",
+      "official": false
+    },
+    "cowl": {
+      "hex": "#D9DCE0",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "name": "bare metal inlet lip",
+      "official": false
+    },
+    "cyan": {
+      "hex": "#79C8E4",
+      "official": false,
+      "name": "the mural cyan sky (left side)"
+    },
+    "lightBlue": {
+      "hex": "#86B2E0",
+      "official": false,
+      "name": "the mural light blue (right side)"
+    },
+    "blue": {
+      "hex": "#445EC0",
+      "official": false,
+      "name": "the whale blue"
+    },
+    "muralNavy": {
+      "hex": "#22206A",
+      "official": false,
+      "name": "the mural deep navy"
+    },
+    "green": {
+      "hex": "#8CC232",
+      "official": false,
+      "name": "the mural lime green"
+    },
+    "yellow": {
+      "hex": "#E8C22E",
+      "official": false
+    },
+    "orange": {
+      "hex": "#E0862C",
+      "official": false
+    },
+    "red": {
+      "hex": "#C0402A",
+      "official": false,
+      "name": "the mural brick red"
+    },
+    "panamaNavy": {
+      "hex": "#262B70",
+      "official": false,
+      "name": "PANAMA and LIVE FOR MORE lettering"
+    },
+    "burstRed": {
+      "hex": "#D8282E",
+      "official": false,
+      "name": "the sunburst red"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "mural cyan sky, from the city scene ahead of the wing to the tail cone, crown to the lower side",
+        "color": "cyan",
+        "smooth": true,
+        "points": [
+          [
+            0.334,
+            1
+          ],
+          [
+            0.968,
+            1
+          ],
+          [
+            0.969,
+            -0.264
+          ],
+          [
+            0.958,
+            -1
+          ],
+          [
+            0.898,
+            -1
+          ],
+          [
+            0.821,
+            -0.729
+          ],
+          [
+            0.749,
+            -0.577
+          ],
+          [
+            0.712,
+            -0.561
+          ],
+          [
+            0.641,
+            -0.539
+          ],
+          [
+            0.551,
+            -0.227
+          ],
+          [
+            0.526,
+            -0.142
+          ],
+          [
+            0.43,
+            -0.053
+          ],
+          [
+            0.37,
+            0.003
+          ],
+          [
+            0.31,
+            -0.008
+          ],
+          [
+            0.309,
+            0.062,
+            1
+          ],
+          [
+            0.323,
+            0.114
+          ],
+          [
+            0.335,
+            0.168,
+            1
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "city scene: orange building",
+        "color": "orange",
+        "points": [
+          [
+            0.333,
+            0.739
+          ],
+          [
+            0.356,
+            0.766
+          ],
+          [
+            0.358,
+            0.078
+          ],
+          [
+            0.335,
+            0.07
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "city scene: tall blue building",
+        "color": "blue",
+        "points": [
+          [
+            0.356,
+            0.855
+          ],
+          [
+            0.371,
+            0.787
+          ],
+          [
+            0.373,
+            0.099
+          ],
+          [
+            0.358,
+            0.094
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "city scene: yellow building",
+        "color": "yellow",
+        "points": [
+          [
+            0.37,
+            0.313
+          ],
+          [
+            0.381,
+            0.318
+          ],
+          [
+            0.382,
+            0.086
+          ],
+          [
+            0.371,
+            0.083
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "city scene: blue building",
+        "color": "blue",
+        "points": [
+          [
+            0.387,
+            0.455
+          ],
+          [
+            0.407,
+            0.489
+          ],
+          [
+            0.409,
+            0.096
+          ],
+          [
+            0.388,
+            0.088
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "city scene: yellow building aft",
+        "color": "yellow",
+        "points": [
+          [
+            0.416,
+            0.47
+          ],
+          [
+            0.434,
+            0.529
+          ],
+          [
+            0.435,
+            0.204
+          ],
+          [
+            0.417,
+            0.198
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "green hill aft of the wing, white clouds ahead and under it",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.526,
+            0.042
+          ],
+          [
+            0.552,
+            0.044
+          ],
+          [
+            0.582,
+            0.047
+          ],
+          [
+            0.627,
+            0.086
+          ],
+          [
+            0.657,
+            0.112
+          ],
+          [
+            0.687,
+            0.065
+          ],
+          [
+            0.706,
+            0.03
+          ],
+          [
+            0.707,
+            -0.188
+          ],
+          [
+            0.708,
+            -0.488
+          ],
+          [
+            0.641,
+            -0.539
+          ],
+          [
+            0.587,
+            -0.408
+          ],
+          [
+            0.557,
+            -0.221
+          ],
+          [
+            0.535,
+            -0.116
+          ],
+          [
+            0.526,
+            -0.081
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "white arc sweeping from the crown down to the belly",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.709,
+            -0.592
+          ],
+          [
+            0.705,
+            -0.188
+          ],
+          [
+            0.708,
+            0.127
+          ],
+          [
+            0.722,
+            0.425
+          ],
+          [
+            0.751,
+            0.854
+          ],
+          [
+            0.786,
+            1
+          ],
+          [
+            0.81,
+            1
+          ],
+          [
+            0.757,
+            0.607
+          ],
+          [
+            0.731,
+            0.323
+          ],
+          [
+            0.718,
+            0.086
+          ],
+          [
+            0.716,
+            -0.229
+          ],
+          [
+            0.722,
+            -0.601
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "green band just aft of the white arc",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.719,
+            -0.19
+          ],
+          [
+            0.72,
+            0.086
+          ],
+          [
+            0.733,
+            0.303
+          ],
+          [
+            0.758,
+            0.574
+          ],
+          [
+            0.81,
+            1
+          ],
+          [
+            0.828,
+            1
+          ],
+          [
+            0.766,
+            0.465
+          ],
+          [
+            0.739,
+            0.23
+          ],
+          [
+            0.727,
+            0.029
+          ],
+          [
+            0.724,
+            -0.192
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "yellow boat (surfboard) round the aft door",
+        "color": "yellow",
+        "smooth": true,
+        "points": [
+          [
+            0.782,
+            -0.193
+          ],
+          [
+            0.794,
+            0.039
+          ],
+          [
+            0.824,
+            0.089
+          ],
+          [
+            0.866,
+            0.011
+          ],
+          [
+            0.896,
+            -0.209
+          ],
+          [
+            0.9,
+            -0.31
+          ],
+          [
+            0.885,
+            -0.468
+          ],
+          [
+            0.852,
+            -0.459
+          ],
+          [
+            0.814,
+            -0.329
+          ],
+          [
+            0.786,
+            -0.242
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "red rim under the boat",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.782,
+            -0.193
+          ],
+          [
+            0.814,
+            -0.309
+          ],
+          [
+            0.852,
+            -0.433
+          ],
+          [
+            0.885,
+            -0.453
+          ],
+          [
+            0.9,
+            -0.31
+          ],
+          [
+            0.888,
+            -0.55
+          ],
+          [
+            0.853,
+            -0.527
+          ],
+          [
+            0.814,
+            -0.392
+          ],
+          [
+            0.787,
+            -0.26
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "navy surfer figure aft of the door",
+        "color": "muralNavy",
+        "smooth": true,
+        "points": [
+          [
+            0.862,
+            0.309
+          ],
+          [
+            0.874,
+            0.391
+          ],
+          [
+            0.879,
+            0.172
+          ],
+          [
+            0.879,
+            -0.328
+          ],
+          [
+            0.87,
+            -0.3
+          ],
+          [
+            0.865,
+            0.001
+          ]
+        ],
+        "side": "left",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "light blue sea, aft of the wing to the tail cone",
+        "color": "lightBlue",
+        "smooth": true,
+        "points": [
+          [
+            0.617,
+            1
+          ],
+          [
+            0.956,
+            1
+          ],
+          [
+            0.959,
+            -0.478
+          ],
+          [
+            0.928,
+            -1
+          ],
+          [
+            0.862,
+            -1
+          ],
+          [
+            0.751,
+            -0.742
+          ],
+          [
+            0.618,
+            -0.678
+          ],
+          [
+            0.612,
+            -0.188,
+            1
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "green jungle aft of the wing root, ahead of the whale",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.567,
+            0.598
+          ],
+          [
+            0.612,
+            0.682
+          ],
+          [
+            0.639,
+            0.621
+          ],
+          [
+            0.652,
+            0.563
+          ],
+          [
+            0.655,
+            0.364
+          ],
+          [
+            0.667,
+            0.124
+          ],
+          [
+            0.678,
+            -0.061
+          ],
+          [
+            0.673,
+            -0.161
+          ],
+          [
+            0.64,
+            -0.198
+          ],
+          [
+            0.601,
+            -0.287
+          ],
+          [
+            0.568,
+            -0.192
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "white under the whale",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.652,
+            0.626
+          ],
+          [
+            0.695,
+            0.329
+          ],
+          [
+            0.756,
+            0.057
+          ],
+          [
+            0.812,
+            0.012
+          ],
+          [
+            0.853,
+            0.073
+          ],
+          [
+            0.862,
+            -0.156
+          ],
+          [
+            0.817,
+            -0.208
+          ],
+          [
+            0.773,
+            -0.226
+          ],
+          [
+            0.74,
+            -0.27
+          ],
+          [
+            0.712,
+            -0.173
+          ],
+          [
+            0.69,
+            -0.059
+          ],
+          [
+            0.667,
+            0.124
+          ],
+          [
+            0.655,
+            0.364
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "blue whale along the upper aft fuselage",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0.652,
+            0.626
+          ],
+          [
+            0.673,
+            0.913
+          ],
+          [
+            0.695,
+            1
+          ],
+          [
+            0.917,
+            1
+          ],
+          [
+            0.95,
+            1
+          ],
+          [
+            0.917,
+            0.413
+          ],
+          [
+            0.895,
+            0.106
+          ],
+          [
+            0.853,
+            0.073
+          ],
+          [
+            0.812,
+            0.012
+          ],
+          [
+            0.756,
+            0.057
+          ],
+          [
+            0.695,
+            0.329
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "green circle aft of the aft door",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.861,
+            0.01
+          ],
+          [
+            0.858,
+            -0.123
+          ],
+          [
+            0.851,
+            -0.162
+          ],
+          [
+            0.843,
+            -0.095
+          ],
+          [
+            0.841,
+            0.039
+          ],
+          [
+            0.843,
+            0.165
+          ],
+          [
+            0.851,
+            0.211
+          ],
+          [
+            0.858,
+            0.155
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "green circle by the tail",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.892,
+            -0.119
+          ],
+          [
+            0.888,
+            -0.322
+          ],
+          [
+            0.879,
+            -0.363
+          ],
+          [
+            0.871,
+            -0.251
+          ],
+          [
+            0.867,
+            -0.058
+          ],
+          [
+            0.871,
+            0.117
+          ],
+          [
+            0.879,
+            0.176
+          ],
+          [
+            0.888,
+            0.086
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "green circle under the whale",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.714,
+            -0.213
+          ],
+          [
+            0.711,
+            -0.319
+          ],
+          [
+            0.704,
+            -0.359
+          ],
+          [
+            0.696,
+            -0.316
+          ],
+          [
+            0.694,
+            -0.211
+          ],
+          [
+            0.696,
+            -0.11
+          ],
+          [
+            0.704,
+            -0.072
+          ],
+          [
+            0.711,
+            -0.112
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "orange sea turtle",
+        "color": "orange",
+        "smooth": true,
+        "points": [
+          [
+            0.59,
+            -0.079
+          ],
+          [
+            0.62,
+            0.115
+          ],
+          [
+            0.64,
+            -0.031
+          ],
+          [
+            0.656,
+            -0.259
+          ],
+          [
+            0.69,
+            -0.526
+          ],
+          [
+            0.662,
+            -0.661
+          ],
+          [
+            0.618,
+            -0.547
+          ],
+          [
+            0.595,
+            -0.356
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "turtle shell, blue",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0.634,
+            -0.032
+          ],
+          [
+            0.667,
+            -0.063
+          ],
+          [
+            0.695,
+            -0.25
+          ],
+          [
+            0.695,
+            -0.378
+          ],
+          [
+            0.662,
+            -0.432
+          ],
+          [
+            0.637,
+            -0.263
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "light blue sky over the harpy eagle",
+        "color": "lightBlue",
+        "smooth": true,
+        "points": [
+          [
+            0.47,
+            1
+          ],
+          [
+            0.528,
+            1
+          ],
+          [
+            0.523,
+            0.649
+          ],
+          [
+            0.503,
+            0.577
+          ],
+          [
+            0.484,
+            0.677
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "deep navy harpy eagle ahead of the wing, over the windows",
+        "color": "muralNavy",
+        "smooth": true,
+        "points": [
+          [
+            0.37,
+            -0.069
+          ],
+          [
+            0.387,
+            0.222
+          ],
+          [
+            0.404,
+            0.394
+          ],
+          [
+            0.429,
+            0.52
+          ],
+          [
+            0.456,
+            0.624
+          ],
+          [
+            0.484,
+            0.677
+          ],
+          [
+            0.503,
+            0.577
+          ],
+          [
+            0.501,
+            0.374
+          ],
+          [
+            0.49,
+            0.207
+          ],
+          [
+            0.462,
+            0.049
+          ],
+          [
+            0.429,
+            -0.07
+          ],
+          [
+            0.395,
+            -0.116
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "blue eagle head",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0.509,
+            0.579
+          ],
+          [
+            0.534,
+            0.653
+          ],
+          [
+            0.559,
+            0.539
+          ],
+          [
+            0.553,
+            0.345
+          ],
+          [
+            0.529,
+            0.296
+          ],
+          [
+            0.512,
+            0.377
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "orange wave sweeping up to the crown over the eagle",
+        "color": "orange",
+        "smooth": true,
+        "points": [
+          [
+            0.384,
+            0.389
+          ],
+          [
+            0.412,
+            0.548
+          ],
+          [
+            0.445,
+            0.744
+          ],
+          [
+            0.473,
+            1
+          ],
+          [
+            0.476,
+            0.76
+          ],
+          [
+            0.451,
+            0.56
+          ],
+          [
+            0.417,
+            0.416
+          ],
+          [
+            0.395,
+            0.322
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "brick red streak ahead of the orange wave",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.356,
+            0.321
+          ],
+          [
+            0.373,
+            0.462
+          ],
+          [
+            0.401,
+            0.63
+          ],
+          [
+            0.417,
+            0.68
+          ],
+          [
+            0.395,
+            0.489
+          ],
+          [
+            0.373,
+            0.368
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "yellow diablo mask (Diablo Rojo/Congo) ahead of the engine",
+        "color": "yellow",
+        "smooth": true,
+        "points": [
+          [
+            0.29,
+            0.124
+          ],
+          [
+            0.312,
+            0.143
+          ],
+          [
+            0.334,
+            0.057
+          ],
+          [
+            0.332,
+            -0.247
+          ],
+          [
+            0.321,
+            -0.442
+          ],
+          [
+            0.301,
+            -0.427
+          ],
+          [
+            0.29,
+            -0.216
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "yellow hand of the mask figure",
+        "color": "yellow",
+        "smooth": true,
+        "points": [
+          [
+            0.254,
+            0.079
+          ],
+          [
+            0.273,
+            0.083
+          ],
+          [
+            0.276,
+            -0.142
+          ],
+          [
+            0.268,
+            -0.345
+          ],
+          [
+            0.254,
+            -0.264
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "yellow piece aft of the mask",
+        "color": "yellow",
+        "smooth": true,
+        "points": [
+          [
+            0.34,
+            0.172
+          ],
+          [
+            0.368,
+            0.155
+          ],
+          [
+            0.365,
+            -0.048
+          ],
+          [
+            0.345,
+            -0.09
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "name": "red and navy striped tail under the mask",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.257,
+            -0.347
+          ],
+          [
+            0.284,
+            -0.385
+          ],
+          [
+            0.318,
+            -0.472
+          ],
+          [
+            0.335,
+            -0.641
+          ],
+          [
+            0.307,
+            -0.732
+          ],
+          [
+            0.273,
+            -0.636
+          ],
+          [
+            0.258,
+            -0.489
+          ]
+        ],
+        "side": "right",
+        "confidence": "medium",
+        "sourceRefs": [
+          1
+        ]
+      }
+    ],
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ],
+    "radome": {
+      "color": "white"
+    }
+  },
+  "fin": {
+    "base": "navy",
+    "areas": [
+      {
+        "name": "white arc, lowest: an arch from the root to the root by the trailing edge",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.399,
+            0.0
+          ],
+          [
+            0.426,
+            0.018
+          ],
+          [
+            0.459,
+            0.039
+          ],
+          [
+            0.495,
+            0.057
+          ],
+          [
+            0.535,
+            0.072
+          ],
+          [
+            0.602,
+            0.086
+          ],
+          [
+            0.674,
+            0.093
+          ],
+          [
+            0.724,
+            0.094
+          ],
+          [
+            0.778,
+            0.088
+          ],
+          [
+            0.833,
+            0.075
+          ],
+          [
+            0.892,
+            0.047
+          ],
+          [
+            0.939,
+            0.004
+          ],
+          [
+            0.955,
+            0.0
+          ],
+          [
+            0.911,
+            0.0
+          ],
+          [
+            0.883,
+            0.006
+          ],
+          [
+            0.853,
+            0.024
+          ],
+          [
+            0.824,
+            0.036
+          ],
+          [
+            0.796,
+            0.044
+          ],
+          [
+            0.742,
+            0.055
+          ],
+          [
+            0.692,
+            0.056
+          ],
+          [
+            0.621,
+            0.052
+          ],
+          [
+            0.554,
+            0.042
+          ],
+          [
+            0.513,
+            0.031
+          ],
+          [
+            0.476,
+            0.015
+          ],
+          [
+            0.441,
+            0.0
+          ]
+        ]
+      },
+      {
+        "name": "white arc, second: from the root by the leading edge over to a point at the trailing edge's foot",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.149,
+            0.0
+          ],
+          [
+            0.171,
+            0.036
+          ],
+          [
+            0.19,
+            0.068
+          ],
+          [
+            0.214,
+            0.097
+          ],
+          [
+            0.243,
+            0.122
+          ],
+          [
+            0.275,
+            0.144
+          ],
+          [
+            0.312,
+            0.162
+          ],
+          [
+            0.351,
+            0.179
+          ],
+          [
+            0.393,
+            0.194
+          ],
+          [
+            0.44,
+            0.205
+          ],
+          [
+            0.488,
+            0.215
+          ],
+          [
+            0.542,
+            0.219
+          ],
+          [
+            0.597,
+            0.221
+          ],
+          [
+            0.655,
+            0.219
+          ],
+          [
+            0.716,
+            0.211
+          ],
+          [
+            0.779,
+            0.195
+          ],
+          [
+            0.847,
+            0.166
+          ],
+          [
+            0.883,
+            0.143
+          ],
+          [
+            0.926,
+            0.098
+          ],
+          [
+            0.963,
+            0.01,
+            1
+          ],
+          [
+            0.943,
+            0.041
+          ],
+          [
+            0.902,
+            0.093
+          ],
+          [
+            0.866,
+            0.12
+          ],
+          [
+            0.8,
+            0.151
+          ],
+          [
+            0.738,
+            0.168
+          ],
+          [
+            0.678,
+            0.179
+          ],
+          [
+            0.621,
+            0.183
+          ],
+          [
+            0.567,
+            0.182
+          ],
+          [
+            0.514,
+            0.18
+          ],
+          [
+            0.464,
+            0.173
+          ],
+          [
+            0.417,
+            0.165
+          ],
+          [
+            0.373,
+            0.153
+          ],
+          [
+            0.333,
+            0.138
+          ],
+          [
+            0.295,
+            0.121
+          ],
+          [
+            0.261,
+            0.101
+          ],
+          [
+            0.231,
+            0.078
+          ],
+          [
+            0.205,
+            0.052
+          ],
+          [
+            0.185,
+            0.021
+          ],
+          [
+            0.18,
+            0.0
+          ]
+        ]
+      },
+      {
+        "name": "white arc, third: from the leading edge to a point at the trailing edge",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.0,
+            0.213
+          ],
+          [
+            0.045,
+            0.233
+          ],
+          [
+            0.08,
+            0.255
+          ],
+          [
+            0.121,
+            0.275
+          ],
+          [
+            0.162,
+            0.292
+          ],
+          [
+            0.206,
+            0.306
+          ],
+          [
+            0.255,
+            0.317
+          ],
+          [
+            0.335,
+            0.329
+          ],
+          [
+            0.393,
+            0.334
+          ],
+          [
+            0.454,
+            0.334
+          ],
+          [
+            0.519,
+            0.331
+          ],
+          [
+            0.587,
+            0.323
+          ],
+          [
+            0.659,
+            0.309
+          ],
+          [
+            0.735,
+            0.284
+          ],
+          [
+            0.774,
+            0.265
+          ],
+          [
+            0.814,
+            0.24
+          ],
+          [
+            0.86,
+            0.201
+          ],
+          [
+            0.89,
+            0.163,
+            1
+          ],
+          [
+            0.867,
+            0.183
+          ],
+          [
+            0.825,
+            0.218
+          ],
+          [
+            0.786,
+            0.239
+          ],
+          [
+            0.749,
+            0.255
+          ],
+          [
+            0.68,
+            0.276
+          ],
+          [
+            0.612,
+            0.29
+          ],
+          [
+            0.546,
+            0.298
+          ],
+          [
+            0.483,
+            0.301
+          ],
+          [
+            0.423,
+            0.301
+          ],
+          [
+            0.366,
+            0.297
+          ],
+          [
+            0.313,
+            0.29
+          ],
+          [
+            0.261,
+            0.282
+          ],
+          [
+            0.213,
+            0.27
+          ],
+          [
+            0.166,
+            0.257
+          ],
+          [
+            0.122,
+            0.241
+          ],
+          [
+            0.085,
+            0.222
+          ],
+          [
+            0.053,
+            0.201
+          ],
+          [
+            0.025,
+            0.178
+          ],
+          [
+            0.0,
+            0.163
+          ]
+        ]
+      },
+      {
+        "name": "white arc, fourth: thinner, ending in a point two thirds back",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.0,
+            0.407
+          ],
+          [
+            0.041,
+            0.416
+          ],
+          [
+            0.099,
+            0.423
+          ],
+          [
+            0.161,
+            0.427
+          ],
+          [
+            0.229,
+            0.428
+          ],
+          [
+            0.298,
+            0.427
+          ],
+          [
+            0.373,
+            0.422
+          ],
+          [
+            0.449,
+            0.414
+          ],
+          [
+            0.489,
+            0.406
+          ],
+          [
+            0.532,
+            0.395
+          ],
+          [
+            0.575,
+            0.382
+          ],
+          [
+            0.621,
+            0.364
+          ],
+          [
+            0.667,
+            0.343
+          ],
+          [
+            0.715,
+            0.317
+          ],
+          [
+            0.742,
+            0.299,
+            1
+          ],
+          [
+            0.718,
+            0.312
+          ],
+          [
+            0.673,
+            0.334
+          ],
+          [
+            0.629,
+            0.352
+          ],
+          [
+            0.587,
+            0.366
+          ],
+          [
+            0.545,
+            0.379
+          ],
+          [
+            0.47,
+            0.391
+          ],
+          [
+            0.395,
+            0.4
+          ],
+          [
+            0.324,
+            0.405
+          ],
+          [
+            0.258,
+            0.404
+          ],
+          [
+            0.193,
+            0.402
+          ],
+          [
+            0.133,
+            0.397
+          ],
+          [
+            0.077,
+            0.389
+          ],
+          [
+            0.0,
+            0.381
+          ]
+        ]
+      },
+      {
+        "name": "white arc, fifth: short, ending in a point under the middle gold",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.0,
+            0.502
+          ],
+          [
+            0.06,
+            0.499
+          ],
+          [
+            0.142,
+            0.494
+          ],
+          [
+            0.186,
+            0.489
+          ],
+          [
+            0.23,
+            0.483
+          ],
+          [
+            0.274,
+            0.477
+          ],
+          [
+            0.323,
+            0.466
+          ],
+          [
+            0.372,
+            0.454
+          ],
+          [
+            0.422,
+            0.44
+          ],
+          [
+            0.458,
+            0.427,
+            1
+          ],
+          [
+            0.426,
+            0.436
+          ],
+          [
+            0.379,
+            0.448
+          ],
+          [
+            0.332,
+            0.459
+          ],
+          [
+            0.285,
+            0.468
+          ],
+          [
+            0.241,
+            0.474
+          ],
+          [
+            0.2,
+            0.478
+          ],
+          [
+            0.163,
+            0.479
+          ],
+          [
+            0.088,
+            0.48
+          ],
+          [
+            0.0,
+            0.481
+          ]
+        ]
+      },
+      {
+        "name": "white sliver, top",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.0,
+            0.519
+          ],
+          [
+            0.051,
+            0.516
+          ],
+          [
+            0.098,
+            0.509,
+            1
+          ],
+          [
+            0.059,
+            0.511
+          ],
+          [
+            0.0,
+            0.511
+          ]
+        ]
+      },
+      {
+        "name": "gold sweep, lowest and broadest: from the leading edge, thinning to a point near the trailing edge",
+        "color": "gold",
+        "smooth": true,
+        "points": [
+          [
+            0.0,
+            0.27
+          ],
+          [
+            0.012,
+            0.292
+          ],
+          [
+            0.049,
+            0.31
+          ],
+          [
+            0.092,
+            0.325
+          ],
+          [
+            0.136,
+            0.34
+          ],
+          [
+            0.186,
+            0.352
+          ],
+          [
+            0.237,
+            0.363
+          ],
+          [
+            0.293,
+            0.371
+          ],
+          [
+            0.381,
+            0.38
+          ],
+          [
+            0.474,
+            0.386
+          ],
+          [
+            0.57,
+            0.389
+          ],
+          [
+            0.669,
+            0.388
+          ],
+          [
+            0.77,
+            0.383
+          ],
+          [
+            0.838,
+            0.379
+          ],
+          [
+            0.921,
+            0.372,
+            1
+          ],
+          [
+            0.84,
+            0.375
+          ],
+          [
+            0.773,
+            0.378
+          ],
+          [
+            0.675,
+            0.379
+          ],
+          [
+            0.58,
+            0.376
+          ],
+          [
+            0.487,
+            0.371
+          ],
+          [
+            0.398,
+            0.363
+          ],
+          [
+            0.315,
+            0.349
+          ],
+          [
+            0.261,
+            0.34
+          ],
+          [
+            0.212,
+            0.328
+          ],
+          [
+            0.168,
+            0.313
+          ],
+          [
+            0.126,
+            0.297
+          ],
+          [
+            0.087,
+            0.279
+          ],
+          [
+            0.048,
+            0.258
+          ],
+          [
+            0.0,
+            0.235
+          ]
+        ]
+      },
+      {
+        "name": "gold sweep, middle",
+        "color": "gold",
+        "smooth": true,
+        "points": [
+          [
+            0.0,
+            0.459
+          ],
+          [
+            0.042,
+            0.463
+          ],
+          [
+            0.103,
+            0.47
+          ],
+          [
+            0.167,
+            0.476
+          ],
+          [
+            0.235,
+            0.479
+          ],
+          [
+            0.338,
+            0.484
+          ],
+          [
+            0.41,
+            0.484
+          ],
+          [
+            0.485,
+            0.482
+          ],
+          [
+            0.559,
+            0.481
+          ],
+          [
+            0.637,
+            0.475
+          ],
+          [
+            0.718,
+            0.469,
+            1
+          ],
+          [
+            0.639,
+            0.473
+          ],
+          [
+            0.567,
+            0.473
+          ],
+          [
+            0.494,
+            0.474
+          ],
+          [
+            0.423,
+            0.473
+          ],
+          [
+            0.353,
+            0.471
+          ],
+          [
+            0.284,
+            0.469
+          ],
+          [
+            0.22,
+            0.463
+          ],
+          [
+            0.158,
+            0.456
+          ],
+          [
+            0.101,
+            0.447
+          ],
+          [
+            0.073,
+            0.442
+          ],
+          [
+            0.0,
+            0.436
+          ]
+        ]
+      },
+      {
+        "name": "gold sweep, top",
+        "color": "gold",
+        "smooth": true,
+        "points": [
+          [
+            0.0,
+            0.564
+          ],
+          [
+            0.08,
+            0.565
+          ],
+          [
+            0.157,
+            0.567
+          ],
+          [
+            0.236,
+            0.567
+          ],
+          [
+            0.359,
+            0.565
+          ],
+          [
+            0.442,
+            0.562
+          ],
+          [
+            0.527,
+            0.558
+          ],
+          [
+            0.584,
+            0.552,
+            1
+          ],
+          [
+            0.53,
+            0.554
+          ],
+          [
+            0.448,
+            0.557
+          ],
+          [
+            0.368,
+            0.558
+          ],
+          [
+            0.29,
+            0.557
+          ],
+          [
+            0.212,
+            0.556
+          ],
+          [
+            0.139,
+            0.552
+          ],
+          [
+            0.103,
+            0.549
+          ],
+          [
+            0.0,
+            0.545
+          ]
+        ]
+      }
+    ],
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ],
+    "fillet": "cyan"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "navy",
+    "inner": "navy",
+    "areas": [
+      {
+        "name": "white root",
+        "color": "white",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.3
+          ],
+          [
+            0,
+            0.36
+          ]
+        ]
+      },
+      {
+        "name": "gold line over the white",
+        "color": "gold",
+        "points": [
+          [
+            0,
+            0.36
+          ],
+          [
+            1,
+            0.3
+          ],
+          [
+            1,
+            0.33
+          ],
+          [
+            0,
+            0.39
+          ]
+        ]
+      }
+    ],
+    "confidence": "low",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "engines": {
+    "cowling": "cowl",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "CMP/star-alliance",
+      "place": "fuselage",
+      "at": [
+        0.096,
+        0.38
+      ],
+      "height": 0.24,
+      "colors": [
+        "#4A4F57"
+      ],
+      "description": "The Star Alliance star, small and gray, between the cockpit windows and the forward door.",
+      "reference": "https://commons.wikimedia.org/wiki/Category:Star_Alliance",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "CMP/flag",
+      "place": "fuselage",
+      "at": [
+        0.763,
+        0.45
+      ],
+      "height": 0.12,
+      "colors": [
+        "#DA121A",
+        "white",
+        "#072357"
+      ],
+      "description": "A small Panamanian flag over the aft windows, ahead of the aft door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "CMP/visit-panama-sunburst",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.275,
+        0.172
+      ],
+      "height": 0.47,
+      "colors": [
+        "burstRed"
+      ],
+      "description": "The Visit Panama sunburst: red rays of varying length round a small open center, over the forward windows.",
+      "reference": "https://www.visitpanama.com/",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "CMP/visit-panama-sunburst",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.16,
+        0.217
+      ],
+      "height": 0.5,
+      "colors": [
+        "burstRed"
+      ],
+      "description": "The Visit Panama sunburst: red rays of varying length round a small open center, over the forward windows.",
+      "reference": "https://www.visitpanama.com/",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "CopaAirlines",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.154,
+        0.334
+      ],
+      "height": 0.142,
+      "length": 0.091,
+      "color": "titleBlue",
+      "style": "The Copa wordmark, one run with no space: bold, upright geometric sans in mixed case, royal blue, above the windows ahead of the wing.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Bold",
+          "Century Gothic Bold",
+          "Futura Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.7
+      }
+    },
+    {
+      "text": "CopaAirlines",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.215,
+        0.34
+      ],
+      "height": 0.12,
+      "length": 0.094,
+      "color": "titleBlue",
+      "style": "The Copa wordmark, one run with no space: bold, upright geometric sans in mixed case, royal blue, above the windows ahead of the wing.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Bold",
+          "Century Gothic Bold",
+          "Futura Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.7
+      }
+    },
+    {
+      "text": "PANAMA",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.192,
+        -0.356
+      ],
+      "height": 0.28,
+      "length": 0.084,
+      "color": "panamaNavy",
+      "style": "Tall, thin hand-drawn capitals in navy under the forward windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Amatic SC Bold",
+          "Josefin Sans"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "PANAMA",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.161,
+        -0.345
+      ],
+      "height": 0.29,
+      "length": 0.082,
+      "color": "panamaNavy",
+      "style": "Tall, thin hand-drawn capitals in navy under the forward windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Amatic SC Bold",
+          "Josefin Sans"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "condensed",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "LIVE FOR MORE",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.197,
+        -0.52
+      ],
+      "height": 0.122,
+      "length": 0.075,
+      "color": "panamaNavy",
+      "style": "Hand-lettered capitals under PANAMA.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Gochi Hand",
+          "Patrick Hand"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "LIVE FOR MORE",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.166,
+        -0.489
+      ],
+      "height": 0.108,
+      "length": 0.076,
+      "color": "panamaNavy",
+      "style": "Hand-lettered capitals under PANAMA.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1
+      ],
+      "type": {
+        "similar": [
+          "Gochi Hand",
+          "Patrick Hand"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Built on Copa's standard (liveries/CMP/standard.json): its palette, fin globe, winglets and engines are carried over and the mural is laid over them. Unlike the standard there's no gold pinstripe and no gray lower fuselage: neither photo shows them, PANAMA sits where the stripe would run and the nose is plain white. Both sides measured: left from the 2026-01-11 photo (checked on 2025-01-15), right from the 2025-04-20 Miami photo. The mural's major color fields were read off each fitted photo with photo_trace probe at points along each field's edge. photo_trace fields was tried first on both photos but the shaded lower half read as navy and red, so its output wasn't used. Under the wing root and behind the engines neither photo shows the paint; the fields there are carried across from what's seen either side (low). The CopaAirlines title is smaller than on the standard jets (caps about 0.3 m, about 3.8 m long) and sits over the forward windows, ahead of the starburst on the left and behind it on the right. Left out: the figures' linework (zipliner, surfer, the mask's detail, the eagle's flames), the thin white sky rays, 'visitpanama.com' on the cowls, the registration and small type markings. The CopaAirlines wordmark is Copa's own; the sunburst is Panama's tourism brand carried for the partner.",
+  "history": "New 2026-12-31."
+}

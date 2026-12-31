@@ -1,0 +1,491 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "AKJ",
+  "name": "Rising A (2022)",
+  "kind": "standard",
+  "from": "2022-06",
+  "confidence": "high",
+  "drawnOn": "B38M",
+  "description": "White body with a big purple 'Akasa Air' wordmark over the forward windows, just aft of the front door, and a small orange Rising A ahead of it. Behind the wing a purple band sweeps up from the belly to the crown and on up the fin's leading edge, with sunrise orange behind it over the whole tail end and the fin. A thin white line runs up the fin's leading edge ahead of the purple. The fin carries the Rising A large in purple. Orange engines with 'AkasaAir.com' in white, orange winglets with a purple lower blade.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Akasa_Air_737_max_8-200.jpg",
+      "title": "Akasa Air 737 max 8-200.jpg (CC BY-SA 4.0, Krish Aarush)",
+      "accessed": "2026-12-31",
+      "note": "737-8-200 VT-YBC, left side, near side-on on the runway at Bengaluru, 2025-07-23: measured. Fitted to shapes/B38M.json (nose, tail, fin tip, crown, belly, both doors; within 4 px, camera 2° above). The -8-200's fuselage is the -8's, with one more exit pair. Band edges, title ends and heights, fin marks read off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Akasa_Air_VT-YAO_Chennai_Jul25_A7CR_06029.jpg",
+      "title": "Akasa Air VT-YAO Chennai Jul25 A7CR 06029.jpg (CC BY-SA 4.0, Timothy A. Gonsalves)",
+      "accessed": "2026-12-31",
+      "note": "737-8 VT-YAO, left side at Chennai, 2025-07-12: checks the band, title and fin on a -8."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Akasa_Air_VT-YAO_Mumbai_Jul25_A7CR_05993.jpg",
+      "title": "Akasa Air VT-YAO Mumbai Jul25 A7CR 05993.jpg (CC BY-SA 4.0, Timothy A. Gonsalves)",
+      "accessed": "2026-12-31",
+      "note": "VT-YAO, right side at Mumbai, 2025-07-09: the right side mirrors the left (title aft of the door, small A behind it, band and fin alike)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:VT-YAK_VCV_12.11.22_(52557165211).jpg",
+      "title": "VT-YAK VCV 12.11.22 (52557165211).jpg (CC BY-SA 2.0, Michael Steffen)",
+      "accessed": "2026-12-31",
+      "note": "737-8 VT-YAK at Victorville before delivery, front left three-quarters, 2022-12-11: the fin's Rising A, the purple along the fin's leading edge, engines, the far winglet's inner face."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Akasa_Air_logo.svg",
+      "title": "Akasa Air logo.svg (public domain, Akasa Air)",
+      "accessed": "2026-12-31",
+      "note": "The Rising A and wordmark. Its fills (#FF6300, #5C0FD9) are the screen brand colors; the paint in photos is redder and less saturated, so the palette is measured off the photos."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:AkasaAir_Mopa.jpg",
+      "title": "AkasaAir Mopa.jpg (CC BY-SA 4.0, Arunpnair 787)",
+      "accessed": "2026-12-31",
+      "note": "737-8 at Goa Mopa, 2024, left rear three-quarters from the terminal: the same scheme; winglet's purple lower blade."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F6",
+      "official": false
+    },
+    "orange": {
+      "hex": "#F4500F",
+      "name": "sunrise orange",
+      "official": false
+    },
+    "purple": {
+      "hex": "#4F2F9E",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC4",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "name": "bare metal inlet lip",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "purple band and everything aft of it (the orange goes over its aft part)",
+        "color": "purple",
+        "smooth": true,
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ],
+        "points": [
+          [
+            0.565,
+            -1
+          ],
+          [
+            0.585,
+            -0.843
+          ],
+          [
+            0.61,
+            -0.683
+          ],
+          [
+            0.638,
+            -0.539
+          ],
+          [
+            0.666,
+            -0.401
+          ],
+          [
+            0.694,
+            -0.258
+          ],
+          [
+            0.722,
+            -0.126
+          ],
+          [
+            0.7495,
+            0.1
+          ],
+          [
+            0.772,
+            0.289
+          ],
+          [
+            0.794,
+            0.586
+          ],
+          [
+            0.807,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "name": "sunrise orange tail end, behind the purple band",
+        "color": "orange",
+        "smooth": true,
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ],
+        "points": [
+          [
+            0.655,
+            -1
+          ],
+          [
+            0.674,
+            -0.809
+          ],
+          [
+            0.694,
+            -0.618
+          ],
+          [
+            0.722,
+            -0.426
+          ],
+          [
+            0.746,
+            -0.311
+          ],
+          [
+            0.761,
+            -0.169
+          ],
+          [
+            0.778,
+            -0.034
+          ],
+          [
+            0.791,
+            0.111
+          ],
+          [
+            0.804,
+            0.273
+          ],
+          [
+            0.815,
+            0.463
+          ],
+          [
+            0.825,
+            0.763
+          ],
+          [
+            0.832,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      }
+    ]
+  },
+  "fin": {
+    "base": "orange",
+    "filletFromCrown": true,
+    "areas": [
+      {
+        "name": "purple band carried up the leading edge, narrowing to a point a little over halfway up",
+        "color": "purple",
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          3
+        ],
+        "points": [
+          [
+            0.02,
+            0
+          ],
+          [
+            0.14,
+            0
+          ],
+          [
+            0.13,
+            0.023
+          ],
+          [
+            0.093,
+            0.103
+          ],
+          [
+            0.089,
+            0.165
+          ],
+          [
+            0.085,
+            0.227
+          ],
+          [
+            0.078,
+            0.289
+          ],
+          [
+            0.073,
+            0.351
+          ],
+          [
+            0.067,
+            0.413
+          ],
+          [
+            0.058,
+            0.475
+          ],
+          [
+            0.05,
+            0.537
+          ],
+          [
+            0.03,
+            0.558,
+            1
+          ],
+          [
+            0.026,
+            0.45
+          ],
+          [
+            0.024,
+            0.2
+          ]
+        ]
+      },
+      {
+        "name": "thin white line along the leading edge",
+        "color": "white",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          3
+        ],
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.024,
+            0
+          ],
+          [
+            0.026,
+            0.3
+          ],
+          [
+            0.03,
+            0.558
+          ],
+          [
+            0.05,
+            0.8
+          ],
+          [
+            0.09,
+            0.97
+          ],
+          [
+            0.09,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "orange",
+    "inner": "orange",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      3,
+      5
+    ]
+  },
+  "engines": {
+    "cowling": "orange",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "AKJ/rising-a",
+      "place": "fin",
+      "at": [
+        0.48,
+        0.34
+      ],
+      "height": 0.52,
+      "colors": [
+        "purple"
+      ],
+      "description": "The Rising A large in purple on the orange fin: a tall stroke leaning back from the tip of a curved blade, over a smaller rounded blade at its foot, like the airline's logo. Its top reaches about 60% up the fin and its foot nearly to the root.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Akasa_Air_logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "mark": "AKJ/rising-a",
+      "place": "fuselage",
+      "at": [
+        0.147,
+        0.377
+      ],
+      "height": 0.1,
+      "colors": [
+        "orange"
+      ],
+      "description": "A small orange Rising A just ahead of the title's 'A', by the forward door's aft edge.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Akasa_Air_logo.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "AKJ/rising-a",
+      "place": "winglets",
+      "at": [
+        0.5,
+        0.3
+      ],
+      "height": 0.25,
+      "colors": [
+        "purple"
+      ],
+      "description": "The Rising A in purple low on the winglet's orange.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Akasa_Air_logo.svg",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        3
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "Akasa Air",
+      "mark": "AKJ/wordmark",
+      "place": "fuselage",
+      "at": [
+        0.152,
+        -0.008
+      ],
+      "height": 0.454,
+      "length": 0.244,
+      "color": "purple",
+      "style": "The Akasa Air wordmark: heavy rounded geometric letters, single-story 'a', capital A's with a cut crossbar, in purple over the forward windows from just aft of the front door. Baseline just under the windows.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "type": {
+        "similar": [
+          "Futura Bold",
+          "Century Gothic Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.66
+      }
+    },
+    {
+      "text": "AkasaAir.com",
+      "place": "engines",
+      "at": [
+        0.14,
+        -0.03
+      ],
+      "height": 0.26,
+      "length": 0.63,
+      "color": "white",
+      "style": "The wordmark's letters with '.com', white on the cowling's side.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Futura Bold",
+          "Century Gothic Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    }
+  ],
+  "notes": "Drawn on VT-YBC, a 737-8-200 (same fuselage as the -8), fitted to shapes/B38M.json, and checked on the -8 VT-YAO from both sides. Colors measured off the photos, white-balanced on the fuselage's white: the orange at hue about 16° on VT-YBC's fin (overcast) and VT-YAK's (low sun) alike, redder than the logo file's #FF6300; the purple at hue 255–262° on YBC and YAO, darker and less saturated than the logo's #5C0FD9. The purple band's crossing of the belly is extrapolated from the side (low there). The winglets' lower blade is purple, which the schema can't say apart from the winglet. The registration (aft, over the band's top) with a small Indian flag ahead of it, and '737-8' or '737-8-200' on the nose, aren't drawn. No 737 MAX 10 has joined the fleet with open photos yet.",
+  "history": "Akasa's only scheme since its first aircraft (VT-YAA, delivered June 2022); service began 2022-08-07."
+}

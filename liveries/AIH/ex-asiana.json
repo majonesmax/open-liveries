@@ -1,0 +1,252 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "ex-asiana",
+  "airline": "AIH",
+  "name": "Ex-Asiana, titles removed",
+  "kind": "standard",
+  "from": "2025-08",
+  "description": "Asiana's 2006 freighter scheme painted out: a white fuselage and plain white fin, with only the old beige sweep left as a broad warm-gray band sweeping from the belly under the wing up to the crown at the fin's root. 'CARGO' in dark gray capitals is all that's left of the 'ASIANA CARGO' title. A small Korean flag low on the fin. White engines.",
+  "confidence": "medium",
+  "drawnOn": "B744",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HL7421_B747-400F,_Air_Zeta,_Sea-Tac_05-12-26_(55320800899).jpg",
+      "title": "HL7421 B747-400F, Air Zeta, Sea-Tac 05-12-26 (CC BY 4.0, Duncan Kirk)",
+      "accessed": "2026-12-31",
+      "note": "747-400(BDSF) HL7421, left side, level, taxiing at Seattle, 2026-05-12. Fitted to shapes/B744-passenger.json (doors 1 and 5 pinned): the gray band's edges above the wing, 'CARGO', the flag on the fin."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HL7417_(26_Mar_2026).jpg",
+      "title": "HL7417 (26 Mar 2026).jpg (CC0, Dltl2010)",
+      "accessed": "2026-12-31",
+      "note": "747-400(BDSF) HL7417, right side from below, 2026-03-26: the same on the right, the band wrapping under the belly behind the wing, 'CARGO' reading normally."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HL7620_-_Boeing_747-419(BDSF)_-_Air_Zeta_in_basic_Asiana_scheme_STN_060426.jpg",
+      "title": "HL7620 - Boeing 747-419(BDSF) - Air Zeta in basic Asiana scheme STN 060426 (CC BY 4.0, Steve Knight)",
+      "accessed": "2026-12-31",
+      "note": "747-400(BDSF) HL7620, left side from below, 2026-04-06: the band's run under the wing to the belly; white fin."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HL7620_AIRCRAFT_Boeing_747-419(BDSF)_10_May_2025.jpg",
+      "title": "HL7620 AIRCRAFT Boeing 747-419(BDSF) 10 May 2025 (CC BY-SA 4.0)",
+      "accessed": "2026-12-31",
+      "note": "Evidence only (watermarked, date uncertain): HL7620 in Asiana's 2006 scheme titled 'ASIANA CARGO', the band being that scheme's beige sweep."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/AirZeta",
+      "title": "Wikipedia: AirZeta",
+      "accessed": "2026-12-31",
+      "note": "Asiana's ten 747-400Fs and one 767-300F moved to AirZeta (ex Air Incheon, ICAO AIH) on 2025-08-01."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#EEEFF1",
+      "official": false
+    },
+    "band": {
+      "hex": "#ABA6A0",
+      "name": "warm gray band",
+      "official": false
+    },
+    "titleGray": {
+      "hex": "#3E3E44",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    },
+    "flagRed": {
+      "hex": "#CD2E3A",
+      "official": false
+    },
+    "flagBlue": {
+      "hex": "#0047A0",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "warm gray band (Asiana's old beige sweep), belly to the crown at the fin",
+        "color": "band",
+        "points": [
+          [
+            0.545,
+            -1
+          ],
+          [
+            0.572,
+            -0.6
+          ],
+          [
+            0.6,
+            -0.16
+          ],
+          [
+            0.657,
+            0.083
+          ],
+          [
+            0.713,
+            0.316
+          ],
+          [
+            0.751,
+            0.594
+          ],
+          [
+            0.77,
+            0.85
+          ],
+          [
+            0.777,
+            1
+          ],
+          [
+            0.805,
+            1
+          ],
+          [
+            0.798,
+            0.72
+          ],
+          [
+            0.779,
+            0.354
+          ],
+          [
+            0.756,
+            0.146
+          ],
+          [
+            0.737,
+            -0.052
+          ],
+          [
+            0.688,
+            -0.68
+          ],
+          [
+            0.672,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "windows": "hidden",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "titles": [
+    {
+      "text": "CARGO",
+      "place": "fuselage",
+      "at": [
+        0.207,
+        0.13
+      ],
+      "height": 0.123,
+      "length": 0.05,
+      "color": "titleGray",
+      "style": "Dark gray capitals on the forward main deck, where 'CARGO' stood in 'ASIANA CARGO': a plain humanist sans, semi-bold. Reads normally on the right over the same stretch.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Frutiger Bold",
+          "Myriad Pro Semibold",
+          "Helvetica Neue Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "logos": [
+    {
+      "mark": "AIH/korea-flag",
+      "place": "fin",
+      "at": [
+        0.465,
+        0.068
+      ],
+      "height": 0.094,
+      "colors": [
+        "white",
+        "flagRed",
+        "flagBlue",
+        "#111111"
+      ],
+      "description": "A small Taegukgi low on the white fin, just above its root.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "notes": "Measured on HL7421 (2026-05-12, left side, level) fitted to shapes/B744-passenger.json, the BDSF conversions' long upper deck. The band's edges are measured above the wing (front edge from 41 m back at the window line to the crown at 53 m, back edge from 55 m at the crown); below the wing they're carried on to the belly from HL7620 and HL7417 from below (low). It's the beige sweep of Asiana's 2006 scheme left on when the fin, the red and purple sweeps and 'ASIANA' were painted white for the move to AirZeta (2025-08). The band reads warm gray to taupe with the light. The band may touch the fin's root fillet: not drawn. HL7646 (ex-China Airlines 747-400F) flies white with a black 'CARGO' and no band (2026-09-27): not this scheme, not drawn. Colors by eye.",
+  "history": "Seen from 2026-03 on ex-Asiana 747s waiting for AirZeta's paint (liveries/AIH/standard.json). Before 2025-08 these jets wore Asiana's 2006 scheme with 'ASIANA CARGO' titles (not drawn: no Asiana freighter remains)."
+}
