@@ -3,6 +3,37 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2027.01.01.3
+
+Compared with 2027.01.01.2. Totals: 537 schemes (517 drawn) from 271 airlines. 1881 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Adds 6 schemes:
+  - `CFG/wet-lease-green` Wet-lease tail stripes (Island green)
+  - `HFA/standard` airHaifa (2024)
+  - `IRB/standard` Iran Airtour
+  - `MNS/standard` Medsky Airways
+  - `SWM/ita-yellow` Sky Angkor titles on ITA yellow
+  - `SWM/standard` Sky Angkor waves
+- Changes 1 scheme (the fields that differ):
+  - `NIA/standard` Nile livery: notes
+
+### Airframes
+
+- Tags 3 airframes. By airline:
+  - `BUC` European Air Charter: tags 1 airframe (LZ-LAJ).
+  - `NIA` Nile Air: tags 1 airframe (XU-726).
+  - `SWM` Sky Angkor Airlines: tags 1 airframe (XU-725).
+
+### Airlines and operators
+
+- Adds 6 airlines: `BUC` European Air Charter, `HFA` Air Haifa, `IRB` Iran Airtour, `IZG` Zagros Airlines, `MNS` Medsky Airways, `SWM` Sky Angkor Airlines.
+
+### Docs and tools
+
+- Changes `README.md`.
+
 ## 2027.01.01.2
 
 Compared with 2027.01.01. Totals: 531 schemes (511 drawn) from 265 airlines. 1878 tagged airframes. 89 shapes.

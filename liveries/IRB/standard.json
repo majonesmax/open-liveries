@@ -1,0 +1,228 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "IRB",
+  "name": "Iran Airtour",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "A310",
+  "description": "White fuselage with 'IRAN AIRTOUR' in big navy capitals over the forward windows and the flag of Iran just ahead of them. The fin is navy, with a white ring round the white Homa, the Persepolis griffin's horned head and its fanned wing. Navy engines with the Homa in a white disc on the cowling, navy wingtip fences with it too, and a small navy Homa on the nose. Gray wings and tailplane.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Iran_Airtour,_EP-MDK,_Airbus_A310-325_(54076338126).jpg",
+      "title": "Iran Airtour, EP-MDK, Airbus A310-325 (54076338126).jpg (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "EP-MDK right side, square on and about level, at İstanbul Airport 2024-10-14: the title, flag, fin logo, engines and fences measured off it between the nose and the tail cone (no A310 shape here, so as shares of the A310's own length)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Iran_Airtour,_EP-MDH,_Airbus_A310-324_(54076595418).jpg",
+      "title": "Iran Airtour, EP-MDH, Airbus A310-324 (54076595418).jpg (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "EP-MDH right side, the same day and place, a little from ahead: the same paint; the positions are the two photos' means and the fin's Homa traced off it."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1F2B5E",
+      "official": false,
+      "name": "Iran Airtour navy"
+    },
+    "flagGreen": {
+      "hex": "#239F40",
+      "official": true,
+      "name": "Iranian flag green"
+    },
+    "flagRed": {
+      "hex": "#DA0000",
+      "official": true,
+      "name": "Iranian flag red"
+    },
+    "wingGray": {
+      "hex": "#BEC3C9",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "navy",
+    "rudder": "navy",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "navy",
+    "inner": "navy",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "navy",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "IRB/homa",
+      "place": "fin",
+      "at": [
+        0.52,
+        0.335
+      ],
+      "height": 0.65,
+      "colors": [
+        "white"
+      ],
+      "description": "The Homa in white (the horned griffin's head facing forward and its fanned wing) inside a white ring that ends in the head's horn, big on the navy fin.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "IRB/flag-iran",
+      "place": "fuselage",
+      "at": [
+        0.185,
+        0.439
+      ],
+      "height": 0.32,
+      "colors": [
+        "flagGreen",
+        "white",
+        "flagRed"
+      ],
+      "description": "The flag of Iran (green, white with the red emblem and the takbir lines, red) just ahead of the title, over the windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "IRB/homa",
+      "place": "engines",
+      "at": [
+        0.21,
+        0.1
+      ],
+      "height": 0.8,
+      "colors": [
+        "white"
+      ],
+      "description": "The Homa in its ring, white on the navy cowling, near the inlet.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "IRB/homa",
+      "place": "winglets",
+      "at": [
+        0.5,
+        0.5
+      ],
+      "height": 0.45,
+      "colors": [
+        "white"
+      ],
+      "description": "The Homa in white on each navy wingtip fence.",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "IRB/homa",
+      "place": "fuselage",
+      "at": [
+        0.068,
+        0.0
+      ],
+      "height": 0.2,
+      "colors": [
+        "navy"
+      ],
+      "description": "A small navy Homa in its ring on the nose, under the cockpit windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "IRAN AIRTOUR",
+      "place": "fuselage",
+      "at": [
+        0.217,
+        0.317
+      ],
+      "height": 0.243,
+      "length": 0.254,
+      "color": "navy",
+      "style": "Big navy bold sans-serif capitals over the forward windows, behind the flag.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold",
+          "Arial Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Drawn for the A310 from EP-MDK's and EP-MDH's right sides (İstanbul, October 2024). There's no A310 shape in shapes/ (the nearest, the A300-600F, is a windowless freighter), so the positions are shares of the A310 as photographed and a renderer draws them on its own A310 or the nearest widebody; the fin's design is the navy fin with one logo and fits any. The left side isn't in an open photo: it's taken to match, the Homa facing forward. The registration, 'AIRBUS A310' and the IATA badge aren't drawn.",
+  "history": "Iran Airtour (Iran Air Tours), Iran Air's charter and domestic subsidiary since 1992; this navy-tailed scheme on its A300s and A310s in the 2020s."
+}

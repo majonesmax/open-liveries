@@ -1,0 +1,755 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "ita-yellow",
+  "airline": "SWM",
+  "name": "Sky Angkor titles on ITA yellow",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "A320",
+  "description": "Brazilian ITA's yellow, kept from the jets' time with ITA (2021): a yellow fuselage with the rear section black from a diagonal just ahead of the aft door, sloping aft from the crown to the belly, with a thin yellow stripe inside it. Sky Angkor's own marks over it: the blue and green waves behind the forward door, outlined in black, 'SKY ANGKOR' in navy and 'AIRLINES' in green flared capitals over the windows ahead of the wing, the Cambodian flag behind the cockpit, and Sky Angkor's fin design, the blue curl and green 'Z', on ITA's black fin. Yellow engines, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Sky_Angkor_Airlines_Airbus_A320-232_XU-725_@_WSSS_2024-02-09_(1).jpg",
+      "title": "(SGP-Singapore) Sky Angkor Airlines Airbus A320-232 XU-725 @ WSSS 2024-02-09 (1).jpg (S5A-0043, CC BY 2.0)",
+      "accessed": "2027-01-01",
+      "note": "XU-725 right side from the terminal, 2024-02-09: every part of the scheme; the aft black section and its stripes measured off it between the doors (the A320 shape's door stations), the titles, waves and flag off it too."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Sky_Angkor_Airlines_Airbus_A320-232_XU-725_@_WSSS_2024-02-09_(2).jpg",
+      "title": "(SGP-Singapore) Sky Angkor Airlines Airbus A320-232 XU-725 @ WSSS 2024-02-09 (2).jpg (S5A-0043, CC BY 2.0)",
+      "accessed": "2027-01-01",
+      "note": "XU-725 right side nearer, 2024-02-09: the fin, the flag and the black section's stripes; a gold disc with a navy bird on the fin then (not drawn: gone by 2025, source 2)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sky_Angkor_Airlines_XU-725,_Airbus_A320-232_24.03.2025_02.jpg",
+      "title": "Sky Angkor Airlines XU-725, Airbus A320-232 24.03.2025 02.jpg (Wiki leylek, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "XU-725 right side at Istanbul, 2025-04-24: the same paint, the fin's curl and 'Z' without the bird emblem."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Sky_Angkor_Airlines_XU-725,_Airbus_A320-232_24.03.2025_01.jpg",
+      "title": "Sky Angkor Airlines XU-725, Airbus A320-232 24.03.2025 01.jpg (Wiki leylek, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "XU-725 nose, 2025-04-24: the yellow nose, the flag and the waves' black outlines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:A320_IPM_PSSPJ.jpg",
+      "title": "A320 IPM PSSPJ.jpg (Gustavoaguiar, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "PS-SPJ, an ITA Transportes Aéreos A320, 2021-04-15: ITA's own scheme, the same yellow body and black rear section with the thin yellow stripe, for where the hybrid comes from."
+    }
+  ],
+  "palette": {
+    "yellow": {
+      "hex": "#F2D21B",
+      "official": false,
+      "name": "ITA yellow"
+    },
+    "black": {
+      "hex": "#1C2024",
+      "official": false
+    },
+    "white": {
+      "hex": "#F2F4F5",
+      "official": false
+    },
+    "blue": {
+      "hex": "#3D8FD6",
+      "official": false,
+      "name": "Sky Angkor blue"
+    },
+    "blueDark": {
+      "hex": "#2766BE",
+      "official": false
+    },
+    "green": {
+      "hex": "#2E8B47",
+      "official": false,
+      "name": "Sky Angkor green"
+    },
+    "greenDark": {
+      "hex": "#1F7A45",
+      "official": false
+    },
+    "lime": {
+      "hex": "#8CC43F",
+      "official": false
+    },
+    "titleNavy": {
+      "hex": "#22305A",
+      "official": false
+    },
+    "titleGreen": {
+      "hex": "#4C9A3A",
+      "official": false
+    },
+    "flagBlue": {
+      "hex": "#032EA1",
+      "official": true,
+      "name": "Cambodian flag blue"
+    },
+    "flagRed": {
+      "hex": "#E00025",
+      "official": true,
+      "name": "Cambodian flag red"
+    },
+    "wingGray": {
+      "hex": "#BFC4CA",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "yellow",
+    "areas": [
+      {
+        "name": "black rear section from a diagonal just ahead of the aft door, sloping aft from the crown to the belly, to the tail",
+        "color": "black",
+        "points": [
+          [
+            0.761,
+            1
+          ],
+          [
+            0.812,
+            -1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "thin yellow stripe inside the black, parallel to its edge",
+        "color": "yellow",
+        "points": [
+          [
+            0.7666,
+            1
+          ],
+          [
+            0.8176,
+            -1
+          ],
+          [
+            0.8232,
+            -1
+          ],
+          [
+            0.7722,
+            1
+          ]
+        ],
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "yellow"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "black",
+    "rudder": "black",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "blue curl like a '2' from the trailing edge over the upper fin, round to a tail along its lower edge",
+        "color": "blue",
+        "points": [
+          [
+            0.5363,
+            0.8653
+          ],
+          [
+            0.6741,
+            0.85
+          ],
+          [
+            0.7331,
+            0.8472
+          ],
+          [
+            0.7559,
+            0.8398
+          ],
+          [
+            1.0,
+            0.8047
+          ],
+          [
+            0.9524,
+            0.8059
+          ],
+          [
+            1.0,
+            0.7901
+          ],
+          [
+            1.0,
+            0.7708
+          ],
+          [
+            1.0,
+            0.7124
+          ],
+          [
+            1.0,
+            0.7051
+          ],
+          [
+            0.9492,
+            0.7039
+          ],
+          [
+            0.9098,
+            0.7103
+          ],
+          [
+            0.9093,
+            0.7151
+          ],
+          [
+            0.8829,
+            0.7204
+          ],
+          [
+            0.8304,
+            0.7254
+          ],
+          [
+            0.8118,
+            0.7219
+          ],
+          [
+            0.761,
+            0.7269
+          ],
+          [
+            0.7733,
+            0.7283
+          ],
+          [
+            0.7649,
+            0.732
+          ],
+          [
+            0.7273,
+            0.7297
+          ],
+          [
+            0.7154,
+            0.7345
+          ],
+          [
+            0.5736,
+            0.7259
+          ],
+          [
+            0.5303,
+            0.7153
+          ],
+          [
+            0.5017,
+            0.6922
+          ],
+          [
+            0.5118,
+            0.6573
+          ],
+          [
+            0.544,
+            0.6244
+          ],
+          [
+            0.6058,
+            0.5876
+          ],
+          [
+            0.6658,
+            0.5639
+          ],
+          [
+            0.7355,
+            0.5467
+          ],
+          [
+            0.8467,
+            0.5334
+          ],
+          [
+            1.0,
+            0.5287
+          ],
+          [
+            1.0,
+            0.5191
+          ],
+          [
+            1.0,
+            0.4899
+          ],
+          [
+            1.0,
+            0.4608
+          ],
+          [
+            1.0,
+            0.4449
+          ],
+          [
+            0.8147,
+            0.3979
+          ],
+          [
+            0.7318,
+            0.3841
+          ],
+          [
+            0.6016,
+            0.3769
+          ],
+          [
+            0.4554,
+            0.3804
+          ],
+          [
+            0.3012,
+            0.3952
+          ],
+          [
+            0.1557,
+            0.4182
+          ],
+          [
+            0.0,
+            0.4483
+          ],
+          [
+            0.0,
+            0.5472
+          ],
+          [
+            0.1832,
+            0.5085
+          ],
+          [
+            0.4056,
+            0.4741
+          ],
+          [
+            0.588,
+            0.4664
+          ],
+          [
+            0.7086,
+            0.4752
+          ],
+          [
+            0.7159,
+            0.4861
+          ],
+          [
+            0.525,
+            0.5265
+          ],
+          [
+            0.4849,
+            0.5413
+          ],
+          [
+            0.4356,
+            0.5511
+          ],
+          [
+            0.3461,
+            0.5845
+          ],
+          [
+            0.2169,
+            0.6448
+          ],
+          [
+            0.1178,
+            0.7092
+          ],
+          [
+            0.0682,
+            0.7761
+          ],
+          [
+            0.073,
+            0.8133
+          ],
+          [
+            0.093,
+            0.8169
+          ],
+          [
+            0.1188,
+            0.8482
+          ],
+          [
+            0.2675,
+            0.8739
+          ],
+          [
+            0.4229,
+            0.8742
+          ]
+        ],
+        "smooth": true,
+        "gradient": {
+          "from": [
+            0.5,
+            0.85
+          ],
+          "to": [
+            0.5,
+            0.45
+          ],
+          "stops": [
+            [
+              0,
+              "blueDark"
+            ],
+            [
+              1,
+              "blue"
+            ]
+          ]
+        },
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "green 'Z' band across the lower fin, dark aft to lime forward",
+        "color": "green",
+        "points": [
+          [
+            1.0,
+            0.3149
+          ],
+          [
+            1.0,
+            0.2321
+          ],
+          [
+            0.9597,
+            0.2399
+          ],
+          [
+            0.7071,
+            0.257
+          ],
+          [
+            0.4517,
+            0.2861
+          ],
+          [
+            0.4399,
+            0.284
+          ],
+          [
+            0.4718,
+            0.2655
+          ],
+          [
+            0.5461,
+            0.2343
+          ],
+          [
+            0.6947,
+            0.1844
+          ],
+          [
+            0.8378,
+            0.1501
+          ],
+          [
+            1.0,
+            0.1275
+          ],
+          [
+            1.0,
+            0.1056
+          ],
+          [
+            1.0,
+            0.0962
+          ],
+          [
+            1.0,
+            0.0816
+          ],
+          [
+            1.0,
+            0.0768
+          ],
+          [
+            0.6934,
+            0.0753
+          ],
+          [
+            0.5507,
+            0.0962
+          ],
+          [
+            0.4276,
+            0.1266
+          ],
+          [
+            0.3212,
+            0.1594
+          ],
+          [
+            0.1493,
+            0.2166
+          ],
+          [
+            0.0452,
+            0.2539
+          ],
+          [
+            0.0348,
+            0.3506
+          ],
+          [
+            0.0879,
+            0.3331
+          ],
+          [
+            0.1075,
+            0.3307
+          ],
+          [
+            0.1374,
+            0.317
+          ],
+          [
+            0.1492,
+            0.3169
+          ],
+          [
+            0.1541,
+            0.3107
+          ],
+          [
+            0.1702,
+            0.3048
+          ],
+          [
+            0.1731,
+            0.3084
+          ],
+          [
+            0.2007,
+            0.2958
+          ],
+          [
+            0.2616,
+            0.2807
+          ],
+          [
+            0.3141,
+            0.2599
+          ],
+          [
+            0.4161,
+            0.232
+          ],
+          [
+            0.3962,
+            0.2456
+          ],
+          [
+            0.1472,
+            0.3568
+          ],
+          [
+            0.0869,
+            0.3837
+          ],
+          [
+            0.0784,
+            0.3911
+          ],
+          [
+            0.321,
+            0.3381
+          ],
+          [
+            0.4752,
+            0.3149
+          ],
+          [
+            0.6678,
+            0.3047
+          ]
+        ],
+        "smooth": true,
+        "gradient": {
+          "from": [
+            0.9,
+            0.25
+          ],
+          "to": [
+            0.1,
+            0.25
+          ],
+          "stops": [
+            [
+              0,
+              "greenDark"
+            ],
+            [
+              1,
+              "lime"
+            ]
+          ]
+        },
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "yellow",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "SWM/waves",
+      "place": "fuselage",
+      "at": [
+        0.245,
+        0.14
+      ],
+      "height": 1.05,
+      "colors": [
+        "blue",
+        "green"
+      ],
+      "description": "Sky Angkor's blue and green waves behind the forward door, as on its white jets, here outlined in thin black on the yellow (the outline not drawn).",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        3
+      ]
+    },
+    {
+      "mark": "SWM/flag-cambodia",
+      "place": "fuselage",
+      "at": [
+        0.111,
+        0.27
+      ],
+      "height": 0.18,
+      "colors": [
+        "flagBlue",
+        "flagRed",
+        "white",
+        "black"
+      ],
+      "description": "The flag of Cambodia (blue, red with Angkor Wat in white, blue) behind the cockpit windows, ahead of the forward door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        3
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "SKY ANGKOR AIRLINES",
+      "parts": [
+        {
+          "text": "SKY ANGKOR",
+          "color": "titleNavy"
+        },
+        {
+          "text": " AIRLINES",
+          "color": "titleGreen"
+        }
+      ],
+      "place": "fuselage",
+      "at": [
+        0.354,
+        0.299
+      ],
+      "height": 0.213,
+      "length": 0.256,
+      "color": "titleNavy",
+      "style": "Flared capitals over the windows ahead of the wing, the first letter of each word taller, 'SKY ANGKOR' in dark navy and 'AIRLINES' in green.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Trajan Pro Bold",
+          "Optima Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured off XU-725's right side (February 2024) between its doors on the A320 shape, a wide-angle photo from the terminal that wouldn't fit the shape closely, so the edges are medium; the April 2025 photos at Istanbul show the same paint. XU-725 and XU-726 came from ITA Transportes Aéreos (Brazil), which stopped flying in December 2021, and kept its yellow and black. The black outline round the waves, the 'AIRBUS A320' and the registration aren't drawn. In February 2024 XU-725's fin also had a gold disc with a navy flying bird over the curl, gone by April 2025; not drawn. No open photo shows XU-726 itself, which is tagged to this scheme from its ITA history and spotter listings (airframes/SWM.json).",
+  "history": "Worn by the two ex-ITA A320s since they joined Sky Angkor in 2023.",
+  "from": "2023"
+}

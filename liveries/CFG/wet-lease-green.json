@@ -1,0 +1,789 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "wet-lease-green",
+  "airline": "CFG",
+  "name": "Wet-lease tail stripes (Island green)",
+  "kind": "special",
+  "confidence": "medium",
+  "from": "2026",
+  "drawnOn": "A320",
+  "description": "The look Condor gives a wet-leased jet: an all-white fuselage with 'condor' in heavy black lowercase below the windows behind the front door and the ringed Condor bird small behind the cockpit, and the 2022 stripes on the tail only. The fin carries four upright Island-green stripes about a meter wide a meter apart, the first on the dorsal fillet and the fin's foot, the last along the trailing edge, with the ringed bird and 'est. 1956' on the white between the last two. The bird again on the white cowlings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:LZ-LAJ_A320,_European_Air_Charter_operating_for_Condor,_Palma_de_Mallorca_09-05-26.jpg",
+      "title": "LZ-LAJ A320, European Air Charter operating for Condor, Palma de Mallorca 09-05-26.jpg (DUNCAN KIRK, CC BY 4.0)",
+      "accessed": "2027-01-01",
+      "note": "LZ-LAJ left side climbing out of Palma, 2026-09-06 (the file's date; its title reads 09-05-26): fitted to the A320 shape (nose, tail, fin tip, both doors; camera 4° below) and probed: the fin stripes' edges (upright, 31.45-32.44, 33.49-34.48 and from 35.52 m back, the fillet's green to 30.45 m), the title's ends and height, the birds on the nose and fin."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Condor_logo_2022.svg",
+      "title": "Condor logo 2022.svg (public domain)",
+      "accessed": "2027-01-01",
+      "note": "The ringed bird (the app's CFG/bird mark)."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F6",
+      "official": false
+    },
+    "stripe": {
+      "hex": "#1E9A66",
+      "official": false,
+      "name": "Island (green), as it reads on LZ-LAJ in sunlight (a shade lighter than CFG/standard's #078A6E)"
+    },
+    "ink": {
+      "hex": "#1C1E2E",
+      "official": false
+    },
+    "cowl": {
+      "hex": "#ECEEF0",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "name": "bare metal inlet lip",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "fillet": "stripe",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "stripe 1: along the leading edge's foot, running on from the green fillet (29.4-30.45 m back)",
+        "color": "stripe",
+        "points": [
+          [
+            -0.172,
+            -0.05
+          ],
+          [
+            -0.172,
+            0.0
+          ],
+          [
+            -0.225,
+            0.05
+          ],
+          [
+            -0.282,
+            0.1
+          ],
+          [
+            -0.343,
+            0.15
+          ],
+          [
+            -0.409,
+            0.2
+          ],
+          [
+            -0.48,
+            0.25
+          ],
+          [
+            -0.3,
+            0.25
+          ],
+          [
+            -0.3,
+            0.25
+          ],
+          [
+            -0.163,
+            0.25
+          ],
+          [
+            -0.104,
+            0.2
+          ],
+          [
+            -0.05,
+            0.15
+          ],
+          [
+            0.0,
+            0.1
+          ],
+          [
+            0.047,
+            0.05
+          ],
+          [
+            0.091,
+            0.0
+          ],
+          [
+            0.091,
+            -0.05
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "stripe 2 (31.45-32.44 m back)",
+        "color": "stripe",
+        "points": [
+          [
+            0.273,
+            -0.05
+          ],
+          [
+            0.273,
+            0.0
+          ],
+          [
+            0.235,
+            0.05
+          ],
+          [
+            0.195,
+            0.1
+          ],
+          [
+            0.152,
+            0.15
+          ],
+          [
+            0.106,
+            0.2
+          ],
+          [
+            0.055,
+            0.25
+          ],
+          [
+            0.001,
+            0.3
+          ],
+          [
+            -0.058,
+            0.35
+          ],
+          [
+            -0.123,
+            0.4
+          ],
+          [
+            -0.194,
+            0.45
+          ],
+          [
+            -0.272,
+            0.5
+          ],
+          [
+            -0.359,
+            0.55
+          ],
+          [
+            -0.455,
+            0.6
+          ],
+          [
+            -0.3,
+            0.6
+          ],
+          [
+            -0.3,
+            0.6
+          ],
+          [
+            -0.153,
+            0.6
+          ],
+          [
+            -0.073,
+            0.55
+          ],
+          [
+            -0.001,
+            0.5
+          ],
+          [
+            0.064,
+            0.45
+          ],
+          [
+            0.123,
+            0.4
+          ],
+          [
+            0.177,
+            0.35
+          ],
+          [
+            0.226,
+            0.3
+          ],
+          [
+            0.272,
+            0.25
+          ],
+          [
+            0.313,
+            0.2
+          ],
+          [
+            0.352,
+            0.15
+          ],
+          [
+            0.388,
+            0.1
+          ],
+          [
+            0.421,
+            0.05
+          ],
+          [
+            0.452,
+            0.0
+          ],
+          [
+            0.452,
+            -0.05
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "stripe 3 (33.49-34.48 m back)",
+        "color": "stripe",
+        "points": [
+          [
+            0.643,
+            -0.05
+          ],
+          [
+            0.643,
+            0.0
+          ],
+          [
+            0.619,
+            0.05
+          ],
+          [
+            0.592,
+            0.1
+          ],
+          [
+            0.564,
+            0.15
+          ],
+          [
+            0.534,
+            0.2
+          ],
+          [
+            0.501,
+            0.25
+          ],
+          [
+            0.465,
+            0.3
+          ],
+          [
+            0.426,
+            0.35
+          ],
+          [
+            0.384,
+            0.4
+          ],
+          [
+            0.338,
+            0.45
+          ],
+          [
+            0.286,
+            0.5
+          ],
+          [
+            0.23,
+            0.55
+          ],
+          [
+            0.167,
+            0.6
+          ],
+          [
+            0.096,
+            0.65
+          ],
+          [
+            0.017,
+            0.7
+          ],
+          [
+            -0.074,
+            0.75
+          ],
+          [
+            -0.177,
+            0.8
+          ],
+          [
+            -0.297,
+            0.85
+          ],
+          [
+            -0.437,
+            0.9
+          ],
+          [
+            -0.604,
+            0.95
+          ],
+          [
+            -0.3,
+            0.95
+          ],
+          [
+            -0.3,
+            0.95
+          ],
+          [
+            -0.105,
+            0.95
+          ],
+          [
+            0.019,
+            0.9
+          ],
+          [
+            0.123,
+            0.85
+          ],
+          [
+            0.212,
+            0.8
+          ],
+          [
+            0.289,
+            0.75
+          ],
+          [
+            0.357,
+            0.7
+          ],
+          [
+            0.416,
+            0.65
+          ],
+          [
+            0.468,
+            0.6
+          ],
+          [
+            0.515,
+            0.55
+          ],
+          [
+            0.557,
+            0.5
+          ],
+          [
+            0.595,
+            0.45
+          ],
+          [
+            0.63,
+            0.4
+          ],
+          [
+            0.662,
+            0.35
+          ],
+          [
+            0.69,
+            0.3
+          ],
+          [
+            0.717,
+            0.25
+          ],
+          [
+            0.742,
+            0.2
+          ],
+          [
+            0.764,
+            0.15
+          ],
+          [
+            0.785,
+            0.1
+          ],
+          [
+            0.805,
+            0.05
+          ],
+          [
+            0.823,
+            0.0
+          ],
+          [
+            0.823,
+            -0.05
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "stripe 4, out to the trailing edge (35.52 m back on)",
+        "color": "stripe",
+        "points": [
+          [
+            1.012,
+            -0.05
+          ],
+          [
+            1.012,
+            0.0
+          ],
+          [
+            1.0,
+            0.05
+          ],
+          [
+            0.988,
+            0.1
+          ],
+          [
+            0.974,
+            0.15
+          ],
+          [
+            0.96,
+            0.2
+          ],
+          [
+            0.944,
+            0.25
+          ],
+          [
+            0.927,
+            0.3
+          ],
+          [
+            0.909,
+            0.35
+          ],
+          [
+            0.889,
+            0.4
+          ],
+          [
+            0.866,
+            0.45
+          ],
+          [
+            0.842,
+            0.5
+          ],
+          [
+            0.815,
+            0.55
+          ],
+          [
+            0.785,
+            0.6
+          ],
+          [
+            0.752,
+            0.65
+          ],
+          [
+            0.714,
+            0.7
+          ],
+          [
+            0.671,
+            0.75
+          ],
+          [
+            0.621,
+            0.8
+          ],
+          [
+            0.564,
+            0.85
+          ],
+          [
+            0.498,
+            0.9
+          ],
+          [
+            0.418,
+            0.95
+          ],
+          [
+            0.323,
+            1.0
+          ],
+          [
+            1.423,
+            1.0
+          ],
+          [
+            1.416,
+            0.95
+          ],
+          [
+            1.41,
+            0.9
+          ],
+          [
+            1.405,
+            0.85
+          ],
+          [
+            1.4,
+            0.8
+          ],
+          [
+            1.397,
+            0.75
+          ],
+          [
+            1.394,
+            0.7
+          ],
+          [
+            1.391,
+            0.65
+          ],
+          [
+            1.388,
+            0.6
+          ],
+          [
+            1.386,
+            0.55
+          ],
+          [
+            1.384,
+            0.5
+          ],
+          [
+            1.382,
+            0.45
+          ],
+          [
+            1.381,
+            0.4
+          ],
+          [
+            1.379,
+            0.35
+          ],
+          [
+            1.378,
+            0.3
+          ],
+          [
+            1.377,
+            0.25
+          ],
+          [
+            1.375,
+            0.2
+          ],
+          [
+            1.374,
+            0.15
+          ],
+          [
+            1.373,
+            0.1
+          ],
+          [
+            1.372,
+            0.05
+          ],
+          [
+            1.371,
+            0.0
+          ],
+          [
+            1.371,
+            -0.05
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "stabilizer": {
+    "top": "white",
+    "under": "white"
+  },
+  "wings": {
+    "top": "#B9BEC5",
+    "under": "#C9CDD2"
+  },
+  "winglets": {
+    "outer": "white",
+    "confidence": "low",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "cowl",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "logos": [
+    {
+      "mark": "CFG/bird",
+      "place": "fin",
+      "at": [
+        0.56,
+        0.668
+      ],
+      "height": 0.13,
+      "colors": [
+        "ink",
+        "white"
+      ],
+      "description": "The ringed Condor bird, small, on the white between the fin's last two stripes, 'est. 1956' under it.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Condor_logo_2022.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "CFG/bird",
+      "place": "fuselage",
+      "at": [
+        0.101,
+        0.34
+      ],
+      "height": 0.3,
+      "colors": [
+        "ink"
+      ],
+      "description": "The ringed bird behind the cockpit windows, ahead of the front door, 'est. 1956' small under it.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Condor_logo_2022.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "CFG/bird",
+      "place": "engines",
+      "at": [
+        0.5,
+        0.25
+      ],
+      "height": 0.3,
+      "colors": [
+        "ink"
+      ],
+      "description": "The ringed bird on the white cowling's outboard side.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Condor_logo_2022.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "condor",
+      "place": "fuselage",
+      "at": [
+        0.163,
+        -0.24
+      ],
+      "height": 0.36,
+      "length": 0.115,
+      "color": "ink",
+      "style": "The Condor wordmark: heavy grotesque lowercase, upright, tightly spaced, black below the windows starting just aft of the front door, as on the striped jets.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Heavy",
+          "Arial Black"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.65
+      }
+    },
+    {
+      "text": "est. 1956",
+      "place": "fin",
+      "at": [
+        0.6,
+        0.545
+      ],
+      "height": 0.03,
+      "length": 0.13,
+      "color": "ink",
+      "style": "Small regular lowercase under the fin's bird.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue"
+        ],
+        "weight": 400,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower"
+      }
+    }
+  ],
+  "notes": "Measured on LZ-LAJ's left side (2026-09-06). The fin's stripes stand upright on the aircraft (each edge one distance back from the nose, within 0.05 m, from the fin's foot to its tip) and are drawn as those lines carried into fin space. They're about 1.0 m wide every 2.04 m, the same rhythm as the striped jets' fuselage: the green fillet and the fin's foot to 30.45 m back are the stripe ahead of the first whole one. The title measured x 0.165-0.278, its d's top at y 0.18. The right side is assumed the same (stripes upright, so the mirrored fin reads alike). Not drawn: the registration, 'est. 1956' under the nose bird, door and placard markings.",
+  "history": "Condor wet-leases jets from ACMI operators for the summer and flies them in white with its titles and the 2022 stripes on the tail only. LZ-LAJ (European Air Charter, Bulgaria; in Marabu's colors in 2024) flew Condor's flights this way in 2026. It was seen 2027-01-01 as CYF132 Tel Aviv-Rome, no longer on Condor's flights; no open photo shows whether it has been repainted since September 2026."
+}
