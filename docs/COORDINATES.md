@@ -265,7 +265,9 @@ shape for the scheme's `drawnOn` (`renderer/src/landmarks.ts`).
 - **Along the body:** the nose, the cockpit windows' end, the first cabin window, the wing root's leading and trailing
   edges, the last cabin window, the fin root's leading edge and the tail. A position is "this far between these two" on
   the measured type and goes the same way between them on the other, straight between landmarks. A landmark that one of
-  them doesn't have (a windowless freighter's cabin windows) or that's out of order on either is left out. For paint but
+  them doesn't have (a windowless freighter's cabin windows) or that's out of order on either is left out. When the
+  cockpit ends differ by more than a fifth of the body (an airliner and a light single), lettering goes halfway
+  toward landmarks that far apart. Paint still follows the windows. For paint but
   not lettering, a flight deck well above the main deck's windows isn't a landmark. A 747's is like that, on its hump
   with the main deck's windows running on forward under it. So a stripe begun at a 737's cockpit covers a 747's first
   windows. A title just behind a 737's cockpit still goes just behind a 747's.

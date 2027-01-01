@@ -4,10 +4,27 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { renderSide, renderTexture } from '../dist/index.js';
+import { layoutMeasured } from '../dist/measured.js';
 
 const root = new URL('../../', import.meta.url);
 const read = (path) => JSON.parse(readFileSync(new URL(path, root)));
 const shape = read('shapes/B738.json');
+
+test('the Archer has a full stabilator section and no fin below the tail cone', () => {
+  const archer = read('shapes/P28A.json');
+  const { stabilizerSide, measured, centerY, scale } = layoutMeasured(archer);
+  const xs = stabilizerSide.map(([x]) => x);
+  const mid = (Math.min(...xs) + Math.max(...xs)) / 2;
+  const crossings = [];
+  stabilizerSide.forEach(([x, y], i) => {
+    const [nextX, nextY] = stabilizerSide[(i + 1) % stabilizerSide.length];
+    if (x < mid !== nextX < mid) crossings.push(y + ((mid - x) * (nextY - y)) / (nextX - x));
+  });
+  assert.equal(crossings.length, 2);
+  assert.ok(Math.abs(crossings[1] - crossings[0]) / scale > 0.05);
+  assert.ok(measured.finOutline.every(([, y]) => y <= centerY + 0.335 * scale));
+});
+
 // The reflections' bands: white or black, part-transparent, with no outline (a fairing's shade has one).
 const bands = (svg) => (svg.match(/fill="#(?:FFFFFF|000000)" fill-opacity="[\d.]+"\/>/g) ?? []).length;
 
