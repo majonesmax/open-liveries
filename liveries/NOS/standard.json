@@ -1,0 +1,490 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "NOS",
+  "name": "Dreamliner-era livery",
+  "kind": "standard",
+  "from": "2017-12",
+  "confidence": "medium",
+  "drawnOn": "B789",
+  "description": "Sky-blue upper fuselage over a white belly. The blue comes down to just below the windows, and a thin dark green pinstripe runs along its lower edge from the nose back toward the wing. Behind the wing a thin red line starts at that edge and sweeps up, widening, across the aft windows to the crown at the fin's root. Below and behind the red line the tail section is a paler blue that fades to white toward the belly. 'neos' in big rounded red lowercase over the forward windows. Pale-blue fin with a big red swallow, white-edged, flying forward. Light gray engines, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Neos_Air..jpg",
+      "title": "Neos Air..jpg (EI-NUA, CC BY-SA 4.0, Andrea Tavoni)",
+      "accessed": "2027-01-01",
+      "note": "EI-NUA left side, side-on, 2020-02-08: fitted to the B789 shape by its doors, and the blue's edge, the red line, the title and the swallow measured off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B789_NO.jpg",
+      "title": "B789 NO.jpg (EI-NUA, CC BY-SA 4.0, Andrea Tavoni)",
+      "accessed": "2027-01-01",
+      "note": "EI-NUA left side, a little from ahead, at Milan Malpensa, 2020-10-29: the same paint, the paler tail."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_787-9_(c-n_38785,_EI-NEO)_2025-06-27_Andre_Gerwing_Collection_ID_024277.jpg",
+      "title": "Boeing 787-9 (c-n 38785, EI-NEO) 2025-06-27 Andre Gerwing Collection ID 024277.jpg (CC BY-SA 4.0, André Gerwing)",
+      "accessed": "2027-01-01",
+      "note": "EI-NEO right side, side-on, 2025-06-27: the scheme unchanged in 2025; the green pinstripe ends under the wing and the red line starts behind it, the title and swallow reading normally on the right."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#E9EAEA",
+      "official": false
+    },
+    "sky": {
+      "hex": "#5BB6F4",
+      "official": false,
+      "name": "Neos sky blue"
+    },
+    "pale": {
+      "hex": "#98D0F8",
+      "official": false,
+      "name": "the tail's paler blue"
+    },
+    "red": {
+      "hex": "#EC3A44",
+      "official": false,
+      "name": "Neos red"
+    },
+    "green": {
+      "hex": "#1E463C",
+      "official": false,
+      "name": "dark green pinstripe"
+    },
+    "wingGray": {
+      "hex": "#B7BCC2",
+      "official": false
+    },
+    "engineGray": {
+      "hex": "#D6D7D6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#BFC3C8",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "paler blue over the tail section, below and behind the red line, fading to white toward the belly",
+        "color": "pale",
+        "points": [
+          [
+            0.577,
+            -0.052
+          ],
+          [
+            0.622,
+            -0.058
+          ],
+          [
+            0.686,
+            -0.028
+          ],
+          [
+            0.718,
+            0.019
+          ],
+          [
+            0.749,
+            0.11
+          ],
+          [
+            0.781,
+            0.303
+          ],
+          [
+            0.8125,
+            0.619
+          ],
+          [
+            0.83,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            0.62,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "gradient": {
+          "from": [
+            0.8,
+            0.35
+          ],
+          "to": [
+            0.8,
+            -0.55
+          ],
+          "stops": [
+            [
+              0,
+              "pale"
+            ],
+            [
+              1,
+              "white"
+            ]
+          ]
+        },
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "sky blue over the upper fuselage, down to just below the windows, its edge aft following the red line's top",
+        "color": "sky",
+        "points": [
+          [
+            0,
+            -0.06
+          ],
+          [
+            0.03,
+            0.0
+          ],
+          [
+            0.065,
+            0.037
+          ],
+          [
+            0.106,
+            0.057
+          ],
+          [
+            0.169,
+            0.071
+          ],
+          [
+            0.252,
+            0.084
+          ],
+          [
+            0.335,
+            0.087
+          ],
+          [
+            0.45,
+            0.05
+          ],
+          [
+            0.564,
+            -0.014
+          ],
+          [
+            0.577,
+            -0.045
+          ],
+          [
+            0.622,
+            -0.011
+          ],
+          [
+            0.686,
+            0.037
+          ],
+          [
+            0.717,
+            0.093
+          ],
+          [
+            0.749,
+            0.195
+          ],
+          [
+            0.781,
+            0.41
+          ],
+          [
+            0.812,
+            0.845
+          ],
+          [
+            0.82,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "smooth": true,
+        "sourceRefs": [
+          0,
+          2
+        ]
+      },
+      {
+        "name": "red line sweeping up from behind the wing to the crown at the fin's root, widening as it rises",
+        "color": "red",
+        "points": [
+          [
+            0.566,
+            -0.03
+          ],
+          [
+            0.577,
+            -0.045
+          ],
+          [
+            0.622,
+            -0.011
+          ],
+          [
+            0.686,
+            0.037
+          ],
+          [
+            0.717,
+            0.093
+          ],
+          [
+            0.749,
+            0.195
+          ],
+          [
+            0.781,
+            0.41
+          ],
+          [
+            0.812,
+            0.845
+          ],
+          [
+            0.82,
+            1
+          ],
+          [
+            0.83,
+            1
+          ],
+          [
+            0.8125,
+            0.619
+          ],
+          [
+            0.781,
+            0.303
+          ],
+          [
+            0.749,
+            0.11
+          ],
+          [
+            0.718,
+            0.019
+          ],
+          [
+            0.686,
+            -0.028
+          ],
+          [
+            0.622,
+            -0.058
+          ],
+          [
+            0.577,
+            -0.052
+          ]
+        ],
+        "smooth": true,
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "thin dark green pinstripe along the blue's lower edge, nose to the wing",
+        "color": "green",
+        "points": [
+          [
+            0.012,
+            -0.03
+          ],
+          [
+            0.03,
+            0.0
+          ],
+          [
+            0.065,
+            0.037
+          ],
+          [
+            0.106,
+            0.057
+          ],
+          [
+            0.169,
+            0.071
+          ],
+          [
+            0.252,
+            0.084
+          ],
+          [
+            0.335,
+            0.087
+          ],
+          [
+            0.45,
+            0.05
+          ],
+          [
+            0.564,
+            -0.014
+          ],
+          [
+            0.566,
+            -0.03
+          ],
+          [
+            0.45,
+            0.02
+          ],
+          [
+            0.335,
+            0.057
+          ],
+          [
+            0.252,
+            0.054
+          ],
+          [
+            0.169,
+            0.041
+          ],
+          [
+            0.106,
+            0.027
+          ],
+          [
+            0.065,
+            0.007
+          ],
+          [
+            0.03,
+            -0.03
+          ]
+        ],
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          2
+        ]
+      }
+    ],
+    "radome": {
+      "color": "sky"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "pale",
+    "rudder": "pale",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "engineGray",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "NOS/swallow",
+      "place": "fin",
+      "at": [
+        0.555,
+        0.207
+      ],
+      "height": 0.247,
+      "colors": [
+        "red",
+        "white"
+      ],
+      "description": "The Neos swallow: a stylized bird in red with a thin white outline, flying toward the leading edge, its long crescent wings swept back into a forked tail, over the lower middle of the fin.",
+      "reference": "https://www.neosair.it",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "neos",
+      "place": "fuselage",
+      "at": [
+        0.124,
+        0.27
+      ],
+      "height": 0.29,
+      "length": 0.104,
+      "color": "red",
+      "style": "Big, heavy, rounded geometric lowercase in red with a thin white keyline, over the forward windows just aft of the front door.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Nunito Black",
+          "Arial Rounded MT Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      }
+    }
+  ],
+  "notes": "Drawn on the B789 from EI-NUA (Feb 2020), checked on EI-NEO's right side (Jun 2025): the scheme hasn't changed. The blue's edge across the nose is the least certain part (the nose curves away from the camera). Where the green pinstripe ends and the red line begins is hidden by the wing on both photos: the green is drawn to meet the red's start. The red line and the title carry thin white keylines that aren't drawn. The registration with an Italian flag over the aft windows and Boeing's 'Dreamliner' and '787-9' marks aren't drawn. Neos's 737s (MAX 8 and 800) wear the same scheme; they weren't measured here.",
+  "history": "Neos took this look with its first 787-9s from late 2017, replacing an older white scheme with a blue tail."
+}

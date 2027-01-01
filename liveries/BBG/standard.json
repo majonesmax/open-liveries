@@ -1,0 +1,350 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "BBG",
+  "name": "Bird-B livery",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "B738",
+  "description": "All-white fuselage with 'blue' in light blue lowercase and 'ird' in royal blue over the forward windows, the B between them being Bluebird's mark: a heart-shaped B whose curls read as a bird, in royal blue outline. The fin, with its fillet, is deep royal blue with the mark large in white. Royal-blue engines with 'bluebirdair.com' in white, royal-blue winglets, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-86J_(c-n_36884,_9H-KAR)_2025-11-05_Andre_Gerwing_Collection_ID_027246.jpg",
+      "title": "Boeing 737-86J (c-n 36884, 9H-KAR) 2025-11-05 Andre Gerwing Collection ID 027246.jpg (André Gerwing, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "9H-KAR left side on approach, 2025-11-05: fitted to the B738 shape (doors, crown and belly, camera 22° below) and the titles, the mark on the fuselage and the fin measured off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:BBG-B737-800-9HKAR.jpg",
+      "title": "BBG-B737-800-9HKAR.jpg (Falco cherruga, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "9H-KAR left side in sun, on the ground, 2022-12-07: the colors, the fin mark, the engine title, the blue inner face of the winglet."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-85F_(c-n_30477,_9H-HLY)_2025-11-07_Andre_Gerwing_Collection_ID_027326.jpg",
+      "title": "Boeing 737-85F (c-n 30477, 9H-HLY) 2025-11-07 Andre Gerwing Collection ID 027326.jpg (André Gerwing, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "9H-HLY, 2025-11-07: the same scheme on another of the fleet."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-8BK_(c-n_33022,_9H-ISM)_2025-05-23_Andre_Gerwing_Collection_ID_023767.jpg",
+      "title": "Boeing 737-8BK (c-n 33022, 9H-ISM) 2025-05-23 Andre Gerwing Collection ID 023767.jpg (André Gerwing, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "9H-ISM, 2025-05-23: the same scheme."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Bluebird12.jpg",
+      "title": "Bluebird12.jpg (Bob2021, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "9H-HLY right side, taxiing, 2023-02-02: 'blueBird' reading normally from the right, 'blue' aft of the mark (checked, not measured)."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "royal": {
+      "hex": "#1B2A8A",
+      "official": false,
+      "name": "Bluebird royal blue"
+    },
+    "light": {
+      "hex": "#8FB0EE",
+      "official": false,
+      "name": "Bluebird light blue"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "royal",
+    "rudder": "royal",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "royal",
+    "inner": "royal",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "engines": {
+    "cowling": "royal",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "BBG/bird-b",
+      "place": "fuselage",
+      "at": [
+        0.2658,
+        0.3
+      ],
+      "height": 0.7,
+      "colors": [
+        "royal"
+      ],
+      "description": "Bluebird's mark as the B of 'blueBird': a capital B drawn as one looping royal-blue line, its two bowls a heart, the lower stroke sweeping forward under it like a bird's tail, taller than the letters around it and dropping below their baseline.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "side": "left"
+    },
+    {
+      "mark": "BBG/bird-b",
+      "place": "fuselage",
+      "at": [
+        0.2479,
+        0.3
+      ],
+      "height": 0.7,
+      "colors": [
+        "royal"
+      ],
+      "description": "The B mark between 'blue' (aft) and 'ird' (ahead) on the right side.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        4
+      ],
+      "side": "right"
+    },
+    {
+      "mark": "BBG/bird-b",
+      "place": "fin",
+      "at": [
+        0.552,
+        0.443
+      ],
+      "height": 0.42,
+      "colors": [
+        "white"
+      ],
+      "description": "The mark large in white, high on the fin.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "BBG/bird-b",
+      "place": "winglets",
+      "at": [
+        0.5,
+        0.5
+      ],
+      "height": 0.3,
+      "colors": [
+        "white"
+      ],
+      "side": "both",
+      "description": "The mark small in white on the winglet's outer face (seen from below in source 0; the inner face is plain blue in source 1).",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "blue",
+      "place": "fuselage",
+      "at": [
+        0.185,
+        0.25
+      ],
+      "height": 0.36,
+      "length": 0.059,
+      "color": "light",
+      "style": "Light-blue rounded lowercase over the forward windows, behind the forward door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Trebuchet MS Bold",
+          "Fira Sans SemiBold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      },
+      "side": "left"
+    },
+    {
+      "text": "ird",
+      "place": "fuselage",
+      "at": [
+        0.283,
+        0.25
+      ],
+      "height": 0.36,
+      "length": 0.0457,
+      "color": "royal",
+      "style": "The rest of 'blueBird' in royal blue after the B mark.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Trebuchet MS Bold",
+          "Fira Sans SemiBold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      },
+      "side": "left"
+    },
+    {
+      "text": "blue",
+      "place": "fuselage",
+      "at": [
+        0.2697,
+        0.25
+      ],
+      "height": 0.36,
+      "length": 0.059,
+      "color": "light",
+      "style": "On the right side 'blue' sits aft of the mark and 'ird' ahead of it, so the name reads normally from that side.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        4
+      ],
+      "type": {
+        "similar": [
+          "Trebuchet MS Bold",
+          "Fira Sans SemiBold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      },
+      "side": "right"
+    },
+    {
+      "text": "ird",
+      "place": "fuselage",
+      "at": [
+        0.185,
+        0.25
+      ],
+      "height": 0.36,
+      "length": 0.0457,
+      "color": "royal",
+      "style": "The rest of 'blueBird' in royal blue after the B mark.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        4
+      ],
+      "type": {
+        "similar": [
+          "Trebuchet MS Bold",
+          "Fira Sans SemiBold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      },
+      "side": "right"
+    },
+    {
+      "text": "bluebirdair.com",
+      "place": "engines",
+      "at": [
+        0.15,
+        -0.15
+      ],
+      "height": 0.35,
+      "length": 0.67,
+      "color": "white",
+      "style": "White bold lowercase along the cowling's side.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Trebuchet MS Bold",
+          "Fira Sans Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      }
+    }
+  ],
+  "notes": "Drawn on the 737-800 from 9H-KAR (November 2025), checked on the sunlit 2022 photo of it. The measured photo is from well below, so the titles' heights are approximate. 9H-KAR flies in Bluebird's own paint, not a lessor's: it's registered to Bluebird Airways (Malta) and is ex-Air Berlin D-ABKW. 9H-SHO wears a lighter variant with a sky-blue fin and engines (Commons 2020 and 2025), not drawn here. The registration and flags over the aft windows and 'BOEING 737-800' aren't drawn.",
+  "history": "In photos of the fleet from 2020 (9H-SHO's lighter version) and in this royal-blue version from 2022 (9H-KAR) through 2025."
+}

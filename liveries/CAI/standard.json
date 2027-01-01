@@ -1,0 +1,163 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "CAI",
+  "name": "2017 livery",
+  "kind": "standard",
+  "from": "2017",
+  "confidence": "medium",
+  "drawnOn": "B738",
+  "description": "White fuselage with the red Corendon star-figure (a five-pointed star with a dot for a head, like a figure jumping) and 'corendon' in heavy rounded red lowercase over the forward windows, 'AIRLINES' in thin spaced red capitals under its aft half. The fin is red with 'corendon' in white running up from the root toward the tip and the white star-figure below it. The red carries down from the fin over the tail cone: its edge leaves the crown above the aft door and sweeps down to the belly under the fin's trailing edge, lined with a thin golden-yellow stripe. Red engines with silver inlet lips, red winglets with a small white star-figure, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-84P_(c-n_35077,_9H-TJD)_2025-04-10_Andre_Gerwing_Collection_ID_023448.jpg",
+      "title": "Boeing 737-84P (c-n 35077, 9H-TJD) 2025-04-10 Andre Gerwing Collection ID 023448.jpg (André Gerwing, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "Corendon Airlines Europe's 9H-TJD, left side, near side-on on approach, 2025-04-10: fitted to the B738 shape (doors, crown and belly, camera 16° below) and the tail sweep, both titles, the star-figures and the fin title measured off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-8ME_(cn_60177,_9H-CXH)_2024-08-26_Andre_Gerwing_Collection_ID_021649.jpg",
+      "title": "Boeing 737-8ME (cn 60177, 9H-CXH) 2024-08-26 Andre Gerwing Collection ID 021649.jpg (André Gerwing, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "9H-CXH right side, square on, taxiing, 2024-08-26: the same paint on the right, the fin title reading down toward the root from this side, the crown line of the tail sweep."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Corendon_Airlines_Logo_2017.svg",
+      "title": "Corendon Airlines Logo 2017.svg (Corendon Airlines, public domain: text logo)",
+      "accessed": "2027-01-01",
+      "note": "The star-figure and the 'corendon' wordmark, and the red (#EB2227) they're filled with."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-8GP_of_Corendon_Airlines_Europe_-_9H-CXE_after_liftoff_from_Cologne_Bonn_Airport-2238.jpg",
+      "title": "Boeing 737-8GP of Corendon Airlines Europe - 9H-CXE after liftoff from Cologne Bonn Airport-2238.jpg (Raimond Spekking, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "9H-CXE, 2026-05-15: the scheme still current in 2026 (from below, not measured)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Corendon_Airlines_Fleet.jpg",
+      "title": "Corendon Airlines Fleet.jpg (Gokceuzun, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "The Turkish fleet (TC-) lined up at Antalya, 2020-06-04: the same scheme on Corendon Airlines' own jets."
+    }
+  ],
+  "palette": {
+    "white": { "hex": "#F3F4F6", "official": false },
+    "red": { "hex": "#EB2227", "official": true, "name": "Corendon red (the 2017 logo's)" },
+    "gold": { "hex": "#F2B01E", "official": false, "name": "golden-yellow pinstripe" },
+    "wingGray": { "hex": "#B9BEC6", "official": false },
+    "lip": { "hex": "#C9CDD2", "official": false }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "golden-yellow pinstripe along the tail sweep's edge",
+        "color": "gold",
+        "points": [[0.755, 1], [0.8, 0.94], [0.828, 0.83], [0.8435, 0.656], [0.857, 0.606], [0.87, 0.56], [0.883, 0.469], [0.896, 0.33], [0.923, 0.05], [0.936, -0.162], [0.95, -0.446], [0.957, -0.683], [0.959, -1], [1, -1], [1, 1]],
+        "smooth": true,
+        "sourceRefs": [0, 1]
+      },
+      {
+        "name": "red tail sweep from the fin over the tail cone, down to the belly under the fin's trailing edge",
+        "color": "red",
+        "points": [[0.76, 1], [0.803, 0.965], [0.831, 0.87], [0.8465, 0.7], [0.86, 0.645], [0.873, 0.6], [0.886, 0.51], [0.899, 0.37], [0.926, 0.09], [0.939, -0.125], [0.953, -0.41], [0.96, -0.66], [0.962, -1], [1, -1], [1, 1]],
+        "smooth": true,
+        "sourceRefs": [0, 1]
+      }
+    ],
+    "radome": { "color": "white" },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [0, 1]
+  },
+  "fin": {
+    "base": "red",
+    "rudder": "red",
+    "mirrored": true,
+    "confidence": "medium",
+    "sourceRefs": [0, 1]
+  },
+  "stabilizer": { "top": "wingGray", "under": "wingGray" },
+  "wings": { "top": "wingGray", "under": "wingGray" },
+  "winglets": { "outer": "red", "inner": "red", "confidence": "medium", "sourceRefs": [0, 1] },
+  "engines": { "cowling": "red", "inletLip": "lip", "confidence": "high", "sourceRefs": [0, 1, 3] },
+  "logos": [
+    {
+      "mark": "CAI/star-figure",
+      "place": "fuselage",
+      "at": [0.191, 0.158],
+      "height": 0.7,
+      "colors": ["red"],
+      "description": "The Corendon star-figure: a five-pointed red star, leaning, its upper right point dropped like a raised arm, with a round red dot for a head above it, so it reads as a figure jumping for joy. It stands just ahead of 'corendon', overlapping the forward windows.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Corendon_Airlines_Logo_2017.svg",
+      "confidence": "medium",
+      "sourceRefs": [0, 1, 2]
+    },
+    {
+      "mark": "CAI/star-figure",
+      "place": "fin",
+      "at": [0.28, 0.243],
+      "height": 0.26,
+      "colors": ["white"],
+      "description": "The star-figure large in white on the red fin, low down, at the start of the fin title.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Corendon_Airlines_Logo_2017.svg",
+      "confidence": "medium",
+      "sourceRefs": [0, 1, 2]
+    },
+    {
+      "mark": "CAI/star-figure",
+      "place": "winglets",
+      "at": [0.5, 0.55],
+      "height": 0.3,
+      "colors": ["white"],
+      "description": "A small white star-figure on the winglet's outer face.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Corendon_Airlines_Logo_2017.svg",
+      "confidence": "medium",
+      "sourceRefs": [0]
+    }
+  ],
+  "titles": [
+    {
+      "text": "corendon",
+      "mark": "CAI/wordmark",
+      "place": "fuselage",
+      "at": [0.221, -0.01],
+      "height": 0.6,
+      "length": 0.17,
+      "color": "red",
+      "style": "The Corendon wordmark: heavy, rounded geometric lowercase with short ascenders, red over the forward windows, its baseline just under the window line, from just behind the star-figure to over the wing's leading edge.",
+      "confidence": "medium",
+      "sourceRefs": [0, 1, 2],
+      "type": { "similar": ["Nunito Black", "VAG Rounded Bold"], "weight": 900, "slantDeg": 0, "width": "normal", "strokes": "uniform", "case": "lower", "xHeight": 0.63 }
+    },
+    {
+      "text": "AIRLINES",
+      "place": "fuselage",
+      "at": [0.303, -0.19],
+      "height": 0.125,
+      "length": 0.093,
+      "color": "red",
+      "style": "Thin, widely spaced red capitals under the aft half of 'corendon'.",
+      "confidence": "medium",
+      "sourceRefs": [0, 1, 2],
+      "type": { "similar": ["Futura Book", "Century Gothic"], "weight": 400, "slantDeg": 0, "width": "extended", "strokes": "uniform", "case": "upper" }
+    },
+    {
+      "text": "corendon",
+      "mark": "CAI/wordmark",
+      "place": "fin",
+      "at": [0.504, 0.258],
+      "height": 0.124,
+      "length": 1.14,
+      "rotationDeg": 52,
+      "color": "white",
+      "style": "The wordmark large in white, its baseline rising from above the star-figure toward the fin's top trailing corner, letter tops toward the leading edge.",
+      "confidence": "medium",
+      "sourceRefs": [0, 1, 2],
+      "type": { "similar": ["Nunito Black", "VAG Rounded Bold"], "weight": 900, "slantDeg": 0, "width": "normal", "strokes": "uniform", "case": "lower", "xHeight": 0.63 }
+    }
+  ],
+  "notes": "Drawn on the 737-800 from Corendon Airlines Europe's 9H-TJD (April 2025, left side), checked on 9H-CXH's right side (August 2024). The same scheme is flown by Corendon Airlines (Turkey, TC-) and Corendon Airlines Europe (Malta, 9H-, operators.json: CXI). The pinstripe's width and the sweep's line over the crown, which the measured photo doesn't show from below, are approximate. The registration and flags over the aft windows and the 'BOEING 737-800' on the cowlings aren't drawn. Corendon Dutch Airlines' 737 MAX 9s (PH-CDP, PH-CDQ) wear a different newer scheme with a red aft fuselage and a huge 'corendon' on the fin, not this one. Several jets wear football-club specials (Hull City on 9H-CXG, 1. FC Nürnberg on 9H-CXA).",
+  "history": "Introduced with the 2017 logo (the star-figure and lowercase 'corendon')."
+}

@@ -1,0 +1,214 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "hull-city",
+  "airline": "CAI",
+  "name": "Hull City 'The Tigers'",
+  "kind": "special",
+  "from": "2022-05",
+  "confidence": "medium",
+  "drawnOn": "B738",
+  "description": "Corendon's sponsorship scheme for Hull City AFC, the Tigers, on Corendon Airlines Europe's 9H-CXG. The Corendon layout in the club's amber orange and black: an orange nose cone with three black claw scratches behind it, a tiger's head by the forward door, 'HULL CITY' in big black stencilled slab capitals over the forward windows and 'corendonairlines.com' with a black star in small black lowercase under it. The orange tail sweep comes down from the fin over the tail cone, lined in black, with a black star-figure and 'corendon AIRLINES' ahead of it. The fin is orange with the club's shield crest (a tiger's head over '1904' under 'HULL CITY'), three claw scratches near the tip and ''THE TIGERS'' in black near the root. Orange engines and winglets, the winglets with a black star-figure.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:9H-CXG_Boeing_737-8K5_Corendon_Airlines_LGW_28.9.25_(54819905374).jpg",
+      "title": "9H-CXG Boeing 737-8K5 Corendon Airlines LGW 28.9.25 (54819905374).jpg (Colin Cooke Photo, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "Left side, side-on on approach at Gatwick, 2025-09-28: fitted to the B738 shape (doors, crown and belly, camera 11° below) and the sweep, the titles, the crest and the claw marks measured off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-8K5_(c-n_37254,_9H-CXG)_2025-10-31_Andre_Gerwing_Collection_ID_027179.jpg",
+      "title": "Boeing 737-8K5 (c-n 37254, 9H-CXG) 2025-10-31 Andre Gerwing Collection ID 027179.jpg (André Gerwing, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "Left side, three-quarter from ahead, 2025-10-31: the latest photo in the scheme; the orange engines and winglets."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Hull_City_Corendon_Airlines_Special_Livery.jpg",
+      "title": "Hull City Corendon Airlines Special Livery.jpg (Schokiiii, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "9H-CXG in the scheme, 2022-05-21: the earliest dated photo."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Corendon_Airlines_(Hull_City_Livery),_9H-CXG,_Boeing_737-8K5_(53760383908).jpg",
+      "title": "Corendon Airlines (Hull City Livery), 9H-CXG, Boeing 737-8K5 (53760383908).jpg (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "2024-10-12: the same scheme."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Corendon_Airlines_Logo_2017.svg",
+      "title": "Corendon Airlines Logo 2017.svg (Corendon Airlines, public domain: text logo)",
+      "accessed": "2027-01-01",
+      "note": "The star-figure and the 'corendon' wordmark."
+    }
+  ],
+  "palette": {
+    "white": { "hex": "#F3F4F6", "official": false },
+    "orange": { "hex": "#EB7A22", "official": false, "name": "Hull City amber orange" },
+    "black": { "hex": "#1E272C", "official": false },
+    "wingGray": { "hex": "#B9BEC6", "official": false },
+    "lip": { "hex": "#C9CDD2", "official": false }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "black pinstripe along the tail sweep's edge",
+        "color": "black",
+        "points": [[0.755, 1], [0.79, 0.95], [0.815, 0.9], [0.8355, 0.742], [0.8585, 0.49], [0.8815, 0.275], [0.905, -0.037], [0.9227, -0.299], [0.9406, -0.786], [0.9478, -1], [1, -1], [1, 1]],
+        "smooth": true,
+        "sourceRefs": [0, 1]
+      },
+      {
+        "name": "orange tail sweep from the fin over the tail cone, down to the belly under the fin's trailing edge",
+        "color": "orange",
+        "points": [[0.76, 1], [0.794, 0.97], [0.819, 0.93], [0.839, 0.79], [0.862, 0.535], [0.885, 0.32], [0.909, 0.0], [0.9265, -0.265], [0.9445, -0.76], [0.952, -1], [1, -1], [1, 1]],
+        "smooth": true,
+        "sourceRefs": [0, 1]
+      }
+    ],
+    "radome": { "color": "orange" },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [0, 1]
+  },
+  "fin": {
+    "base": "orange",
+    "rudder": "orange",
+    "mirrored": true,
+    "confidence": "medium",
+    "sourceRefs": [0, 1]
+  },
+  "stabilizer": { "top": "wingGray", "under": "wingGray" },
+  "wings": { "top": "wingGray", "under": "wingGray" },
+  "winglets": { "outer": "orange", "inner": "orange", "confidence": "medium", "sourceRefs": [0, 1] },
+  "engines": { "cowling": "orange", "inletLip": "lip", "confidence": "high", "sourceRefs": [0, 1, 3] },
+  "logos": [
+    {
+      "mark": "CAI/claw-marks",
+      "place": "fuselage",
+      "at": [0.052, -0.26],
+      "height": 0.6,
+      "colors": ["black"],
+      "description": "Three black claw scratches slanting up toward the nose, with a short fourth, just behind the orange nose cone under the cockpit.",
+      "confidence": "medium",
+      "sourceRefs": [0, 1]
+    },
+    {
+      "mark": "CAI/hull-city-tiger",
+      "place": "fuselage",
+      "at": [0.1745, 0.087],
+      "height": 0.575,
+      "colors": ["orange", "black", "white"],
+      "description": "A snarling tiger's head facing forward, orange with black stripes and white muzzle, just behind the forward door at the window line: the Hull City AFC tiger, the club's mark.",
+      "confidence": "medium",
+      "sourceRefs": [0, 1]
+    },
+    {
+      "mark": "CAI/star-figure",
+      "place": "fuselage",
+      "at": [0.7255, -0.113],
+      "height": 0.3,
+      "colors": ["black"],
+      "description": "The Corendon star-figure in black, ahead of the aft 'corendon' title.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Corendon_Airlines_Logo_2017.svg",
+      "confidence": "medium",
+      "sourceRefs": [0, 4]
+    },
+    {
+      "mark": "CAI/hull-city-crest",
+      "place": "fin",
+      "at": [0.6069, 0.3438],
+      "height": 0.43,
+      "colors": ["black", "orange", "white"],
+      "description": "Hull City AFC's crest, large on the fin: a black-edged shield with 'HULL CITY' in white on a black band across the top, a tiger's head on orange below it and '1904' under the head.",
+      "confidence": "medium",
+      "sourceRefs": [0, 1, 3]
+    },
+    {
+      "mark": "CAI/claw-marks-fin",
+      "place": "fin",
+      "at": [0.56, 0.71],
+      "height": 0.18,
+      "colors": ["black"],
+      "description": "Three black claw scratches near the fin's tip, above the crest.",
+      "confidence": "medium",
+      "sourceRefs": [0, 1]
+    },
+    {
+      "mark": "CAI/star-figure",
+      "place": "winglets",
+      "at": [0.5, 0.55],
+      "height": 0.3,
+      "colors": ["black"],
+      "description": "A small black star-figure on the winglet's outer face.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Corendon_Airlines_Logo_2017.svg",
+      "confidence": "medium",
+      "sourceRefs": [0, 1]
+    }
+  ],
+  "titles": [
+    {
+      "text": "HULL CITY",
+      "place": "fuselage",
+      "at": [0.212, -0.03],
+      "height": 0.32,
+      "length": 0.148,
+      "color": "black",
+      "style": "Big black slab-serif capitals cut like a stencil (gaps through the strokes), over the forward windows from behind the tiger's head to over the engine.",
+      "confidence": "medium",
+      "sourceRefs": [0, 1],
+      "type": { "similar": ["Stardos Stencil Bold", "Stencil"], "weight": 800, "slantDeg": 0, "width": "normal", "strokes": "uniform", "case": "upper" }
+    },
+    {
+      "text": "corendonairlines.com",
+      "place": "fuselage",
+      "at": [0.229, -0.27],
+      "height": 0.13,
+      "length": 0.092,
+      "color": "black",
+      "style": "Small black bold lowercase under 'HULL CITY', with the star-figure in place of the dot.",
+      "confidence": "medium",
+      "sourceRefs": [0, 1],
+      "type": { "similar": ["Nunito Black", "VAG Rounded Bold"], "weight": 800, "slantDeg": 0, "width": "normal", "strokes": "uniform", "case": "lower", "xHeight": 0.7 }
+    },
+    {
+      "text": "corendon",
+      "mark": "CAI/wordmark",
+      "place": "fuselage",
+      "at": [0.737, -0.24],
+      "height": 0.17,
+      "length": 0.068,
+      "color": "black",
+      "style": "The Corendon wordmark in black below the aft windows, ahead of the aft door.",
+      "confidence": "medium",
+      "sourceRefs": [0, 4],
+      "type": { "similar": ["Nunito Black", "VAG Rounded Bold"], "weight": 900, "slantDeg": 0, "width": "normal", "strokes": "uniform", "case": "lower", "xHeight": 0.63 }
+    },
+    {
+      "text": "AIRLINES",
+      "place": "fuselage",
+      "at": [0.7685, -0.349],
+      "height": 0.05,
+      "length": 0.036,
+      "color": "black",
+      "style": "Thin spaced black capitals under its aft half.",
+      "confidence": "medium",
+      "sourceRefs": [0, 4],
+      "type": { "similar": ["Futura Book", "Century Gothic"], "weight": 400, "slantDeg": 0, "width": "extended", "strokes": "uniform", "case": "upper" }
+    },
+    {
+      "text": "'THE TIGERS'",
+      "place": "fin",
+      "at": [0.453, 0.045],
+      "height": 0.035,
+      "length": 0.5,
+      "color": "black",
+      "style": "Black bold capitals in quotes, low on the fin just above the root, under the crest.",
+      "confidence": "medium",
+      "sourceRefs": [0, 1],
+      "type": { "similar": ["Montserrat Bold", "Gotham Bold"], "weight": 700, "slantDeg": 0, "width": "normal", "strokes": "uniform", "case": "upper" }
+    }
+  ],
+  "notes": "Drawn on 9H-CXG's left side (Gatwick, September 2025). It's Corendon's 2017 layout recoloured, so the sweep is the standard's, measured again here. The club's tiger and crest are Hull City AFC's marks, described only. No right-side photo was checked: the titles are assumed to read normally there and the crest to face forward. 9H-CXG is Corendon Airlines Europe's (CXI), tagged in airframes/CXI.json.",
+  "history": "On 9H-CXG in photos from May 2022 to October 2025."
+}

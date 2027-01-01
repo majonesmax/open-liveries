@@ -1,0 +1,202 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "MBU",
+  "name": "2023 livery",
+  "kind": "standard",
+  "from": "2023-04",
+  "confidence": "medium",
+  "drawnOn": "A20N",
+  "description": "All-white aircraft. The 'marabu' wordmark in big dark slate-green rounded lowercase runs along the forward cabin, the letters' bowls over the window line and the b's stem rising to near the crown; the wordmark's first letter is drawn as two linked arches. Aft of the wing, over the windows, the wave mark (two linked arches and a U, like 'mu') is drawn in five thin slate-green lines. The same wave mark sits solid and slate green high on the white fin. White engines, gray wings, white sharklets.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Marabu_Airlines,_ES-MBD,_Airbus_A320-271N_(54050769036).jpg",
+      "title": "Marabu Airlines, ES-MBD, Airbus A320-271N (54050769036).jpg (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2027-01-01",
+      "note": "ES-MBD left side, side-on, taxiing at Tallinn, 2024-10-03: fitted to the A20N shape by its doors and every title and mark measured off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Marabu,_ES-MBF,_Airbus_A320-271N_(54238356341).jpg",
+      "title": "Marabu, ES-MBF, Airbus A320-271N (54238356341).jpg (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2027-01-01",
+      "note": "ES-MBF left side, side-on, 2024-12-18: the same title, line mark and fin mark in the same places."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-271N_(c-n_6967,_ES-MBC)_2025-06-06_Andre_Gerwing_Collection_ID_023906.jpg",
+      "title": "Airbus A320-271N (c-n 6967, ES-MBC) 2025-06-06 Andre Gerwing Collection ID 023906.jpg (CC BY-SA 4.0, André Gerwing)",
+      "accessed": "2027-01-01",
+      "note": "ES-MBC right side, 2025-06-06: the title forward and the line mark aft on the right too, both reading normally; white engines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Hamburg_Airport_Marabu_Airlines_Airbus_A320-271N_ES-MBB_(DSC08908).jpg",
+      "title": "Hamburg Airport Marabu Airlines Airbus A320-271N ES-MBB (DSC08908).jpg (CC BY-SA 4.0, MarcelX42)",
+      "accessed": "2027-01-01",
+      "note": "ES-MBB left side from below, landing at Hamburg, 2023-08-26: the scheme from the first summer, unchanged."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Marabu.svg",
+      "title": "Marabu.svg (Marabu Airlines logo, public domain)",
+      "accessed": "2027-01-01",
+      "note": "The wordmark and wave mark as the airline draws them: the reference for both marks."
+    },
+    {
+      "url": "https://www.aerotelegraph.com/ticker/es-mbi-marabu-airlines-baut-flotte-auf-zehn-flugzeuge-aus/n0qt5mh",
+      "title": "aeroTELEGRAPH: ES-MBI: Marabu Airlines baut Flotte auf zehn Flugzeuge aus",
+      "accessed": "2027-01-01",
+      "note": "ES-MBI joined the fleet as its tenth A320neo, in the fleet's paint."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F3",
+      "official": false
+    },
+    "slate": {
+      "hex": "#3E4947",
+      "official": false,
+      "name": "Marabu slate green"
+    },
+    "wingGray": {
+      "hex": "#B9BDC2",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "rudder": "white",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "stabilizer": {
+    "top": "white",
+    "under": "white"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "MBU/wave-lines",
+      "place": "fuselage",
+      "at": [
+        0.705,
+        0.182
+      ],
+      "height": 0.551,
+      "colors": [
+        "slate"
+      ],
+      "description": "The wave mark (two linked arches and a U, like 'mu') drawn as five thin parallel slate-green lines on white, over the windows between the wing and the aft door. It reads the same way from both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Marabu.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "MBU/wave",
+      "place": "fin",
+      "at": [
+        0.563,
+        0.465
+      ],
+      "height": 0.195,
+      "colors": [
+        "slate"
+      ],
+      "description": "The wave mark solid in slate green, one thick rounded stroke, high on the fin and level; it reads the same way from both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Marabu.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "marabu",
+      "mark": "MBU/wordmark",
+      "place": "fuselage",
+      "at": [
+        0.156,
+        -0.064
+      ],
+      "height": 0.741,
+      "length": 0.324,
+      "color": "slate",
+      "style": "The Marabu wordmark: heavy, rounded geometric lowercase with even strokes and round ends, the m drawn as two linked arches and the a's as closed circles with a stem. Its bowls sit over the window line from the front door back to the wing; baseline just below the windows, the b's stem reaching near the crown. Measured off ES-MBD: x-height 0.68 of the b's stem.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "type": {
+        "similar": [
+          "Comfortaa Bold",
+          "Nunito Black",
+          "Varela Round"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.68
+      }
+    }
+  ],
+  "notes": "Drawn on the A20N from ES-MBD (Oct 2024), checked on ES-MBF and ES-MBC (right side). The whole fleet is A320neos in this one scheme (ES-MBA to ES-MBK). Jets wet-leased for Marabu (LZ-FBE, LY-MHL, LY-TUV, LZ-LAJ) fly in their owners' paint, some with small Marabu stickers: not this scheme. A small wave mark on the sharklet and the registration on the aft fuselage aren't drawn.",
+  "history": "Marabu began flying in spring 2023, on its own A320neos registered in Estonia, with this scheme from the start."
+}

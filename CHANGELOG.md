@@ -3,6 +3,39 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2027.01.01
+
+Compared with 2026.12.31. Totals: 526 schemes (506 drawn) from 264 airlines. 1859 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Adds 10 schemes:
+  - `AIZ/red` 2017 livery (red colors)
+  - `AIZ/standard` 2017 livery (navy colors)
+  - `BBG/standard` Bird-B livery
+  - `CAI/hull-city` Hull City 'The Tigers'
+  - `CAI/standard` 2017 livery
+  - `MBU/standard` 2023 livery
+  - `MEA/standard` 2020 livery
+  - `NIA/standard` Nile livery
+  - `NOS/standard` Dreamliner-era livery
+  - `TAR/standard` Gazelle livery
+
+### Airframes
+
+- Tags 2 airframes. By airline:
+  - `AIZ` Arkia Israeli Airlines: tags 1 airframe (4X-AGK).
+  - `CXI` Corendon Airlines Europe: tags 1 airframe (9H-CXG).
+
+### Airlines and operators
+
+- Adds 9 airlines: `AIZ` Arkia Israeli Airlines, `BBG` Bluebird Airways, `CAI` Corendon Airlines, `CXI` Corendon Airlines Europe, `MBU` Marabu, `MEA` Middle East Airlines, `NIA` Nile Air, `NOS` Neos, `TAR` Tunisair.
+- Adds 1 operator: `CXI` wears `CAI/standard`.
+
+### Docs and tools
+
+- Changes `README.md`.
+
 ## 2026.12.31
 
 Compared with 2026.12.29. Totals: 516 schemes (496 drawn) from 255 airlines. 1857 tagged airframes. 89 shapes.

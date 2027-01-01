@@ -1,0 +1,687 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "MEA",
+  "name": "2020 livery",
+  "kind": "standard",
+  "from": "2020-06",
+  "confidence": "medium",
+  "drawnOn": "A21N",
+  "description": "White aircraft with two long diagonal sweeps in the Lebanese colors. A red band starts as a thin point on the crown ahead of the wing and sweeps down and aft, widening, across the windows and under the wing to end in a point low on the rear fuselage. Above it, behind a white gap that widens aft, the upper rear fuselage is royal blue: its edge starts on the crown over the wing, falls to just below the windows and rises again behind the aft door to the fin's root, and the blue runs on up the fin's leading edge as a broad band that narrows toward the tip. Behind it the fin is white with the big green Lebanese cedar, its branches cut by the trailing edge. 'MEA' in large high-contrast serif capitals (M red, E green, A blue) on the forward fuselage below the windows, led by a small dark-green cedar. 'MIDDLE EAST AIRLINES' in small white serif capitals on the blue over the aft windows on the left side, the Arabic name in white on the right. White engines, gray wings, blue sharklets.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Frankfurt_Airport_Middle_East_Airlines_Airbus_A321-271NX_T7-ME2_(DSC04978).jpg",
+      "title": "Frankfurt Airport Middle East Airlines Airbus A321-271NX T7-ME2 (DSC04978).jpg (CC BY-SA 4.0, MarcelX42)",
+      "accessed": "2027-01-01",
+      "note": "T7-ME2 right side, side-on, taxiing at Frankfurt, 2023-05-05: fitted to the A21N shape (flipped nose left) by its doors; every band edge, the fin's blue, the cedar, the right side's titles and cedar measured off it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Middle_East_Airlines,_T7-ME8,_Airbus_A321-271NX_(51529749190).jpg",
+      "title": "Middle East Airlines, T7-ME8, Airbus A321-271NX (51529749190).jpg (CC BY-SA 2.0, Anna Zvereva)",
+      "accessed": "2027-01-01",
+      "note": "T7-ME8 left side, rotating at Brussels, 2021-07-10: fitted to the A21N shape; the left side's 'MEA', its cedar ahead of the title and 'MIDDLE EAST AIRLINES' measured off it, and the bands checked."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Middle_East_Airlines_T7-ME9_Airbus_A321-271NX_(neo)_London_Heathrow_Airport_(LHR_EGLL)_(52677680744).jpg",
+      "title": "Middle East Airlines T7-ME9 Airbus A321-271NX (neo) London Heathrow Airport (LHR EGLL) (52677680744).jpg (CC BY-SA 2.0, Mitchul Hope)",
+      "accessed": "2027-01-01",
+      "note": "T7-ME9 left side from below, 2023-02-06: the same left side, the belly white."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:MIDDLE_EAST_AIRLINES_AIRBUS_A321NEO_T7-ME2_(54121643121).jpg",
+      "title": "MIDDLE EAST AIRLINES AIRBUS A321NEO T7-ME2 (54121643121).jpg (CC BY 2.0, simon butler)",
+      "accessed": "2027-01-01",
+      "note": "T7-ME2 right side in flight, 2024-11-06: the airframe the owner saw, unchanged, with the Arabic title on the right."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Frankfurt_Airport_Middle_East_Airlines_Airbus_A321-271NX_T7-ME5_(DSC09935).jpg",
+      "title": "Frankfurt Airport Middle East Airlines Airbus A321-271NX T7-ME5 (DSC09935).jpg (CC BY-SA 4.0, MarcelX42)",
+      "accessed": "2027-01-01",
+      "note": "T7-ME5 right side from below, 2023-05-03: the red band's end low on the rear fuselage, white belly."
+    },
+    {
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2020-07-middle-east-airlines-mea-receives-its-first-airbus-a321neo",
+      "title": "Airbus: Middle East Airlines (MEA) receives its first Airbus A321neo (2020-07)",
+      "accessed": "2027-01-01",
+      "note": "The first A321neo delivered in July 2020, in the new livery."
+    },
+    {
+      "url": "https://worldairlinenews.com/2020/06/15/mea-introduces-a-new-livery-with-the-first-airbus-a321neo/",
+      "title": "World Airline News: MEA introduces a new livery with the first Airbus A321neo (2020-06-15)",
+      "accessed": "2027-01-01",
+      "note": "The new livery shown in June 2020 for the 75th anniversary."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#EEF0F2",
+      "official": false
+    },
+    "blue": {
+      "hex": "#1550B0",
+      "official": false,
+      "name": "MEA blue"
+    },
+    "red": {
+      "hex": "#C0223F",
+      "official": false,
+      "name": "MEA red"
+    },
+    "green": {
+      "hex": "#0E4A2E",
+      "official": false,
+      "name": "cedar green"
+    },
+    "wingGray": {
+      "hex": "#B9BEC4",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "red band: from a point on the crown ahead of the wing, sweeping down and aft under the wing to a point low on the rear fuselage",
+        "color": "red",
+        "points": [
+          [
+            0.352,
+            1,
+            1
+          ],
+          [
+            0.455,
+            1
+          ],
+          [
+            0.4635,
+            0.84
+          ],
+          [
+            0.4745,
+            0.7655
+          ],
+          [
+            0.5021,
+            0.6238
+          ],
+          [
+            0.5296,
+            0.4888
+          ],
+          [
+            0.5572,
+            0.3689
+          ],
+          [
+            0.571,
+            0.3185
+          ],
+          [
+            0.5847,
+            0.2702
+          ],
+          [
+            0.6122,
+            0.1561
+          ],
+          [
+            0.626,
+            0.1119
+          ],
+          [
+            0.6673,
+            -0.004
+          ],
+          [
+            0.6811,
+            -0.0406
+          ],
+          [
+            0.6949,
+            -0.0789
+          ],
+          [
+            0.7087,
+            -0.1121
+          ],
+          [
+            0.7225,
+            -0.1422
+          ],
+          [
+            0.7363,
+            -0.175
+          ],
+          [
+            0.7501,
+            -0.2136
+          ],
+          [
+            0.764,
+            -0.2515
+          ],
+          [
+            0.7778,
+            -0.2977
+          ],
+          [
+            0.7916,
+            -0.3424
+          ],
+          [
+            0.8055,
+            -0.3867
+          ],
+          [
+            0.822,
+            -0.46,
+            1
+          ],
+          [
+            0.8193,
+            -0.4923
+          ],
+          [
+            0.8053,
+            -0.516
+          ],
+          [
+            0.7775,
+            -0.5192
+          ],
+          [
+            0.7498,
+            -0.4739
+          ],
+          [
+            0.7221,
+            -0.4231
+          ],
+          [
+            0.6944,
+            -0.3686
+          ],
+          [
+            0.6668,
+            -0.2979
+          ],
+          [
+            0.62,
+            -0.13
+          ],
+          [
+            0.5705,
+            0.0223
+          ],
+          [
+            0.5567,
+            0.0656
+          ],
+          [
+            0.5429,
+            0.1164
+          ],
+          [
+            0.5291,
+            0.1607
+          ],
+          [
+            0.5016,
+            0.2752
+          ],
+          [
+            0.4879,
+            0.3156
+          ],
+          [
+            0.4741,
+            0.3659
+          ],
+          [
+            0.4603,
+            0.4189
+          ],
+          [
+            0.4465,
+            0.4756
+          ],
+          [
+            0.4328,
+            0.5269
+          ],
+          [
+            0.419,
+            0.5831
+          ],
+          [
+            0.4052,
+            0.6468
+          ],
+          [
+            0.3914,
+            0.6911
+          ],
+          [
+            0.3776,
+            0.7609
+          ],
+          [
+            0.3638,
+            0.8604
+          ]
+        ],
+        "smooth": true,
+        "sourceRefs": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "blue over the upper rear fuselage: from the crown over the wing down to just below the windows, rising behind the aft door to the fin's root",
+        "color": "blue",
+        "points": [
+          [
+            0.4663,
+            1,
+            1
+          ],
+          [
+            0.4746,
+            0.9035
+          ],
+          [
+            0.5022,
+            0.7252
+          ],
+          [
+            0.5298,
+            0.5847
+          ],
+          [
+            0.5573,
+            0.4673
+          ],
+          [
+            0.5849,
+            0.3671
+          ],
+          [
+            0.6124,
+            0.2686
+          ],
+          [
+            0.64,
+            0.1839
+          ],
+          [
+            0.6676,
+            0.1312
+          ],
+          [
+            0.6952,
+            0.0562
+          ],
+          [
+            0.7228,
+            0.0245
+          ],
+          [
+            0.7505,
+            0.0049
+          ],
+          [
+            0.7783,
+            0.0128
+          ],
+          [
+            0.7922,
+            0.0386
+          ],
+          [
+            0.8062,
+            0.0789
+          ],
+          [
+            0.8201,
+            0.1627
+          ],
+          [
+            0.8342,
+            0.3246
+          ],
+          [
+            0.843,
+            0.7973
+          ],
+          [
+            0.846,
+            1
+          ]
+        ],
+        "smooth": true,
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "rudder": "white",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "blue band along the leading edge, broad at the root and narrowing toward the tip",
+        "color": "blue",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0.57,
+            1
+          ],
+          [
+            0.566,
+            0.99
+          ],
+          [
+            0.41,
+            0.821
+          ],
+          [
+            0.31,
+            0.608
+          ],
+          [
+            0.282,
+            0.41
+          ],
+          [
+            0.262,
+            0.212
+          ],
+          [
+            0.238,
+            0.075
+          ],
+          [
+            0.2,
+            0.02
+          ],
+          [
+            0.17,
+            0
+          ]
+        ],
+        "smooth": true,
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "white",
+    "under": "white"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "blue",
+    "inner": "blue",
+    "confidence": "low",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "MEA/cedar",
+      "place": "fin",
+      "at": [
+        0.64,
+        0.36
+      ],
+      "height": 0.9,
+      "colors": [
+        "green",
+        "white"
+      ],
+      "description": "The Lebanese cedar as on the flag: a broad green tree with layered, wavy horizontal branches and a short trunk, white flecks of sky between the branches. It fills the aft part of the fin from just above the root nearly to the tip, its aft branches cut off by the trailing edge.",
+      "reference": "https://www.mea.com.lb",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "MEA/cedar-tree",
+      "place": "fuselage",
+      "at": [
+        0.153,
+        -0.065
+      ],
+      "height": 0.357,
+      "colors": [
+        "green"
+      ],
+      "description": "A small dark-green cedar drawn as a realistic tree with a trunk, standing on the title's baseline rule just ahead of 'MEA'.",
+      "side": "left",
+      "confidence": "high",
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "mark": "MEA/cedar-tree",
+      "place": "fuselage",
+      "at": [
+        0.312,
+        -0.028
+      ],
+      "height": 0.345,
+      "colors": [
+        "green"
+      ],
+      "description": "The small cedar again, leading the title as read from the right, so it stands aft of 'MEA' on this side.",
+      "side": "right",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        3
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "MEA",
+      "mark": "MEA/wordmark",
+      "parts": [
+        {
+          "text": "M",
+          "color": "red"
+        },
+        {
+          "text": "E",
+          "color": "green"
+        },
+        {
+          "text": "A",
+          "color": "blue"
+        }
+      ],
+      "place": "fuselage",
+      "at": [
+        0.178,
+        -0.22
+      ],
+      "height": 0.22,
+      "length": 0.134,
+      "color": "red",
+      "style": "Large high-contrast serif capitals, hairline thins and heavy stems, with long hairline serifs that run into a thin rule along the baseline: M red, E green, A blue. Below the windows behind the front door.",
+      "side": "left",
+      "confidence": "high",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Bodoni Moda Bold",
+          "Didot Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "MEA",
+      "mark": "MEA/wordmark",
+      "parts": [
+        {
+          "text": "M",
+          "color": "red"
+        },
+        {
+          "text": "E",
+          "color": "green"
+        },
+        {
+          "text": "A",
+          "color": "blue"
+        }
+      ],
+      "place": "fuselage",
+      "at": [
+        0.145,
+        -0.2
+      ],
+      "height": 0.225,
+      "length": 0.15,
+      "color": "red",
+      "style": "The same capitals on the right, the A forward and the cedar aft.",
+      "side": "right",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Bodoni Moda Bold",
+          "Didot Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "MIDDLE EAST AIRLINES",
+      "place": "fuselage",
+      "at": [
+        0.63,
+        0.3
+      ],
+      "height": 0.1,
+      "length": 0.148,
+      "color": "white",
+      "style": "Small white serif capitals on the blue over the aft windows, just behind the wing.",
+      "side": "left",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Times New Roman Bold",
+          "Libre Caslon Text Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "طيران الشرق الأوسط الخطوط الجوية اللبنانية",
+      "place": "fuselage",
+      "at": [
+        0.641,
+        0.31
+      ],
+      "height": 0.105,
+      "length": 0.148,
+      "color": "white",
+      "style": "The Arabic name in white calligraphic script on the blue over the aft windows, on the right side in place of the English.",
+      "side": "right",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Amiri Bold",
+          "Noto Naskh Arabic Bold"
+        ],
+        "weight": 700,
+        "strokes": "contrast"
+      }
+    }
+  ],
+  "notes": "Drawn on the A21N from T7-ME2's right side (May 2023, flipped), with the left side's titles from T7-ME8 (Jul 2021). The bands' edges are measured; the red band's lower edge under the wing (about 0.57 to 0.67 along) is hidden on both photos and drawn straight across. The cedar on the fin is the real cedar mark, placed and sized off T7-ME2; the artwork itself isn't in the dataset (docs/LOGOS.md). The Arabic text is the airline's Arabic name as it reads in the airline's own materials; the lettering on the photo wasn't read letter by letter. Registration on the aft fuselage, Airbus's 'A321neo' and 'neo' marks and the SkyTeam mark by the door aren't drawn. The A320neos and A330s wear the same scheme; they weren't measured here. T7-ME2 is MEA's own jet in this scheme: no airframe tag.",
+  "history": "Introduced in June 2020 on MEA's first A321neo (delivered from Hamburg in July 2020) for the airline's 75th anniversary. It builds on the earlier white scheme with 'MEA' titles, adding the red and blue sweeps and a redrawn cedar on the fin."
+}
