@@ -1,0 +1,333 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "LBT",
+  "name": "Sun and waves livery",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "A320",
+  "description": "All-white with 'nouvelair' in huge heavy rounded lowercase royal blue letters along the forward fuselage, from just behind the front door to over the wing, across the windows. The Arabic name 'نوفلار' in the same blue under the aft windows, the Tunisian flag over them. A navy fin with a broad white band down its trailing edge and a thin white line on its leading edge, carrying Nouvelair's logo: a gold sun setting into two blue waves that sweep aft. Navy engines with the logo on the cowling and a bare metal lip, navy wingtip fences, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:TS-INE_AIRCRAFT_Airbus_A320-214_-1.jpg",
+      "title": "TS-INE AIRCRAFT Airbus A320-214 -1.jpg (Sg1959, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "TS-INE right side, level on approach, 2026-03-08: flipped nose-left, fitted to the A320 shape (doors pinned, camera 3° below) and probed: the title's ends and height, the Arabic title, the flag, the fin's white bands and the logo on the fin."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Nouvelair,_TS-INK,_Airbus_A320-214_(54076022748).jpg",
+      "title": "Nouvelair, TS-INK, Airbus A320-214 (54076022748).jpg (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "TS-INK left side, climbing out, 2024-10-08: fitted to the A320 shape and probed: the title (x 0.156 to 0.586, ascenders 1.5 m, x-height 0.75 of them), the Arabic title and the flag on the left side."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:TS-INC_AIRCRAFT_Airbus_A320-214_-1a.jpg",
+      "title": "TS-INC AIRCRAFT Airbus A320-214 -1a.jpg (Sg1959, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "TS-INC left side from ahead and below, 2026-06-20: the scheme current in 2026, the engines and the fin."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-214_(cn_4564,_TS-INK)_2024-08-26_Andre_Gerwing_Collection_ID_021650.jpg",
+      "title": "Airbus A320-214 (cn 4564, TS-INK) 2024-08-26 Andre Gerwing Collection ID 021650.jpg (André Gerwing, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "TS-INK from below left, 2024-08-26: the belly white, navy cowlings with the logo, navy wingtip fences."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Nouvelair_Logo.svg",
+      "title": "Nouvelair Logo.svg (public domain, PD-textlogo)",
+      "accessed": "2027-01-01",
+      "note": "The logo (sun and waves) and its colors: blue #0054A5, yellow #FFCA05. The sun is drawn a little deeper gold, as it reads on the fins."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "blue": {
+      "hex": "#0054A5",
+      "official": false,
+      "name": "Nouvelair blue (the logo file's)"
+    },
+    "navy": {
+      "hex": "#142450",
+      "official": false,
+      "name": "fin and engine navy"
+    },
+    "sun": {
+      "hex": "#F6BD26",
+      "official": false,
+      "name": "sun gold"
+    },
+    "flagRed": {
+      "hex": "#E70013",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "navy",
+    "fillet": "white",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "white band down the trailing edge, from the tip to the root, a quarter of the chord at the tip and a tenth at the root",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.72,
+            1,
+            1
+          ],
+          [
+            0.8,
+            0.82
+          ],
+          [
+            0.876,
+            0.585
+          ],
+          [
+            0.902,
+            0.42
+          ],
+          [
+            0.911,
+            0.271
+          ],
+          [
+            0.907,
+            0.13
+          ],
+          [
+            0.905,
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "thin white line along the leading edge, root to tip",
+        "color": "white",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.02,
+            0
+          ],
+          [
+            0.02,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "navy",
+    "inner": "navy",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "navy",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      2,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "LBT/sun",
+      "place": "fin",
+      "at": [
+        0.46,
+        0.346
+      ],
+      "height": 0.31,
+      "colors": [
+        "sun",
+        "blue"
+      ],
+      "description": "Nouvelair's logo: a gold half-sun setting into two blue waves below it, the waves thick at the leading edge's side and sweeping aft to fine points, the sun's lower edge cut by the upper wave. Across the middle of the fin, a third of its height.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Nouvelair_Logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "mark": "LBT/sun",
+      "place": "engines",
+      "at": [
+        0.3,
+        0.1
+      ],
+      "height": 0.45,
+      "colors": [
+        "sun",
+        "blue"
+      ],
+      "description": "The logo again on the navy cowling's outboard face, behind the inlet, the waves sweeping aft.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "mark": "TAR/flag",
+      "place": "fuselage",
+      "at": [
+        0.724,
+        0.37
+      ],
+      "height": 0.16,
+      "colors": [
+        "flagRed",
+        "white"
+      ],
+      "description": "The flag of Tunisia (red, with a white disc holding a red crescent and star) over the aft windows, aft of the registration, the hoist forward.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "nouvelair",
+      "place": "fuselage",
+      "at": [
+        0.155,
+        0.02
+      ],
+      "height": 0.55,
+      "length": 0.425,
+      "color": "blue",
+      "style": "Huge, very heavy, rounded geometric lowercase in royal blue with a single-storey 'a', from just behind the front door to over the wing, the letters standing across the window row with their feet just under it.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Futura Extra Bold",
+          "Century Gothic Bold",
+          "ITC Avant Garde Gothic Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.77
+      }
+    },
+    {
+      "text": "نوفلار",
+      "place": "fuselage",
+      "at": [
+        0.634,
+        -0.07
+      ],
+      "height": 0.16,
+      "length": 0.094,
+      "color": "blue",
+      "style": "Nouvelair's Arabic name in the same blue, a geometric Kufi-like lettering on a long level baseline, under the aft windows beneath the flag and registration.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Noto Kufi Arabic Bold",
+          "Cairo Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    }
+  ],
+  "notes": "Measured on TS-INE (right side, flipped, 2026-03-08) and TS-INK (left side, 2024-10-08), both fitted to the A320 shape; the two sides agree on the title's stretch to 0.02 of the length. Not drawn: the registration and its letters at the fin's tip, the 'A320' by the aft door. The flag as painted reads a little wider than the flag's 2:3; drawn to the flag's own proportions. Colors by eye from the photos, the blue from the logo file.",
+  "history": "Nouvelair (Nouvelair Tunisie, which began as Air Liberté Tunisie) is a Tunisian leisure airline based in Monastir. Its A320 TS-INK has flown Air Algérie's flights in this paint (airframes/DAH.json)."
+}

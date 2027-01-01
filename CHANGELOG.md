@@ -3,6 +3,40 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2027.01.01.2
+
+Compared with 2027.01.01. Totals: 531 schemes (511 drawn) from 265 airlines. 1878 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Adds 5 schemes:
+  - `ACA/standard-2004` 2004 livery (Frosted Leaf)
+  - `AUA/star-alliance` Star Alliance (Austrian)
+  - `EZY/neo` NEO livery
+  - `JBU/hops` 2023 livery, Hops (A220s)
+  - `LBT/standard` Sun and waves livery
+- Changes 2 schemes (the fields that differ):
+  - `DLH/standard-1988` 1988 livery (pre-2018): sources, types
+  - `DLH/star-alliance` Star Alliance (Lufthansa): sources, notes, types
+
+### Airframes
+
+- Tags 19 airframes. By airline:
+  - `ACA` Air Canada: tags 1 airframe (C-FIVR).
+  - `AUA` Austrian Airlines: tags 1 airframe (OE-LBZ).
+  - `DAH` Air Algérie: tags 1 airframe (TS-INK).
+  - `DLH` Lufthansa: tags 2 airframes (D-AIBI, D-AINJ).
+  - `EJU` EJU: tags 1 airframe (OE-LSP).
+  - `JBU` JetBlue: tags 13 airframes (N3241J, N3244J, N3247J, N3251J, N3255J, N3257J, N3258J, N3267J, N3269J, N3272J, N3275J, N3289J and 1 more).
+
+### Airlines and operators
+
+- Adds 1 airline: `LBT` Nouvelair.
+
+### Docs and tools
+
+- Changes `README.md`.
+
 ## 2027.01.01
 
 Compared with 2026.12.31. Totals: 526 schemes (506 drawn) from 264 airlines. 1859 tagged airframes. 89 shapes.

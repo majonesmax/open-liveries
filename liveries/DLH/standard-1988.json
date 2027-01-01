@@ -32,6 +32,18 @@
       "title": "Wikipedia: Lufthansa, corporate identity",
       "accessed": "2026-11-27",
       "note": "The 1988 livery; replaced in 2018 by a darker blue scheme without the yellow."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:D-AINJ_AIRCRAFT_Airbus_A320-271N_(1).jpg",
+      "title": "D-AINJ AIRCRAFT Airbus A320-271N (1).jpg (Sg1959, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "A320neo D-AINJ left side on approach, 2026-02: still in this scheme, with the gray belly. Fitted to shapes/A20N.json (doors pinned, camera 2° below) and probed: the belly's edge, the title's ends and the nose crane (the A20N entry)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:D-AINJ_AIRCRAFT_Airbus_A320-271N_(1a).jpg",
+      "title": "D-AINJ AIRCRAFT Airbus A320-271N (1a).jpg (Sg1959, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "D-AINJ left side, 2026-02-18: the same paint; the fin's disc, the gray engines."
     }
   ],
   "palette": {
@@ -195,5 +207,175 @@
     }
   ],
   "notes": "Dark colours (checked 2026-11-27 in sun): the fin, the titles and the nose crane are one blue, a navy that reads clearly blue in sunlit photos, lighter and bluer than the 2018 scheme's Lufthansa Blue (#05164D): set by eye from D-ABYK's photos (2025-01-23, 2025-06-21) at #13286E, between the sampled fin (#08144E in the shade of a below view, #3B4066 in haze); the registration is black (not drawn). Not drawn: the small Star Alliance star by the cockpit, the type and name under the forward windows, the registration letters at the fin's tip. The passenger jets had a gray belly in earlier years; D-ABYK's is white in the 2025 photos. The title's place is from a three-quarter photo (perspective): medium.",
-  "history": "Lufthansa's scheme from 1988 to 2018 (Otl Aicher's identity); most of the fleet is repainted in the 2018 scheme (DLH/standard), but some 747-8s still wear this one in 2025. Lufthansa Cargo's 777Fs wear its freighter version (GEC/standard-1988)."
+  "history": "Lufthansa's scheme from 1988 to 2018 (Otl Aicher's identity); most of the fleet is repainted in the 2018 scheme (DLH/standard), but some 747-8s still wear this one in 2025. Lufthansa Cargo's 777Fs wear its freighter version (GEC/standard-1988).",
+  "types": {
+    "A20N": {
+      "note": "Measured on A320neo D-AINJ (left side, 2026-02, fitted to the A20N shape). The narrowbodies still in this scheme carry the light gray belly the 747-8s don't: its edge level just under the windows' feet (y about -0.26) from the radome back to the wing, lower aft of the wing (-0.41 at x 0.66) and following the tail's upsweep to meet the belly line at x 0.94. 'Lufthansa' runs x 0.159 to 0.322 from just behind door 1, the nose crane sits under the cockpit windows. No 'lufthansa.com' on this side. The belly's edge is hidden by the engine and wing from x 0.27 to 0.6 and taken straight there.",
+      "confidence": "medium",
+      "sourceRefs": [
+        4,
+        5
+      ],
+      "palette": {
+        "belly": {
+          "hex": "#BEC3C8",
+          "name": "light gray belly",
+          "official": false
+        }
+      },
+      "fuselage": {
+        "areas": [
+          {
+            "name": "light gray belly: from under the radome level under the windows to the wing, lower aft of it and up with the tail to meet the belly line",
+            "color": "belly",
+            "smooth": true,
+            "points": [
+              [
+                0,
+                -0.5
+              ],
+              [
+                0.01,
+                -0.41
+              ],
+              [
+                0.025,
+                -0.3
+              ],
+              [
+                0.05,
+                -0.262
+              ],
+              [
+                0.1,
+                -0.262
+              ],
+              [
+                0.155,
+                -0.265
+              ],
+              [
+                0.2,
+                -0.264
+              ],
+              [
+                0.27,
+                -0.255
+              ],
+              [
+                0.45,
+                -0.31
+              ],
+              [
+                0.6,
+                -0.37
+              ],
+              [
+                0.66,
+                -0.41
+              ],
+              [
+                0.753,
+                -0.59
+              ],
+              [
+                0.845,
+                -0.725
+              ],
+              [
+                0.891,
+                -0.86
+              ],
+              [
+                0.937,
+                -1,
+                1
+              ],
+              [
+                0,
+                -1,
+                1
+              ]
+            ],
+            "confidence": "medium",
+            "sourceRefs": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "titles": [
+        {
+          "text": "Lufthansa",
+          "place": "fuselage",
+          "at": [
+            0.159,
+            0.32
+          ],
+          "height": 0.26,
+          "length": 0.163,
+          "color": "blue",
+          "style": "Helvetica Bold, Lufthansa blue, mixed case, over the forward windows from just behind door 1 to the ninth window.",
+          "confidence": "high",
+          "sourceRefs": [
+            4,
+            5
+          ],
+          "type": {
+            "official": "Helvetica (Lufthansa's pre-2018 typeface)",
+            "similar": [
+              "Helvetica Neue Bold",
+              "Arial Bold"
+            ],
+            "weight": 700,
+            "slantDeg": 0,
+            "width": "normal",
+            "strokes": "uniform",
+            "case": "mixed"
+          }
+        }
+      ],
+      "logos": [
+        {
+          "mark": "DLH/crane-disc",
+          "place": "fin",
+          "at": [
+            0.56,
+            0.48
+          ],
+          "height": 0.5,
+          "colors": [
+            "yellow",
+            "blue"
+          ],
+          "description": "The pre-2018 tail: a large yellow disc with the blue Lufthansa crane (wings raised in a V, neck forward) inside a thin blue ring.",
+          "reference": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg",
+          "confidence": "high",
+          "sourceRefs": [
+            4,
+            5
+          ]
+        },
+        {
+          "mark": "DLH/crane-ring",
+          "place": "fuselage",
+          "at": [
+            0.073,
+            -0.015
+          ],
+          "height": 0.25,
+          "colors": [
+            "blue"
+          ],
+          "description": "Small blue crane in a ring under the cockpit windows, ahead of door 1.",
+          "reference": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg",
+          "confidence": "high",
+          "sourceRefs": [
+            4
+          ]
+        }
+      ]
+    }
+  }
 }
