@@ -1,0 +1,289 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "TBZ",
+  "name": "Red ATA AIRLINES with tiled tail",
+  "kind": "standard",
+  "confidence": "low",
+  "from": "2023",
+  "drawnOn": "A320",
+  "description": "White fuselage with 'ATA AIRLINES' in red capitals over the forward windows and the flag of Iran just ahead of them, and the Persian name in gray over the windows behind the wing. Ahead of the fin a red band and a gray band run round the fuselage, and behind them the tail cone is covered in fine brown and red Persian tilework on white. White fin with ATA's red emblem (a simurgh's crested head and curling neck) in a thin red ring. Red engines with a bright lip, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:EP-TAD_@_IST,_2023-05-16.jpg",
+      "title": "EP-TAD @ IST, 2023-05-16.jpg (Colin Cooke Photo, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "EP-TAD (the flagged jet) right side from ahead and above at an İstanbul gate, 2023-05-16: too oblique to fit to the A320 shape, so the positions are counted off the window row (0.53 m a window) from the front door and the overwing exits, as shares of the A320's length. The fin's emblem traced off it, unsquashed so its ring is round."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Logo_text_ATA_Airlines_(Iran)_2025.png",
+      "title": "Logo text ATA Airlines (Iran) 2025.png (ATA Airlines (Iran), public domain)",
+      "accessed": "2027-01-01",
+      "note": "ATA's lettering: 'ATA AIRLINES' in red and هواپیمایی آتا in gray, as on EP-TAD (the marks TBZ/wordmark and TBZ/persian are traced from it)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:ATA_Airlines,_EP-TAB,_Airbus_A320-231_(31927385856).jpg",
+      "title": "ATA Airlines, EP-TAB, Airbus A320-231 (31927385856).jpg (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "EP-TAB, 2016-12-07: the earlier scheme (the blue and red 'ATAirlines' titles, the same red emblem on a white fin, red engines), for comparison; not this scheme."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "red": {
+      "hex": "#C8202F",
+      "official": false,
+      "name": "ATA red"
+    },
+    "gray": {
+      "hex": "#8E9196",
+      "official": false
+    },
+    "tile": {
+      "hex": "#E8D9D1",
+      "official": false,
+      "name": "the tilework as it reads from afar"
+    },
+    "flagGreen": {
+      "hex": "#239F40",
+      "official": true,
+      "name": "Iranian flag green"
+    },
+    "flagRed": {
+      "hex": "#DA0000",
+      "official": true,
+      "name": "Iranian flag red"
+    },
+    "wingGray": {
+      "hex": "#BEC3C9",
+      "official": false
+    },
+    "lip": {
+      "hex": "#D4D7DB",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "red band",
+        "color": "red",
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ],
+        "points": [
+          [
+            0.752,
+            -1
+          ],
+          [
+            0.775,
+            1
+          ],
+          [
+            0.8,
+            1
+          ],
+          [
+            0.777,
+            -1
+          ]
+        ]
+      },
+      {
+        "name": "gray band",
+        "color": "gray",
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ],
+        "points": [
+          [
+            0.777,
+            -1
+          ],
+          [
+            0.8,
+            1
+          ],
+          [
+            0.814,
+            1
+          ],
+          [
+            0.791,
+            -1
+          ]
+        ]
+      },
+      {
+        "name": "tilework tail",
+        "color": "tile",
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ],
+        "points": [
+          [
+            0.791,
+            -1
+          ],
+          [
+            0.814,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "low",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "rudder": "white",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "red",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "logos": [
+    {
+      "mark": "TBZ/emblem",
+      "place": "fin",
+      "at": [
+        0.5,
+        0.45
+      ],
+      "height": 0.6,
+      "colors": [
+        "red"
+      ],
+      "description": "ATA's red emblem in a thin red ring, big on the white fin.",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "IRB/flag-iran",
+      "place": "fuselage",
+      "at": [
+        0.177,
+        0.43
+      ],
+      "height": 0.2,
+      "colors": [
+        "flagGreen",
+        "white",
+        "flagRed"
+      ],
+      "description": "The flag of Iran just ahead of the title, over the windows.",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "ATA AIRLINES",
+      "mark": "TBZ/wordmark",
+      "place": "fuselage",
+      "at": [
+        0.197,
+        0.27
+      ],
+      "height": 0.3,
+      "length": 0.17,
+      "color": "red",
+      "style": "Red bold sans-serif capitals with ATA's own A (its crossbar a slash), over the forward windows.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Century Gothic Bold",
+          "Avant Garde Gothic Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "هواپیمایی آتا",
+      "mark": "TBZ/persian",
+      "place": "fuselage",
+      "at": [
+        0.6,
+        0.3
+      ],
+      "height": 0.3,
+      "length": 0.14,
+      "color": "gray",
+      "style": "The Persian name in ATA's gray geometric lettering over the windows behind the wing.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Vazirmatn Bold",
+          "Noto Sans Arabic Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    }
+  ],
+  "notes": "From one oblique photo of EP-TAD (May 2023) and ATA's own 2025 lettering. The photo is too far off side-on to fit to the shape, so the positions are counted along the window row and are rough (low). The tilework is drawn as one tone; its linework isn't. ATA's other jets may still wear the 2010s scheme (EP-TAB 2016, EP-TAC 2018): not drawn. The left side isn't in an open photo: taken to match over the same stretches. Not drawn: the registration.",
+  "history": "ATA Airlines (Aria Tour Airlines), an Iranian airline based in Tabriz since 2009, with A320s, 737s and MD-80s; this scheme with its new red wordmark since about 2023.",
+  "commonest": true
+}

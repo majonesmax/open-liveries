@@ -1,0 +1,277 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "MYU",
+  "name": "The way to go",
+  "kind": "standard",
+  "confidence": "low",
+  "drawnOn": "B733",
+  "description": "A blue freighter with an orange nose: the orange runs back past the cockpit to a white chevron pointing forward, with a second white chevron inside the orange ahead of it. 'MY INDO AIRLINES' in large white capitals along the blue over the wing and 'The way to go' in white italic under it. White fin with the blue and orange 'my' logo, white engines.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:PK-MYD_%40_Singapore_Changi.jpg",
+      "title": "PK-MYD @ Singapore Changi.jpg (SBS6577P, CC BY-SA 3.0)",
+      "accessed": "2027-01-01",
+      "note": "PK-MYD (737-300SF) right side taxiing at Changi, 2022-11-17: flipped nose-left, fitted to the B733 shape (nose, tail, fin tip, aft door) and probed: the orange nose and the two white chevrons, the titles' ends and heights, the fin's logo. The photo is soft, so the chevrons' edges are approximate."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:PK-MYI_%40_Singapore_Changi.jpg",
+      "title": "PK-MYI @ Singapore Changi.jpg (S5A-0043, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "PK-MYI (the 737-800BCF) right side parked at Changi, 2022: the same scheme on the 737-800 (blue body, orange nose with the white chevrons, white fin); its fin logo read off for the mark MYU/my (two blue strokes and two orange bows making 'my')."
+    }
+  ],
+  "palette": {
+    "blue": {
+      "hex": "#2D6FD2",
+      "official": false,
+      "name": "My Indo blue"
+    },
+    "orange": {
+      "hex": "#F07C2C",
+      "official": false,
+      "name": "My Indo orange"
+    },
+    "white": {
+      "hex": "#F2F3F5",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#C3C8CE",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "blue",
+    "areas": [
+      {
+        "name": "orange nose back to the aft chevron",
+        "color": "orange",
+        "points": [
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0.258,
+            1
+          ],
+          [
+            0.222,
+            0.17
+          ],
+          [
+            0.258,
+            -0.6
+          ],
+          [
+            0.258,
+            -1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "white chevron inside the orange, pointing forward",
+        "color": "white",
+        "points": [
+          [
+            0.168,
+            1
+          ],
+          [
+            0.222,
+            1
+          ],
+          [
+            0.187,
+            0.2
+          ],
+          [
+            0.222,
+            -0.6
+          ],
+          [
+            0.168,
+            -0.6
+          ],
+          [
+            0.132,
+            0.2
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "white chevron at the orange's aft edge",
+        "color": "white",
+        "points": [
+          [
+            0.258,
+            1
+          ],
+          [
+            0.315,
+            1
+          ],
+          [
+            0.277,
+            0.17
+          ],
+          [
+            0.315,
+            -0.6
+          ],
+          [
+            0.258,
+            -0.6
+          ],
+          [
+            0.222,
+            0.17
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "orange"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "fillet": "white",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "MYU/my",
+      "place": "fin",
+      "at": [
+        0.586,
+        0.45
+      ],
+      "height": 0.14,
+      "colors": [
+        "blue",
+        "orange"
+      ],
+      "description": "My Indo's logo: 'my' drawn as two tall blue forward-leaning strokes and two orange bows, with short blue strokes over the bows' tops, 'MY INDO AIRLINES' small under it (not drawn). Reads the same on both sides.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "MY INDO AIRLINES",
+      "place": "fuselage",
+      "at": [
+        0.317,
+        0.27
+      ],
+      "height": 0.25,
+      "length": 0.284,
+      "color": "white",
+      "style": "Large white sans capitals above the window line along the blue, from the chevrons to the wing's trailing edge.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Bold",
+          "Arial Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "The way to go",
+      "place": "fuselage",
+      "at": [
+        0.315,
+        -0.145
+      ],
+      "height": 0.19,
+      "length": 0.124,
+      "color": "white",
+      "style": "The slogan in white italic under the title's forward half.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Oblique",
+          "Arial Italic"
+        ],
+        "weight": 500,
+        "slantDeg": 10,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.55
+      }
+    }
+  ],
+  "notes": "Drawn on the 737-300SF, My Indo's main type (five of ten freighters per Wikipedia's fleet list, 2026); the one 737-800BCF (PK-MYI) wears the same design. MYU924 (Jakarta–Singapore) came with no registration or type, so which jet it was isn't known. Both photos are of the right side and from 2022, soft, and the nose is partly hidden, so the chevrons are approximate. Not drawn: the registration aft, the small Indonesian flag by the cockpit, the caption under the fin logo. Colors by eye.",
+  "history": "My Indo Airlines is an Indonesian cargo airline based at Jakarta Soekarno–Hatta, flying 737 freighters around Indonesia and to Singapore."
+}

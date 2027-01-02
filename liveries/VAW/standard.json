@@ -1,0 +1,157 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "VAW",
+  "name": "Fly2Sky white",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2024-08",
+  "drawnOn": "A321",
+  "description": "An all-white jet with the FLY2SKY wordmark below the windows just behind the front door: heavy slanted capitals, 'FLY' in dark navy, '2' in red and 'SKY' in sky blue, each letter with a thin white outline. 'SMILE & FLY' in navy capitals along the white cowlings. The fin, tailplane and fuselage otherwise bare white.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:LZ-FSI_@_TLL,_2025-04-07.jpg",
+      "title": "LZ-FSI @ TLL, 2025-04-07.jpg (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "LZ-FSI's right side, level, at Tallinn 2025-04-07: flipped nose-left and fitted to the A321 shape (nose, tail, fin tip, both doors, 1-5 px) and probed: the wordmark 5.99-12.24 m back, baseline y -0.125, capitals' tops y 0.10; 'SMILE & FLY' along the cowling."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:LZ-FSI_at_Łódź_Airport.jpg",
+      "title": "LZ-FSI at Łódź Airport.jpg (Jakub Pietrasiak, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "LZ-FSI's left side from above and ahead at Łódź, 2025-08-20: the same white jet and titles on the left side, the wordmark's letters close up (rectified onto the Tallinn photo's straight-on title box and traced for the mark VAW/wordmark), the cowling's 'SMILE & FLY'."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F2F3F5",
+      "official": false
+    },
+    "navy": {
+      "hex": "#13235B",
+      "official": false,
+      "name": "the wordmark's 'FLY' and the cowling lettering"
+    },
+    "red": {
+      "hex": "#B3262E",
+      "official": false,
+      "name": "the wordmark's '2'"
+    },
+    "sky": {
+      "hex": "#2F86C4",
+      "official": false,
+      "name": "the wordmark's 'SKY'"
+    },
+    "wingGray": {
+      "hex": "#C3C7CD",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "name": "bare metal inlet lip",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "white",
+    "under": "white"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [],
+  "titles": [
+    {
+      "text": "FLY2SKY",
+      "mark": "VAW/wordmark",
+      "place": "fuselage",
+      "at": [
+        0.135,
+        -0.125
+      ],
+      "height": 0.225,
+      "length": 0.14,
+      "color": "navy",
+      "style": "Fly2Sky's wordmark: heavy slanted squared capitals, 'FLY' dark navy, '2' red, 'SKY' sky blue, below the windows from just behind the front door. The mark carries its three colors; a renderer without it sets the text in navy.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Extended Black Italic",
+          "Microgramma Bold Extended"
+        ],
+        "weight": 900,
+        "slantDeg": 19,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "SMILE & FLY",
+      "place": "engines",
+      "at": [
+        0.08,
+        0.0
+      ],
+      "height": 0.42,
+      "length": 0.84,
+      "color": "navy",
+      "style": "Plain bold capitals in navy along the cowling's outboard side.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on LZ-FSI's right side (Tallinn, 2025-04-07) fitted to shapes/A321.json: the wordmark x 0.135-0.275, baseline y -0.125, capitals' tops y 0.10. The wordmark's letters are traced from the Łódź photo (2025-08-20), its title box warped onto the Tallinn one (four corners: F's foot and top, the last Y's top and foot), so the mark is as straight-on as Tallinn's. The cowling lettering is placed by eye (low). In 2026 Fly2Sky's website shows a new upright wordmark (with 'Powered by Avora Group'); no open photo shows it painted yet. Fly2Sky's A320 LZ-FSA was all white with no titles at Tallinn in 2023 (Commons, Anna Zvereva), so the titles may not be on every jet. Not drawn: LZ-FSI's wingtip fences are orange-yellow, left from Sunclass (a renderer draws sharklets on the A321, so they're left out here); the registration, the small ® after 'SKY', placards.",
+  "history": "Fly2Sky (VAW, 'Sofia Jet') is a Bulgarian ACMI operator of A320-family jets that fly for other airlines under their flight numbers. The A321 LZ-FSI (c/n 1960, ex-MyTravel, Thomas Cook Scandinavia and Sunclass) joined in August 2024 and from 9 December 2026 has flown for Moldova's new Polaris Airlines (PAP), seen at Munich as PAP742 on 2027-01-01."
+}

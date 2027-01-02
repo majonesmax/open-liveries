@@ -3,6 +3,51 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2027.01.01.5
+
+Compared with 2027.01.01.4. Totals: 568 schemes (548 drawn) from 298 airlines. 1975 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Adds 20 schemes:
+  - `AFL/standard` Silver and navy (2003)
+  - `CFG/wet-lease-red` Wet-lease tail stripes (Passion red)
+  - `CQH/standard` Ch.com
+  - `DKH/standard` Juneyao Air
+  - `EPA/standard` Rainbow bird
+  - `IBB/standard` Binter (E2 look)
+  - `IRM/standard` Green tail
+  - `JZR/standard` Blue diamonds (2018)
+  - `KMI/standard` K-Mile Asia (2019)
+  - `MYU/standard` The way to go
+  - `RLB/standard` Sun and family (2025)
+  - `ROT/standard` TAROM swallow tail
+  - `RWZ/standard` The red W (2019)
+  - `RWZ/uac-tu-214` UAC Tu-214 demonstrator
+  - `SBI/standard` Lime and green (2017)
+  - `SFJ/standard` Black
+  - `TBZ/standard` Red ATA AIRLINES with tiled tail
+  - `UBD/standard` White with titles
+  - `VAW/standard` Fly2Sky white
+  - `WCM/standard` WCA
+- Changes 1 scheme (the fields that differ):
+  - `ANA/standard` Triton Blue: sources, types
+
+### Airframes
+
+- Tags 3 airframes. By airline:
+  - `GPX` GP Aviation: tags 1 airframe (LZ-LAH).
+  - `PAP` Polaris Airlines: tags 1 airframe (LZ-FSI).
+  - `RWZ` Red Wings: tags 1 airframe (RA-64518).
+
+### Airlines and operators
+
+- Adds 22 airlines: `AFL` Aeroflot, `CQH` Spring Airlines, `DKH` Juneyao Air, `DNA` Dan Air, `EPA` Donghai Airlines, `FYC` Fly Cham, `GPX` GP Aviation, `IBB` Binter Canarias, `IRM` Mahan Air, `JZR` Jazeera Airways, `KMI` K-Mile Asia, `MYU` My Indo Airlines, `PAP` Polaris Airlines, `RLB` Sunlight Air, `ROT` TAROM, `RWZ` Red Wings, `SBI` S7 Airlines, `SFJ` StarFlyer, `TBZ` ATA Airlines, `UBD` UR Airlines, `VAW` Fly2Sky, `WCM` World Cargo Airlines.
+
+### Docs and tools
+
+- Changes `README.md`.
+
 ## 2027.01.01.4
 
 Compared with 2027.01.01.3. Totals: 548 schemes (528 drawn) from 276 airlines. 1972 tagged airframes. 89 shapes.

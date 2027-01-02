@@ -1,0 +1,337 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "RLB",
+  "name": "Sun and family (2025)",
+  "kind": "standard",
+  "confidence": "low",
+  "from": "2025-10",
+  "drawnOn": "AT76",
+  "description": "White forward fuselage with 'Sunlight' in large blue script and a small 'AIR' under it behind the cockpit. From just behind the wing the fuselage turns royal blue on a long diagonal from the crown down to the belly, and a white swoosh curves through the blue from the crown ahead of the fin down under the fin and out to a point by the tail cone. Blue fin with a big yellow Philippine sun, cut off by the leading edge, a family standing in its disc in the fin's blue. Philippine flag by the aft door. Blue nacelles.",
+  "sources": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/6507df2246905b20c408b2bc/c280eb19-708e-4ad4-9577-08ac5136dbbf/Image_SIDE+copy+%282%29.jpg",
+      "title": "Sunlight Air ATR 72-600 RP-C6388, side view (airline press photo, sunlightair.ph/2rnewplane)",
+      "accessed": "2027-01-01",
+      "note": "RP-C6388 right side at the paint shop, late 2025: flipped nose-left and fitted to the AT76 shape (nose, tail, fin tip, aft door; a close, wide-angle view, so the fin doesn't fit and is placed by eye) and probed: the blue tail's forward edge, the white swoosh through it, the 'Sunlight AIR' title, the flag. Measured only, nothing copied."
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/6507df2246905b20c408b2bc/d34f60cb-be21-4d74-81c4-bb631ed2a316/Image+%2810%29.jpeg",
+      "title": "Sunlight Air ATR 72-600 RP-C6388, tail close-up (airline press photo, sunlightair.ph/2rnewplane)",
+      "accessed": "2027-01-01",
+      "note": "The left side of the tail close: the blue fin with the yellow Philippine sun cut off by the leading edge, the family (two adults, a child between them) standing in the sun's disc, read off for the mark RLB/sun-family; the white swoosh, the Philippine flag aft."
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/6507df2246905b20c408b2bc/5b34075d-48f3-429e-8cc8-3b206b0c5eca/Image+%2813%29+-2.jpeg",
+      "title": "Sunlight Air ATR 72-600 RP-C6388, nose (airline press photo, sunlightair.ph/2rnewplane)",
+      "accessed": "2027-01-01",
+      "note": "The left side's nose: 'Sunlight' in blue script with 'AIR' under it behind the cockpit, white forward fuselage."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:New_Sunlight_Air_Logo.png",
+      "title": "New Sunlight Air Logo.png (Rynabrito2020, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "Sunlight Air's logo (2021): the eight-rayed sun whose rays, disc and proportions the mark RLB/sun-family takes; its family figures are arranged differently from the fin's, so the fin's were used."
+    },
+    {
+      "url": "https://www.sunlightair.ph/published-articles/article36-zf2yl-78f4a-t4cas-bhfkr-8t8xg-cr9te-7clff",
+      "title": "Sunlight Air expands fleet with new ATR 72-600 aircraft (Sunlight Air, 2025-10-25)",
+      "accessed": "2027-01-01",
+      "note": "The airline's release: its first ATR 72-600, RP-C6388, arrived at Clark on 2025-10-25."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "blue": {
+      "hex": "#1E48C8",
+      "official": false,
+      "name": "Sunlight blue"
+    },
+    "yellow": {
+      "hex": "#F2CF3A",
+      "official": false,
+      "name": "the sun's yellow"
+    },
+    "phBlue": {
+      "hex": "#0038A8",
+      "official": true
+    },
+    "phRed": {
+      "hex": "#CE1126",
+      "official": true
+    },
+    "phYellow": {
+      "hex": "#FCD116",
+      "official": true
+    },
+    "wingGray": {
+      "hex": "#C3C8CE",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "blue tail, from a long diagonal: the crown behind the wing down to the belly ahead of the aft door",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0.515,
+            1,
+            1
+          ],
+          [
+            0.5562,
+            0.4748
+          ],
+          [
+            0.6033,
+            0.1949
+          ],
+          [
+            0.6398,
+            -0.0721
+          ],
+          [
+            0.6695,
+            -0.3552
+          ],
+          [
+            0.6898,
+            -0.6869
+          ],
+          [
+            0.7,
+            -1,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "white swoosh through the blue, from the crown ahead of the fin curving down and aft to a point by the tail cone",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.6853,
+            1,
+            1
+          ],
+          [
+            0.7127,
+            1,
+            1
+          ],
+          [
+            0.7588,
+            0.4166
+          ],
+          [
+            0.79,
+            0.1738
+          ],
+          [
+            0.8221,
+            -0.0063
+          ],
+          [
+            0.8726,
+            -0.1329
+          ],
+          [
+            0.9222,
+            0.06,
+            1
+          ],
+          [
+            0.8713,
+            -0.283
+          ],
+          [
+            0.8194,
+            -0.2533
+          ],
+          [
+            0.7865,
+            -0.1013
+          ],
+          [
+            0.7546,
+            0.0887
+          ],
+          [
+            0.7242,
+            0.351
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      2
+    ]
+  },
+  "fin": {
+    "base": "blue",
+    "fillet": "blue",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "blue",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "logos": [
+    {
+      "mark": "RLB/sun-family",
+      "place": "fin",
+      "at": [
+        0.54,
+        0.38
+      ],
+      "height": 0.72,
+      "colors": [
+        "yellow"
+      ],
+      "description": "A big yellow Philippine sun on the blue fin, eight groups of three rays round a disc, cut off by the leading edge and the root; in the disc a family in the fin's blue, an adult with arms raised, a child and an adult with an arm out. Painted the same way round on both sides.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "mark": "PAL/ph-flag",
+      "place": "fuselage",
+      "at": [
+        0.7755,
+        0.386
+      ],
+      "height": 0.2,
+      "colors": [
+        "phBlue",
+        "phRed",
+        "white",
+        "phYellow"
+      ],
+      "description": "The Philippine flag aft, above the swoosh by the aft door, hoist forward.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "Sunlight",
+      "place": "fuselage",
+      "at": [
+        0.084,
+        -0.32
+      ],
+      "height": 0.6,
+      "length": 0.17,
+      "color": "blue",
+      "style": "Large blue connected brush script, the S tall, over the forward cabin from behind the cockpit.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Kaushan Script",
+          "Brush Script MT"
+        ],
+        "weight": 700,
+        "slantDeg": 8,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed",
+        "xHeight": 0.55
+      }
+    },
+    {
+      "text": "AIR",
+      "place": "fuselage",
+      "at": [
+        0.0764,
+        -0.72
+      ],
+      "height": 0.18,
+      "length": 0.03,
+      "color": "blue",
+      "style": "Small blue capitals under the script's forward end.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Sunlight Air's first ATR 72-600, RP-C6388 (flagged at Mactan-Cebu as RLB857), delivered late 2025 in this new look; its ATR 72-500s flew an earlier scheme (white with a blue wave and the sun on the fin). No Commons photo of RP-C6388 yet: measured off the airline's own press photos only (a close, wide-angle side view), so the tail's edges are low confidence and the fin art is placed by eye. Not drawn: the registration aft. Colors by eye.",
+  "history": "Sunlight Air (Sunlight Express Airways) is a small Philippine airline based at Clark, flying ATR turboprops to island resorts since 2019."
+}

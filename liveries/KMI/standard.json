@@ -1,0 +1,265 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "KMI",
+  "name": "K-Mile Asia (2019)",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2019",
+  "drawnOn": "B738",
+  "description": "White freighter with a deep blue tail: the blue starts on a straight diagonal from the belly just aft of the wing's trailing edge up to the crown ahead of the fin and covers the rest of the tail cone. The fin is the same blue with a large gold-yellow K, its stem cut off by the leading edge and its arms reaching the trailing edge. 'K-MILE' in blue heavy italic capitals above the forward fuselage with a small 'ASIA' in gold after it. Blue engines, winglets blue with a gold lower half.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HS-KMD_(27_3_2022)_(51993308764).jpg",
+      "title": "HS-KMD (27 3 2022) (51993308764).jpg (Kobe Leung, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "HS-KMD (a 737-800BCF) left side on approach to Hong Kong, 2022-03-27: fitted to the B738 shape (nose, tail, fin tip, forward door, crown and belly 10 m back; camera 13° below) and probed: the blue tail's diagonal edge, the K-MILE title's ends and heights, the fin's K (its corners read off the photo for the mark KMI/k)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HS-KMC_-_K-Mile_Air_-_Boeing_737-400(F)_-_MSN_29209_-_VGHS.jpg",
+      "title": "HS-KMC - K-Mile Air - Boeing 737-400(F) - MSN 29209 - VGHS.jpg (Md Shaifuzzaman Ayon, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "HS-KMC (737-400F) right side at Dhaka, 2024-05-30: the same scheme on the right: 'K-MILE ASIA' behind the cockpit reading normally, the blue tail, the K on the fin facing the same way, blue engines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Parked_aircrafts_at_CGK,_25_March_2026.jpg",
+      "title": "Parked aircrafts at CGK, 25 March 2026.jpg (Griff88, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "HS-KMB (737-400) parked at Jakarta, 2026-03-25: still in this scheme, right side."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HS-KMA_(4_Jan_2022).jpg",
+      "title": "HS-KMA (4 Jan 2022).jpg (Dltl2010, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "HS-KMA (737-400) left side climbing, 2022-01-04: the same scheme, blue engines."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#EEF0F1",
+      "official": false
+    },
+    "blue": {
+      "hex": "#2A3BAE",
+      "official": false,
+      "name": "K-Mile blue"
+    },
+    "gold": {
+      "hex": "#F0A32C",
+      "official": false,
+      "name": "the K's gold"
+    },
+    "wingGray": {
+      "hex": "#C3C8CE",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "blue tail: a straight diagonal from the belly behind the wing up to the crown ahead of the fin, the whole tail cone behind it",
+        "color": "blue",
+        "points": [
+          [
+            0.721,
+            -1
+          ],
+          [
+            0.7255,
+            -0.9082
+          ],
+          [
+            0.7478,
+            -0.4486
+          ],
+          [
+            0.7713,
+            -0.1417
+          ],
+          [
+            0.7948,
+            0.2436
+          ],
+          [
+            0.8171,
+            0.8556
+          ],
+          [
+            0.823,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "smooth": true,
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "fin": {
+    "base": "blue",
+    "fillet": "white",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "blue",
+    "inner": "blue",
+    "areas": [
+      {
+        "name": "gold lower half",
+        "color": "gold",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.45
+          ],
+          [
+            0,
+            0.35
+          ]
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "blue",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "KMI/k",
+      "place": "fin",
+      "at": [
+        0.367,
+        0.5
+      ],
+      "height": 0.47,
+      "colors": [
+        "gold"
+      ],
+      "description": "K-Mile's K: a broad gold K on the blue fin, its slanted stem running up parallel to the leading edge and cut off by it, a thin upper arm reaching the trailing edge and a broad leg down to the fin's lower third. Faces forward on both sides.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "K-MILE",
+      "place": "fuselage",
+      "at": [
+        0.158,
+        0.42
+      ],
+      "height": 0.3,
+      "length": 0.131,
+      "color": "blue",
+      "style": "Heavy italic blue capitals above the windows from just behind the forward cargo door, the hyphen a short bar.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Futura Extra Bold Oblique",
+          "Helvetica Black Oblique"
+        ],
+        "weight": 850,
+        "slantDeg": 12,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "ASIA",
+      "place": "fuselage",
+      "at": [
+        0.291,
+        0.44
+      ],
+      "height": 0.14,
+      "length": 0.034,
+      "color": "gold",
+      "style": "Small thin gold capitals right after K-MILE, on its baseline.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Futura Medium Oblique"
+        ],
+        "weight": 400,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on HS-KMD, K-Mile's first 737-800BCF, as flagged (HS-KMF is a later 737-800 with no Commons photo yet; the 737-400Fs wear the same design). The blue's edge is straight on the aircraft and is sampled here along the fuselage's curve. Not drawn: the registration and Thai flag by the aft door, the small Thai flag ahead of the title. Colors by eye.",
+  "history": "K-Mile Air (Thailand), trading as K-Mile Asia, flies freight for DHL and others out of Bangkok with 737-400 and 737-800 converted freighters and, since 2024, a 767-300F."
+}

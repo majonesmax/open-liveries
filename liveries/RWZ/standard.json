@@ -1,0 +1,321 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "RWZ",
+  "name": "The red W (2019)",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2019",
+  "drawnOn": "A321",
+  "description": "White fuselage with the big red W (two red wedges, a dark red halftone where they meet) across the windows behind the front door and 'flyredwings.com' over the windows (fly and .com in near-black, redwings in red). Behind the wing two gray bands, light then darker, slant up and back to the red that fills the tail cone and the fin, where REDWINGS runs up the fin in white with the W as a wing. Red sharklets, white engines, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Red_Wings,_VP-BER,_Airbus_A321-231_(49995876781).jpg",
+      "title": "Red Wings, VP-BER, Airbus A321-231 (49995876781).jpg (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "VP-BER left side on the runway, square on, 2020-06-29: fitted to the A321 shape (doors pinned, camera 4° below) and probed: the W, 'flyredwings.com', the two gray bands and the red tail's slanted edges, the fin's REDWINGS."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:RA-89195_Suckhoi_SSJ100_Red_Wings_Airlines_KZN_2024-07-19_2764.jpg",
+      "title": "RA-89195 Suckhoi SSJ100 Red Wings Airlines KZN 2024-07-19 2764.jpg (Mike1979 Russia, CC BY-SA 3.0)",
+      "accessed": "2027-01-01",
+      "note": "RA-89195, a Superjet 100, at Kazan 2024-07-19: the same look on the Superjet fleet (the W behind the cockpit, the red tail with REDWINGS up the fin)."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "red": {
+      "hex": "#D0202E",
+      "official": false,
+      "name": "Red Wings red"
+    },
+    "darkRed": {
+      "hex": "#8E1620",
+      "official": false
+    },
+    "lightGray": {
+      "hex": "#D3D3D5",
+      "official": false
+    },
+    "gray": {
+      "hex": "#A9A9AC",
+      "official": false
+    },
+    "ink": {
+      "hex": "#2A2A2E",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#BEC3C9",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "light gray band",
+        "color": "lightGray",
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ],
+        "points": [
+          [
+            0.681,
+            -1
+          ],
+          [
+            0.6877,
+            -0.6433
+          ],
+          [
+            0.7176,
+            -0.0955
+          ],
+          [
+            0.7608,
+            0.9556
+          ],
+          [
+            0.7625,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "name": "gray band",
+        "color": "gray",
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ],
+        "points": [
+          [
+            0.703,
+            -1
+          ],
+          [
+            0.7097,
+            -0.6487
+          ],
+          [
+            0.7387,
+            -0.1054
+          ],
+          [
+            0.7845,
+            0.9556
+          ],
+          [
+            0.7865,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "name": "red tail",
+        "color": "red",
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "points": [
+          [
+            0.737,
+            -1
+          ],
+          [
+            0.7431,
+            -0.7014
+          ],
+          [
+            0.7749,
+            -0.1428
+          ],
+          [
+            0.8215,
+            0.9556
+          ],
+          [
+            0.8235,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "fin": {
+    "base": "red",
+    "rudder": "red",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "red",
+    "inner": "red",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "logos": [
+    {
+      "mark": "RWZ/w",
+      "place": "fuselage",
+      "at": [
+        0.201,
+        0.058
+      ],
+      "height": 0.754,
+      "colors": [
+        "red",
+        "darkRed"
+      ],
+      "description": "The red W across the windows behind the front door: two wedges pointing down, the right one's inner edge in a dark red halftone.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "flyredwings.com",
+      "place": "fuselage",
+      "at": [
+        0.3291,
+        0.32
+      ],
+      "height": 0.2,
+      "length": 0.141,
+      "color": "ink",
+      "parts": [
+        {
+          "text": "fly",
+          "color": "ink"
+        },
+        {
+          "text": "redwings",
+          "color": "red"
+        },
+        {
+          "text": ".com",
+          "color": "ink"
+        }
+      ],
+      "style": "Lowercase rounded sans-serif over the windows ahead of the wing: 'fly' and '.com' near-black, 'redwings' red.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Century Gothic",
+          "Futura Medium"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      }
+    },
+    {
+      "text": "REDWINGS",
+      "place": "fin",
+      "at": [
+        0.24,
+        0.0
+      ],
+      "height": 0.22,
+      "length": 0.98,
+      "rotationDeg": 53,
+      "color": "white",
+      "style": "White bold capitals running up the fin from the root toward the tip, the W drawn as the wing mark.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Gotham Bold",
+          "Montserrat Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on VP-BER's left side (2020) fitted to the A321 shape; the Superjets wear it the same way (RA-89195, 2024). Red Wings' Tu-204s and Tu-214s mostly fly in older or inherited paint: RA-64518 is tagged to RWZ/uac-tu-214; others (the 2009 red-bellied scheme on RA-64050, RA-64043; RA-64039's blue and red; RA-64014's ex-Aeroflot silver) aren't drawn yet. The gray bands fade toward the crown on the photo; drawn solid. Not drawn: the registration, 'AIRBUS A321'.",
+  "history": "Red Wings, a Russian airline (Moscow Domodedovo, 2007), rebranded with the W in 2019.",
+  "commonest": true
+}

@@ -1,0 +1,239 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "EPA",
+  "name": "Rainbow bird",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "B738",
+  "description": "All white. The white fin carries Donghai's bird: a blue swallow-like bird low on the fin with a wing of long feathers fanning up behind it in rainbow bands, yellow at the top through orange, pink, magenta, purple and navy to blue. '東海航空' in very large dark teal calligraphy over the forward cabin, 'DONGHAI AIRLINES' after it above the windows (DONGHAI bold, AIRLINES light), and a small green 東海 seal behind the cockpit. White engines and winglets, each with a small bird.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:20261001_Boeing_737-83Z(WL)_of_Donghai_Airlines_(B-1590)_landing_at_CGO_01.jpg",
+      "title": "20261001 Boeing 737-83Z(WL) of Donghai Airlines (B-1590) landing at CGO 01.jpg (Windmemories, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "B-1590 left side rolling out at Zhengzhou, 2026-10-01: fitted to the B738 shape (nose, tail, fin tip, doors 1 and 4) and probed: the calligraphy title's ends and height, 'DONGHAI AIRLINES', the fin's bird."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B-1104%40TYN_(20241121122357).jpg",
+      "title": "B-1104@TYN (20241121122357).jpg (N509FZ, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "B-1104 left side landing at Taiyuan, 2024-11-21: the fin's bird at about 180 px across, traced for the mark EPA/bird."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Donghai_Airlines_B-1104_run_DZ6221(Shenzhen_Baoan_International_Airport_to_Qingyang_Airport)_22-10-2026.jpg",
+      "title": "Donghai Airlines B-1104 run DZ6221 (…) 22-10-2026.jpg (LN9267, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "B-1104 from below, 2026-10-22: white underneath, white engines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:20210903_B-1771_on_DZ6307_ZUH-CGO.jpg",
+      "title": "20210903 B-1771 on DZ6307 ZUH-CGO.jpg (Windmemories, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "B-1771 (the 737-800 flagged at Hong Kong) on approach, 2021-09-04: the same scheme, the bird on the engines and winglets."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "teal": {
+      "hex": "#2E5F78",
+      "official": false,
+      "name": "the titles' dark teal"
+    },
+    "wingGray": {
+      "hex": "#C3C8CE",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "confidence": "high",
+    "sourceRefs": [
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      2,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "EPA/bird",
+      "place": "fin",
+      "at": [
+        0.43,
+        0.44
+      ],
+      "height": 0.6,
+      "description": "Donghai's bird in its own colors (the mark's): a blue bird facing forward low on the fin, its wing a fan of eight long curved feathers sweeping up and aft, yellow, orange, pink, magenta, purple, navy, blue and cyan from the top down. Faces forward on both sides.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "mark": "EPA/bird",
+      "place": "engines",
+      "at": [
+        0.42,
+        0.1
+      ],
+      "height": 0.5,
+      "description": "The bird small on the cowling's side.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        3
+      ]
+    },
+    {
+      "mark": "EPA/bird",
+      "place": "winglets",
+      "at": [
+        0.5,
+        0.4
+      ],
+      "height": 0.3,
+      "description": "The bird small on the winglets.",
+      "confidence": "medium",
+      "sourceRefs": [
+        3
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "東海航空",
+      "place": "fuselage",
+      "at": [
+        0.179,
+        -0.247
+      ],
+      "height": 0.94,
+      "length": 0.235,
+      "color": "teal",
+      "style": "The Chinese name in traditional characters as very large dark teal brush calligraphy, from behind door 1 nearly to the wing, standing from below the window line to near the crown.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Xingkai SC Bold",
+          "STXingkai"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "DONGHAI",
+      "place": "fuselage",
+      "at": [
+        0.417,
+        0.3
+      ],
+      "height": 0.26,
+      "length": 0.11,
+      "color": "teal",
+      "style": "Bold geometric sans capitals above the windows after the calligraphy.",
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Bold",
+          "Futura Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "AIRLINES",
+      "place": "fuselage",
+      "at": [
+        0.532,
+        0.3
+      ],
+      "height": 0.26,
+      "length": 0.0915,
+      "color": "teal",
+      "style": "The same capitals in a light weight, after DONGHAI.",
+      "confidence": "high",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Futura Book"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on B-1590 (2026-10-01), fitted to the B738 shape. No recent Commons photo shows the right side, so its titles are assumed to sit over the same stretch. Not drawn: the small green 東海 seal with its caption behind the cockpit (about 0.11 along, a little above the windows), the registration, 'BOEING 737-800' by the aft door. Colors by eye.",
+  "history": "Donghai Airlines (東海航空) of Shenzhen flew freight first and has flown passengers with 737-800s since the mid-2010s."
+}

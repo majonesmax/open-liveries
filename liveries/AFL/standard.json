@@ -1,0 +1,694 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "AFL",
+  "name": "Silver and navy (2003)",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2003",
+  "drawnOn": "A321",
+  "description": "Silver fuselage over a navy belly that runs the whole length and sweeps up behind the wing to fill the tail cone under the fin, parted from the silver by a thin orange line. 'AEROFLOT' in big navy wide capitals over the forward windows with 'Russian Airlines' small beneath and the winged hammer and sickle, the SkyTeam badge by the cockpit and a small Russian flag under it. The navy fin carries a waving Russian flag (white, blue and red bands) that sweeps up from the root along the leading edge and steps up to the trailing edge. Navy engines with an orange ring behind the lip, orange sharklets, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:RA-73716_A321-211_Aeroflot_–_Russian_Airlines_SVO_2025-01-19_4284.jpg",
+      "title": "RA-73716 A321-211 Aeroflot – Russian Airlines SVO 2025-01-19 4284.jpg (Mike1979 Russia, CC BY-SA 3.0)",
+      "accessed": "2027-01-01",
+      "note": "RA-73716 (the flagged jet) right side, square on from the terminal at Sheremetyevo, 2025-01-19: flipped nose-left and fitted to the A321 shape (doors pinned, camera 9° above), then probed: the orange line and the navy belly's edge, the fin's flag wave, the titles, logos and flag."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Aeroflot,_RA-73720,_Airbus_A321-211_(52287925826).jpg",
+      "title": "Aeroflot, RA-73720, Airbus A321-211 (52287925826).jpg (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "RA-73720 right side from below, 2022-08-02: the navy belly the length of the fuselage under the orange line, the navy engines' orange ring behind the lip, the orange sharklets."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Aeroflot,_RA-73706,_Airbus_A321-211_(52288411930).jpg",
+      "title": "Aeroflot, RA-73706, Airbus A321-211 (52288411930).jpg (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "RA-73706 right side climbing, 2022-07-22: the same scheme."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Logo_of_Aeroflot_Russian_Airlines.svg",
+      "title": "Logo of Aeroflot Russian Airlines.svg (Oleg Shiryaev, CC0)",
+      "accessed": "2027-01-01",
+      "note": "The winged hammer and sickle as Aeroflot draws it (the mark AFL/wings is converted from it)."
+    }
+  ],
+  "palette": {
+    "silver": {
+      "hex": "#C4C8CD",
+      "official": false,
+      "name": "Aeroflot silver"
+    },
+    "navy": {
+      "hex": "#1C2F74",
+      "official": false,
+      "name": "Aeroflot navy"
+    },
+    "orange": {
+      "hex": "#F06A22",
+      "official": false,
+      "name": "Aeroflot orange"
+    },
+    "flagWhite": {
+      "hex": "#F4F5F6",
+      "official": false
+    },
+    "flagBlue": {
+      "hex": "#0039A6",
+      "official": true,
+      "name": "Russian flag blue"
+    },
+    "flagRed": {
+      "hex": "#D52B1E",
+      "official": true,
+      "name": "Russian flag red"
+    },
+    "wingGray": {
+      "hex": "#BEC3C9",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    },
+    "white": {
+      "hex": "#F4F5F6",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "silver",
+    "areas": [
+      {
+        "name": "orange line",
+        "color": "orange",
+        "smooth": true,
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "below": [
+          [
+            0.02,
+            -0.66
+          ],
+          [
+            0.05,
+            -0.575
+          ],
+          [
+            0.13,
+            -0.53
+          ],
+          [
+            0.27,
+            -0.535
+          ],
+          [
+            0.42,
+            -0.46
+          ],
+          [
+            0.5246,
+            -0.245
+          ],
+          [
+            0.5603,
+            -0.144
+          ],
+          [
+            0.6033,
+            -0.09
+          ],
+          [
+            0.6463,
+            -0.027
+          ],
+          [
+            0.6892,
+            0.033
+          ],
+          [
+            0.7323,
+            0.117
+          ],
+          [
+            0.761,
+            0.173
+          ],
+          [
+            0.7826,
+            0.25
+          ],
+          [
+            0.8007,
+            0.36
+          ],
+          [
+            0.8115,
+            0.475
+          ],
+          [
+            0.8203,
+            0.649
+          ],
+          [
+            0.828,
+            1.0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "navy belly and tail cone",
+        "color": "navy",
+        "smooth": true,
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ],
+        "below": [
+          [
+            0.03,
+            -0.72
+          ],
+          [
+            0.05,
+            -0.64
+          ],
+          [
+            0.13,
+            -0.6
+          ],
+          [
+            0.27,
+            -0.605
+          ],
+          [
+            0.42,
+            -0.53
+          ],
+          [
+            0.5246,
+            -0.31
+          ],
+          [
+            0.5602,
+            -0.205
+          ],
+          [
+            0.6033,
+            -0.15
+          ],
+          [
+            0.6463,
+            -0.088
+          ],
+          [
+            0.6891,
+            -0.023
+          ],
+          [
+            0.7323,
+            0.06
+          ],
+          [
+            0.761,
+            0.115
+          ],
+          [
+            0.7825,
+            0.189
+          ],
+          [
+            0.8007,
+            0.3
+          ],
+          [
+            0.8202,
+            0.554
+          ],
+          [
+            0.834,
+            1.0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    ],
+    "radome": {
+      "color": "silver"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "navy",
+    "rudder": "navy",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "flag wave, white",
+        "color": "flagWhite",
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ],
+        "points": [
+          [
+            0,
+            0.115
+          ],
+          [
+            0.0218,
+            0.1594
+          ],
+          [
+            0.134,
+            0.3928
+          ],
+          [
+            0.3583,
+            0.4946
+          ],
+          [
+            0.4409,
+            0.5478
+          ],
+          [
+            0.4997,
+            0.6378
+          ],
+          [
+            0.6928,
+            0.7177
+          ],
+          [
+            0.9467,
+            0.8135
+          ],
+          [
+            1.03,
+            0.84
+          ],
+          [
+            1.03,
+            0.7
+          ],
+          [
+            1.0045,
+            0.6876
+          ],
+          [
+            0.7605,
+            0.6232
+          ],
+          [
+            0.6144,
+            0.5593
+          ],
+          [
+            0.546,
+            0.4745
+          ],
+          [
+            0.4151,
+            0.4316
+          ],
+          [
+            0.1826,
+            0.3456
+          ],
+          [
+            0.0564,
+            0.1227
+          ],
+          [
+            0,
+            0.07
+          ]
+        ]
+      },
+      {
+        "name": "flag wave, blue",
+        "color": "flagBlue",
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ],
+        "points": [
+          [
+            0,
+            0.07
+          ],
+          [
+            0.0564,
+            0.1227
+          ],
+          [
+            0.1826,
+            0.3456
+          ],
+          [
+            0.4151,
+            0.4316
+          ],
+          [
+            0.546,
+            0.4745
+          ],
+          [
+            0.6144,
+            0.5593
+          ],
+          [
+            0.7605,
+            0.6232
+          ],
+          [
+            1.0045,
+            0.6876
+          ],
+          [
+            1.04,
+            0.695
+          ],
+          [
+            1.04,
+            0.605
+          ],
+          [
+            1.0339,
+            0.6036
+          ],
+          [
+            0.8493,
+            0.55
+          ],
+          [
+            0.6885,
+            0.5175
+          ],
+          [
+            0.6101,
+            0.4064
+          ],
+          [
+            0.4575,
+            0.3791
+          ],
+          [
+            0.2322,
+            0.2931
+          ],
+          [
+            0.0841,
+            0.0912
+          ],
+          [
+            0,
+            0.03
+          ]
+        ]
+      },
+      {
+        "name": "flag wave, red",
+        "color": "flagRed",
+        "smooth": true,
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ],
+        "points": [
+          [
+            0,
+            0.03
+          ],
+          [
+            0.0841,
+            0.0912
+          ],
+          [
+            0.2322,
+            0.2931
+          ],
+          [
+            0.4575,
+            0.3791
+          ],
+          [
+            0.6101,
+            0.4064
+          ],
+          [
+            0.6885,
+            0.5175
+          ],
+          [
+            0.8493,
+            0.55
+          ],
+          [
+            1.0339,
+            0.6036
+          ],
+          [
+            1.08,
+            0.61
+          ],
+          [
+            1.08,
+            0.465
+          ],
+          [
+            1.0715,
+            0.4671
+          ],
+          [
+            0.9408,
+            0.4348
+          ],
+          [
+            0.7942,
+            0.4023
+          ],
+          [
+            0.6856,
+            0.3173
+          ],
+          [
+            0.5247,
+            0.2846
+          ],
+          [
+            0.2862,
+            0.2301
+          ],
+          [
+            0.1149,
+            0.0544
+          ],
+          [
+            0.035,
+            0
+          ]
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "orange",
+    "inner": "orange",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "engines": {
+    "cowling": "navy",
+    "inletLip": "lip",
+    "areas": [
+      {
+        "name": "orange ring",
+        "color": "orange",
+        "points": [
+          [
+            0.02,
+            -1
+          ],
+          [
+            0.085,
+            -1
+          ],
+          [
+            0.085,
+            1
+          ],
+          [
+            0.02,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "AFL/wings",
+      "place": "fuselage",
+      "at": [
+        0.2504,
+        0.347
+      ],
+      "height": 0.12,
+      "colors": [
+        "navy"
+      ],
+      "description": "The winged hammer and sickle in navy, under the title's aft end.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        3
+      ],
+      "reference": "https://commons.wikimedia.org/wiki/File:Logo_of_Aeroflot_Russian_Airlines.svg"
+    },
+    {
+      "mark": "SKT/skyteam",
+      "place": "fuselage",
+      "at": [
+        0.0801,
+        0.2615
+      ],
+      "height": 0.243,
+      "colors": [
+        "navy"
+      ],
+      "description": "The SkyTeam badge in navy behind the cockpit windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "AFL/flag-russia",
+      "place": "fuselage",
+      "at": [
+        0.0617,
+        -0.012
+      ],
+      "height": 0.057,
+      "colors": [
+        "flagWhite",
+        "flagBlue",
+        "flagRed"
+      ],
+      "description": "A small Russian flag under the cockpit windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "AEROFLOT",
+      "place": "fuselage",
+      "at": [
+        0.1576,
+        0.4576
+      ],
+      "height": 0.11,
+      "length": 0.1087,
+      "color": "navy",
+      "style": "Navy wide capitals in Aeroflot's lettering over the forward windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Extended Black",
+          "Microgramma Bold Extended"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "Russian Airlines",
+      "place": "fuselage",
+      "at": [
+        0.1553,
+        0.3174
+      ],
+      "height": 0.056,
+      "length": 0.0536,
+      "color": "navy",
+      "style": "Small navy italic under the title's forward half.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Italic",
+          "Arial Italic"
+        ],
+        "weight": 400,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.72
+      }
+    }
+  ],
+  "notes": "Measured on RA-73716's right side (flipped), the jet the owner saw at İstanbul on 2027-01-01, fitted to the A321 shape. The left side isn't in an open photo here: taken to match over the same stretch. The SkyTeam badge is kept as photographed (Aeroflot's SkyTeam membership is suspended since 2022). Not drawn: the registration, 'AIRBUS A321', the jet's name under the cockpit. Colors by eye.",
+  "history": "Aeroflot's scheme since 2003, on its Airbuses, Boeings and Superjets.",
+  "commonest": true
+}

@@ -1,0 +1,414 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "WCM",
+  "name": "WCA",
+  "kind": "standard",
+  "confidence": "medium",
+  "drawnOn": "B738",
+  "description": "All white with a red fin and red engines. The fin's upper forward corner is blue, and below it a broad white band, a thin blue stripe and another white band curve down from the leading edge and sweep back up to the trailing edge near the tip, like the swoosh in the logo. On the forward fuselage the big WCA logo: heavy red italic W and C and an A of red below a blue and white swoosh, with 'WORLD CARGO AIRLINES' under it (WORLD CARGO blue, AIRLINES red) and a small Malaysian flag ahead. Red winglets with the blue and white swoosh at the top.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:World_Cargo_Airlines_Boeing_737-800BCF_9M-WCA_(51907653489).jpg",
+      "title": "World Cargo Airlines Boeing 737-800BCF 9M-WCA (51907653489).jpg (Melvin Loi, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "9M-WCA (the flagged 737-800BCF) left side taxiing at Macau, 2022-02-27: fitted to the B738 shape (nose, tail, fin tip, doors 1 and 4) and probed: the WCA logo's box (traced for the mark WCM/wca), the subtitle, the small Malaysian flag, the fin's blue and white bands."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kota_Kinabalu_31_December_2023_01.jpg",
+      "title": "Kota Kinabalu 31 December 2023 01.jpg (Pangalau, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "9M-WCA left side at Kota Kinabalu, 2023-12-31: the same scheme, the whole fin in view with its blue top and the white and blue stripes curving down and back up to the trailing edge."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:World_Cargo_Airlines_wordmark.svg",
+      "title": "World Cargo Airlines wordmark.svg (World Cargo Airlines, public domain)",
+      "accessed": "2027-01-01",
+      "note": "The airline's 'WORLD CARGO AIRLINES' wordmark: heavy rounded capitals, WORLD CARGO in blue and AIRLINES in red."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F2F3F5",
+      "official": false
+    },
+    "red": {
+      "hex": "#C4202E",
+      "official": false,
+      "name": "WCA red"
+    },
+    "blue": {
+      "hex": "#1F4FB0",
+      "official": false,
+      "name": "WCA blue"
+    },
+    "flagRed": {
+      "hex": "#CC0001",
+      "official": true
+    },
+    "flagBlue": {
+      "hex": "#010066",
+      "official": true
+    },
+    "flagYellow": {
+      "hex": "#FFCC00",
+      "official": true
+    },
+    "wingGray": {
+      "hex": "#C3C8CE",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "red",
+    "fillet": "red",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "white over the red: from the leading edge low, dipping and sweeping back up to the trailing edge",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            0.4,
+            1
+          ],
+          [
+            0.26,
+            0.375
+          ],
+          [
+            0.48,
+            0.37
+          ],
+          [
+            0.68,
+            0.375
+          ],
+          [
+            0.85,
+            0.41
+          ],
+          [
+            0.95,
+            0.48
+          ],
+          [
+            1,
+            0.56,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "thin blue stripe in the white",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            0.453,
+            1
+          ],
+          [
+            0.25,
+            0.433
+          ],
+          [
+            0.44,
+            0.431
+          ],
+          [
+            0.68,
+            0.442
+          ],
+          [
+            0.8,
+            0.514
+          ],
+          [
+            0.89,
+            0.643
+          ],
+          [
+            0.96,
+            0.82
+          ],
+          [
+            1,
+            0.9,
+            1
+          ],
+          [
+            1,
+            0.96,
+            1
+          ],
+          [
+            0.93,
+            1,
+            1
+          ],
+          [
+            0.92,
+            0.98
+          ],
+          [
+            0.88,
+            0.836
+          ],
+          [
+            0.82,
+            0.664
+          ],
+          [
+            0.745,
+            0.535
+          ],
+          [
+            0.62,
+            0.466
+          ],
+          [
+            0.41,
+            0.455
+          ],
+          [
+            0.21,
+            0.461
+          ],
+          [
+            0,
+            0.486,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "blue upper forward corner",
+        "color": "blue",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            0.565,
+            1
+          ],
+          [
+            0.165,
+            0.54
+          ],
+          [
+            0.34,
+            0.531
+          ],
+          [
+            0.49,
+            0.541
+          ],
+          [
+            0.58,
+            0.606
+          ],
+          [
+            0.6,
+            0.75
+          ],
+          [
+            0.56,
+            0.89
+          ],
+          [
+            0.5,
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "red",
+    "inner": "red",
+    "areas": [
+      {
+        "name": "blue and white swoosh at the top",
+        "color": "blue",
+        "points": [
+          [
+            0,
+            0.8
+          ],
+          [
+            1,
+            0.75
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "red",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "WCM/wca",
+      "place": "fuselage",
+      "at": [
+        0.258,
+        0.16
+      ],
+      "height": 0.515,
+      "colors": [
+        "red",
+        "blue"
+      ],
+      "description": "The WCA logo: a heavy red italic W and C and an A drawn as a red block with a blue swoosh and blue pinstripe curving over it, over the forward cabin from behind door 1. Reads the same on both sides.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "MXD/malaysia-flag",
+      "place": "fuselage",
+      "at": [
+        0.147,
+        0.41
+      ],
+      "height": 0.093,
+      "colors": [
+        "flagRed",
+        "white",
+        "flagBlue",
+        "flagYellow"
+      ],
+      "description": "A small Malaysian flag above the windows behind door 1, hoist forward.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "WORLD CARGO AIRLINES",
+      "place": "fuselage",
+      "at": [
+        0.203,
+        -0.19
+      ],
+      "height": 0.09,
+      "length": 0.112,
+      "color": "blue",
+      "parts": [
+        {
+          "text": "WORLD CARGO ",
+          "color": "blue"
+        },
+        {
+          "text": "AIRLINES",
+          "color": "red"
+        }
+      ],
+      "style": "The wordmark small under the WCA logo: heavy rounded capitals, WORLD CARGO in blue and AIRLINES in red.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Arial Rounded MT Bold",
+          "VAG Rounded Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 8,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on 9M-WCA, fitted to the B738 shape; the fin's bands from the same photo (its tip just cut off) and checked on the 2023 one, where the fit's fin sits a little forward of the real one, so the bands' shares were moved back by that much. No photo of the right side. Not drawn: the registration by the aft door. Colors by eye.",
+  "history": "World Cargo Airlines of Kuala Lumpur flies 737-800 converted freighters in Malaysia and around Asia."
+}

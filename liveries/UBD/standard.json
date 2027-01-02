@@ -1,0 +1,109 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "UBD",
+  "name": "White with titles",
+  "kind": "standard",
+  "confidence": "low",
+  "drawnOn": "B734",
+  "description": "An all-white 737 with 'UR AIRLINES' in blue wide capitals over the forward windows and a small gold wing emblem ahead of it, a gold emblem on the engine cowlings and the Iraqi flag by the aft door. Plain white fin, white engines, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:UR_Airlines,_YI-AQS,_Boeing_737-48E_(49569609128).jpg",
+      "title": "UR Airlines, YI-AQS, Boeing 737-48E (49569609128).jpg (Anna Zvereva, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "YI-AQS (the flagged jet) right side from below on approach, 2019-09-14: flipped nose-left and fitted to the B734 shape (doors pinned, camera 22° below) and probed for the title (its baseline set down onto the window row, where the photo shows it: the steep camera put it higher); the fin, engines and fuselage plain white."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "blue": {
+      "hex": "#1D56A8",
+      "official": false,
+      "name": "the title's blue"
+    },
+    "wingGray": {
+      "hex": "#BEC3C9",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "rudder": "white",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "logos": [],
+  "titles": [
+    {
+      "text": "UR AIRLINES",
+      "place": "fuselage",
+      "at": [
+        0.2046,
+        0.3
+      ],
+      "height": 0.27,
+      "length": 0.15,
+      "color": "blue",
+      "style": "Blue wide sans-serif capitals over the forward windows, behind the gold emblem.",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Extended Bold",
+          "Microgramma Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "From one photo: YI-AQS's right side (2019), flipped and fitted to the B734 shape. Not drawn: the small gold wing emblem ahead of the title and the gold emblem on the cowlings (too small in the only open photo to trace; no open logo file), the Iraqi flag and registration by the aft door. The left side isn't in an open photo: taken to match.",
+  "history": "UR Airlines (UD, callsign prefix UBD), a private Iraqi airline based in Baghdad since 2017, flying 737-400s and A320s to the Middle East. adsbdb names the UBD callsign 'United Airways' (Bangladesh), the code's earlier holder; the aircraft record for YI-AQS gives UR Airlines.",
+  "commonest": true
+}
