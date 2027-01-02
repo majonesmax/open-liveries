@@ -79,10 +79,15 @@ function bodyLandmarks(g, paint = false) {
 export function alongBody(from, to, paint = false) {
     const a = bodyLandmarks(from, paint);
     const b = bodyLandmarks(to, paint);
+    // On light singles the cockpit can end almost halfway down the body. For lettering
+    // split large shifts between the original share and the landmark. Paint still follows the glass.
+    const distantCockpits = !paint && Math.abs(from.share(from.shape.cockpit.to) - to.share(to.shape.cockpit.to)) > FAR;
     const pairs = a
         .flatMap((x, i) => {
         const y = b[i];
-        return x === undefined || y === undefined ? [] : [[x, y]];
+        if (x === undefined || y === undefined)
+            return [];
+        return [[x, distantCockpits && Math.abs(x - y) > FAR ? (x + y) / 2 : y]];
     })
         .sort((p, q) => p[0] - q[0]);
     return piecewise(increasing(pairs));

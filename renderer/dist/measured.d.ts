@@ -98,10 +98,12 @@ export interface MeasuredShape {
         trailing: Line;
         fillet?: Line;
         rudder?: Line;
+        lower?: Line;
     };
     /** On the fuselage, or on the fin (a T-tail). */
     stabilizer: Surface & {
         mount?: 'fuselage' | 'fin';
+        side?: Line;
     };
     wing: Surface;
     wingtip?: {

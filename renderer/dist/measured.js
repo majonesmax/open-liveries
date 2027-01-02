@@ -19,8 +19,8 @@ function valueAt(value, path) {
 /** What a shape file read from JSON lacks for drawing (schema/shape.schema.json checks the rest). */
 export function measuredShapeProblems(shape) {
     const problems = [];
-    const isLine = (value) => Array.isArray(value) &&
-        value.length >= 2 &&
+    const isLine = (value, minimum = 2) => Array.isArray(value) &&
+        value.length >= minimum &&
         value.every((p) => Array.isArray(p) && typeof p[0] === 'number' && typeof p[1] === 'number');
     const length = valueAt(shape, 'fuselage.length');
     if (typeof length !== 'number' || !(length > 0))
@@ -36,6 +36,14 @@ export function measuredShapeProblems(shape) {
     for (const path of lines) {
         if (!isLine(valueAt(shape, path)))
             problems.push(`${path} must be a list of at least two [a, b] points`);
+    }
+    for (const [path, minimum] of [
+        ['fin.lower', 2],
+        ['stabilizer.side', 3],
+    ]) {
+        const line = valueAt(shape, path);
+        if (line !== undefined && !isLine(line, minimum))
+            problems.push(`${path} must be a list of at least ${minimum} [x, z] points`);
     }
     const engines = valueAt(shape, 'engines');
     if (!Array.isArray(engines) || !engines.length)
@@ -384,12 +392,16 @@ function layoutFin(f) {
     const fillet = fin.fillet ?? [];
     const filletTop = fillet.length ? maxOf(fillet, 1) : -Infinity;
     const finOutlineMeters = [
-        fillet[0] ? [fillet[0][0], below] : [edgeX(finLeading, below), below],
         ...fillet,
         ...fin.leading.filter(([, z]) => z > filletTop),
         ...[...fin.trailing].reverse(),
-        [edgeX(finTrailing, below), below],
     ];
+    if (fin.lower)
+        finOutlineMeters.push(...fin.lower);
+    else {
+        finOutlineMeters.unshift([fillet[0]?.[0] ?? edgeX(finLeading, below), below]);
+        finOutlineMeters.push([edgeX(finTrailing, below), below]);
+    }
     // The crown under the fin: about its root on a type whose fin stands on the body, well below it where the fin
     // stands on a center engine or its S-duct's fairing (the 727's, the DC-10's, the L-1011's).
     let footZ = finRoot;
@@ -489,7 +501,7 @@ function layoutSurfaces(f) {
         wingSide: surfaceSide(wing, wingZ),
         wingRootSide: surfaceSide(wingRoot, wingZ),
         fairingsSide: (wing.fairings ?? []).map(fairingSide),
-        stabilizerSide: surfaceSide(stabilizer, stabZ),
+        stabilizerSide: stabilizer.side?.map(f.toSide) ?? surfaceSide(stabilizer, stabZ),
         ...(winglet ? { winglet } : {}),
         ...(wingletLower ? { wingletLower } : {}),
     };

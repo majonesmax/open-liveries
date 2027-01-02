@@ -222,6 +222,10 @@
           "description": "Side view: [x, z] of a dorsal fillet's curve, from where it leaves the crown to where it meets the leading edge. Not part of the fin's space.",
           "$ref": "#/$defs/line"
         },
+        "lower": {
+          "description": "Exposed lower outline [x, z] from the trailing edge's foot forward into the body, instead of extending the fin down inside it.",
+          "$ref": "#/$defs/line"
+        },
         "rudder": {
           "description": "Side view: [x, z] of the rudder's hinge line, root to tip; the rudder is aft of it.",
           "$ref": "#/$defs/line"
@@ -249,6 +253,11 @@
         "z": {
           "description": "Front view: [y, z] of the surface's middle, root to tip.",
           "$ref": "#/$defs/line"
+        },
+        "side": {
+          "description": "Measured side silhouette [x, z] around the tailplane, instead of projecting its plan edges.",
+          "$ref": "#/$defs/line",
+          "minItems": 3
         },
         "mount": {
           "description": "What it sits on: the fuselage (the default), or the fin (a T-tail: the 717, CRJ, MD-80), its root at the fin's side and its height there on the fin, high above the fuselage.",

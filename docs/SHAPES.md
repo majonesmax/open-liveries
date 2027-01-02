@@ -402,6 +402,11 @@ coarse to count them. They run 9 windows, the door, 15, a gap, 2 (Korean Air's a
 line and a dorsal `fillet`'s curve where there is one. The leading edge's root is where its straight run, carried
 down, meets the crown. The fillet ahead of it isn't part of the fin's space.
 
+**Exposed tail outlines.** On the Archer III the rudder extends behind the body. `fin.lower` continues from
+the trailing edge's foot forward into the body as [x, z], replacing the usual hidden extension. `stabilizer.side`
+is a polygon of [x, z] points around the stabilator as seen from the side. Without it the renderer projects the
+plan edges at their front-view heights as before.
+
 **Wing and tailplane** (`wing`, `stabilizer`). From above, `leading` and `trailing` edges as [y, x] from the root
 (at the fuselage's side) to the tip. From the front, `z` is the surface's middle height along the span, as [y, z].
 Seen from the side, a surface is the band between its edges at their heights. The wing stops where a wingtip
