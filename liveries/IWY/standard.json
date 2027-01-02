@@ -1,0 +1,654 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "IWY",
+  "name": "interCaribbean",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2023",
+  "drawnOn": "AT76",
+  "description": "White over a navy belly that runs from under the nose to the wing's trailing edge, with a light blue band along its top, a white pinstripe between, rising gently forward to the nose and tapering out aft to the belly; a white streak runs inside the blue aft. On the tail a light blue swoosh falls from the crown just ahead of the fin to the tail cone, and everything above and behind it, the tail cone, dorsal fin and fin, is sunny yellow. The fin carries interCaribbean's waves as broad level stripes dipping at the leading edge: magenta, green, light blue and navy from the top, yellow between. 'interCaribbean' over the forward windows, 'inter' light blue and 'Caribbean' navy; 'INTERCARIBBEAN.COM' small over the aft windows. White nacelles, their undersides blue.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:VQ-THW_@_BGI,_2024-10-12.jpg",
+      "title": "VQ-THW @ BGI, 2024-10-12.jpg (Colin Cooke Photo, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "VQ-THW (ATR 72-500, interCaribbean's first) right side taxiing at Barbados, 2024-10-12, level: flipped nose-left and fitted to the AT76 shape (nose, tail, fin tip, crown and belly 10 m back; within 16 px) and probed: the navy's and light blue's top edges, the tail swoosh and the yellow, the fin's stripes at two chords, the titles' ends and heights. Colors sampled in sunlight."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:VQ-TVG_@_ANU,_2025-01-25.jpg",
+      "title": "VQ-TVG @ ANU, 2025-01-25.jpg (Colin Cooke Photo, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "An interCaribbean EMB-120 at Antigua, 2025-01-25, from below: the same scheme on the other type (navy belly, yellow striped tail)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:InterCaribbean_Airways_Logo.svg",
+      "title": "InterCaribbean Airways Logo.svg (public domain)",
+      "accessed": "2027-01-01",
+      "note": "The wordmark and waves and their colors: the marks IWY/wordmark and IWY/waves."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F4",
+      "official": false
+    },
+    "navy": {
+      "hex": "#151398",
+      "official": true,
+      "name": "the logo's navy (the belly reads darker, #0A1050, in shadow)"
+    },
+    "belly": {
+      "hex": "#0E1A6E",
+      "official": false,
+      "name": "the belly's navy in the photo"
+    },
+    "lightBlue": {
+      "hex": "#0398F9",
+      "official": true,
+      "name": "the logo's light blue"
+    },
+    "yellow": {
+      "hex": "#F9C93A",
+      "official": false
+    },
+    "magenta": {
+      "hex": "#E40098",
+      "official": true
+    },
+    "green": {
+      "hex": "#8CD701",
+      "official": true
+    },
+    "nacelleBlue": {
+      "hex": "#1A4C9A",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#C3C7CD",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "light blue band over the belly, nose to the belly behind the wing",
+        "color": "lightBlue",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            -0.06,
+            1
+          ],
+          [
+            0.017,
+            -0.048
+          ],
+          [
+            0.114,
+            -0.116
+          ],
+          [
+            0.206,
+            -0.053
+          ],
+          [
+            0.388,
+            -0.008
+          ],
+          [
+            0.571,
+            -0.001
+          ],
+          [
+            0.753,
+            -0.125
+          ],
+          [
+            0.845,
+            -0.399
+          ],
+          [
+            0.89,
+            -0.813
+          ],
+          [
+            0.9,
+            -1.0,
+            1
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "white pinstripe along the navy's top",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            -0.3,
+            1
+          ],
+          [
+            0.0108,
+            -0.283
+          ],
+          [
+            0.114,
+            -0.174
+          ],
+          [
+            0.206,
+            -0.122
+          ],
+          [
+            0.388,
+            -0.095
+          ],
+          [
+            0.571,
+            -0.2
+          ],
+          [
+            0.723,
+            -0.45
+          ],
+          [
+            0.81,
+            -1.0,
+            1
+          ],
+          [
+            0.8,
+            -1.0,
+            1
+          ],
+          [
+            0.723,
+            -0.489
+          ],
+          [
+            0.571,
+            -0.237
+          ],
+          [
+            0.388,
+            -0.13
+          ],
+          [
+            0.206,
+            -0.157
+          ],
+          [
+            0.114,
+            -0.209
+          ],
+          [
+            0.0108,
+            -0.318
+          ],
+          [
+            0,
+            -0.335,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "navy belly from under the nose to behind the wing",
+        "color": "belly",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            -0.335,
+            1
+          ],
+          [
+            0.0108,
+            -0.318
+          ],
+          [
+            0.114,
+            -0.209
+          ],
+          [
+            0.206,
+            -0.157
+          ],
+          [
+            0.388,
+            -0.13
+          ],
+          [
+            0.571,
+            -0.237
+          ],
+          [
+            0.723,
+            -0.489
+          ],
+          [
+            0.8,
+            -1.0,
+            1
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "white streak inside the light blue aft",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.6,
+            -0.01,
+            1
+          ],
+          [
+            0.632,
+            -0.014
+          ],
+          [
+            0.753,
+            -0.176
+          ],
+          [
+            0.875,
+            -0.77
+          ],
+          [
+            0.88,
+            -1.0,
+            1
+          ],
+          [
+            0.875,
+            -1.0
+          ],
+          [
+            0.753,
+            -0.236
+          ],
+          [
+            0.632,
+            -0.046
+          ],
+          [
+            0.6,
+            -0.03,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "light blue swoosh falling from the crown ahead of the fin to the tail cone",
+        "color": "lightBlue",
+        "smooth": true,
+        "points": [
+          [
+            0.795,
+            1.0,
+            1
+          ],
+          [
+            0.805,
+            0.8
+          ],
+          [
+            0.875,
+            0.585
+          ],
+          [
+            0.936,
+            0.335
+          ],
+          [
+            0.991,
+            -0.036
+          ],
+          [
+            1,
+            -0.1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1
+          ],
+          [
+            0.988,
+            -1.0,
+            1
+          ],
+          [
+            0.948,
+            -0.156
+          ],
+          [
+            0.8875,
+            0.178
+          ],
+          [
+            0.84,
+            0.5
+          ],
+          [
+            0.79,
+            1.0,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "yellow tail above and behind the swoosh",
+        "color": "yellow",
+        "smooth": true,
+        "points": [
+          [
+            0.8,
+            1.0,
+            1
+          ],
+          [
+            0.805,
+            0.8
+          ],
+          [
+            0.875,
+            0.585
+          ],
+          [
+            0.936,
+            0.335
+          ],
+          [
+            0.991,
+            -0.036
+          ],
+          [
+            1,
+            -0.1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "yellow",
+    "fillet": "yellow",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "magenta wave, top",
+        "color": "magenta",
+        "points": [
+          [
+            -0.05,
+            0.47600000000000003
+          ],
+          [
+            1.05,
+            0.536
+          ],
+          [
+            1.05,
+            0.638
+          ],
+          [
+            -0.05,
+            0.5780000000000001
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "green wave",
+        "color": "green",
+        "points": [
+          [
+            -0.05,
+            0.303
+          ],
+          [
+            1.05,
+            0.363
+          ],
+          [
+            1.05,
+            0.446
+          ],
+          [
+            -0.05,
+            0.386
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "light blue wave",
+        "color": "lightBlue",
+        "points": [
+          [
+            -0.05,
+            0.152
+          ],
+          [
+            1.05,
+            0.212
+          ],
+          [
+            1.05,
+            0.283
+          ],
+          [
+            -0.05,
+            0.22299999999999998
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "navy wave, lowest",
+        "color": "navy",
+        "points": [
+          [
+            -0.05,
+            0.015
+          ],
+          [
+            1.05,
+            0.075
+          ],
+          [
+            1.05,
+            0.142
+          ],
+          [
+            -0.05,
+            0.08199999999999999
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "white",
+    "under": "white"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "white",
+    "areas": [
+      {
+        "name": "blue underside",
+        "color": "nacelleBlue",
+        "points": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            -0.3
+          ],
+          [
+            0,
+            -0.3
+          ]
+        ]
+      }
+    ],
+    "confidence": "low",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "logos": [],
+  "titles": [
+    {
+      "text": "interCaribbean",
+      "mark": "IWY/wordmark",
+      "place": "fuselage",
+      "at": [
+        0.142,
+        0.41
+      ],
+      "height": 0.37,
+      "length": 0.269,
+      "color": "navy",
+      "parts": [
+        {
+          "text": "inter",
+          "color": "lightBlue"
+        },
+        {
+          "text": "Caribbean",
+          "color": "navy"
+        }
+      ],
+      "style": "interCaribbean's wordmark: rounded bold geometric letters, 'inter' light blue and 'Caribbean' navy, over the forward windows.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Nunito ExtraBold",
+          "Quicksand Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed",
+        "xHeight": 0.74
+      }
+    },
+    {
+      "text": "INTERCARIBBEAN.COM",
+      "place": "fuselage",
+      "at": [
+        0.65,
+        0.45
+      ],
+      "height": 0.09,
+      "length": 0.103,
+      "color": "lightBlue",
+      "style": "Small spaced light blue capitals over the aft windows.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Futura Medium"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on VQ-THW's right side (2024-10-12, flipped): the only open side-on photo of one of its ATR 72s. The left side is drawn mirrored. The fin's stripes are the logo's waves painted broad and near level, drawn as straight bands dipping a little at the leading edge; their wave shape at the ends is approximate. Not drawn: the Caribbean tourism script logo under the title, the registration aft, the small name under the cockpit. VQ-TVS, the ATR 72-500 flagged on 2027-01-01 (IWY233 Providenciales-Santo Domingo), has no open photo; it's given this default, as interCaribbean's ATRs are painted alike so far. AT75 is drawn on the AT76 (ATR 72-600) shape, whose types include it. Colors from the logo file where it has them, else by eye.",
+  "history": "interCaribbean Airways (formerly Air Turks & Caicos) of Providenciales flies EMB-120s, ERJs and, since August 2023, ATR 72-500s around the Caribbean in this blue and yellow."
+}

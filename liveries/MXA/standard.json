@@ -1,0 +1,295 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "MXA",
+  "name": "Mexicana (2023)",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2025",
+  "drawnOn": "E295",
+  "description": "White, with 'mexicana' in big dark navy lowercase over the forward windows from behind the forward door, a small Mexican flag after it. From a slanted line just ahead of the aft door the rest of the fuselage and the fin are green, and a gold eagle's wing, a fan of feathers split by white lines, straddles that line above the wing's trailing edge. On the fin, the gold eagle-head M of the old Mexicana with 'mexicana' small in gold under it. Green engines with the gold wing on each side, a silver inlet lip.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Embraer_E195-E2_XA-MXB_de_Mexicana_en_pista_del_AIFA.jpg",
+      "title": "Embraer E195-E2 XA-MXB de Mexicana en pista del AIFA.jpg (ProtoplasmaKid, CC BY 4.0)",
+      "accessed": "2027-01-01",
+      "note": "XA-MXB (the jet flagged over Mexico City on 2027-01-01) right side taxiing at Felipe Ángeles, 2025-12-16, level: flipped nose-left and fitted to the E295 shape (nose, tail, fin tip, fin root, both doors; within 13 px) and probed: the green's front edge, the wing mark's box, the title's ends and heights, the flag, the fin's M and lettering (read against the photo's own fin edges too)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Embraer_E195-E2_-_Mexicana_-_XA-MXB_-_01.jpg",
+      "title": "Embraer E195-E2 - Mexicana - XA-MXB - 01.jpg (Oleg Yunakov, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "XA-MXB's left side at the gate, 2025-12-28, from above and ahead in sunlight: the same layout on the left, the wing mark and fin M as on the right, colors sampled (too quartered to fit well)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Embraer_E195-E2_de_Mexicana_XA-MXE.jpg",
+      "title": "Embraer E195-E2 de Mexicana XA-MXE.jpg (ProtoplasmaKid, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "XA-MXE close from the left, 2026-02-10: the title's letter shapes (upright, not the logo's slant)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:AEM_Mexicana_de_Aviación_logo.svg",
+      "title": "AEM Mexicana de Aviación logo.svg (Secretariat of National Defense, public domain)",
+      "accessed": "2027-01-01",
+      "note": "The eagle-head M and wordmark: the mark MXA/eagle-m."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F2F3F3",
+      "official": false
+    },
+    "green": {
+      "hex": "#2E8A52",
+      "official": false,
+      "name": "Mexicana green, by eye in sunlight"
+    },
+    "gold": {
+      "hex": "#A88C55",
+      "official": false,
+      "name": "the wing and M's gold"
+    },
+    "navy": {
+      "hex": "#14202E",
+      "official": false,
+      "name": "the title's dark navy"
+    },
+    "wingGray": {
+      "hex": "#C3C7CD",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "green aft fuselage from a straight slanted line just ahead of the aft door",
+        "color": "green",
+        "points": [
+          [
+            0.715,
+            1.0
+          ],
+          [
+            0.722,
+            0.805
+          ],
+          [
+            0.733,
+            0.348
+          ],
+          [
+            0.743,
+            0.046
+          ],
+          [
+            0.754,
+            -0.255
+          ],
+          [
+            0.764,
+            -0.67
+          ],
+          [
+            0.772,
+            -1.0
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "green",
+    "fillet": "green",
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "green",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "MXA/feather-wing",
+      "place": "fuselage",
+      "at": [
+        0.703,
+        -0.065
+      ],
+      "height": 1.05,
+      "colors": [
+        "gold"
+      ],
+      "description": "A gold eagle's wing, its long top edge level and a fan of feathers split by white lines spreading down and forward, across the green's front edge above the wing's trailing edge.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "MXA/eagle-m",
+      "place": "fin",
+      "at": [
+        0.42,
+        0.48
+      ],
+      "height": 0.32,
+      "colors": [
+        "gold"
+      ],
+      "description": "The gold eagle-head M (the Aztec eagle's head rising from the M's left leg), reading the same on both sides.",
+      "reference": "https://commons.wikimedia.org/wiki/File:AEM_Mexicana_de_Aviaci%C3%B3n_logo.svg",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "mark": "AMX/mexico-flag",
+      "place": "fuselage",
+      "at": [
+        0.401,
+        0.52
+      ],
+      "height": 0.21,
+      "colors": [
+        "#006847",
+        "white",
+        "#CE1126"
+      ],
+      "description": "A small Mexican flag after the title.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "MXA/feather-wing",
+      "place": "engines",
+      "at": [
+        0.5,
+        0.05
+      ],
+      "height": 0.55,
+      "colors": [
+        "gold"
+      ],
+      "description": "The gold wing on each side of the green cowling.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "mexicana",
+      "place": "fuselage",
+      "at": [
+        0.154,
+        0.293
+      ],
+      "height": 0.34,
+      "length": 0.215,
+      "color": "navy",
+      "style": "Mexicana's lowercase wordmark set upright: squared, extended letters with rounded corners, the e open, in dark navy over the windows. Height is its x-height.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Extended Bold",
+          "Microgramma Bold Extended"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 1.0
+      }
+    },
+    {
+      "text": "mexicana",
+      "place": "fin",
+      "at": [
+        0.24,
+        0.233
+      ],
+      "height": 0.075,
+      "length": 0.64,
+      "color": "gold",
+      "style": "The wordmark small in gold under the M, reading the same on both sides.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Extended Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 1.0
+      }
+    }
+  ],
+  "notes": "Measured on XA-MXB's right side (2025-12-16, flipped), checked on its left side (2025-12-28, from above) and on XA-MXC and XA-MXE: all E195-E2s so far wear it the same. The green's front is a straight slanted line, not a curve. The wing mark and the fin's M are drawn as marks (MXA/feather-wing, MXA/eagle-m); the wing reads forward on both sides. The fuselage title is drawn as text: no typeface matches the wordmark exactly but it's upright on the aircraft, unlike the logo file. Not drawn: the registration on the aft fuselage, small cabin markings. Colors by eye.",
+  "history": "The Mexican state's airline (Aerolínea del Estado Mexicano) took the name and eagle-head M of the old Mexicana, which collapsed in 2010, and began flying from Felipe Ángeles in December 2023. Its own E195-E2s arrived from 2025 in this green and gold."
+}

@@ -1,0 +1,439 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "DTA",
+  "name": "Angola Airlines (2023 look)",
+  "kind": "standard",
+  "confidence": "low",
+  "from": "2023",
+  "drawnOn": "B789",
+  "description": "White, with 'ANGOLA AIRLINES' in huge dark charcoal capitals from behind the forward door to over the wing, the windows through them. The aft fuselage is TAAG's red-orange: its front edge a screen of small triangles that slants from the fin's root down and forward to the belly under the wing's trailing edge, fading into the white. The fin is the same orange with a thin white leading edge and a screen of amber triangles over its front half, and the palanca negra (the giant sable antelope's head) in a double ring, huge and dark, across its rear half. A small Angolan flag by the registration over the aft windows. Light gray engines with the red palanca ring and 'TAAG' on each side.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_787_Dreamliner_da_TAAG_Angola.jpg",
+      "title": "Boeing 787 Dreamliner da TAAG Angola.jpg (Alexandro Dias, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "D2-TEQ itself, left side from below and ahead on approach, 2025-08-27: fitted to the B789 shape (nose, tail, fin tip, fin root, doors 1 and 4; within 21 px, 2° below) and probed: the title's ends and heights, the orange's solid front and the triangle screen's forward edge at four heights, the palanca ring's middle and size in fin space, the flag. A quartering view, so the fit is loose toward the tail; colors sampled off it. A '50 anos' independence badge behind the cockpit (2025)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:TAAG_2023_wordmark.svg",
+      "title": "TAAG 2023 wordmark.svg (public domain)",
+      "accessed": "2027-01-01",
+      "note": "The slanted TAAG wordmark and its orange, #FF3C00: the mark DTA/taag-wordmark."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:TAAG_Angola_Airlines_Logo.svg",
+      "title": "TAAG Angola Airlines Logo.svg (CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "The palanca in its double ring beside the wordmark: the mark DTA/palanca."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg",
+      "title": "Flag of Angola.svg (public domain)",
+      "accessed": "2027-01-01",
+      "note": "The flag's proportions and colors: DTA/angola-flag."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#EEEFEE",
+      "official": false
+    },
+    "orange": {
+      "hex": "#FF3C00",
+      "official": true,
+      "name": "TAAG orange, from the 2023 wordmark file"
+    },
+    "screen": {
+      "hex": "#F79A7E",
+      "official": false,
+      "name": "the triangle screen's tone from a distance, orange on white"
+    },
+    "amber": {
+      "hex": "#F7A21B",
+      "official": false,
+      "name": "the fin's amber triangles"
+    },
+    "charcoal": {
+      "hex": "#3A3640",
+      "official": false,
+      "name": "the title's and palanca's dark, sampled in sunlight"
+    },
+    "red": {
+      "hex": "#E8392A",
+      "official": false,
+      "name": "the engines' red logo"
+    },
+    "cowl": {
+      "hex": "#D4D8D9",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#C4C9CE",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "triangle screen at the orange's front, fading into the white",
+        "color": "screen",
+        "smooth": true,
+        "points": [
+          [
+            0.82,
+            1.0,
+            1
+          ],
+          [
+            0.77,
+            0.6
+          ],
+          [
+            0.725,
+            0.235
+          ],
+          [
+            0.64,
+            -0.316
+          ],
+          [
+            0.59,
+            -1.0,
+            1
+          ],
+          [
+            0.681,
+            -1.0,
+            1
+          ],
+          [
+            0.714,
+            -0.548
+          ],
+          [
+            0.763,
+            -0.18
+          ],
+          [
+            0.808,
+            0.195
+          ],
+          [
+            0.8317,
+            0.66
+          ],
+          [
+            0.835,
+            1.0,
+            1
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.708,
+            0.0
+          ],
+          "to": [
+            0.716,
+            -0.259
+          ],
+          "stops": [
+            [
+              0,
+              "white"
+            ],
+            [
+              0.5,
+              "screen"
+            ],
+            [
+              1,
+              "orange"
+            ]
+          ]
+        },
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "solid orange aft fuselage, from the fin's root down and forward to the belly",
+        "color": "orange",
+        "smooth": true,
+        "points": [
+          [
+            0.835,
+            1.0,
+            1
+          ],
+          [
+            0.8317,
+            0.66
+          ],
+          [
+            0.808,
+            0.195
+          ],
+          [
+            0.763,
+            -0.18
+          ],
+          [
+            0.714,
+            -0.548
+          ],
+          [
+            0.681,
+            -1.0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "low",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "fin": {
+    "base": "orange",
+    "fillet": "orange",
+    "mirrored": true,
+    "areas": [
+      {
+        "name": "amber triangle screen over the fin's front half, fading aft into the orange",
+        "color": "amber",
+        "points": [
+          [
+            -0.05,
+            -0.05
+          ],
+          [
+            0.6,
+            -0.05
+          ],
+          [
+            0.4,
+            1.05
+          ],
+          [
+            -0.05,
+            1.05
+          ]
+        ],
+        "gradient": {
+          "from": [
+            0.05,
+            0.5
+          ],
+          "to": [
+            0.5,
+            0.5
+          ],
+          "stops": [
+            [
+              0,
+              "amber"
+            ],
+            [
+              1,
+              "orange"
+            ]
+          ]
+        },
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      },
+      {
+        "name": "thin white leading edge",
+        "color": "white",
+        "points": [
+          [
+            -0.05,
+            -0.05
+          ],
+          [
+            0.04,
+            -0.05
+          ],
+          [
+            0.03,
+            1.05
+          ],
+          [
+            -0.05,
+            1.05
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "confidence": "low",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "engines": {
+    "cowling": "cowl",
+    "inletLip": "lip",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "logos": [
+    {
+      "mark": "DTA/palanca",
+      "place": "fin",
+      "at": [
+        0.68,
+        0.375
+      ],
+      "height": 0.52,
+      "colors": [
+        "charcoal"
+      ],
+      "description": "The palanca negra's head in a double ring, huge and dark charcoal across the fin's rear half, facing forward.",
+      "reference": "https://commons.wikimedia.org/wiki/File:TAAG_Angola_Airlines_Logo.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "DTA/angola-flag",
+      "place": "fuselage",
+      "at": [
+        0.742,
+        0.45
+      ],
+      "height": 0.08,
+      "colors": [
+        "#CC092F",
+        "#000000",
+        "#FFCB00"
+      ],
+      "description": "A small Angolan flag ahead of the registration, over the aft windows.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        3
+      ]
+    },
+    {
+      "mark": "DTA/palanca",
+      "place": "engines",
+      "at": [
+        0.42,
+        0.0
+      ],
+      "height": 0.34,
+      "colors": [
+        "red"
+      ],
+      "description": "The palanca ring in red on the cowling's side, ahead of 'TAAG'.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "ANGOLA AIRLINES",
+      "place": "fuselage",
+      "at": [
+        0.151,
+        0.0
+      ],
+      "height": 0.55,
+      "length": 0.374,
+      "color": "charcoal",
+      "style": "Huge dark charcoal capitals, geometric with rounded bowls and a flat-topped A, from behind the forward door to over the wing; the windows show through.",
+      "confidence": "low",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Futura Medium",
+          "Century Gothic Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "TAAG",
+      "mark": "DTA/taag-wordmark",
+      "place": "engines",
+      "at": [
+        0.55,
+        -0.12
+      ],
+      "height": 0.26,
+      "length": 0.32,
+      "color": "red",
+      "style": "TAAG's slanted wordmark in red on the cowling, after the palanca ring.",
+      "confidence": "low",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Bold Italic"
+        ],
+        "weight": 700,
+        "slantDeg": 12,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on the one open photo of a TAAG 787 in this look, D2-TEQ (the jet flagged over Rio on 2027-01-01, DTA747 Luanda-São Paulo), 2025-08-27, a quartering view from below: low throughout. The triangle screens are drawn as gradients (COORDINATES.md › Gradients), not triangle by triangle. Not drawn: the '50 anos Independência Nacional de Angola' badge behind the cockpit (TAAG's 2025 anniversary mark), 'BOEING 787-9' and the registration by the aft door, lettering under the belly (mirrored 'ANGOLA' is seen between the engines; the rest is hidden). The right side isn't in any open photo: drawn mirrored. TAAG's older 787s and 777s may still wear the earlier red-and-white palanca scheme; none is drawn here. Colors sampled off the photo in sunlight except the wordmark's orange.",
+  "history": "TAAG unveiled this look, 'Angola Airlines' titles with the palanca negra in a new ring, with its 2023 rebrand and its new 787-9s and A220s."
+}

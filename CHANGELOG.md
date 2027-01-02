@@ -3,6 +3,34 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2027.01.02
+
+Compared with 2027.01.01.5. Totals: 572 schemes (552 drawn) from 304 airlines. 1976 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Adds 4 schemes:
+  - `DTA/standard` Angola Airlines (2023 look)
+  - `IWY/standard` interCaribbean
+  - `MXA/standard` Mexicana (2023)
+  - `RPB/standard` Wingo
+- Changes 1 scheme (the fields that differ):
+  - `JAT/standard` Standard livery: sources, notes, types
+
+### Airframes
+
+- Tags 1 airframe. By airline:
+  - `AMX` Aeroméxico: tags 1 airframe (XA-AMA).
+
+### Airlines and operators
+
+- Adds 6 airlines: `DTA` TAAG Angola Airlines, `EFY` Clic, `IWY` interCaribbean Airways, `JEC` JetSMART Colombia, `MXA` Mexicana, `RPB` Wingo.
+- Adds 1 operator: `JEC` wears `JAT/standard`.
+
+### Docs and tools
+
+- Changes `README.md`.
+
 ## 2027.01.01.5
 
 Compared with 2027.01.01.4. Totals: 568 schemes (548 drawn) from 298 airlines. 1975 tagged airframes. 89 shapes.

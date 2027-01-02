@@ -1,0 +1,354 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "RPB",
+  "name": "Wingo",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2016-12",
+  "drawnOn": "B738",
+  "description": "All white with 'wingo' in big rounded purple lowercase across the forward windows, ending ahead of the wing. From the fin's root the aft fuselage's underside is purple, its front edge falling from the crown just ahead of the fin down past the aft windows and forward under the wing to the belly. 'wingo.com' small in purple over the last windows ahead of it. The fin is purple with Wingo's huge white W across it, its left arm reaching the leading edge, and the dorsal fillet ahead of the fin white; a small Colombian flag at the fin tip. Another small flag behind the cockpit with 'Operado por Aero República' under it. Purple engines with 'wingo.com' in white, purple winglets.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HP-1714CMP_-_Boeing_737-8V3_-_Wingo_(Aero_Republica)_-_Guatemala_City_La_Aurora_-_MGGT_Guatemala_19.jpg",
+      "title": "HP-1714CMP - Boeing 737-8V3 - Wingo (Aero Republica) - Guatemala City La Aurora - MGGT Guatemala 19.jpg (Gobierno de Guatemala, public domain)",
+      "accessed": "2027-01-01",
+      "note": "HP-1714CMP left side taxiing at Guatemala City, 2025-10-27, level: fitted to the B738 shape (nose, tail, fin tip, fin root, both doors; doors within 40 px: a close camera) and probed: the purple's front edge, 'wingo' and 'wingo.com', the flag and the operator line; the W's middle and height probed in fin space."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HP-1714CMP_-_Boeing_737-8V3_-_Wingo_(Aero_Republica)_-_Guatemala_City_La_Aurora_-_MGGT_Guatemala_12.jpg",
+      "title": "HP-1714CMP - Boeing 737-8V3 - Wingo (Aero Republica) - Guatemala City La Aurora - MGGT Guatemala 12.jpg (Gobierno de Guatemala, public domain)",
+      "accessed": "2027-01-01",
+      "note": "The right side at the gate, 2025-10-27: the same titles reading forward, the flag and 'Operado por Aero República' behind the cockpit, the purple engines with white 'wingo.com'."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HP-1714CMP_-_Boeing_737-8V3_-_Wingo_(Aero_Republica)_-_Guatemala_City_La_Aurora_-_MGGT_Guatemala.jpg",
+      "title": "HP-1714CMP - Boeing 737-8V3 - Wingo (Aero Republica) - Guatemala City La Aurora - MGGT Guatemala.jpg (Gobierno de Guatemala, public domain)",
+      "accessed": "2027-01-01",
+      "note": "Close on the forward fuselage, 2025-10-27: the wordmark's letter shapes."
+    },
+    {
+      "url": "https://api.adsbdb.com/v0/aircraft/HP-1532CMP",
+      "title": "adsbdb: HP-1532CMP and HP-1711CMP",
+      "accessed": "2027-01-01",
+      "note": "Both 737-8V3s registered to Wingo (operator code RPB), mode S 0C202B and 0C204F; flown 2027-01-01 as RPB7226 Bogotá-Cartagena and RPB7281 to Bogotá."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Wingo_logo_2016.svg",
+      "title": "Wingo logo 2016.svg (public domain, PD-shape)",
+      "accessed": "2027-01-01",
+      "note": "Wingo's wordmark and W: the marks RPB/wordmark and RPB/w, checked against the painted fin and title."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "purple": {
+      "hex": "#4B2FA6",
+      "official": false,
+      "name": "Wingo purple, by eye in overcast light"
+    },
+    "wingGray": {
+      "hex": "#C2C6CC",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false,
+      "name": "bare inlet lip"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "purple underside of the aft fuselage, falling from the crown ahead of the fin to the belly under the wing",
+        "color": "purple",
+        "smooth": true,
+        "points": [
+          [
+            0.84,
+            1.0,
+            1
+          ],
+          [
+            0.836,
+            0.62
+          ],
+          [
+            0.831,
+            0.365
+          ],
+          [
+            0.821,
+            0.048
+          ],
+          [
+            0.79,
+            -0.2
+          ],
+          [
+            0.766,
+            -0.306
+          ],
+          [
+            0.7505,
+            -0.44
+          ],
+          [
+            0.7065,
+            -0.547
+          ],
+          [
+            0.68,
+            -0.75
+          ],
+          [
+            0.668,
+            -1.0,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "fin": {
+    "base": "purple",
+    "fillet": "white",
+    "mirrored": true,
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "purple",
+    "inner": "purple",
+    "confidence": "medium",
+    "sourceRefs": [
+      0
+    ]
+  },
+  "engines": {
+    "cowling": "purple",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "RPB/w",
+      "place": "fin",
+      "at": [
+        0.55,
+        0.31
+      ],
+      "height": 0.55,
+      "colors": [
+        "white"
+      ],
+      "description": "Wingo's W, huge and white across the purple fin, its left arm's top reaching the leading edge and its foot nearly at the root.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        4
+      ],
+      "reference": "https://commons.wikimedia.org/wiki/File:Wingo_logo_2016.svg"
+    },
+    {
+      "mark": "LAE/colombia-flag",
+      "place": "fin",
+      "at": [
+        0.4,
+        0.945
+      ],
+      "height": 0.04,
+      "colors": [
+        "#FCD116",
+        "#003893",
+        "#CE1126"
+      ],
+      "description": "A small Colombian flag at the fin tip.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "LAE/colombia-flag",
+      "place": "fuselage",
+      "at": [
+        0.09,
+        -0.07
+      ],
+      "height": 0.13,
+      "colors": [
+        "#FCD116",
+        "#003893",
+        "#CE1126"
+      ],
+      "description": "A small Colombian flag behind the cockpit windows, 'COLOMBIA' in tiny letters under it.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "wingo",
+      "mark": "RPB/wordmark",
+      "place": "fuselage",
+      "at": [
+        0.2385,
+        -0.135
+      ],
+      "height": 0.54,
+      "length": 0.171,
+      "color": "purple",
+      "style": "Wingo's wordmark: rounded heavy geometric lowercase in purple across the forward windows (they show through), the g's tail dropping below. Height is its x-height.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "type": {
+        "similar": [
+          "Quicksand Bold",
+          "Nunito ExtraBold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 1.0
+      }
+    },
+    {
+      "text": "wingo.com",
+      "place": "fuselage",
+      "at": [
+        0.769,
+        0.144
+      ],
+      "height": 0.16,
+      "length": 0.05,
+      "color": "purple",
+      "style": "Small rounded lowercase in purple over the last windows, just ahead of the purple.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ],
+      "type": {
+        "similar": [
+          "Quicksand Bold",
+          "Nunito Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 1.0
+      }
+    },
+    {
+      "text": "Operado por Aero República",
+      "place": "fuselage",
+      "at": [
+        0.0565,
+        -0.38
+      ],
+      "height": 0.06,
+      "length": 0.064,
+      "color": "#4A4F57",
+      "style": "A small gray line under the forward flag: the operating airline.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Quicksand",
+          "Nunito"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "wingo.com",
+      "place": "engines",
+      "at": [
+        0.2,
+        -0.05
+      ],
+      "height": 0.2,
+      "length": 0.55,
+      "color": "white",
+      "style": "White rounded lowercase along the purple cowling.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Quicksand Bold",
+          "Nunito Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 1.0
+      }
+    }
+  ],
+  "notes": "Measured on HP-1714CMP (737-800, left side, 2025-10-27), the right side checked on the same day's gate photos: all public-domain photos by the Guatemalan government. The W is drawn as a mark (RPB/w) over the fin's purple. The white ahead of the fin's purple, under the W's left arm, is the dorsal fillet: on the fitted photo the purple starts at the shape's leading edge. The wordmark is drawn as a mark (RPB/wordmark); `height` is its x-height. Not drawn: the small registration and 'COLOMBIA' under the flag, a small roundel ahead of the forward door. HP-1532CMP and HP-1711CMP, the jets flagged at Bogotá 2027-01-01, have no open photo since their Copa days (2009-2016); adsbdb and hexdb register both to Wingo, and RPB flies only Wingo jets now (HP-1714CMP, ex-Copa, is in Wingo paint by 2025), so they're given this default, not tagged. Colors by eye.",
+  "history": "AeroRepública, Copa's Colombian subsidiary, flew as Copa Airlines Colombia in Copa's globe scheme and launched the low-cost Wingo brand in December 2016. It now flies only as Wingo, in this purple and white, and keeps AeroRepública's ICAO code RPB, which is why trackers still call its flights 'AeroRepublica'."
+}
