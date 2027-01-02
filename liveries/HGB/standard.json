@@ -1,0 +1,204 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "HGB",
+  "name": "GBA teal tail (2022)",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2022-07",
+  "drawnOn": "B738",
+  "description": "All-white fuselage with the Chinese name '大灣區' in large blue characters behind the front door and 'GREATER BAY AIRLINES' in blue wide capitals above the windows from there to over the wing. A teal fin and dorsal fillet with 'GBA' in huge white capitals running up it parallel to the leading edge. Teal winglets, white engines, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Greater_Bay_Airlines_737-83Z_(B-KJF_61269_5592)_(54728852374).jpg",
+      "title": "Greater Bay Airlines 737-83Z (B-KJF 61269 5592) (54728852374).jpg (contri, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "B-KJF right side taxiing, 2025-08-18: flipped nose-left, fitted to the B738 shape (doors pinned, camera 6° above) and probed: both titles' ends and heights, the fin's 'GBA' (its line, angle and letter height)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Greater_Bay_Airlines_B-KJC_run_HB356(Hong_Kong_International_Airport_to_Japan_Yonago_Airport)_27-10-2024.jpg",
+      "title": "Greater Bay Airlines B-KJC run HB356 (…) 27-10-2024.jpg (LN9267, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "B-KJC right side on the runway at Hong Kong, 2024-10-27: the same scheme, the teal winglets and white engines."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B-KJD_(20_Sep_2023).jpg",
+      "title": "B-KJD (20 Sep 2023).jpg (Dltl2010, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "B-KJD right side climbing, 2023-09-20: the flagged jet in this scheme before its special (liveries/HGB/greater-bay-area.json)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Greater_Bay_Airlines_B-KJD_run_HB704(Hong_Kong_International_Airport_to_Taiwan_Taipei_Taoyuan_International_Airport)_18-06-2025(2).jpg",
+      "title": "Greater Bay Airlines B-KJD run HB704 (…) 18-06-2025(2).jpg (LN9267, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "B-KJD left side, 2025-06-18: the left side's titles (大灣區 ahead of GREATER BAY AIRLINES, as on the right) and the fin's 'GBA' reading up toward the tip."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "teal": {
+      "hex": "#27A8BC",
+      "official": false,
+      "name": "GBA teal (fin and winglets)"
+    },
+    "blue": {
+      "hex": "#1F5E8C",
+      "official": false,
+      "name": "the titles' blue"
+    },
+    "wingGray": {
+      "hex": "#C3C8CE",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2
+    ]
+  },
+  "fin": {
+    "base": "teal",
+    "fillet": "teal",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "teal",
+    "inner": "teal",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [],
+  "titles": [
+    {
+      "text": "GREATER BAY AIRLINES",
+      "place": "fuselage",
+      "at": [
+        0.3494,
+        0.3887
+      ],
+      "height": 0.356,
+      "length": 0.3044,
+      "color": "blue",
+      "style": "Blue wide square-shouldered capitals above the windows, from behind the Chinese name to over the wing.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Extended Bold",
+          "Microgramma Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 10,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "大灣區",
+      "place": "fuselage",
+      "at": [
+        0.1694,
+        -0.027
+      ],
+      "height": 0.72,
+      "length": 0.16,
+      "color": "blue",
+      "style": "'Greater Bay Area' in large blue characters drawn in even, slightly rounded strokes, standing across the window row behind the front door; reads nose to tail on both sides.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Noto Sans TC Bold",
+          "PingFang TC Semibold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "GBA",
+      "place": "fin",
+      "at": [
+        0.617,
+        0.089
+      ],
+      "height": 0.195,
+      "length": 1.11,
+      "rotationDeg": 54,
+      "color": "white",
+      "style": "Huge white wide capitals running up the fin parallel to its leading edge, reading up toward the tip on the left side.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Extended Bold",
+          "Microgramma Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 10,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on B-KJF (right side flipped, 2025-08-18) fitted to the B738 shape. Not drawn: the registration by the aft door. Colors by eye from overcast photos.",
+  "history": "Greater Bay Airlines (HB) is a Hong Kong airline that began flying in July 2022 with Boeing 737-800s, the 737 MAX following."
+}

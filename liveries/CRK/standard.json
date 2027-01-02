@@ -1,0 +1,685 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "CRK",
+  "name": "Swirl (2006)",
+  "kind": "standard",
+  "confidence": "medium",
+  "from": "2006",
+  "drawnOn": "A321",
+  "description": "All-white forward fuselage. A thin red band rises from low behind the front door, runs over the window row mid-cabin and sweeps up to the crown ahead of the fin, the whole tail behind it red. A gold band runs under it, a white pinstripe between, thickening aft and running down to the belly ahead of the tail, and a second gold swoosh branches off it to sweep up to the crown. The red fin carries Hong Kong Airlines' gold swirl (a cloud curl of sweeping strokes, outlined in orange). The red bauhinia ahead of the Chinese name behind the front door, 'HONGKONG AIRLINES' in red over the wing. Red sharklets with the swirl, white engines, gray wings.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A321-231_%E2%80%98B-LPW%E2%80%99_Hong_Kong_Airlines_(55505568017).jpg",
+      "title": "Airbus A321-231 ‘B-LPW’ Hong Kong Airlines (55505568017).jpg (Alan Wilson, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "B-LPW right side on the runway at Taoyuan, 2026-03-16: flipped nose-left, fitted to the A321 shape (doors pinned, camera 1° above) and probed: the red band's and gold bands' edges, the titles' ends and heights, the bauhinia, the fin's swirl (traced for the mark CRK/swirl)."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B-LPX_(28_Jan_2025).jpg",
+      "title": "B-LPX (28 Jan 2025).jpg (Dltl2010, CC0)",
+      "accessed": "2027-01-01",
+      "note": "B-LPX (the A321 flagged at Taoyuan) right side climbing out, 2025-01-28: the same scheme, the Chinese title reading toward the nose and the bauhinia ahead of it, the swirl on the sharklets."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Airlines_B-LPP_run_HX767(Hong_Kong_International_Airport_to_Thailand_Bangkok_Suvarnabhumi_Airport)_18-06-2025.jpg",
+      "title": "Hong Kong Airlines B-LPP run HX767 (…) 18-06-2025.jpg (LN9267, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "B-LPP (the A320 flagged at Taoyuan) left side climbing, 2025-06-18: the same scheme on the A320, the bands' shares of the length as on the A321."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B-LPW_(22_Jun_2025).jpg",
+      "title": "B-LPW (22 Jun 2025).jpg (Dltl2010, CC0)",
+      "accessed": "2027-01-01",
+      "note": "B-LPW left side close up from the stairs, 2025-06-22: the left side's '香港航空' reading nose to tail behind the bauhinia, 'HONGKONG AIRLINES' over the wing, the red band over the window row, the white pinstripe between the red and the gold."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Airlines_B-LPP_22-10-2020.jpg",
+      "title": "Hong Kong Airlines B-LPP 22-10-2020.jpg (LN9267, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "B-LPP right side parked at Hong Kong, 2020-10-22: the right side's titles and the fin."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "red": {
+      "hex": "#C9252C",
+      "official": false,
+      "name": "Hong Kong Airlines red"
+    },
+    "gold": {
+      "hex": "#F0A935",
+      "official": false,
+      "name": "the bands' gold"
+    },
+    "yellow": {
+      "hex": "#F6CE42",
+      "official": false,
+      "name": "the swirl's yellow"
+    },
+    "orange": {
+      "hex": "#E58F2C",
+      "official": false,
+      "name": "the swirl's outline"
+    },
+    "wingGray": {
+      "hex": "#C3C8CE",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "red: a thin band rising from low behind the front door, over the window row from the second door, narrowing under the windows by the third and sweeping up to the crown ahead of the fin, then the whole tail",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.188,
+            -0.76,
+            1
+          ],
+          [
+            0.2334,
+            -0.3947
+          ],
+          [
+            0.2791,
+            -0.1613
+          ],
+          [
+            0.3156,
+            -0.011
+          ],
+          [
+            0.34,
+            0.101
+          ],
+          [
+            0.3703,
+            0.1742
+          ],
+          [
+            0.4005,
+            0.2167
+          ],
+          [
+            0.4609,
+            0.2372
+          ],
+          [
+            0.5213,
+            0.2329
+          ],
+          [
+            0.5814,
+            0.1479
+          ],
+          [
+            0.6418,
+            0.1757
+          ],
+          [
+            0.6873,
+            0.2898
+          ],
+          [
+            0.7178,
+            0.4455
+          ],
+          [
+            0.7392,
+            0.6807
+          ],
+          [
+            0.744,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            0.786,
+            -1
+          ],
+          [
+            0.7309,
+            -0.6841
+          ],
+          [
+            0.6859,
+            -0.4294
+          ],
+          [
+            0.6409,
+            -0.2613
+          ],
+          [
+            0.5779,
+            -0.1016
+          ],
+          [
+            0.5508,
+            -0.057
+          ],
+          [
+            0.4906,
+            -0.0141
+          ],
+          [
+            0.4302,
+            -0.0179
+          ],
+          [
+            0.3697,
+            -0.0919
+          ],
+          [
+            0.3242,
+            -0.2114
+          ],
+          [
+            0.2786,
+            -0.4058
+          ],
+          [
+            0.2178,
+            -0.8289
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "name": "white pinstripe between the red band and the gold one, as far as the third door",
+        "color": "white",
+        "smooth": true,
+        "points": [
+          [
+            0.196,
+            -0.76,
+            1
+          ],
+          [
+            0.2028,
+            -0.7248
+          ],
+          [
+            0.2485,
+            -0.3984
+          ],
+          [
+            0.2941,
+            -0.1887
+          ],
+          [
+            0.3337,
+            -0.0146
+          ],
+          [
+            0.3701,
+            0.0716
+          ],
+          [
+            0.4305,
+            0.1224
+          ],
+          [
+            0.4909,
+            0.1184
+          ],
+          [
+            0.5511,
+            0.0752
+          ],
+          [
+            0.585,
+            0.047
+          ],
+          [
+            0.585,
+            0.044,
+            1
+          ],
+          [
+            0.551,
+            0.044
+          ],
+          [
+            0.4908,
+            0.087
+          ],
+          [
+            0.4305,
+            0.091
+          ],
+          [
+            0.37,
+            0.0172
+          ],
+          [
+            0.3244,
+            -0.1145
+          ],
+          [
+            0.2788,
+            -0.3128
+          ],
+          [
+            0.227,
+            -0.65
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          3
+        ]
+      },
+      {
+        "name": "gold band under the red one, thickening aft, dipping under the wing and running down to the belly ahead of the tail",
+        "color": "gold",
+        "smooth": true,
+        "points": [
+          [
+            0.213,
+            -0.8,
+            1
+          ],
+          [
+            0.227,
+            -0.65
+          ],
+          [
+            0.2788,
+            -0.3128
+          ],
+          [
+            0.3244,
+            -0.1145
+          ],
+          [
+            0.37,
+            0.0172
+          ],
+          [
+            0.4305,
+            0.091
+          ],
+          [
+            0.4908,
+            0.087
+          ],
+          [
+            0.551,
+            0.044
+          ],
+          [
+            0.6111,
+            -0.1003
+          ],
+          [
+            0.6712,
+            -0.2339
+          ],
+          [
+            0.7312,
+            -0.4095
+          ],
+          [
+            0.7913,
+            -1
+          ],
+          [
+            0.786,
+            -1,
+            1
+          ],
+          [
+            0.7309,
+            -0.6841
+          ],
+          [
+            0.6859,
+            -0.4294
+          ],
+          [
+            0.6409,
+            -0.2613
+          ],
+          [
+            0.5779,
+            -0.1016
+          ],
+          [
+            0.5508,
+            -0.057
+          ],
+          [
+            0.4906,
+            -0.0141
+          ],
+          [
+            0.4302,
+            -0.0179
+          ],
+          [
+            0.3697,
+            -0.0919
+          ],
+          [
+            0.3242,
+            -0.2114
+          ],
+          [
+            0.2786,
+            -0.4058
+          ],
+          [
+            0.2178,
+            -0.8289
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "name": "gold swoosh inside the red, branching off the gold band at the third door and sweeping up to the crown ahead of the fin, widening there",
+        "color": "gold",
+        "smooth": true,
+        "points": [
+          [
+            0.556,
+            0.052,
+            1
+          ],
+          [
+            0.5753,
+            0.0939
+          ],
+          [
+            0.6417,
+            0.1043
+          ],
+          [
+            0.6871,
+            0.166
+          ],
+          [
+            0.7206,
+            0.3215
+          ],
+          [
+            0.739,
+            0.509
+          ],
+          [
+            0.752,
+            1
+          ],
+          [
+            0.806,
+            1,
+            1
+          ],
+          [
+            0.7996,
+            0.7527
+          ],
+          [
+            0.7874,
+            0.5813
+          ],
+          [
+            0.769,
+            0.4066
+          ],
+          [
+            0.7476,
+            0.2594
+          ],
+          [
+            0.7202,
+            0.1372
+          ],
+          [
+            0.6869,
+            0.0713
+          ],
+          [
+            0.6415,
+            0.0419
+          ],
+          [
+            0.5812,
+            0.0459
+          ]
+        ],
+        "confidence": "high",
+        "sourceRefs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      3
+    ]
+  },
+  "fin": {
+    "base": "red",
+    "fillet": "red",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      4
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "red",
+    "inner": "red",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "CRK/swirl",
+      "place": "fin",
+      "at": [
+        0.281,
+        0.393
+      ],
+      "height": 0.825,
+      "colors": [
+        "orange",
+        "yellow"
+      ],
+      "description": "Hong Kong Airlines' swirl: a spiral curl low by the leading edge and broad strokes sweeping from it up and aft in arcs to near the tip, yellow outlined in orange, filling most of the fin and cut off by the leading edge. Faces forward on both sides.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "mark": "CRK/swirl",
+      "place": "winglets",
+      "at": [
+        0.5,
+        0.55
+      ],
+      "height": 0.45,
+      "colors": [
+        "orange",
+        "yellow"
+      ],
+      "description": "The swirl again, small, on the sharklets' outer faces.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "CRK/bauhinia",
+      "place": "fuselage",
+      "at": [
+        0.1728,
+        0.4261
+      ],
+      "height": 0.33,
+      "colors": [
+        "red"
+      ],
+      "description": "Hong Kong Airlines' bauhinia: five red flame-shaped petals round a small white heart, ahead of the Chinese name above the windows behind the front door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        3
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "HONGKONG AIRLINES",
+      "place": "fuselage",
+      "at": [
+        0.3435,
+        0.3486
+      ],
+      "height": 0.202,
+      "length": 0.196,
+      "color": "red",
+      "style": "Red flared capitals, the strokes swelling and tapering a little like an engraved roman without serifs, above the windows from behind the second door to the third.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Optima Bold",
+          "Friz Quadrata Bold"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "香港航空",
+      "place": "fuselage",
+      "side": "left",
+      "at": [
+        0.1908,
+        0.3293
+      ],
+      "height": 0.208,
+      "length": 0.077,
+      "color": "red",
+      "style": "The Chinese name in red brush-like Kai script behind the bauhinia, reading nose to tail.",
+      "confidence": "high",
+      "sourceRefs": [
+        3
+      ],
+      "type": {
+        "similar": [
+          "Kaiti TC Bold",
+          "Noto Serif TC Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      }
+    },
+    {
+      "text": "空航港香",
+      "place": "fuselage",
+      "side": "right",
+      "at": [
+        0.1908,
+        0.3293
+      ],
+      "height": 0.208,
+      "length": 0.077,
+      "color": "red",
+      "style": "The right side's Chinese name reads from the nose too (right to left), 香 nearest the bauhinia.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        4
+      ],
+      "type": {
+        "similar": [
+          "Kaiti TC Bold",
+          "Noto Serif TC Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "contrast",
+        "case": "mixed"
+      }
+    }
+  ],
+  "notes": "Measured on B-LPW (A321, right side flipped, 2026-03-16), fitted to the A321 shape; the same bands on B-LPP (A320, 2025) fall at the same shares of the length, so one drawing serves both. Not drawn: the registration aft of the titles, the small 'Hong Kong Asia's world city' brand under the forward windows, the 'AIRBUS A321' by the aft door. The white pinstripe between the red and gold bands runs on aft of the third door where the two meet over the wing; only its forward stretch is drawn. Colors by eye from the photos.",
+  "history": "Hong Kong Airlines (HX) started as CR Airways in 2001 and took this name and scheme in 2006, as part of the HNA group. Its freighter sister Hong Kong Air Cargo (HKC) wears the same design (liveries/HKC)."
+}

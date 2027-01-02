@@ -1,0 +1,311 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "standard",
+  "airline": "ESR",
+  "name": "Red tail star",
+  "kind": "standard",
+  "confidence": "high",
+  "from": "2009",
+  "drawnOn": "B38M",
+  "description": "All-white fuselage with the 'EASTAR✦JET' wordmark in red above the forward windows (its four-pointed star between the words, the J's hook curling from it) and the Korean name '이스타항공' in black above the aft windows. A red fin and dorsal fillet with the wordmark in white running up along the leading edge, the Korean flag at the tip and a white four-pointed star low and aft on the fin with thin white arcs sweeping from it to the fin's edges. Red cowlings lettered in white, red winglets, the Korean flag behind the cockpit.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:HL8542_NRT_27.12.23_(53475595796).jpg",
+      "title": "HL8542 NRT 27.12.23 (53475595796).jpg (Michael Steffen, CC BY-SA 2.0)",
+      "accessed": "2027-01-01",
+      "note": "HL8542 (737 MAX 8) right side taxiing at Narita, 2023-12-27: flipped nose-left, fitted to the B38M shape (doors pinned, camera 9° above) and probed: the titles' ends and heights, the flags, the fin's lettering; the fin's star and its arcs traced for the mark ESR/star-burst."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-86N_%E2%80%98HL8507%E2%80%99_Eastar_Jet_(55466050006).jpg",
+      "title": "Boeing 737-86N ‘HL8507’ Eastar Jet (55466050006).jpg (Alan Wilson, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "HL8507 (737-800, the jet flagged at Taoyuan) left side taxiing at Taipei Songshan, 2026-03-14: the same scheme on the 737-800, the left side's fin lettering reading up toward the tip, the star burst facing forward, the red blended winglets and cowlings lettered in white."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:20260830_Boeing_737-8_MAX_of_Eastar_Jet_(HL8543)_landing_at_CGO.jpg",
+      "title": "20260830 Boeing 737-8 MAX of Eastar Jet (HL8543) landing at CGO.jpg (Windmemories, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "HL8543 left side landing, 2026-08-30: the MAX in the same scheme in 2026."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:(TWN-Taipei_City)_Eastar_Jet_Boeing_737-8SH_HL8549_@_RCSS_2026-12-01.jpg",
+      "title": "(TWN-Taipei City) Eastar Jet Boeing 737-8SH HL8549 @ RCSS 2026-12-01.jpg (S5A-0043, CC BY 4.0)",
+      "accessed": "2027-01-01",
+      "note": "HL8549 (737 MAX 8) right side, 2026-12-01: the same scheme on the jets delivered since the relaunch."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Eastar_Jet_Logo.svg",
+      "title": "Eastar Jet Logo.svg (public domain, Eastar Jet)",
+      "accessed": "2027-01-01",
+      "note": "The wordmark with its four-pointed star (converted for the mark ESR/wordmark) and its red #D12149."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F3F4F6",
+      "official": false
+    },
+    "red": {
+      "hex": "#D12149",
+      "official": false,
+      "name": "Eastar red (the logo file's)"
+    },
+    "ink": {
+      "hex": "#222222",
+      "official": false,
+      "name": "the Korean name's black"
+    },
+    "flagRed": {
+      "hex": "#CD2E3A",
+      "official": false
+    },
+    "flagBlue": {
+      "hex": "#0047A0",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#C3C8CE",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "red",
+    "fillet": "red",
+    "mirrored": true,
+    "areas": [],
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "stabilizer": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "red",
+    "inner": "red",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "engines": {
+    "cowling": "red",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      0,
+      1
+    ]
+  },
+  "logos": [
+    {
+      "mark": "ESR/star-burst",
+      "place": "fin",
+      "at": [
+        0.618,
+        0.159
+      ],
+      "height": 0.318,
+      "colors": [
+        "white"
+      ],
+      "description": "A white four-pointed star low on the fin's aft half with four thin white arcs sweeping from it: two long ones down and forward to the root, one up and aft to the trailing edge, one level aft. Faces forward on both sides.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "ESR/korea-flag",
+      "place": "fin",
+      "at": [
+        0.334,
+        0.955
+      ],
+      "height": 0.06,
+      "colors": [
+        "white",
+        "flagRed",
+        "flagBlue"
+      ],
+      "description": "The Korean flag at the fin's tip, hoist forward.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "ESR/korea-flag",
+      "place": "fuselage",
+      "at": [
+        0.1079,
+        0.37
+      ],
+      "height": 0.1,
+      "colors": [
+        "white",
+        "flagRed",
+        "flagBlue"
+      ],
+      "description": "The Korean flag above the windows behind the cockpit, hoist forward.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "EASTAR JET",
+      "mark": "ESR/wordmark",
+      "place": "fuselage",
+      "at": [
+        0.1741,
+        0.3331
+      ],
+      "height": 0.291,
+      "length": 0.2242,
+      "color": "red",
+      "style": "Eastar's wordmark: heavy slanted-feeling capitals with a four-pointed star between EASTAR and JET, the J's hook curling up into it; above the windows from behind the front door.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        4
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Bold",
+          "Bank Gothic Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 8,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "EASTAR JET",
+      "mark": "ESR/wordmark",
+      "place": "fin",
+      "at": [
+        0.321,
+        0.377
+      ],
+      "height": 0.0876,
+      "length": 1.09,
+      "rotationDeg": 47.8,
+      "color": "white",
+      "style": "The wordmark in white along the fin's forward half, parallel to the leading edge, reading up toward the tip on the left side.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Bold",
+          "Bank Gothic Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 8,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "EASTAR JET",
+      "mark": "ESR/wordmark",
+      "place": "engines",
+      "at": [
+        0.15,
+        -0.05
+      ],
+      "height": 0.26,
+      "length": 0.6,
+      "color": "white",
+      "style": "The wordmark in white across the red cowling.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Eurostile Bold",
+          "Bank Gothic Bold"
+        ],
+        "weight": 800,
+        "slantDeg": 8,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "이스타항공",
+      "place": "fuselage",
+      "at": [
+        0.7203,
+        0.2846
+      ],
+      "height": 0.197,
+      "length": 0.0743,
+      "color": "ink",
+      "style": "The Korean name in black plain sans above the aft windows, ahead of the registration.",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1
+      ],
+      "type": {
+        "similar": [
+          "Noto Sans KR Medium",
+          "Apple SD Gothic Neo Medium"
+        ],
+        "weight": 500,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "mixed"
+      }
+    }
+  ],
+  "notes": "Measured on HL8542 (737 MAX 8, right side flipped, 2023-12-27) fitted to the B38M shape; HL8507 (737-800, 2026) and HL8543/HL8549 (MAX, 2026) wear the same. The scheme outlived the airline's 2020 shutdown and its 2023 relaunch unchanged. Not drawn: the small 'EASTAR JET / BOEING 737-8' under the cockpit, the registration, the wordmark up the winglets (it would need its own slanted mark).",
+  "history": "Eastar Jet (ZE) is a Korean low-cost airline founded in 2007 at Gunsan. It stopped flying in 2020, was sold out of receivership and relaunched in 2023 with new 737 MAX 8s alongside its 737-800s."
+}

@@ -1,0 +1,957 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "oneworld",
+  "airline": "MAS",
+  "name": "oneworld (Negaraku)",
+  "kind": "alliance",
+  "from": "2022",
+  "confidence": "medium",
+  "drawnOn": "A333",
+  "description": "Malaysia Airlines' oneworld scheme as its A330-300s wear it now: the Negaraku flag design (the Jalur Gemilang's red stripes waving along the rear fuselage under a bright blue field with the yellow crescent and star) with the oneworld wordmark in place of the airline's big title. 'oneworld' in big navy lowercase over the forward windows between the first two doors ('one' heavy, 'world' thin), 'member of' small above it, a small 'malaysia airlines' and the flag under it, the oneworld roundel behind the cockpit. A thin red line starts under the title, dips and rises over the wing root into the lowest of three red stripes. White fin with the wau.",
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Malaysia_Airlines_Airbus_A330_9M-MTE_Kuala_Lumpur_2024_(03).jpg",
+      "title": "Malaysia Airlines Airbus A330 9M-MTE Kuala Lumpur 2024 (03).jpg (Bahnfrend, CC BY-SA 4.0); also (01) and (02) of the series",
+      "accessed": "2027-01-01",
+      "note": "9M-MTE's left side under tow at Kuala Lumpur, 2024: fitted to shapes/A333.json (tools/photo_trace.py, both doors pinned, landmarks within 27 px) and probed: the titles, the roundel, the flag, the three stripes above and below the wing, the blue field's edges, the fin's wau."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Malaysia_Airlines_Airbus_A330_9M-MTE_Kuala_Lumpur_2026_(01).jpg",
+      "title": "Malaysia Airlines Airbus A330 9M-MTE Kuala Lumpur 2026 (01).jpg (Bahnfrend, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "9M-MTE's right side at a Kuala Lumpur gate, 2026: the same scheme; on this side 'oneworld' reads from the second door forward, so 'one' is aft, 'member of' above it."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Malaysia_Airlines_Oneworld.jpg",
+      "title": "Malaysia Airlines Oneworld.jpg (Jahurz93, CC BY 4.0)",
+      "accessed": "2027-01-01",
+      "note": "9M-MTO's left side landing, 2022-10-14: the same scheme on the second A330 in it, the stripes' run to the belly under the wing."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:9M-MTE_at_KCH.jpg",
+      "title": "9M-MTE at KCH.jpg (Gfunygags, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "9M-MTE's right side at Kuching, 2026-06-02: the right side's titles and roundel, the newest dated photo."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F7",
+      "official": false
+    },
+    "navy": {
+      "hex": "#14204A",
+      "official": false,
+      "name": "Malaysia Airlines dark blue (the wau's lower half, the blade)"
+    },
+    "red": {
+      "hex": "#D0213A",
+      "official": false,
+      "name": "Malaysia Airlines red"
+    },
+    "wingGray": {
+      "hex": "#B9BEC6",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C9CDD2",
+      "official": false
+    },
+    "flagBlue": {
+      "hex": "#3459A4",
+      "official": false,
+      "name": "the blue field (sampled off 9M-MTE in sun)"
+    },
+    "yellow": {
+      "hex": "#F2D14A",
+      "official": false,
+      "name": "the crescent and star"
+    },
+    "oneworld": {
+      "hex": "#21305F",
+      "official": false,
+      "name": "oneworld navy as painted here (the wordmark, sampled)"
+    },
+    "oneworldNavy": {
+      "hex": "#1E1F6E",
+      "official": false,
+      "name": "oneworld navy (roundel)"
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "blue field over the rear fuselage, from the crown over the wing to behind the aft door, its lower edge running down just above the top stripe to the belly",
+        "color": "flagBlue",
+        "smooth": true,
+        "points": [
+          [
+            0.573,
+            1,
+            1
+          ],
+          [
+            0.845,
+            1,
+            1
+          ],
+          [
+            0.862,
+            0.55
+          ],
+          [
+            0.875,
+            -0.28
+          ],
+          [
+            0.884,
+            -1,
+            1
+          ],
+          [
+            0.86,
+            -1,
+            1
+          ],
+          [
+            0.79,
+            -0.385
+          ],
+          [
+            0.7119,
+            -0.19
+          ],
+          [
+            0.6882,
+            0.08
+          ],
+          [
+            0.6716,
+            0.18
+          ],
+          [
+            0.6384,
+            0.39
+          ],
+          [
+            0.6049,
+            0.594
+          ],
+          [
+            0.588,
+            0.75
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "top red stripe, from a point over the wing root, cresting above the windows and running down aft under the blue field to the belly",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.458,
+            0.47,
+            1
+          ],
+          [
+            0.4748,
+            0.513
+          ],
+          [
+            0.5012,
+            0.556
+          ],
+          [
+            0.5357,
+            0.553
+          ],
+          [
+            0.57,
+            0.503
+          ],
+          [
+            0.604,
+            0.414
+          ],
+          [
+            0.629,
+            0.318
+          ],
+          [
+            0.6546,
+            0.214
+          ],
+          [
+            0.6826,
+            0.063
+          ],
+          [
+            0.7119,
+            -0.222
+          ],
+          [
+            0.7798,
+            -0.645
+          ],
+          [
+            0.8525,
+            -1,
+            1
+          ],
+          [
+            0.8075,
+            -1,
+            1
+          ],
+          [
+            0.7798,
+            -0.695
+          ],
+          [
+            0.7119,
+            -0.272
+          ],
+          [
+            0.6826,
+            0.013
+          ],
+          [
+            0.6546,
+            0.164
+          ],
+          [
+            0.629,
+            0.268
+          ],
+          [
+            0.604,
+            0.364
+          ],
+          [
+            0.57,
+            0.453
+          ],
+          [
+            0.5357,
+            0.503
+          ],
+          [
+            0.5012,
+            0.506
+          ],
+          [
+            0.4748,
+            0.473
+          ],
+          [
+            0.458,
+            0.47,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "second red stripe, from a point over the wing root, down aft to the belly",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.452,
+            0.235,
+            1
+          ],
+          [
+            0.4596,
+            0.258
+          ],
+          [
+            0.4828,
+            0.345
+          ],
+          [
+            0.5174,
+            0.365
+          ],
+          [
+            0.5518,
+            0.334
+          ],
+          [
+            0.5857,
+            0.241
+          ],
+          [
+            0.6108,
+            0.172
+          ],
+          [
+            0.6431,
+            0.044
+          ],
+          [
+            0.6703,
+            -0.222
+          ],
+          [
+            0.7272,
+            -0.677
+          ],
+          [
+            0.7875,
+            -1,
+            1
+          ],
+          [
+            0.7425,
+            -1,
+            1
+          ],
+          [
+            0.7272,
+            -0.727
+          ],
+          [
+            0.6703,
+            -0.272
+          ],
+          [
+            0.6431,
+            -0.006
+          ],
+          [
+            0.6108,
+            0.122
+          ],
+          [
+            0.5857,
+            0.191
+          ],
+          [
+            0.5518,
+            0.284
+          ],
+          [
+            0.5174,
+            0.315
+          ],
+          [
+            0.4828,
+            0.301
+          ],
+          [
+            0.4596,
+            0.234
+          ],
+          [
+            0.452,
+            0.235,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "third (lowest) red stripe: the thin line from under the title that dips, rises over the wing root, thickens and runs down aft to the belly",
+        "color": "red",
+        "smooth": true,
+        "points": [
+          [
+            0.205,
+            -0.235,
+            1
+          ],
+          [
+            0.2099,
+            -0.243
+          ],
+          [
+            0.2711,
+            -0.405
+          ],
+          [
+            0.3303,
+            -0.303
+          ],
+          [
+            0.3942,
+            -0.029
+          ],
+          [
+            0.4295,
+            0.102
+          ],
+          [
+            0.4644,
+            0.156
+          ],
+          [
+            0.4991,
+            0.188
+          ],
+          [
+            0.5335,
+            0.169
+          ],
+          [
+            0.5674,
+            0.083
+          ],
+          [
+            0.5925,
+            0.017
+          ],
+          [
+            0.6343,
+            -0.246
+          ],
+          [
+            0.6807,
+            -0.639
+          ],
+          [
+            0.7375,
+            -1,
+            1
+          ],
+          [
+            0.6925,
+            -1,
+            1
+          ],
+          [
+            0.6807,
+            -0.689
+          ],
+          [
+            0.6343,
+            -0.296
+          ],
+          [
+            0.5925,
+            -0.033
+          ],
+          [
+            0.5674,
+            0.033
+          ],
+          [
+            0.5335,
+            0.119
+          ],
+          [
+            0.4991,
+            0.138
+          ],
+          [
+            0.4644,
+            0.106
+          ],
+          [
+            0.4295,
+            0.062
+          ],
+          [
+            0.3942,
+            -0.057
+          ],
+          [
+            0.3303,
+            -0.324
+          ],
+          [
+            0.2711,
+            -0.421
+          ],
+          [
+            0.2099,
+            -0.255
+          ],
+          [
+            0.205,
+            -0.235,
+            1
+          ]
+        ],
+        "confidence": "low",
+        "sourceRefs": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "radome": {
+      "color": "white"
+    },
+    "windows": "plain",
+    "confidence": "medium",
+    "sourceRefs": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "areas": [],
+    "mirrored": true,
+    "confidence": "high",
+    "sourceRefs": [
+      2,
+      3
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "white",
+    "inner": "white",
+    "confidence": "medium",
+    "sourceRefs": [
+      2,
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "confidence": "high",
+    "sourceRefs": [
+      2,
+      3
+    ]
+  },
+  "logos": [
+    {
+      "mark": "MAS/wau",
+      "place": "fin",
+      "at": [
+        0.55,
+        0.4
+      ],
+      "height": 0.51,
+      "colors": [
+        "red",
+        "navy"
+      ],
+      "description": "Malaysia Airlines' wau (the kite, red above and navy below) large on the white fin, as on the standard scheme.",
+      "reference": "https://www.malaysiaairlines.com/",
+      "confidence": "high",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mark": "MAS/wau",
+      "place": "winglets",
+      "at": [
+        0.5,
+        0.55
+      ],
+      "height": 0.4,
+      "colors": [
+        "red",
+        "navy"
+      ],
+      "description": "The wau on the A330's winglets.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        2
+      ]
+    },
+    {
+      "mark": "ONE/oneworld-roundel",
+      "place": "fuselage",
+      "at": [
+        0.08,
+        0.157
+      ],
+      "height": 0.28,
+      "colors": [
+        "oneworldNavy",
+        "white"
+      ],
+      "description": "The oneworld roundel (a navy disc, the oneworld wordmark in white across it) behind the cockpit windows, ahead of the forward door.",
+      "reference": "https://www.oneworld.com/",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "mark": "MAS/malaysia-flag",
+      "place": "fuselage",
+      "at": [
+        0.146,
+        -0.125
+      ],
+      "height": 0.105,
+      "colors": [
+        "#CC0001",
+        "#FFFFFF",
+        "#010066",
+        "#FFCC00"
+      ],
+      "description": "The small flag of Malaysia just ahead of 'malaysia airlines', under the start of 'one'.",
+      "reference": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg",
+      "confidence": "medium",
+      "sourceRefs": [
+        0
+      ]
+    },
+    {
+      "mark": "MAS/negaraku-crescent-star",
+      "place": "fuselage",
+      "at": [
+        0.778,
+        0.2
+      ],
+      "height": 0.62,
+      "colors": [
+        "yellow"
+      ],
+      "description": "The flag's yellow crescent and 14-pointed star large on the blue field just ahead of the aft door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "member of",
+      "place": "fuselage",
+      "at": [
+        0.138,
+        0.404
+      ],
+      "height": 0.09,
+      "length": 0.043,
+      "color": "oneworld",
+      "style": "Small lowercase 'member of' above the start of 'oneworld'.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Futura Book"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      },
+      "side": "left"
+    },
+    {
+      "text": "one",
+      "place": "fuselage",
+      "at": [
+        0.138,
+        0.0
+      ],
+      "height": 0.53,
+      "length": 0.084,
+      "color": "oneworld",
+      "style": "The oneworld wordmark: 'one' heavy, over the windows from just behind the forward door, in oneworld's navy.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Heavy",
+          "Futura Heavy"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      },
+      "side": "left"
+    },
+    {
+      "text": "world",
+      "place": "fuselage",
+      "at": [
+        0.222,
+        0.0
+      ],
+      "height": 0.53,
+      "length": 0.096,
+      "color": "oneworld",
+      "style": "The oneworld wordmark: 'world' thin, straight after 'one', up to the second door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Ultra Light",
+          "Futura Light"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      },
+      "side": "left"
+    },
+    {
+      "text": "malaysia",
+      "place": "fuselage",
+      "at": [
+        0.162,
+        -0.19
+      ],
+      "height": 0.15,
+      "length": 0.047,
+      "color": "navy",
+      "style": "Malaysia Airlines' own title, small, under 'oneworld': 'malaysia' bold, lowercase, navy.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Demi Bold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.65
+      },
+      "side": "left"
+    },
+    {
+      "text": "airlines",
+      "place": "fuselage",
+      "at": [
+        0.2103,
+        -0.19
+      ],
+      "height": 0.15,
+      "length": 0.0352,
+      "color": "navy",
+      "style": "'airlines' in the title's lighter weight, straight after 'malaysia'.",
+      "confidence": "medium",
+      "sourceRefs": [
+        0,
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Gotham Book"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.65
+      },
+      "side": "left"
+    },
+    {
+      "text": "member of",
+      "place": "fuselage",
+      "at": [
+        0.275,
+        0.404
+      ],
+      "height": 0.09,
+      "length": 0.043,
+      "color": "oneworld",
+      "style": "Small lowercase 'member of' above the start of 'oneworld'.",
+      "confidence": "low",
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Futura Book"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.7
+      },
+      "side": "right"
+    },
+    {
+      "text": "one",
+      "place": "fuselage",
+      "at": [
+        0.234,
+        0.0
+      ],
+      "height": 0.53,
+      "length": 0.084,
+      "color": "oneworld",
+      "style": "The oneworld wordmark: 'one' heavy, over the windows from just behind the forward door, in oneworld's navy.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Heavy",
+          "Futura Heavy"
+        ],
+        "weight": 800,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      },
+      "side": "right"
+    },
+    {
+      "text": "world",
+      "place": "fuselage",
+      "at": [
+        0.138,
+        0.0
+      ],
+      "height": 0.53,
+      "length": 0.096,
+      "color": "oneworld",
+      "style": "The oneworld wordmark: 'world' thin, straight after 'one', up to the second door.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Ultra Light",
+          "Futura Light"
+        ],
+        "weight": 300,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.72
+      },
+      "side": "right"
+    },
+    {
+      "text": "malaysia",
+      "place": "fuselage",
+      "at": [
+        0.247,
+        -0.19
+      ],
+      "height": 0.15,
+      "length": 0.047,
+      "color": "navy",
+      "style": "Malaysia Airlines' own title, small, under 'oneworld': 'malaysia' bold, lowercase, navy.",
+      "confidence": "low",
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Demi Bold",
+          "Gotham Medium"
+        ],
+        "weight": 600,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.65
+      },
+      "side": "right"
+    },
+    {
+      "text": "airlines",
+      "place": "fuselage",
+      "at": [
+        0.2103,
+        -0.19
+      ],
+      "height": 0.15,
+      "length": 0.0352,
+      "color": "navy",
+      "style": "'airlines' in the title's lighter weight, straight after 'malaysia'.",
+      "confidence": "low",
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "type": {
+        "similar": [
+          "Avenir Next Regular",
+          "Gotham Book"
+        ],
+        "weight": 400,
+        "slantDeg": 0,
+        "width": "normal",
+        "strokes": "uniform",
+        "case": "lower",
+        "xHeight": 0.65
+      },
+      "side": "right"
+    }
+  ],
+  "notes": "Measured on 9M-MTE's left side (Kuala Lumpur, 2024, series (03)) fitted to shapes/A333.json. The fit is about 25 px (0.4 m) off at the nose and doors, so edges are good to about 0.01 of the length. 'oneworld' runs x 0.138 to 0.318 with its baseline at the window bottoms (y 0.0), the ascenders to y 0.53 and the x-height 0.72 of them. 'member of' sits at y 0.40 to 0.50 over the start. 'malaysia airlines' x 0.162 to 0.246 with its baseline at y -0.19. The A330's flag design differs from the A350's (MAS/negaraku): three red stripes, not four, and they sit further aft as a share of the length. The thin line under the title is the lowest stripe's start. The stripes were probed along their middles and drawn 0.05 thick (by eye, from the photo's 4 to 5 px), so their edges are low confidence. The wing hides them from over the wing root to under it: they're drawn straight through between what shows above and below. Where they meet the belly isn't seen. The right side's 'malaysia airlines' is placed by mirroring its place under 'oneworld', not measured. The blue is sampled in sun and reads brighter than the A350 file's. Not drawn: the registration aft, small lettering by the doors.",
+  "history": "Malaysia Airlines joined oneworld on 2013-02-01. 9M-MTE was its first jet in the oneworld scheme then (on the 2010 blade livery), later repainted with the Negaraku flag design and the oneworld titles. 9M-MTO wore oneworld titles on the 2010 scheme until at least 2022-06-02 and this design from 2022-10-14. New 2027-01-01 from the owner's flag (MAS191 Delhi to Kuala Lumpur, 9M-MTE, drawn in the standard scheme)."
+}

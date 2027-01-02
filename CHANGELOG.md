@@ -3,6 +3,51 @@
 Releases are dated: YYYY.MM.DD, with .2 and .3 for later releases the same day. Each entry is generated
 from the data by `tools/release_notes.py` and compares the release with the one before it. Newest first.
 
+## 2027.01.01.4
+
+Compared with 2027.01.01.3. Totals: 548 schemes (528 drawn) from 276 airlines. 1972 tagged airframes. 89 shapes.
+
+### Schemes
+
+- Adds 11 schemes:
+  - `CPA/80th-anniversary` 80th anniversary (lettuce-leaf retro)
+  - `CRK/standard` Swirl (2006)
+  - `CSN/dreamliner` 787 Dreamliner livery
+  - `ESR/standard` Red tail star
+  - `HGB/greater-bay-area` Greater Bay Area skyline
+  - `HGB/standard` GBA teal tail (2022)
+  - `HKC/standard` Swirl
+  - `JAL/j-air` J-AIR (Tsurumaru, J-AIR titles)
+  - `MAS/oneworld` oneworld (Negaraku)
+  - `MXD/b-tail` White B tail
+  - `MXD/standard` Batik tail (2022)
+- Changes 5 schemes (the fields that differ):
+  - `CPA/cargo-80th-anniversary` Cathay Cargo 80th anniversary (lettuce-leaf retro): notes
+  - `CSN/standard` Kapok livery: notes
+  - `KAL/standard-1984` 1984 livery (sky blue): notes, history, commonest
+  - `KAL/standard` 2025 livery: notes, history, commonest
+  - `MAS/negaraku` Negaraku (Malaysian flag): sources, notes, history, types
+
+### Airframes
+
+- Tags 91 airframes. By airline:
+  - `CPA` Cathay Pacific: tags 1 airframe (B-LRJ).
+  - `CSN` China Southern Airlines: tags 14 airframes (B-1128, B-1167, B-1169, B-1242, B-1243, B-1293, B-1297, B-209D, B-209E, B-209X, B-20AA, B-20C6 and 2 more).
+  - `HGB` Greater Bay Airlines: tags 1 airframe (B-KJD).
+  - `JAL` Japan Airlines: tags 32 airframes (JA211J, JA212J, JA213J, JA214J, JA215J, JA216J, JA217J, JA218J, JA219J, JA220J, JA221J, JA222J and 20 more).
+  - `KAL` Korean Air: tags 17 airframes (HL7532, HL7584, HL7619, HL7622, HL7625, HL7637, HL7642, HL7644, HL7700, HL8071, HL8240, HL8282 and 5 more).
+  - `MAS` Malaysia Airlines: tags 25 airframes (9M-MLL, 9M-MLM, 9M-MLO, 9M-MLP, 9M-MLQ, 9M-MLR, 9M-MLT, 9M-MSE, 9M-MTE, 9M-MTO, 9M-MXB, 9M-MXD and 13 more).
+  - `MXD` Batik Air Malaysia: tags 1 airframe (9M-LRR).
+
+### Airlines and operators
+
+- Adds 5 airlines: `CRK` Hong Kong Airlines, `ESR` Eastar Jet, `HGB` Greater Bay Airlines, `HKC` Hong Kong Air Cargo, `MXD` Batik Air Malaysia.
+- Moves 1 operator to another scheme: `JLJ` to `JAL/j-air`.
+
+### Docs and tools
+
+- Changes `README.md`, `leads.tsv`.
+
 ## 2027.01.01.3
 
 Compared with 2027.01.01.2. Totals: 537 schemes (517 drawn) from 271 airlines. 1881 tagged airframes. 89 shapes.

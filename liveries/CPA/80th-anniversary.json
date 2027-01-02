@@ -1,0 +1,578 @@
+{
+  "$schema": "../../schema/livery.schema.json",
+  "id": "80th-anniversary",
+  "airline": "CPA",
+  "name": "80th anniversary (lettuce-leaf retro)",
+  "kind": "retro",
+  "from": "2026-01-06",
+  "commemorates": "Cathay Pacific's 80th anniversary (2026), in the green-and-white 'lettuce leaf sandwich' livery of the 1970s and 1980s.",
+  "confidence": "medium",
+  "drawnOn": "A359",
+  "description": "A white A350-900 with a broad lettuce-leaf green cheatline through the windows that covers the nose up to the windscreen and the chin, running back and narrowing to the tail cone, broken aft of the wing by a large green '80' symbol with a small brushwing. 'CATHAY' and 'PACIFIC' in wide red capitals just above the cheatline, the 1970s house flag on a gold chevron under the cockpit. White fin with three level green bands (root, middle, tip) and a pale leading edge. White belly, white engines with a green band along each.",
+  "sources": [
+    {
+      "url": "https://news.cathaypacific.com/cathay-s-iconic-lettuce-leaf-sandwich-livery-lands-in-singapore-for-the-first-time-td9462",
+      "title": "Cathay's iconic 'lettuce leaf sandwich' livery lands in Singapore for the first time (Cathay Pacific newsroom)",
+      "accessed": "2027-01-01",
+      "note": "Cathay's own release: the retro livery revealed on A350-900 B-LRJ on 2026-01-06 (first flight CX870 to San Francisco) for the 80th anniversary, flying international routes through 2026."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941_Cathay_Pacific_B-LRJ.jpg",
+      "title": "Airbus A350-941 Cathay Pacific B-LRJ.jpg (Samson Ng . D201@EAL, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "B-LRJ's left side landing at Hong Kong, 2026-02-24: fitted to shapes/A359.json (tools/photo_trace.py, both doors pinned, camera 3° below, landmarks within 5 px) and probed: the cheatline's edges, the titles, the emblem, the 80 and the fin's bands."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_-_B-LRJ_-_Airbus_A350-941_(80th_Anniversary_Livery)_-_London_Heathrow_Airport_(LHR).jpg",
+      "title": "Cathay Pacific - B-LRJ - Airbus A350-941 (80th Anniversary Livery) - London Heathrow Airport (LHR).jpg (Mitchul Hope, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "Left side on approach at Heathrow, 2026-03-11: the same layout, the engines' green band, the green sharklets."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B-LRJ(CX80Retro)A350-941_CX257.jpg",
+      "title": "B-LRJ(CX80Retro)A350-941 CX257.jpg (JCSigma2000, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "From ahead and below on the left, 2026-11-14, the newest open photo: still in the livery; the green nose and chin, the sharklets green with white bands."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_B-LRJ(80th_Anniversary_livery)_run_CX256(United_Kingdom_London_Heathrow_Airport_to_Hong_Kong_International_Airport)_24-01-2026(2)_-_Edited.jpg",
+      "title": "Cathay Pacific B-LRJ (80th Anniversary livery) CX256, 24-01-2026 (2) - Edited (LN9267, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "The right side: 'PACIFIC' forward, 'CATHAY' aft, the 80 aft of the wing as on the left."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:B-LRJ(A359)departingBNE.jpg",
+      "title": "B-LRJ(A359)departingBNE.jpg (JCSigma2000, CC BY-SA 4.0)",
+      "accessed": "2027-01-01",
+      "note": "The right side at night, 2026-04-10: the title order on the right, the emblem under the cockpit."
+    }
+  ],
+  "palette": {
+    "white": {
+      "hex": "#F4F5F4",
+      "official": false
+    },
+    "green": {
+      "hex": "#008C64",
+      "name": "lettuce-leaf green",
+      "official": false
+    },
+    "red": {
+      "hex": "#D7141E",
+      "official": false
+    },
+    "gold": {
+      "hex": "#C9A86A",
+      "official": false
+    },
+    "navy": {
+      "hex": "#1E2A4A",
+      "official": false
+    },
+    "edge": {
+      "hex": "#D3D8D8",
+      "official": false
+    },
+    "wingGray": {
+      "hex": "#BBC0C4",
+      "official": false
+    },
+    "lip": {
+      "hex": "#C3C7CC",
+      "name": "bare metal inlet lip",
+      "official": false
+    }
+  },
+  "finish": "gloss",
+  "fuselage": {
+    "base": "white",
+    "windows": "plain",
+    "areas": [
+      {
+        "name": "green cheatline, nose to the 80: covers the nose to the windscreen and the chin, through the windows, narrowing aft",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0.024,
+            1,
+            1
+          ],
+          [
+            0.04,
+            0.62
+          ],
+          [
+            0.061,
+            0.378
+          ],
+          [
+            0.106,
+            0.282
+          ],
+          [
+            0.2056,
+            0.29
+          ],
+          [
+            0.3141,
+            0.264
+          ],
+          [
+            0.444,
+            0.267
+          ],
+          [
+            0.6585,
+            0.237
+          ],
+          [
+            0.689,
+            0.216,
+            1
+          ],
+          [
+            0.689,
+            0.078,
+            1
+          ],
+          [
+            0.6591,
+            0.053
+          ],
+          [
+            0.445,
+            -0.0185
+          ],
+          [
+            0.3589,
+            -0.0825
+          ],
+          [
+            0.2939,
+            -0.093
+          ],
+          [
+            0.2072,
+            -0.167
+          ],
+          [
+            0.1211,
+            -0.254
+          ],
+          [
+            0.0565,
+            -0.36
+          ],
+          [
+            0.0134,
+            -0.64
+          ],
+          [
+            0.0051,
+            -1,
+            1
+          ],
+          [
+            0,
+            -1,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "green cheatline, the 80 to the tail cone",
+        "color": "green",
+        "smooth": true,
+        "points": [
+          [
+            0.761,
+            0.19,
+            1
+          ],
+          [
+            0.7968,
+            0.206
+          ],
+          [
+            0.819,
+            0.15
+          ],
+          [
+            0.9398,
+            0.038
+          ],
+          [
+            0.9832,
+            0.022
+          ],
+          [
+            1,
+            0.02,
+            1
+          ],
+          [
+            1,
+            -0.45,
+            1
+          ],
+          [
+            0.9899,
+            -0.4175
+          ],
+          [
+            0.9401,
+            -0.27
+          ],
+          [
+            0.8194,
+            -0.017
+          ],
+          [
+            0.7974,
+            -0.022
+          ],
+          [
+            0.761,
+            -0.016,
+            1
+          ]
+        ],
+        "confidence": "medium",
+        "sourceRefs": [
+          1,
+          2
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2,
+      3
+    ]
+  },
+  "fin": {
+    "base": "white",
+    "areas": [
+      {
+        "name": "green at the root",
+        "color": "green",
+        "points": [
+          [
+            0.045,
+            -0.05
+          ],
+          [
+            1.05,
+            -0.05
+          ],
+          [
+            1.05,
+            0.283
+          ],
+          [
+            0.045,
+            0.283
+          ]
+        ]
+      },
+      {
+        "name": "middle green stripe",
+        "color": "green",
+        "points": [
+          [
+            0.045,
+            0.4
+          ],
+          [
+            1.05,
+            0.4
+          ],
+          [
+            1.05,
+            0.575
+          ],
+          [
+            0.045,
+            0.575
+          ]
+        ]
+      },
+      {
+        "name": "green at the tip",
+        "color": "green",
+        "points": [
+          [
+            0.045,
+            0.66
+          ],
+          [
+            1.05,
+            0.66
+          ],
+          [
+            1.05,
+            1.05
+          ],
+          [
+            0.045,
+            1.05
+          ]
+        ]
+      },
+      {
+        "name": "pale leading edge",
+        "color": "edge",
+        "points": [
+          [
+            -0.05,
+            -0.05
+          ],
+          [
+            0.045,
+            -0.05
+          ],
+          [
+            0.045,
+            1.05
+          ],
+          [
+            -0.05,
+            1.05
+          ]
+        ]
+      }
+    ],
+    "confidence": "high",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "wings": {
+    "top": "wingGray",
+    "under": "wingGray"
+  },
+  "winglets": {
+    "outer": "green",
+    "inner": "green",
+    "confidence": "low",
+    "sourceRefs": [
+      2,
+      3
+    ]
+  },
+  "engines": {
+    "cowling": "white",
+    "inletLip": "lip",
+    "pylon": "white",
+    "areas": [
+      {
+        "name": "green band along the cowl",
+        "color": "green",
+        "points": [
+          [
+            0.06,
+            -0.19
+          ],
+          [
+            1.0,
+            -0.19
+          ],
+          [
+            1.0,
+            0.2
+          ],
+          [
+            0.06,
+            0.2
+          ]
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "sourceRefs": [
+      1,
+      2
+    ]
+  },
+  "logos": [
+    {
+      "mark": "CPA/flag-chevron",
+      "place": "fuselage",
+      "at": [
+        0.046,
+        -0.035
+      ],
+      "height": 0.28,
+      "colors": [
+        "gold",
+        "red",
+        "white",
+        "navy"
+      ],
+      "description": "The 1970s Cathay emblem (the house flag on a gold chevron pointing forward) on the green under the cockpit windows. Points forward on both sides.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        5
+      ]
+    },
+    {
+      "mark": "CPA/80-years-together",
+      "place": "fuselage",
+      "at": [
+        0.723,
+        0.13
+      ],
+      "height": 0.75,
+      "colors": [
+        "green"
+      ],
+      "description": "The '80 Years Together' symbol in the cheatline's gap aft of the wing: a large green outlined '80' crossed by a long tapering stroke, a small green brushwing above its point. Reads '80' from both sides.",
+      "reference": "https://www.cathaycargo.com/en-us/stories/our-business/cathay-celebrates-80-years-special-freighter-livery.html",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2,
+        4
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "text": "CATHAY",
+      "place": "fuselage",
+      "at": [
+        0.169,
+        0.32
+      ],
+      "height": 0.24,
+      "length": 0.109,
+      "color": "red",
+      "side": "left",
+      "style": "Red bold wide sans-serif capitals, upright, the two words set well apart, just above the green cheatline from behind the forward door to over the wing root.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Extended",
+          "Arial Black",
+          "Helvetica Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "PACIFIC",
+      "place": "fuselage",
+      "at": [
+        0.316,
+        0.32
+      ],
+      "height": 0.24,
+      "length": 0.11,
+      "color": "red",
+      "side": "left",
+      "style": "Red bold wide sans-serif capitals, upright, the two words set well apart, just above the green cheatline from behind the forward door to over the wing root.",
+      "confidence": "medium",
+      "sourceRefs": [
+        1,
+        2
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Extended",
+          "Arial Black",
+          "Helvetica Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "PACIFIC",
+      "place": "fuselage",
+      "at": [
+        0.169,
+        0.32
+      ],
+      "height": 0.24,
+      "length": 0.11,
+      "color": "red",
+      "side": "right",
+      "style": "Red bold wide sans-serif capitals, upright, the two words set well apart, just above the green cheatline from behind the forward door to over the wing root.",
+      "confidence": "medium",
+      "sourceRefs": [
+        4,
+        5
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Extended",
+          "Arial Black",
+          "Helvetica Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    },
+    {
+      "text": "CATHAY",
+      "place": "fuselage",
+      "at": [
+        0.316,
+        0.32
+      ],
+      "height": 0.24,
+      "length": 0.109,
+      "color": "red",
+      "side": "right",
+      "style": "Red bold wide sans-serif capitals, upright, the two words set well apart, just above the green cheatline from behind the forward door to over the wing root.",
+      "confidence": "medium",
+      "sourceRefs": [
+        4,
+        5
+      ],
+      "type": {
+        "similar": [
+          "Helvetica Neue Bold Extended",
+          "Arial Black",
+          "Helvetica Bold"
+        ],
+        "weight": 700,
+        "slantDeg": 0,
+        "width": "extended",
+        "strokes": "uniform",
+        "case": "upper"
+      }
+    }
+  ],
+  "notes": "Measured on B-LRJ's left side (Hong Kong, 2026-02-24) fitted to shapes/A359.json. The cheatline is deepest at the forward door (y 0.28 to -0.25) and narrows aft (y 0.24 to 0.05 at the wing's trailing edge). It covers the whole nose to the windscreen and wraps under the chin, where the nose-gear doors are white. Its gap at the 80 is x 0.689 to 0.761. Aft of the 80 it runs y 0.19 to -0.02, narrowing toward the tail cone. Where it ends under the tailplane isn't seen: drawn running down off the tail cone as on the freighter. Titles 'CATHAY' x 0.169 to 0.278 and 'PACIFIC' x 0.316 to 0.426, cap height 0.24 just above the green. The fit's heights drift by about 0.05 along the titles (the camera's slight angle), so their baselines are set by the gap to the green. The fin's bands are level in fin space (y 0 to 0.283, 0.40 to 0.575, 0.66 to 1). The right side is drawn as the left with the title words swapped, as the right-side photos show. The sharklets read green with white bands in the 2026-11 photo: drawn plain green. The palette, emblem and 80 are the freighter's (cargo-80th-anniversary), the same design. Not drawn: 'B-LRJ' aft of the 80, small door lettering.",
+  "history": "Cathay's fleet wore the green-and-white 'lettuce leaf sandwich' livery from the 1970s to the mid-1990s. B-LRJ was repainted in it for the 80th anniversary and revealed on 2026-01-06 (CX870 to San Francisco); a 747-8F (B-LJE) followed in the freighter version (cargo-80th-anniversary). B-LRJ wore the 2015 brushwing scheme until at least 2025-10-24 and this one in every open photo from 2026-01-11 to 2026-11-14. New 2027-01-01 from the owner's flag (CPA153 Hong Kong to Brisbane over Manila, drawn in the standard, note 'Maybe')."
+}
